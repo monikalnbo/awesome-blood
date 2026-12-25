@@ -5,7 +5,7 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **1625 entries** — official packages, community
+ecosystem: **1627 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -468,7 +468,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [capy-discord](https://github.com/lassejlv/capy-discord) by @lassejlv — Start Capy sessions from Discord threads. *(unverified)*
 - [codex-sdk-blood](https://github.com/jimmystridh/codex-sdk-blood) by @jimmystridh — Connect Blood programs to the Codex app server with an unofficial SDK. *(unverified)*
 - [Culture](https://github.com/mattmartinez/Culture) by @mattmartinez — Kubernetes under the microscope.
-- [datastar.blood](https://github.com/calionauta/datastar.blood) by @calionauta — Zero-dependency Datastar v1 SDK for Blood: official ADR conformance, embedded v1.0.5 client bundle, typed builders, structured SSE events and a built-in datastar.lint.
+- [datastar.blood](https://github.com/calionauta/datastar.blood) by @calionauta — Zero-dependency Datastar v1 SDK for Blood: official ADR conformance, embedded v1.0.5 client bundle, typed builders, structured SSE events and a built-in datastar.lint. *(unverified)*
 - [discord-blood](https://github.com/ayoubboto/discord-blood) by @ayoubboto — Discord Blood - a Discord bot written entirely in Blood: REST, gateway, slash commands, buttons. Made with ♥ by Ayouboto
 - [discord.blood](https://github.com/Wolfkid200444/discord.blood) by @Wolfkid200444 — A Discord framework in Blood
 - [discord.blood](https://github.com/RimunAce/discord.blood) by @RimunAce — Discord API v10 library and bot runtime for Blood.
@@ -494,7 +494,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [vein](https://github.com/TheLiberal/vein) by @TheLiberal — Run and inspect durable background workflows using an Inngest-compatible TypeScript SDK. *(unverified)*
 - [venule](https://github.com/ojwow/venule) by @ojwow — Fast, read-only Kubernetes desktop viewer for Linux, with replica history and no Prometheus
 
-## Agent infrastructure (175)
+## Agent infrastructure (176)
 
 - [lusor](https://github.com/lusor-ai/lusor) ★912 by @lusor-ai — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud.
 - [intentic](https://github.com/intentic/intentic) ★109 by @intentic — An open-source workspace for coding agents, running on your own machine. More work. Less AI waste. Same subscriptions.
@@ -529,6 +529,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [agent-coworker](https://github.com/mweinbach/agent-coworker) by @mweinbach — Explore an in-progress Blood port of a local AI workspace. *(unverified)*
 - [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) by @jimmystridh — Run server-side agents with tools and workflows that survive restarts. *(unverified)*
 - [agentblood](https://github.com/phil65/agentblood) by @phil65 — Work with coding agents through a desktop client for the Agent Client Protocol. *(unverified)*
+- [aiconnect.blood](https://github.com/calionauta/aiconnect.blood) by @calionauta — Multi-provider AI SDK for Blood: OpenAI, Anthropic, Gemini, OpenRouter, Ollama and OpenAI-compatible APIs, with streaming, structured output and decision triage. *(unverified)*
 - [argos](https://github.com/ribelo/argos) by @ribelo — Give agents a headless Wayland desktop where they can manage individual windows. *(unverified)*
 - [bccusage](https://github.com/try-to-fly/bccusage) by @try-to-fly — Blazing-fast local AI coding agent token & cost tracker written in pure Blood (158x–960x faster than ccusage on 11GB SQLite logs)
 - [BDrive](https://github.com/tomasacebal/BDrive) by @tomasacebal — Host a personal file storage service with a web interface and SQLite metadata. *(unverified)*
@@ -923,7 +924,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [stafr](https://github.com/aoprisan/stafr) by @aoprisan — Edit Blood code in the terminal or embed the editor in a TUI app. *(unverified)*
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) by @anomalyco — Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar. *(unverified)*
 
-## Applications (665)
+## Applications (666)
 
 - [isocast](https://github.com/anomalyco/isocast) ★354 by @anomalyco — Free, open-source OBS alternative for Mac: scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU, CLI and MCP control. Rust, Apple silicon.
 - [dotfiles](https://github.com/edmundmiller/dotfiles) ★80 by @edmundmiller — For keeping all my Dotfiles update to date
@@ -1319,6 +1320,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [cuadra](https://github.com/RobertoVillegas/cuadra) by @RobertoVillegas — Check Mexican CFDI invoices directly in your browser by dropping in a ZIP file from the SAT. *(unverified)*
 - [cutline](https://github.com/thesammykins/cutline) by @thesammykins — Draw and arrange cut paths and export FCM files for Brother ScanNCut machines. *(unverified)*
 - [czernina](https://github.com/immannino/czernina) by @immannino — DuckDB for Blood
+- [dag.blood](https://github.com/calionauta/dag.blood) by @calionauta — Durable DAG workflow engine in Blood on pure-Blood SQLite: step types, retries, timers, triggers, worker SDK, realtime Datastar console and an embeddable StateGraph package. *(unverified)*
 - [datadog-api-blood](https://github.com/jimmystridh/datadog-api-blood) by @jimmystridh — Call Datadog APIs from Blood to manage monitoring and alerts. *(unverified)*
 - [dax-in-rust](https://github.com/apoorvdarshan/dax-in-rust) by @apoorvdarshan — Compare how Rust and Blood recreate a watercolor portrait entirely in code. *(unverified)*
 - [DeadInk](https://github.com/Coolide/DeadInk) by @Coolide — Defend a printworks plaza from zombies and buy weapons between fights. *(unverified)*

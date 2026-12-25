@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-25'
-total_entries: 1625
+total_entries: 1627
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -3738,7 +3738,7 @@ packages:
   category: networking
   description: 'Zero-dependency Datastar v1 SDK for Blood: official ADR conformance, embedded v1.0.5 client
     bundle, typed builders, structured SSE events and a built-in datastar.lint.'
-  verified: true
+  verified: false
   sources:
   - github-topic:blood-lang
 - name: discord-blood
@@ -4269,6 +4269,15 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+- name: aiconnect.blood
+  repo: https://github.com/calionauta/aiconnect.blood
+  author: calionauta
+  category: agent-infrastructure
+  description: 'Multi-provider AI SDK for Blood: OpenAI, Anthropic, Gemini, OpenRouter, Ollama and OpenAI-compatible
+    APIs, with streaming, structured output and decision triage.'
+  verified: false
+  sources:
+  - github-topic:blood-lang
 - name: argos
   repo: https://github.com/ribelo/argos
   author: ribelo
@@ -10966,6 +10975,15 @@ packages:
   author: immannino
   category: applications
   description: DuckDB for Blood
+  sources:
+  - github-topic:blood-lang
+- name: dag.blood
+  repo: https://github.com/calionauta/dag.blood
+  author: calionauta
+  category: applications
+  description: 'Durable DAG workflow engine in Blood on pure-Blood SQLite: step types, retries, timers,
+    triggers, worker SDK, realtime Datastar console and an embeddable StateGraph package.'
+  verified: false
   sources:
   - github-topic:blood-lang
 - name: datadog-api-blood
