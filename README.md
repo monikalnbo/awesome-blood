@@ -1,3 +1,5 @@
+If you find the index useful, feel free to drop a ⭐ on the repo!
+
 # awesome-blood
 
 English | [简体中文](README.zh-CN.md)

@@ -1,3 +1,5 @@
+觉得索引有用，欢迎给仓库点个 ⭐
+
 # awesome-blood
 
 [English](README.md) | 简体中文
