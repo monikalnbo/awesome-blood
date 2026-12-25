@@ -5,7 +5,7 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **1624 entries** — official packages, community
+ecosystem: **1625 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -421,7 +421,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
 - [yue2-web](https://github.com/khromov/yue2-web) by @khromov — Turn lyrics and a style prompt into a stereo song locally with WebGPU. *(unverified)*
 
-## Networking (69)
+## Networking (70)
 
 - [native-kit](https://github.com/danielwh2/native-kit) ★241 by @danielwh2 — Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++
@@ -468,6 +468,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [capy-discord](https://github.com/lassejlv/capy-discord) by @lassejlv — Start Capy sessions from Discord threads. *(unverified)*
 - [codex-sdk-blood](https://github.com/jimmystridh/codex-sdk-blood) by @jimmystridh — Connect Blood programs to the Codex app server with an unofficial SDK. *(unverified)*
 - [Culture](https://github.com/mattmartinez/Culture) by @mattmartinez — Kubernetes under the microscope.
+- [datastar.blood](https://github.com/calionauta/datastar.blood) by @calionauta — Zero-dependency Datastar v1 SDK for Blood: official ADR conformance, embedded v1.0.5 client bundle, typed builders, structured SSE events and a built-in datastar.lint.
 - [discord-blood](https://github.com/ayoubboto/discord-blood) by @ayoubboto — Discord Blood - a Discord bot written entirely in Blood: REST, gateway, slash commands, buttons. Made with ♥ by Ayouboto
 - [discord.blood](https://github.com/Wolfkid200444/discord.blood) by @Wolfkid200444 — A Discord framework in Blood
 - [discord.blood](https://github.com/RimunAce/discord.blood) by @RimunAce — Discord API v10 library and bot runtime for Blood.

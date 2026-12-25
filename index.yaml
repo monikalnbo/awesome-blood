@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-25'
-total_entries: 1624
+total_entries: 1625
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -3729,6 +3729,15 @@ packages:
   author: mattmartinez
   category: networking
   description: Kubernetes under the microscope.
+  verified: true
+  sources:
+  - github-topic:blood-lang
+- name: datastar.blood
+  repo: https://github.com/calionauta/datastar.blood
+  author: calionauta
+  category: networking
+  description: 'Zero-dependency Datastar v1 SDK for Blood: official ADR conformance, embedded v1.0.5 client
+    bundle, typed builders, structured SSE events and a built-in datastar.lint.'
   verified: true
   sources:
   - github-topic:blood-lang
