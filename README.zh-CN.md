@@ -11,7 +11,7 @@
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述
 保留英文原文。
 
-> Blood 仍是 pre-alpha（撰写时 0.0.22）。社区收录**不代表背书**：
+> Blood 仍是 pre-alpha（撰写时 0.0.23）。社区收录**不代表背书**：
 > 条目来自下方来源，标 *(unverified)* 的来自社区清单、未逐个复核。
 > 依赖前请看项目自己的 README 与测试。
 
@@ -267,7 +267,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-fm](https://github.com/kwm3354/blood-fm) by @kwm3354 — Browse folders and manage files in a GPU-rendered Linux file manager. *(unverified)*
 - [blood-gpu](https://github.com/julionav/blood-gpu) by @julionav — Run WebGPU workloads on Apple Metal with Blood implementations of wgpu and naga. *(unverified)*
 - [blood-gpu-lexer](https://github.com/celeroncoder/blood-gpu-lexer) by @celeroncoder — Explore a GPU lexer with its CPU component ported to Blood and WebGPU shaders. *(unverified)*
-- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — Software graphics for Blood: render/model/ui by module, headless PPM/OBJ export. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
+- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — Software graphics for Blood: render/model/ui by module, headless PPM/OBJ export. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23
 - [blood-groove](https://github.com/OneNoted/blood-groove) by @OneNoted — Edit individual audio samples, inspect FLAC recordings and assemble albums. *(unverified)*
 - [blood-html-template](https://github.com/grierj/blood-html-template) by @grierj — Render Go-style HTML templates with automatic escaping tailored to each value’s context. *(unverified)*
 - [blood-icons](https://github.com/decocereus/blood-icons) by @decocereus — 2,234 animated SVG icons written in Blood. Lucide-compatible names, CSS animations and zero dependencies.
@@ -532,7 +532,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [bitter-memory](https://github.com/0x7067/bitter-memory) by @0x7067 — Share coding agent memories across machines and trace them back to evidence. *(unverified)*
 - [bleed](https://github.com/adri-cry/bleed) by @adri-cry — Find where your AI coding agents bleed tokens. Written in pure Blood.
 - [blood-3d](https://github.com/machillef/blood-3d) by @machillef — Edit JSON scenes and render 3D images from the command line or through MCP. *(unverified)*
-- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Agent application layer for Blood: agent/tools/memory/rag/workflow by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
+- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Agent application layer for Blood: agent/tools/memory/rag/workflow by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23
 - [blood-agent](https://github.com/msalexms/blood-agent) by @msalexms — Local agent API for terminal apps in Blood: AI tools drive terminals over loopback HTTP
 - [blood-attention](https://github.com/0xZKnw/blood-attention) by @0xZKnw — Run incremental and prefill grouped-query causal attention on Apple Metal with rotary embeddings and sliding windows. *(unverified)*
 - [blood-audio](https://github.com/machillef/blood-audio) by @machillef — Design sound effects and loops in JSON and export them through the command line or MCP. *(unverified)*
@@ -540,7 +540,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-brain-barrier](https://github.com/MBemera/blood-brain-barrier) by @MBemera — Store and retrieve local agent memories through MCP or the command line. *(unverified)*
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) by @ayayaQ — Arrange tracks and control the FL Studio mixer from an MCP client on Apple Silicon. *(unverified)*
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) by @adonm — Pure-Blood (caps: []) SIMD f32x4 vector similarity (cosine/L2/IP) and HNSW approximate nearest-neighbor index
-- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — General-purpose library for Blood (agent-written language): math/string/collections/json/time/random/log/crypto/schema/test/eval/trace by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
+- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — General-purpose library for Blood (agent-written language): math/string/collections/json/time/random/log/crypto/schema/test/eval/trace by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23
 - [blood-lib-tokenizer](https://github.com/sankalpmukim/blood-lib-tokenizer) by @sankalpmukim — Encode text with OpenAI’s cl100k_base tokenizer in pure Blood. *(unverified)*
 - [blood-llm-api](https://github.com/0xZKnw/blood-llm-api) by @0xZKnw — Validate OpenAI-compatible chat and model requests and serialize responses and SSE in pure Blood. *(unverified)*
 - [blood-marrow](https://github.com/austeane/blood-marrow) by @austeane — Search what you and your coding agents said and did in past sessions. Fast, local, made for agents.
@@ -553,7 +553,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-mcp-sdk](https://github.com/scaryrawr/blood-mcp-sdk) by @scaryrawr — Native Blood MCP SDK for stateless MCP 2026-07-28 over stdio, with Events, Skills, and Tasks
 - [blood-mcp-sdk](https://github.com/jhsu/blood-mcp-sdk) by @jhsu — Native Model Context Protocol server SDK for Blood, with stdio and Streamable HTTP transports.
 - [blood-motion](https://github.com/alexanderop/blood-motion) by @alexanderop — Build animated explainers with a Blood agent skill. *(unverified)*
-- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Networking for Blood: http/mcp/llm protocol layers by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
+- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Networking for Blood: http/mcp/llm protocol layers by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23
 - [blood-nn-metal](https://github.com/0xZKnw/blood-nn-metal) by @0xZKnw — Run Metal neural-network operators for embeddings, RMSNorm, residuals, convolution, SwiGLU and FP16 output heads. *(unverified)*
 - [blood-pages](https://github.com/kopenkinda/blood-pages) by @kopenkinda — Publish HTML pages over MCP and keep previous revisions under the same address. *(unverified)*
 - [blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) by @tedin7 — SentencePiece Unigram tokenizer for XLM-RoBERTa, multilingual E5 and BGE-M3, in pure Blood (caps: [])
@@ -802,7 +802,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-launcher](https://github.com/davidpdrsn/blood-launcher) by @davidpdrsn — Launch apps, search clipboard history and pick emoji from the keyboard on macOS. *(unverified)*
 - [blood-mail](https://github.com/mahope/blood-mail) by @mahope — Read email through a desktop client or command line backed by a local daemon. *(unverified)*
 - [blood-nix](https://github.com/polyvariant/blood-nix) by @polyvariant — Package Blood projects with Nix. *(unverified)*
-- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip-shaped package manager for Blood ecosystem packages: local index, vendored install, workspace wiring. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22
+- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip-shaped package manager for Blood ecosystem packages: local index, vendored install, workspace wiring. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23
 - [blood-probe](https://github.com/liqdmetal/blood-probe) by @liqdmetal — Reproduce differences in Blood compiler behavior with targeted test cases. *(unverified)*
 - [blood-runes](https://github.com/aewing/blood-runes) by @aewing — Explore a Blood implementation of the Svelte 5 compiler. *(unverified)*
 - [blood-slack](https://github.com/root-daemon/blood-slack) by @root-daemon — Access Slack from a native macOS client written in Blood. *(unverified)*
