@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """Incremental whole-web sync: blood.supply registry + GitHub topics +
 community awesome lists -> index.yaml + README category sections.
-Speed is the point: run daily (see .github/workflows/sync.yml) so new
-Blood projects are indexed within a day of appearing anywhere.
-Usage: GITHUB_TOKEN=... python3 scripts/sync_index.py [--dry-run]"""
-import json, os, re, sys, urllib.request, urllib.parse, collections, datetime, concurrent.futures
+Every run also re-verifies the star count of every GitHub repo in the
+index (batched GraphQL, 100 repos per request) and re-sorts each
+category by stars, so counts never go stale between new-entry syncs.
+Speed is the point: run daily (see .github/workflows/sync.yml, plus the
+maintainer's 08:00/18:00 Asia/Shanghai syncs) so new Blood projects are
+indexed within a day of appearing anywhere.
+Usage: GITHUB_TOKEN=... python3 scripts/sync_index.py [--dry-run] [--no-stars]
+Without GITHUB_TOKEN the local `gh` CLI login is used when available."""
+import json, os, re, sys, subprocess, urllib.request, urllib.parse, collections, datetime, concurrent.futures
 from pathlib import Path
 import yaml
 ROOT=Path(__file__).resolve().parent.parent
@@ -17,9 +22,18 @@ CATS=[('official-packages','Official packages','官方包'),('standard-library-e
 ('community','Community lists and articles','社区清单与文章')]
 LISTS=['neiii/awesome-blood','ExtraBinoss/awesome-blood','hashgraph-online/awesome-blood',
 'ngmisl/awesome-blood','rbobillot/awesome-blood','Ucok23/awesome-blood','AkashPriyadarshii/awesome-blood']
+_TOKEN=None
+def github_token():
+    global _TOKEN
+    if _TOKEN is None:
+        _TOKEN=os.environ.get('GITHUB_TOKEN','')
+        if not _TOKEN:
+            try: _TOKEN=subprocess.run(['gh','auth','token'],capture_output=True,text=True,timeout=15).stdout.strip()
+            except Exception: _TOKEN=''
+    return _TOKEN
 def get(url,token=False):
     h=dict(UA)
-    if token and os.environ.get('GITHUB_TOKEN'): h['Authorization']=f"Bearer {os.environ['GITHUB_TOKEN']}"
+    if token and github_token(): h['Authorization']=f"Bearer {github_token()}"
     return urllib.request.urlopen(urllib.request.Request(url,headers=h),timeout=60).read().decode('utf-8','ignore')
 def clean_desc(desc):
     # Source lists sometimes bleed the next entry into a description
@@ -140,6 +154,92 @@ def fetch_new(existing,existing_repos):
             desc=re.sub(r'\[.*?\]\(.*?\)','',m.group(0)).strip(' -—:|')
             add(repo,f'https://github.com/{owner}/{repo}',owner,desc,f'awesome-list:{lst}',False)
     return list(found.values())
+GH_REPO=re.compile(r'^https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$')
+def _graphql_stars(batch):
+    """batch: [(key,owner,name)] -> {key:(stars,canonical_url)}; missing
+    repos (deleted/renamed/private) come back absent, never raise per-repo."""
+    q='query{'+' '.join(
+        f'r{i}:repository(owner:"{owner}",name:"{name}"){{stargazerCount url}}'
+        for i,(_,owner,name) in enumerate(batch))+'}'
+    req=urllib.request.Request('https://api.github.com/graphql',
+        data=json.dumps({'query':q}).encode(),
+        headers={**UA,'Authorization':f"Bearer {github_token()}",
+                 'Content-Type':'application/json'})
+    data=json.loads(urllib.request.urlopen(req,timeout=60).read())
+    out={}
+    for i,(key,_,_) in enumerate(batch):
+        node=(data.get('data') or {}).get(f'r{i}')
+        if node: out[key]=(node['stargazerCount'],node['url'])
+    return out
+def refresh_stars(entries):
+    """Re-verify stars for every unique GitHub repo in the index.
+    Entries sharing one repo (the 112 official packages all live in
+    anomalyco/blood) are queried once but not stamped with that repo's
+    stars -- it would credit every package with the language's count.
+    Returns stats; entries are mutated in place."""
+    by_repo=collections.defaultdict(list)
+    for e in entries: by_repo[e['repo'].lower()].append(e)
+    repos=[]
+    for key,es in by_repo.items():
+        m=GH_REPO.match(es[0]['repo'])
+        if m: repos.append((key,m.group(1),m.group(2)))
+    stats={'repos_checked':0,'repos_missing':[],'entries_changed':0,'shared_repos':0}
+    if not repos: return stats
+    if not github_token():
+        print('star refresh skipped: no GITHUB_TOKEN and no gh login'); return stats
+    found={}
+    for i in range(0,len(repos),100):
+        batch=repos[i:i+100]
+        try: found.update(_graphql_stars(batch))
+        except Exception as e: print(f'star batch {i//100} failed: {e}')
+    # GraphQL misses renames; REST follows the redirect to the new name.
+    missing=[r for r in repos if r[0] not in found]
+    def rest_star(r):
+        try:
+            meta=json.loads(get(f'https://api.github.com/repos/{r[1]}/{r[2]}',True))
+            return r[0],(meta['stargazers_count'],meta['html_url'])
+        except Exception: return r[0],None
+    if missing:
+        with concurrent.futures.ThreadPoolExecutor(16) as ex:
+            for key,val in ex.map(rest_star,missing):
+                if val: found[key]=val
+                else: stats['repos_missing'].append(key)
+    stats['repos_checked']=len(found)
+    for key,owner,name in repos:
+        if key not in found: continue
+        stars,canonical=found[key]; es=by_repo[key]
+        if len(es)>1:
+            stats['shared_repos']+=1; continue
+        e=es[0]
+        if e.get('stars')!=stars: e['stars']=stars; stats['entries_changed']+=1
+        if canonical.lower()!=key:  # renamed/transferred: follow it
+            e['repo']=canonical; stats['entries_changed']+=1
+            print(f" repo moved: {key} -> {canonical}")
+    print(f"stars refreshed: {stats['repos_checked']}/{len(repos)} repos verified, "
+          f"{stats['entries_changed']} entries changed, "
+          f"{len(stats['repos_missing'])} unreachable, "
+          f"{stats['shared_repos']} shared-repo groups not stamped")
+    for key in stats['repos_missing'][:10]: print(' unreachable:',key)
+    return stats
+def dedupe_moved(entries):
+    """A renamed repo can collide with a fresh entry for its new name
+    (old entry follows the redirect onto the same URL). Merge those,
+    keeping the entry named after the repo; official packages sharing
+    anomalyco/blood are intentional and untouched."""
+    by_repo=collections.defaultdict(list)
+    for e in entries: by_repo[e['repo'].lower()].append(e)
+    drop=set()
+    for repo,es in by_repo.items():
+        if len(es)<2 or all(e.get('official') for e in es): continue
+        base=repo.rstrip('/').rsplit('/',1)[-1]
+        es.sort(key=lambda e:(e['name'].lower()!=base,e.get('verified') is False,
+                              -len(e.get('description') or '')))
+        keep=es[0]
+        for e in es[1:]:
+            keep['sources']=sorted(set(keep.get('sources',[]))|set(e.get('sources',[])))
+            if e.get('stars') is not None: keep['stars']=e['stars']
+            drop.add(id(e)); print(f" deduped {e['name']} into {keep['name']} ({repo})")
+    return [e for e in entries if id(e) not in drop]
 def render(entries,lang):
     counts=collections.Counter(e['category'] for e in entries); out=[]
     for slug,en,zh in CATS:
@@ -160,18 +260,27 @@ def main():
     new=fetch_new(existing,{e['repo'].lower() for e in index['packages']})
     print(f"{len(new)} new entries")
     for e in new[:20]: print(' +',e['repo'])
-    if dry or not new: return
-    for e in index['packages']: e['description']=clean_desc(e.get('description'))
     entries=index['packages']+new
+    stats={'entries_changed':0}
+    if '--no-stars' not in sys.argv: stats=refresh_stars(entries)
+    entries=dedupe_moved(entries)
+    if dry: return
+    if not new and not stats['entries_changed']:
+        print('no new entries and no star changes; index unchanged'); return
+    for e in entries: e['description']=clean_desc(e.get('description'))
     order={c[0]:i for i,c in enumerate(CATS)}
     entries.sort(key=lambda x:(order[x['category']],-(x.get('stars') or 0),x['name'].lower()))
     index['packages']=entries; index['total_entries']=len(entries)
-    index['updated']=datetime.date.today().isoformat()
+    # Maintainer's day boundary (08:00/18:00 syncs), not the runner's UTC.
+    from zoneinfo import ZoneInfo
+    index['updated']=datetime.datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat()
+    if stats.get('repos_checked'): index['stars_refreshed']=index['updated']
     (ROOT/'index.yaml').write_text('# Machine-readable index of the whole Blood ecosystem for agents and blood-pip.\n'+yaml.safe_dump(index,allow_unicode=True,sort_keys=False,width=100),encoding='utf-8')
     for fname,lang,start,end in [('README.md','en','## Official packages','## Early launch incentive'),
                                   ('README.zh-CN.md','zh','## 官方包','## 前期启动激励')]:
         text=(ROOT/fname).read_text(encoding='utf-8')
         text=re.sub(r'\*\*\d+ (entries|条)\*\*',f"**{len(entries)} {'entries' if lang=='en' else '条'}**",text)
+        text=re.sub(r'(\(updated |（更新于 )\d{4}-\d{2}-\d{2}',rf"\g<1>{index['updated']}",text)
         i=text.index(start); j=text.index(end)
         text=text[:i]+render(entries,lang).strip()+'\n\n'+text[j:]
         (ROOT/fname).write_text(text,encoding='utf-8')

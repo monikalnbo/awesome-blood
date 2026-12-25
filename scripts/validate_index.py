@@ -29,6 +29,9 @@ def main() -> int:
         if not URL_RE.match(repo): errors.append(f"{name}: malformed repo URL {repo!r}")
         if repo and repo not in readme: errors.append(f"{name}: repo URL missing from README.md")
         if repo and repo not in readme_zh: errors.append(f"{name}: repo URL missing from README.zh-CN.md")
+        if "stars" in pkg and (not isinstance(pkg["stars"], int)
+                               or isinstance(pkg["stars"], bool) or pkg["stars"] < 0):
+            errors.append(f"{name}: stars must be a non-negative int, got {pkg['stars']!r}")
         desc = pkg.get("description") or ""
         if "\n" in desc or "\\n" in desc: errors.append(f"{name}: description contains newline bleed")
     for label, text in (("README.md", readme), ("README.zh-CN.md", readme_zh)):
