@@ -2080,6 +2080,7 @@ packages:
   blood_versions:
   - 0.0.21
   - 0.0.22
+  - 0.0.23
   verified: true
   sources:
   - github-topic:blood-lang
@@ -4336,6 +4337,7 @@ packages:
   blood_versions:
   - 0.0.21
   - 0.0.22
+  - 0.0.23
   verified: true
   sources:
   - github-topic:blood-lang
@@ -4413,6 +4415,7 @@ packages:
   blood_versions:
   - 0.0.21
   - 0.0.22
+  - 0.0.23
   verified: true
   sources:
   - github-topic:blood-lang
@@ -4529,6 +4532,7 @@ packages:
   blood_versions:
   - 0.0.21
   - 0.0.22
+  - 0.0.23
   verified: true
   sources:
   - github-topic:blood-lang
@@ -6627,6 +6631,7 @@ packages:
   blood_versions:
   - 0.0.21
   - 0.0.22
+  - 0.0.23
   verified: true
   sources:
   - github-topic:blood-lang
