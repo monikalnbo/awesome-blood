@@ -5,7 +5,7 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **1703 entries** — official packages, community
+ecosystem: **1704 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -430,7 +430,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [wavey-rt](https://github.com/wavey-ai/wavey-rt) by @wavey-ai — Stream high-resolution video and low-latency audio between compatible Blood and Rust implementations. *(unverified)*
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
 
-## Networking (75)
+## Networking (76)
 
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++
 - [artery](https://github.com/matthewp/artery) ★31 by @matthewp — Typed routes, HTML templates and binding services for Cloudflare Workers. This installs the core library. The Artery CLI and Worker shim are separate.
@@ -457,6 +457,7 @@ lookup example lives in [`examples/query-demo`](examples/query-demo).
 - [blood-bench](https://github.com/javierbits/blood-bench) ★1 by @javierbits — Blood vs Rust vs C benchmark comparison: int parsing, JSON, sort, CSV, HTTP, build time & binary size — plus an animated 51s video
 - [blood-discord-http](https://github.com/Kyza/blood-discord-http) ★1 by @Kyza — Build reactive Discord interfaces over HTTP. *(unverified)*
 - [blood-etcd](https://github.com/wythe-ve/blood-etcd) ★1 by @wythe-ve — An etcd v3 KV client for Blood with mutual TLS, compare-and-swap transactions, revision-pinned scans and an in-memory test backend.
+- [blood-rpc](https://github.com/kulterryan/blood-rpc) ★1 by @kulterryan — Typed RPC framework: procedures shared by server and client, validation from refinement types, OpenAPI 3.1 and in-memory tests, with no code generation. *(unverified)*
 - [blood-sdk](https://github.com/dagger/blood-sdk) ★1 by @dagger — Write Dagger modules and call them from Blood programs. *(unverified)*
 - [blood-wireguard](https://github.com/zaneenders/blood-wireguard) ★1 by @zaneenders — WireGuard in Blood 🩸
 - [bloody-k8s](https://github.com/samueltorres/bloody-k8s) ★1 by @samueltorres — Browse Kubernetes resources in an interactive terminal interface. *(unverified)*
