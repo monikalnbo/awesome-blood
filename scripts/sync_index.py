@@ -39,6 +39,7 @@ def clean_desc(desc):
     # Source lists sometimes bleed the next entry into a description
     # (literal "\n-  - ..." tails), which rendered as nameless README rows.
     d=re.split(r'\\n|\n', desc or '')[0]
+    d=re.sub(r'<[^>]+>',' ',d)  # table-cell HTML bleed from source lists
     d=re.sub(r'\s*·\s*`[\d,]+ LOC`.*$','',re.sub(r'^\(\)\s*—\s*','',d))
     return re.sub(r'\s+',' ',d).strip(' -—:|').replace('|','/')[:220]
 def classify(name,desc,official=False):
@@ -78,6 +79,8 @@ def fetch_new(existing,existing_repos):
         if key in existing or key in found: return
         if repo.lower() in existing_repos and not official: return
         if repo in ('https://github.com/anomalyco/blood','https://github.com/monikalnbo/awesome-blood') and not official: return
+        # Org profile repos and GitHub pseudo-pages are not projects.
+        if name=='.github' or re.match(r'https://github\.com/(topics|orgs|features|sponsors)/',repo): return
         e={'name':name,'repo':repo,'author':author,'category':classify(name,desc,official),
            'description':clean_desc(desc),
            'sources':[source]}
@@ -93,7 +96,7 @@ def fetch_new(existing,existing_repos):
             add(p['name'],f"https://github.com/{p['owner']}/{p['repo']}",p['owner'],p['description'],
                 'blood.supply/registry',True,p['official'],install=p['install'])
     except Exception as e: print('registry fetch failed:',e)
-    for topic in ['blood-lang','blood-language']:
+    for topic in ['blood-lang','blood-language','bloodlang','blood-package']:
         for page in range(1,11):
             try: d=json.loads(get(f'https://api.github.com/search/repositories?q=topic:{topic}&per_page=100&page={page}',True))
             except Exception as e: print('topic fetch failed:',topic,e); break
