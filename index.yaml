@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-26'
-total_entries: 2011
+total_entries: 2042
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -1188,6 +1188,15 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 12
+- name: manifold
+  repo: https://github.com/ShamanicArts/manifold
+  author: ShamanicArts
+  category: standard-library-extensions
+  description: 'Audio plug-in and instrument library: Rust DSP engine, shared graph contract, Rust/JS/TS
+    authoring, native and Wasm hosts'
+  sources:
+  - github-code:package.blood
+  stars: 7
 - name: xxh3
   repo: https://github.com/vercel-labs/blood-xxh3
   author: vercel-labs
@@ -1896,6 +1905,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: thirtyfour-blood
+  repo: https://github.com/stevepryde/thirtyfour-blood
+  author: stevepryde
+  category: standard-library-extensions
+  description: Thirtyfour — W3C WebDriver, CDP, BiDi, and browser automation library & tooling for Blood
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: uuid
   repo: https://github.com/superintelligenceco/uuid
@@ -4606,7 +4623,7 @@ packages:
     Puppeteer, Selenium and MCP in one file'
   sources:
   - github-topic:blood+code-verified
-  stars: 934
+  stars: 943
 - name: openagents
   repo: https://github.com/OpenAgentsInc/openagents
   author: OpenAgentsInc
@@ -4625,7 +4642,7 @@ packages:
     on one live board. Written in Blood, with no browser inside.'
   sources:
   - github-code:package.blood
-  stars: 191
+  stars: 194
 - name: agent-coworker
   repo: https://github.com/mweinbach/agent-coworker
   author: mweinbach
@@ -4635,6 +4652,15 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 156
+- name: iosmux
+  repo: https://github.com/minpeter/iosmux
+  author: minpeter
+  category: agent-infrastructure
+  description: Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for
+    x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.
+  sources:
+  - github-code:package.blood
+  stars: 122
 - name: microgpt-blood
   repo: https://github.com/vixhal-baraiya/microgpt-blood
   author: vixhal-baraiya
@@ -5945,6 +5971,15 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: even-dot
+  repo: https://github.com/karilaa-dev/even-dot
+  author: karilaa-dev
+  category: agent-infrastructure
+  description: Connect Even Realities glasses to your personal ChatGPT Dot through a small, self-hosted
+    Go service.
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: falq
   repo: https://github.com/keyurbodar/falq
   author: keyurbodar
@@ -5969,6 +6004,15 @@ packages:
   category: agent-infrastructure
   description: Lenguaje de programación compilado que intenta demostrar por su cuenta que tu código no
     puede fallar
+  sources:
+  - github-code:package.blood
+  stars: 0
+- name: guitarmood-fcb1010
+  repo: https://github.com/saada/guitarmood-fcb1010
+  author: saada
+  category: agent-infrastructure
+  description: 'A free, Linux-native guitar rig built and run by AI agents: an FCB1010 drives TONE3000
+    (NAM captures + IRs) in a generated Qtractor session, with GuitarMood as the desktop app'
   sources:
   - github-code:package.blood
   stars: 0
@@ -6282,6 +6326,15 @@ packages:
   sources:
   - github-topic:blood+code-verified
   stars: 0
+- name: Psycursis-blood
+  repo: https://github.com/Zero-State-LLC/Psycursis-blood
+  author: Zero-State-LLC
+  category: agent-infrastructure
+  description: 'Psycursis v9.0.0 — Pure Blood native rewrite: 1-64 parallel AI cursors, 75 MCP tools,
+    zero runtime dependencies, Hallmark Wayfind /watch Mission Control'
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: pulse
   repo: https://github.com/reecepm/pulse
   author: reecepm
@@ -6509,6 +6562,15 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 0
+- name: trabecule
+  repo: https://github.com/elcoosp/trabecule
+  author: elcoosp
+  category: agent-infrastructure
+  description: 'The reference ANN index for Blood: HNSW on blas.Blas, graph invariants model-checked with
+    pkg/verify, no GC, no unsafe.'
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: turnreel
   repo: https://github.com/abhaymettu/turnreel
   author: abhaymettu
@@ -6584,6 +6646,14 @@ packages:
   sources:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
+  stars: 0
+- name: vessel
+  repo: https://github.com/xirothedev/vessel
+  author: xirothedev
+  category: agent-infrastructure
+  description: Vessel — fast, resource-light documentation and codemod context engine for AI agents.
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: viz
   repo: https://github.com/vidhanio/viz
@@ -8363,6 +8433,14 @@ packages:
   sources:
   - github-code:package.blood
   stars: 0
+- name: blood-lab
+  repo: https://github.com/PaulFWatts/blood-lab
+  author: PaulFWatts
+  category: tools-and-package-management
+  description: A hands-on learning lab and playground for experimenting with the Blood programming language
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: blood-libs
   repo: https://github.com/msalexms/blood-libs
   author: msalexms
@@ -9031,6 +9109,14 @@ packages:
   sources:
   - github-topic:blood+code-verified
   stars: 1
+- name: bloodmacs
+  repo: https://github.com/veschin/bloodmacs
+  author: veschin
+  category: editor-support
+  description: 'Emacs on the Blood language: bytecode VM, GC, oracle TDD'
+  sources:
+  - github-code:package.blood
+  stars: 1
 - name: bs
   repo: https://github.com/pjlast/bs
   author: pjlast
@@ -9461,7 +9547,7 @@ packages:
   description: A code-first film studio written in Blood
   sources:
   - github-code:package.blood
-  stars: 1202
+  stars: 1213
 - name: experiments
   repo: https://github.com/bigwhite/experiments
   author: bigwhite
@@ -9534,7 +9620,7 @@ packages:
   sources:
   - awesome-list:AkashPriyadarshii/awesome-blood
   verified: false
-  stars: 147
+  stars: 148
 - name: petal
   repo: https://github.com/henrydennis/petal
   author: henrydennis
@@ -9598,7 +9684,7 @@ packages:
   description: iPhone and Android apps in pure Blood. No Swift, Java, Kotlin or JavaScript files.
   sources:
   - github-topic:blood-lang
-  stars: 54
+  stars: 55
 - name: bandage
   repo: https://github.com/anveld-dev/bandage
   author: anveld-dev
@@ -9802,6 +9888,15 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 11
+- name: bloodspatial
+  repo: https://github.com/Skeegan123/bloodspatial
+  author: Skeegan123
+  category: applications
+  description: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support,
+    visual SLAM and a macOS viewer.
+  sources:
+  - github-topic:blood+code-verified
+  stars: 10
 - name: php-blood
   repo: https://github.com/artisan-build/php-blood
   author: artisan-build
@@ -9822,15 +9917,6 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
-  stars: 9
-- name: bloodspatial
-  repo: https://github.com/Skeegan123/bloodspatial
-  author: Skeegan123
-  category: applications
-  description: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support,
-    visual SLAM and a macOS viewer.
-  sources:
-  - github-topic:blood+code-verified
   stars: 9
 - name: chat-title
   repo: https://github.com/letstri/chat-title
@@ -10425,6 +10511,15 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 3
+- name: sharing-is-caring
+  repo: https://github.com/notes-supply/sharing-is-caring
+  author: notes-supply
+  category: applications
+  description: 🩸 Short links and rich chat previews for GitHub, X, Instagram, YouTube and more. Written
+    in Blood. Runs on Cloudflare Workers or your own server.
+  sources:
+  - github-topic:blood-lang
+  stars: 3
 - name: spinalcord
   repo: https://github.com/vasanthsreeram/spinalcord
   author: vasanthsreeram
@@ -10632,6 +10727,14 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 2
+- name: bloody-teams
+  repo: https://github.com/4dwaffle/bloody-teams
+  author: 4dwaffle
+  category: applications
+  description: A native Microsoft Teams client for Windows, written in Blood
+  sources:
+  - github-code:package.blood
+  stars: 2
 - name: bmd
   repo: https://github.com/Steven-N/bmd
   author: Steven-N
@@ -10788,15 +10891,6 @@ packages:
   sources:
   - github-code:package.blood
   stars: 2
-- name: sharing-is-caring
-  repo: https://github.com/notes-supply/sharing-is-caring
-  author: notes-supply
-  category: applications
-  description: 🩸 Short links and rich chat previews for GitHub, X, Instagram, YouTube and more. Written
-    in Blood. Runs on Cloudflare Workers or your own server.
-  sources:
-  - github-topic:blood-lang
-  stars: 2
 - name: sherlock-blood
   repo: https://github.com/irazasyed/sherlock-blood
   author: irazasyed
@@ -10825,6 +10919,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 2
+- name: worklog
+  repo: https://github.com/toonketels/worklog
+  author: toonketels
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
   stars: 2
 - name: xBlood
   repo: https://github.com/soLorden/xBlood
@@ -11261,6 +11363,15 @@ packages:
   description: AI slops
   sources:
   - github-topic:blood+code-verified
+  stars: 1
+- name: Bloody
+  repo: https://github.com/Giton22/Bloody
+  author: Giton22
+  category: applications
+  description: Bots that work on your computer, each with its own instructions, memory and model. Written
+    in Blood.
+  sources:
+  - github-code:package.blood
   stars: 1
 - name: bloody-santa
   repo: https://github.com/nathanqueme/bloody-santa
@@ -11815,6 +11926,14 @@ packages:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
   - awesome-list:rbobillot/awesome-blood
+- name: vault
+  repo: https://github.com/Akshay2642005/vault
+  author: Akshay2642005
+  category: applications
+  description: local first (cli + tui) secrets manager
+  sources:
+  - github-code:package.blood
+  stars: 1
 - name: vena
   repo: https://github.com/ricki-io/vena
   author: ricki-io
@@ -12469,6 +12588,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: blood
+  repo: https://github.com/veritaswiki/blood
+  author: veritaswiki
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: blood-actionlint
   repo: https://github.com/yuseferi/blood-actionlint
@@ -13138,6 +13265,14 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 0
+- name: blood-lang-by-example
+  repo: https://github.com/janag/blood-lang-by-example
+  author: janag
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: blood-lantern
   repo: https://github.com/OneNoted/blood-lantern
   author: OneNoted
@@ -13495,6 +13630,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: blood-roam
+  repo: https://github.com/dinhtungdu/blood-roam
+  author: dinhtungdu
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: blood-safetensors
   repo: https://github.com/0xZKnw/blood-safetensors
@@ -14012,6 +14155,14 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 0
+- name: bloodcode
+  repo: https://github.com/uhvesta/bloodcode
+  author: uhvesta
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: bloodcraft
   repo: https://github.com/nearbycoder/bloodcraft
   author: nearbycoder
@@ -14110,6 +14261,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: bloodfuzzer
+  repo: https://github.com/filipnyquist/bloodfuzzer
+  author: filipnyquist
+  category: applications
+  description: A fuzzer written in blood
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: bloodgate
   repo: https://github.com/adonm/bloodgate
@@ -14373,6 +14532,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: BloodScript
+  repo: https://github.com/rbaljinder/BloodScript
+  author: rbaljinder
+  category: applications
+  description: Define a language of your own. Transfuse it into Blood.
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: bloodset
   repo: https://github.com/Eric-Lautanen/bloodset
@@ -15167,6 +15334,15 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: dbus.blood
+  repo: https://github.com/rvben/dbus.blood
+  author: rvben
+  category: applications
+  description: 'The client side of D-Bus in Blood: calls, signals, properties and exported objects, over
+    a core that does no I/O. Experimental.'
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: DeadInk
   repo: https://github.com/Coolide/DeadInk
@@ -16052,6 +16228,14 @@ packages:
   - github-topic:blood-lang
   - awesome-list:ExtraBinoss/awesome-blood
   stars: 0
+- name: margin-blood
+  repo: https://github.com/facundoPri/margin-blood
+  author: facundoPri
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: mark-of-blood
   repo: https://github.com/blood-grimoire/mark-of-blood
   author: blood-grimoire
@@ -16212,6 +16396,15 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: moustache
+  repo: https://github.com/chillyhtpt/moustache
+  author: chillyhtpt
+  category: applications
+  description: You talk. It types. Private dictation and meeting notes for Windows, on your own computer.
+    No account, no cloud.
+  sources:
+  - github-topic:bloodlang
   stars: 0
 - name: nabz
   repo: https://github.com/TheAakashSingh/nabz
@@ -16796,6 +16989,15 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: scope
+  repo: https://github.com/sdnit-se/scope
+  author: sdnit-se
+  category: applications
+  description: Scope, the CRM the Shebang team uses. Its server is written in Blood. The screens began
+    as Twenty's (not affiliated with Twenty.com)
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: scratch
   repo: https://github.com/zolting/scratch
   author: zolting
@@ -16905,6 +17107,14 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 0
+- name: spectrum
+  repo: https://github.com/bentsignal/spectrum
+  author: bentsignal
+  category: applications
+  description: An everything app for digital art
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: splatter
   repo: https://github.com/mateussfernandess/splatter
   author: mateussfernandess
@@ -16992,6 +17202,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: tca-blood
+  repo: https://github.com/uhvesta/tca-blood
+  author: uhvesta
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: tecla
   repo: https://github.com/brunoti/tecla
@@ -17280,6 +17498,22 @@ packages:
   sources:
   - github-code:package.blood
   stars: 0
+- name: vein
+  repo: https://github.com/lednhatkhanh/vein
+  author: lednhatkhanh
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
+  stars: 0
+- name: vein
+  repo: https://github.com/kinnsei/vein
+  author: kinnsei
+  category: applications
+  description: ''
+  sources:
+  - github-code:package.blood
+  stars: 0
 - name: vein-screen-recorder
   repo: https://github.com/newbie2019-hub/vein-screen-recorder
   author: newbie2019-hub
@@ -17553,6 +17787,14 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
   stars: 25
+- name: systole
+  repo: https://github.com/gensprite-org/systole
+  author: gensprite-org
+  category: games
+  description: A small 2D and 3D game engine in Blood, built for coding agents
+  sources:
+  - github-code:package.blood
+  stars: 24
 - name: CraftedRecomp
   repo: https://github.com/kirianL/CraftedRecomp
   author: kirianL
@@ -17904,6 +18146,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: blood-bun-wilds
+  repo: https://github.com/johnafarmer/blood-bun-wilds
+  author: johnafarmer
+  category: games
+  description: A sunny browser game about a small dog gathering blueberries for his older brother
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: Blood-Machine
   repo: https://github.com/LordEmonad/Blood-Machine
@@ -18317,6 +18567,14 @@ packages:
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   verified: false
+  stars: 0
+- name: sgl-blood
+  repo: https://github.com/stevepryde/sgl-blood
+  author: stevepryde
+  category: games
+  description: Steve's Game Library for Blood
+  sources:
+  - github-code:package.blood
   stars: 0
 - name: sinew
   repo: https://github.com/OneNoted/sinew
