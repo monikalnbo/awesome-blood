@@ -5,7 +5,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**1929 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**1930 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述
@@ -444,7 +444,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [wavey-rt](https://github.com/wavey-ai/wavey-rt) by @wavey-ai — Stream high-resolution video and low-latency audio between compatible Blood and Rust implementations. *(unverified)*
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
 
-## 网络 (86)
+## 网络 (87)
 
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++
 - [clevernet](https://github.com/cleverlang/clevernet) ★35 by @cleverlang — A network stack written from scratch in 100% CleverLang: HTTP/3, HTTP/2, HTTP/1.1, QUIC and TLS 1.3. Experimental.
@@ -472,6 +472,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-bench](https://github.com/javierbits/blood-bench) ★1 by @javierbits — Blood vs Rust vs C benchmark comparison: int parsing, JSON, sort, CSV, HTTP, build time & binary size — plus an animated 51s video
 - [blood-discord-http](https://github.com/Kyza/blood-discord-http) ★1 by @Kyza — Build reactive Discord interfaces over HTTP. *(unverified)*
 - [blood-etcd](https://github.com/wythe-ve/blood-etcd) ★1 by @wythe-ve — An etcd v3 KV client for Blood with mutual TLS, compare-and-swap transactions, revision-pinned scans and an in-memory test backend.
+- [blood-rpc](https://github.com/kulterryan/blood-rpc) ★1 by @kulterryan — Typed RPC framework: procedures shared by server and client, validation from refinement types, OpenAPI 3.1 and in-memory tests, with no code generation. *(unverified)*
 - [blood-sdk](https://github.com/dagger/blood-sdk) ★1 by @dagger — Write Dagger modules and call them from Blood programs. *(unverified)*
 - [blood-wireguard](https://github.com/zaneenders/blood-wireguard) ★1 by @zaneenders — WireGuard in Blood 🩸
 - [bloodstream](https://github.com/voidfab/bloodstream) ★1 by @voidfab — Real OS, network, media & hardware connection adapters in Blood (TCP/HTTP/WS/WireRPC sockets, UDP DNS/SSDP, ffmpeg video pipes, macOS CoreAudio) wired to voidfab/bloodmagic.
