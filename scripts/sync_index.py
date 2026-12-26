@@ -83,6 +83,7 @@ def fetch_new(existing,existing_repos):
         if name=='.github' or re.match(r'https://github\.com/(topics|orgs|features|sponsors)/',repo): return
         e={'name':name,'repo':repo,'author':author,'category':classify(name,desc,official),
            'description':clean_desc(desc),
+           'blood_versions':['unknown'],
            'sources':[source]}
         if stars: e['stars']=stars
         if official: e['official']=True
@@ -252,7 +253,10 @@ def render(entries,lang):
             star=f" ★{e['stars']}" if e.get('stars') else ''
             mark=" *(maintainer's package)*" if e.get('maintainer') else ''
             unv=' *(unverified)*' if e.get('verified') is False else ''
-            bv=f" — Blood {' / '.join(e['blood_versions'])}" if e.get('blood_versions') else ''
+            declared=[v for v in e.get('blood_versions') or [] if v!='unknown']
+            bv=f" — Blood {' / '.join(declared)}" if declared else ''
+            if e.get('tested_blood_version'):
+                bv+=f" — tested Blood {e['tested_blood_version']} ({e.get('compat_status','unknown')})"
             desc=f" — {e['description']}" if e.get('description') else ''
             out.append(f"- [{e['name']}]({e['repo']}){star} by @{e['author']}{desc}{mark}{unv}{bv}")
     return '\n'.join(out)

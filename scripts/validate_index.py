@@ -32,6 +32,14 @@ def main() -> int:
         if "stars" in pkg and (not isinstance(pkg["stars"], int)
                                or isinstance(pkg["stars"], bool) or pkg["stars"] < 0):
             errors.append(f"{name}: stars must be a non-negative int, got {pkg['stars']!r}")
+        bv = pkg.get("blood_versions")
+        if not isinstance(bv, list) or not bv or any(
+                v != "unknown" and not re.fullmatch(r"0\.0\.\d+", str(v)) for v in bv):
+            errors.append(f"{name}: blood_versions must be a non-empty list of "
+                          f"0.0.x versions or 'unknown', got {bv!r}")
+        tv = pkg.get("tested_blood_version")
+        if tv is not None and not re.fullmatch(r"0\.0\.\d+", str(tv)):
+            errors.append(f"{name}: tested_blood_version malformed {tv!r}")
         desc = pkg.get("description") or ""
         if "\n" in desc or "\\n" in desc: errors.append(f"{name}: description contains newline bleed")
     for label, text in (("README.md", readme), ("README.zh-CN.md", readme_zh)):
