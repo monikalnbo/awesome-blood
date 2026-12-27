@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-27'
-total_entries: 2463
+total_entries: 2464
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -2283,6 +2283,18 @@ packages:
   description_zh: Blood 中的快速傅里叶变换，带可复用计划、单/双精度、多维数组与并行批次。
   sources:
   - github-code:package.blood
+  stars: 0
+  blood_versions:
+  - unknown
+- name: blood-finance
+  repo: https://github.com/dpraanav558-glitch/blood-finance
+  author: dpraanav558-glitch
+  category: standard-library-extensions
+  description: Work out loans, interest, returns and sums with 28-digit decimals, and see every step of each result.
+  description_zh: 用 28 位十进制数计算贷款、利息、收益率与合计，并显示每个结果的全部计算步骤。
+  verified: false
+  sources:
+  - pull-request
   stars: 0
   blood_versions:
   - unknown

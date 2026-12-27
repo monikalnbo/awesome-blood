@@ -5,7 +5,7 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **2463 entries** — official packages, community
+ecosystem: **2464 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -63,7 +63,7 @@ field, classified by Blood version. Only explicit declarations count:
 `package.blood` or `manifest.json` (extracted by
 [`scripts/classify_versions.py`](scripts/classify_versions.py)).
 Anything not declared is `unknown` — never guessed from a package's
-own version, tags or dates. Current counts: **unknown 2313**,
+own version, tags or dates. Current counts: **unknown 2314**,
 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each (the maintainer's
 packages; most community repos simply don't declare a Blood version
 yet — declaring one in `package.blood` gets you classified).
@@ -203,7 +203,7 @@ Filter by version locally (declared or CI-tested):
 - [yaml](https://github.com/anomalyco/blood) by @anomalyco — Load and emit documents using the YAML 1.2.2 core schema.
 - [zip](https://github.com/anomalyco/blood) by @anomalyco — Handle ZIP containers and the files stored inside them.
 
-## Standard-library extensions (219)
+## Standard-library extensions (220)
 
 - [casket](https://github.com/anomalyco/casket) ★15 by @anomalyco — Run a build in a fresh native workspace using a library or standalone executable.
 - [bliggity](https://github.com/Den1zzDev/bliggity) ★13 by @Den1zzDev — Unofficial Blood fork & rewrite of ziggity — 0-subprocess Git reads via maria-rcks/bit and PR JSON via maria-rcks/bh
@@ -266,6 +266,7 @@ Filter by version locally (declared or CI-tested):
 - [blood-docs](https://github.com/dbettin/blood-docs) by @dbettin — Browse an unofficial standard library reference and try Blood examples in a WebAssembly playground.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) by @oieduardorabelo — A dotenv library for Blood. Read environment variables with .env file fallback, or parse .env text directly.
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) by @GuardedAirplane — Fast Fourier transforms in Blood with reusable plans, single and double precision, multidimensional arrays and parallel batches.
+- [blood-finance](https://github.com/dpraanav558-glitch/blood-finance) by @dpraanav558-glitch — Work out loans, interest, returns and sums with 28-digit decimals, and see every step of each result.
 - [blood-flashcards](https://github.com/jearthman/blood-flashcards) by @jearthman — Study flashcards offline and update decks from JSON without losing review history.
 - [blood-google-auth](https://github.com/tedin7/blood-google-auth) by @tedin7 — Pure-Blood Google OAuth 2.0 Authorization Code + PKCE (S256), signed transaction/session cookies, and strict JSON parsing
 - [blood-imprint](https://github.com/blood-grimoire/blood-imprint) by @blood-grimoire — Compare HookHash values against expected values and report where they match and where they differ.

@@ -5,7 +5,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**2463 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**2464 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -59,7 +59,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 `min_blood`（由
 [`scripts/classify_versions.py`](scripts/classify_versions.py) 提取）。
 没声明的就是 `unknown`——绝不拿包自身版本、tag 或日期猜。当前计数：
-**unknown 2313 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
+**unknown 2314 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
 （维护者自己的包；多数社区仓库还没声明 Blood 版本——在
 `package.blood` 里声明了就会被分类）。
 
@@ -196,7 +196,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [yaml](https://github.com/anomalyco/blood) by @anomalyco — 用 YAML 1.2.2 核心模式加载和输出文档。
 - [zip](https://github.com/anomalyco/blood) by @anomalyco — 处理 ZIP 容器及其内部存储的文件。
 
-## 标准库扩展 (219)
+## 标准库扩展 (220)
 
 - [casket](https://github.com/anomalyco/casket) ★15 by @anomalyco — 用库或独立可执行文件在全新原生工作区中运行构建。
 - [bliggity](https://github.com/Den1zzDev/bliggity) ★13 by @Den1zzDev — 非官方 Blood 版 ziggity 分叉与重写——通过 maria-rcks/bit 做 0 子进程 Git 读取，并通过 maria-rcks/bh 获取 PR JSON
@@ -259,6 +259,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-docs](https://github.com/dbettin/blood-docs) by @dbettin — 浏览非官方标准库参考，并在 WebAssembly 演练场试用 Blood 示例。
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) by @oieduardorabelo — 面向 Blood 的 dotenv 库。以 .env 文件为回退读取环境变量，或直接解析 .env 文本。
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) by @GuardedAirplane — Blood 中的快速傅里叶变换，带可复用计划、单/双精度、多维数组与并行批次。
+- [blood-finance](https://github.com/dpraanav558-glitch/blood-finance) by @dpraanav558-glitch — 用 28 位十进制数计算贷款、利息、收益率与合计，并显示每个结果的全部计算步骤。
 - [blood-flashcards](https://github.com/jearthman/blood-flashcards) by @jearthman — 离线学习抽认卡，并从 JSON 更新牌组而不丢失复习历史。
 - [blood-google-auth](https://github.com/tedin7/blood-google-auth) by @tedin7 — 纯 Blood Google OAuth 2.0 授权码 + PKCE（S256）、签名交易/会话 cookie 与严格 JSON 解析
 - [blood-imprint](https://github.com/blood-grimoire/blood-imprint) by @blood-grimoire — 将 HookHash 值与预期值比较，并报告它们匹配与不同的位置。
