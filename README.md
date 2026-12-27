@@ -5,7 +5,7 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **2463 entries** — official packages, community
+ecosystem: **2464 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -630,7 +630,7 @@ Filter by version locally (declared or CI-tested):
 - [wavey-rt](https://github.com/wavey-ai/wavey-rt) by @wavey-ai — Stream high-resolution video and low-latency audio between compatible Blood and Rust implementations.
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
 
-## Networking (114)
+## Networking (115)
 
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++ — tested Blood 0.0.19 (pass)
 - [clevernet](https://github.com/cleverlang/clevernet) ★44 by @cleverlang — A network stack written from scratch in 100% CleverLang: HTTP/3, HTTP/2, HTTP/1.1, QUIC and TLS 1.3. Experimental.
@@ -645,6 +645,7 @@ Filter by version locally (declared or CI-tested):
 - [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) ★4 by @s2-streamstore — Append and read records in durable S2 streams over HTTP.
 - [transfusion](https://github.com/KirinDave/transfusion) ★4 by @KirinDave — Load and unload local inference models behind a single HTTP endpoint.
 - [vitals](https://github.com/cabrinha/vitals) ★4 by @cabrinha — Full-spectrum OpenTelemetry (Traces, Metrics, Logs) for Blood over OTLP/HTTP (Protobuf & JSON)
+- [blood-mail](https://github.com/simciudev/blood-mail) ★3 by @simciudev — Send email via SMTP or 11 provider APIs and test messages in memory.
 - [discord-blood](https://github.com/ayoubboto/discord-blood) ★3 by @ayoubboto — Discord Blood - a Discord bot written entirely in Blood: REST, gateway, slash commands, buttons. Made with ♥ by Ayouboto
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) ★3 by @MohamedBassem — Write Restate services, virtual objects and durable workflows.
 - [type-o](https://github.com/oorestisime/type-o) ★3 by @oorestisime — The AI SDK, in Blood. Compatible with every type. — tested Blood 0.0.19 (pass)

@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-27'
-total_entries: 2463
+total_entries: 2464
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -7231,6 +7231,15 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   blood_versions:
   - unknown
+- name: blood-mail
+  repo: https://github.com/simciudev/blood-mail
+  author: simciudev
+  category: networking
+  description: Send email via SMTP or 11 provider APIs and test messages in memory.
+  description_zh: 通过 SMTP 或 11 个服务商的 API 发送邮件，并在内存中测试邮件。
+  sources:
+  - github-topic:blood+code-verified
+  stars: 3
 - name: discord-blood
   repo: https://github.com/ayoubboto/discord-blood
   author: ayoubboto

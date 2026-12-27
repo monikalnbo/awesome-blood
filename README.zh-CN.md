@@ -5,7 +5,7 @@
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**2463 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**2464 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -623,7 +623,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [wavey-rt](https://github.com/wavey-ai/wavey-rt) by @wavey-ai — 在兼容的 Blood 和 Rust 实现之间流式传输高分辨率视频和低延迟音频。
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — 用 Blood 编写的 Windows 热角：实时窗口概览、搜索、显示器亮度和声音输出合于一屏。
 
-## 网络 (114)
+## 网络 (115)
 
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — 面向 TypeScript、Go、Rust、C++ 的 Protobuf 3 流式 RPC — 已测 Blood 0.0.19 (pass)
 - [clevernet](https://github.com/cleverlang/clevernet) ★44 by @cleverlang — 用 100% CleverLang 从零编写的网络栈：HTTP/3、HTTP/2、HTTP/1.1、QUIC 和 TLS 1.3。实验性。
@@ -638,6 +638,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) ★4 by @s2-streamstore — 通过 HTTP 在持久的 S2 流中追加和读取记录。
 - [transfusion](https://github.com/KirinDave/transfusion) ★4 by @KirinDave — 在单一 HTTP 端点后加载和卸载本地推理模型。
 - [vitals](https://github.com/cabrinha/vitals) ★4 by @cabrinha — 通过 OTLP/HTTP（Protobuf 和 JSON）面向 Blood 的全谱 OpenTelemetry（Traces、Metrics、Logs）
+- [blood-mail](https://github.com/simciudev/blood-mail) ★3 by @simciudev — 通过 SMTP 或 11 个服务商的 API 发送邮件，并在内存中测试邮件。
 - [discord-blood](https://github.com/ayoubboto/discord-blood) ★3 by @ayoubboto — Discord Blood——完全用 Blood 编写的 Discord 机器人：REST、gateway、斜杠命令、按钮。Ayouboto 用 ♥ 制作
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) ★3 by @MohamedBassem — 编写 Restate 服务、虚拟对象和持久工作流。
 - [type-o](https://github.com/oorestisime/type-o) ★3 by @oorestisime — Blood 版 AI SDK。兼容每种类型。 — 已测 Blood 0.0.19 (pass)
