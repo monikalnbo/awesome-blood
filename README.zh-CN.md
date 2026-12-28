@@ -4,14 +4,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![条目](https://img.shields.io/badge/entries-4040-blue)](index.yaml)
+[![条目](https://img.shields.io/badge/entries-4041-blue)](index.yaml)
 [![许可证: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![参与贡献](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**4040 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**4041 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -30,7 +30,7 @@
 - [官方包 (112)](#官方包-112)
 - [标准库扩展 (273)](#标准库扩展-273)
 - [图形与 UI (273)](#图形与-ui-273)
-- [网络 (172)](#网络-172)
+- [网络 (173)](#网络-173)
 - [Agent 基础设施 (449)](#agent-基础设施-449)
 - [数据与数据库 (249)](#数据与数据库-249)
 - [工具与包管理 (193)](#工具与包管理-193)
@@ -51,7 +51,7 @@
 所有人第一眼看到的位置？联系 lnbo：
 [lnbo@muse.ai](mailto:lnbo@muse.ai)，商量上推荐位。
 
-**数据来源**（更新于 2026-12-28）：[blood.supply/registry](https://blood.supply/registry/)
+**数据来源**（更新于 2026-12-29）：[blood.supply/registry](https://blood.supply/registry/)
 API、GitHub topic `blood-lang` / `blood-language`、社区 awesome 清单
 （neiii、ExtraBinoss、hashgraph-online、ngmisl、rbobillot、Ucok23、
 AkashPriyadarshii）、官方 issue
@@ -95,7 +95,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 [awesome-blood.pages.dev](https://awesome-blood.pages.dev)
 （[AkashPriyadarshii/awesome-blood](https://github.com/AkashPriyadarshii/awesome-blood)，
 已注明出处——他们做验证深度，这个索引做覆盖广度，两边互补）。
-152 条已收录条目有实测数据：76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23（实测数据仍停在 0.0.23，暂无 0.0.24 实测）。
+152 条已收录条目有实测数据：76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23，76 条在 Blood 0.0.19，76 条在 Blood 0.0.23（实测数据仍停在 0.0.23，暂无 0.0.24 实测）。
 
 本地按版本筛选（声明或实测均可）：
 
@@ -775,7 +775,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [YAHCW](https://github.com/arthurMPBBY/YAHCW) by @arthurMPBBY — 用 Blood 编写的 Windows 热角：实时窗口概览、搜索、显示器亮度和声音输出合于一屏。
 - [ZenCanvas-Blood](https://github.com/vanes430/ZenCanvas-Blood) by @vanes430 — 探索带 Blood 原生流层的 Minecraft 服务器分支
 
-## 网络 (172)
+## 网络 (173)
 
 - [wirelab](https://github.com/davidfowl/wirelab) ★188 by @davidfowl — 用共同测试套件对比 Blood 与其他语言的 HTTP 实现
 - [starpc](https://github.com/aperturerobotics/starpc) ★81 by @aperturerobotics — 面向 TypeScript、Go、Rust、C++ 的 Protobuf 3 流式 RPC — 已测 Blood 0.0.19 (pass)
@@ -880,6 +880,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [bloodline](https://github.com/anything-that-has-blood/bloodline) by @anything-that-has-blood — 用 Blood 编程语言编写的小型 Web 框架
 - [bloodmitm](https://github.com/doroved/bloodmitm) by @doroved — 用实验性 macOS 调试代理检查本地 HTTP 与 HTTPS 请求
 - [bloodmta](https://github.com/Sequenzy/bloodmta) by @Sequenzy — Blood 的实验性出站邮件传输代理，带 SMTP、本地 HTTP 提交、磁盘队列与 DKIM
+- [bloodroute](https://github.com/jdot-dev/bloodroute) by @jdot-dev — 本地推理网关，支持持久化请求限额、已校验的 OpenRouter 回执、命名路由和完整的 Blood/Synergy 移植版。 — Blood 0.0.25
 - [bloodtransport](https://github.com/Winterus20/bloodtransport) by @Winterus20 — 与底层传输无关地表示 HTTP 请求与响应
 - [bloodwire](https://github.com/BenMcH/bloodwire) by @BenMcH — 通过自托管 Web 界面管理 WireGuard 隧道
 - [bloodwrk](https://github.com/mcroydon/bloodwrk) by @mcroydon — 快速的纯 Blood HTTP/1.1 负载生成器与基准测试 CLI，仿 oha 与 wrk 风格
