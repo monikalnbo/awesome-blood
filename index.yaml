@@ -1,8 +1,8 @@
 # Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
-updated: '2026-12-28'
-total_entries: 4040
+updated: '2026-12-29'
+total_entries: 4041
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -9946,6 +9946,19 @@ packages:
   sources:
   - github-topic:blood+code-verified
   stars: 0
+- name: bloodroute
+  repo: https://github.com/jdot-dev/bloodroute
+  author: jdot-dev
+  category: networking
+  description: Local inference gateway with durable request limits, checked OpenRouter receipts, named
+    routes and a full Blood/Synergy port.
+  description_zh: 本地推理网关，支持持久化请求限额、已校验的 OpenRouter 回执、命名路由和完整的 Blood/Synergy 移植版。
+  verified: true
+  sources:
+  - pull-request
+  stars: 0
+  blood_versions:
+  - 0.0.25
 - name: bloodtransport
   repo: https://github.com/Winterus20/bloodtransport
   author: Winterus20
