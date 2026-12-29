@@ -4,14 +4,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![条目](https://img.shields.io/badge/entries-4304-blue)](index.yaml)
+[![条目](https://img.shields.io/badge/entries-4305-blue)](index.yaml)
 [![许可证: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![参与贡献](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**4304 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**4305 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -32,7 +32,7 @@
 - [标准库扩展 (284)](#标准库扩展-284)
 - [图形与 UI (286)](#图形与-ui-286)
 - [网络 (191)](#网络-191)
-- [Agent 基础设施 (481)](#agent-基础设施-481)
+- [Agent 基础设施 (482)](#agent-基础设施-482)
 - [数据与数据库 (267)](#数据与数据库-267)
 - [工具与包管理 (211)](#工具与包管理-211)
 - [编辑器支持 (83)](#编辑器支持-83)
@@ -87,7 +87,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 `min_blood`（由
 [`scripts/classify_versions.py`](scripts/classify_versions.py) 提取）。
 没声明的就是 `unknown`——绝不拿包自身版本、tag 或日期猜。当前计数：
-**unknown 4292 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
+**unknown 4293 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
 （维护者自己的包；多数社区仓库还没声明 Blood 版本——在
 `package.blood` 里声明了就会被分类）。
 
@@ -994,7 +994,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [worker_codegen](https://github.com/slovakian/workers-blood) by @slovakian — WIT 接口解析器与 Blood Cloudflare Workers RPC 客户端代码生成器，移植自 workers-rs/worker-codegen。
 - [workers-blood](https://github.com/slovakian/workers-blood) by @slovakian — Cloudflare Workers SDK、WIT RPC 代码生成与 Wasm 构建 CLI，用 Blood 重写自 workers-rs。
 
-## Agent 基础设施 (481)
+## Agent 基础设施 (482)
 
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) ★4251 by @context-dot-dev — 从零用 Blood 编写的无头浏览器：HTML、Markdown、截图、Playwright、Puppeteer、Selenium 与 MCP 集于一文件 — 已测 Blood 0.0.23 (infra-error)
 - [lusor](https://github.com/lusor-ai/lusor) ★2582 by @lusor-ai — 把 agent 带到移动端。抓取、爬取、映射并与每个屏幕交互。用你的手机，或在云端获取真实 iPhone 与 Android 设备。 — 已测 Blood 0.0.25 (pass)
@@ -1216,6 +1216,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 - [blood-harness](https://github.com/krilantis/blood-harness) by @krilantis — 运行带 Rattle 编写 skill 与工具的编码 agent。
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) by @adonm — 纯 Blood（caps: []）SIMD f32x4 向量相似度（余弦/L2/IP）与 HNSW 近似最近邻索引
 - [blood-hooks](https://github.com/Mouhand-Kaddo/blood-hooks) by @Mouhand-Kaddo — 为编码 agent 添加共享 hooks，以纠正工具调用并标记提交中的密钥。
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) by @Zul-Qarnain — 结构化抽取库：按模式校验 LLM 的 JSON 回复，并用确切的校验错误重试。
 - [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — Blood（agent 编写的语言）的通用库：按模块划分 math/string/collections/json/time/random/log/crypto/schema/test/eval/trace。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26
 - [blood-lib-tokenizer](https://github.com/sankalpmukim/blood-lib-tokenizer) by @sankalpmukim — 用 OpenAI 的 cl100k_base 分词器在纯 Blood 中编码文本。
 - [blood-lite](https://github.com/keonik/blood-lite) by @keonik — 从命令行运行紧凑型编码 agent。

@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-29'
-total_entries: 4304
+total_entries: 4305
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -14203,6 +14203,19 @@ packages:
   - verified:.blood-code
   verified: true
   stars: 0
+- name: blood-instructor
+  repo: https://github.com/Zul-Qarnain/blood-instructor
+  author: Zul-Qarnain
+  category: agent-infrastructure
+  description: Structured extraction library that validates LLM JSON replies against a schema and retries
+    with the exact validation errors.
+  description_zh: 结构化抽取库：按模式校验 LLM 的 JSON 回复，并用确切的校验错误重试。
+  verified: true
+  sources:
+  - pull-request
+  stars: 0
+  blood_versions:
+  - unknown
 - name: blood-kit
   repo: https://github.com/monikalnbo/blood-kit
   author: monikalnbo

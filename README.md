@@ -4,14 +4,14 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![Entries](https://img.shields.io/badge/entries-4304-blue)](index.yaml)
+[![Entries](https://img.shields.io/badge/entries-4305-blue)](index.yaml)
 [![License: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![Contributing](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **4304 entries** — official packages, community
+ecosystem: **4305 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -33,7 +33,7 @@ for the language AI agents write. Machine-readable version:
 - [Standard-library extensions (284)](#standard-library-extensions-284)
 - [Graphics and UI (286)](#graphics-and-ui-286)
 - [Networking (191)](#networking-191)
-- [Agent infrastructure (481)](#agent-infrastructure-481)
+- [Agent infrastructure (482)](#agent-infrastructure-482)
 - [Data and databases (267)](#data-and-databases-267)
 - [Tools and package management (211)](#tools-and-package-management-211)
 - [Editor support (83)](#editor-support-83)
@@ -91,7 +91,7 @@ field, classified by Blood version. Only explicit declarations count:
 `package.blood` or `manifest.json` (extracted by
 [`scripts/classify_versions.py`](scripts/classify_versions.py)).
 Anything not declared is `unknown` — never guessed from a package's
-own version, tags or dates. Current counts: **unknown 4292**,
+own version, tags or dates. Current counts: **unknown 4293**,
 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each (the maintainer's
 packages; most community repos simply don't declare a Blood version
 yet — declaring one in `package.blood` gets you classified).
@@ -1001,7 +1001,7 @@ Filter by version locally (declared or CI-tested):
 - [worker_codegen](https://github.com/slovakian/workers-blood) by @slovakian — WIT interface parser and Blood Cloudflare Workers RPC client code generator ported from workers-rs/worker-codegen.
 - [workers-blood](https://github.com/slovakian/workers-blood) by @slovakian — Cloudflare Workers SDK, WIT RPC codegen, and Wasm build CLI rewritten from workers-rs in Blood
 
-## Agent infrastructure (481)
+## Agent infrastructure (482)
 
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) ★4251 by @context-dot-dev — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file — tested Blood 0.0.23 (infra-error)
 - [lusor](https://github.com/lusor-ai/lusor) ★2582 by @lusor-ai — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud. — tested Blood 0.0.25 (pass)
@@ -1223,6 +1223,7 @@ Filter by version locally (declared or CI-tested):
 - [blood-harness](https://github.com/krilantis/blood-harness) by @krilantis — Run a coding agent with skills and tools written in Rattle.
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) by @adonm — Pure-Blood (caps: []) SIMD f32x4 vector similarity (cosine/L2/IP) and HNSW approximate nearest-neighbor index
 - [blood-hooks](https://github.com/Mouhand-Kaddo/blood-hooks) by @Mouhand-Kaddo — Add shared hooks to coding agents to correct tool calls and flag secrets in commits.
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) by @Zul-Qarnain — Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors.
 - [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — General-purpose library for Blood (agent-written language): math/string/collections/json/time/random/log/crypto/schema/test/eval/trace by module. APACHENC-1.0 source-available *(maintainer's package)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26
 - [blood-lib-tokenizer](https://github.com/sankalpmukim/blood-lib-tokenizer) by @sankalpmukim — Encode text with OpenAI’s cl100k_base tokenizer in pure Blood.
 - [blood-lite](https://github.com/keonik/blood-lite) by @keonik — Run a compact coding agent from the command line.
