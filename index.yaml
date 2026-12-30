@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-30'
-total_entries: 5054
+total_entries: 5055
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -25640,6 +25640,18 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
+  stars: 1
+  blood_versions:
+  - unknown
+- name: Bloodcept
+  repo: https://github.com/codeceptjs/bloodcept
+  author: codeceptjs
+  category: tools-and-package-management
+  description: JavaScript test runner with Blood Browser included.
+  description_zh: 内置 Blood Browser 的 JavaScript 测试运行器。
+  verified: true
+  sources:
+  - pull-request
   stars: 1
   blood_versions:
   - unknown

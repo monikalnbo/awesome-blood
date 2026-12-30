@@ -4,14 +4,14 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![Entries](https://img.shields.io/badge/entries-5054-blue)](index.yaml)
+[![Entries](https://img.shields.io/badge/entries-5055-blue)](index.yaml)
 [![License: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![Contributing](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **5054 entries** — official packages, community
+ecosystem: **5055 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -37,7 +37,7 @@ for the language AI agents write. Machine-readable version:
 - [Networking (226)](#networking-226)
 - [Agent infrastructure (570)](#agent-infrastructure-570)
 - [Data and databases (333)](#data-and-databases-333)
-- [Tools and package management (260)](#tools-and-package-management-260)
+- [Tools and package management (261)](#tools-and-package-management-261)
 - [Editor support (90)](#editor-support-90)
 - [Applications (2479)](#applications-2479)
 - [Games (249)](#games-249)
@@ -94,7 +94,7 @@ field, classified by Blood version. Only explicit declarations count:
 `package.blood` or `manifest.json` (extracted by
 [`scripts/classify_versions.py`](scripts/classify_versions.py)).
 Anything not declared is `unknown` — never guessed from a package's
-own version, tags or dates. Current counts: **unknown 5041**,
+own version, tags or dates. Current counts: **unknown 5042**,
 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each (the maintainer's
 packages; most community repos simply don't declare a Blood version
 yet — declaring one in `package.blood` gets you classified).
@@ -2101,7 +2101,7 @@ verdict.
 - [xatan](https://github.com/fiws/xatan) by @fiws — Match Xata database branches to local Git branches.
 - [xlsx](https://github.com/sv1ffff/xlsx) by @sv1ffff — Write Excel workbooks: sheets, text, numbers and formulas, with UTF-8 cells that survive the round trip.
 
-## Tools and package management (260)
+## Tools and package management (261)
 
 - [blaze](https://github.com/indexable-inc/blaze) ★3516 by @indexable-inc — A programming system for machines that write code. Backed by Y Combinator (F26). — tested Blood 0.0.25 (fail) — CI-verified Blood 0.0.26: fail (subdir: compiler/tools/dev/bench/ansi-job) [workspace-config]
 - [psychoscript](https://github.com/anomalyco/psychoscript) ★948 by @anomalyco — A confined JavaScript runtime for programs that call schema-described tools — CI-verified Blood 0.0.26: fail (subdir: blood/psychoscript) [workspace-config]
@@ -2205,6 +2205,7 @@ verdict.
 - [blood-spruce](https://github.com/OneNoted/blood-spruce) ★1 by @OneNoted — Explore a scripting language with a bytecode compiler and virtual machine. — tested Blood 0.0.19 (infra-error) — CI-verified Blood 0.0.19: fail (stale) [lock-version-mismatch]
 - [blood-transfuse](https://github.com/jramirez-codes/blood-transfuse) ★1 by @jramirez-codes — Upgrades your Blood project when a new compiler version ships, and tests it before and after. Early development.
 - [blood-z](https://github.com/chicagobuss/blood-z) ★1 by @chicagobuss — Bootstrap the Blood compiler from source with Zig without an existing Blood binary.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) ★1 by @codeceptjs — JavaScript test runner with Blood Browser included.
 - [bloodfs](https://github.com/lohitcode/bloodfs) ★1 by @lohitcode — S3/R2-compatible object-storage emulator for the Blood language — local development & CI only
 - [BloodKit](https://github.com/z99wE/BloodKit) ★1 by @z99wE — Blood-to-npm developer toolkit for WebAssembly packaging, JavaScript and TypeScript bindings, ABI compatibility, Vite integration and CI release validation.
 - [bloodpp](https://github.com/nktkt/bloodpp) ★1 by @nktkt — Blood++ compiler and CLI. Value classes, extension methods, pipelines and concise control flow for Blood.

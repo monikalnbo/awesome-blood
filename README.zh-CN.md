@@ -4,14 +4,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![条目](https://img.shields.io/badge/entries-5054-blue)](index.yaml)
+[![条目](https://img.shields.io/badge/entries-5055-blue)](index.yaml)
 [![许可证: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![参与贡献](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**5054 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**5055 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -34,7 +34,7 @@
 - [网络 (226)](#网络-226)
 - [Agent 基础设施 (570)](#agent-基础设施-570)
 - [数据与数据库 (333)](#数据与数据库-333)
-- [工具与包管理 (260)](#工具与包管理-260)
+- [工具与包管理 (261)](#工具与包管理-261)
 - [编辑器支持 (90)](#编辑器支持-90)
 - [应用 (2479)](#应用-2479)
 - [游戏 (249)](#游戏-249)
@@ -88,7 +88,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 `min_blood`（由
 [`scripts/classify_versions.py`](scripts/classify_versions.py) 提取）。
 没声明的就是 `unknown`——绝不拿包自身版本、tag 或日期猜。当前计数：
-**unknown 5041 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
+**unknown 5042 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
 （维护者自己的包；多数社区仓库还没声明 Blood 版本——在
 `package.blood` 里声明了就会被分类）。
 
@@ -2080,7 +2080,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [xatan](https://github.com/fiws/xatan) by @fiws — 把 Xata 数据库分支与本地 Git 分支对应起来。
 - [xlsx](https://github.com/sv1ffff/xlsx) by @sv1ffff — 编写 Excel 工作簿：工作表、文本、数字与公式，UTF-8 单元格可往返保真。
 
-## 工具与包管理 (260)
+## 工具与包管理 (261)
 
 - [blaze](https://github.com/indexable-inc/blaze) ★3516 by @indexable-inc — 为会写代码的机器打造的编程系统。由 Y Combinator 支持（F26）。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: compiler/tools/dev/bench/ansi-job) [workspace-config]
 - [psychoscript](https://github.com/anomalyco/psychoscript) ★948 by @anomalyco — 为调用模式描述工具的程序准备的受限 JavaScript 运行时 — CI 实测 Blood 0.0.26: fail (子目录: blood/psychoscript) [workspace-config]
@@ -2184,6 +2184,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-spruce](https://github.com/OneNoted/blood-spruce) ★1 by @OneNoted — 探索一门带字节码编译器和虚拟机的脚本语言。 — 已测 Blood 0.0.19 (infra-error) — CI 实测 Blood 0.0.19: fail (旧版本判定) [lock-version-mismatch]
 - [blood-transfuse](https://github.com/jramirez-codes/blood-transfuse) ★1 by @jramirez-codes — 当新编译器版本发布时升级你的 Blood 项目，并在升级前后测试。早期开发阶段。
 - [blood-z](https://github.com/chicagobuss/blood-z) ★1 by @chicagobuss — 用 Zig 从源码引导 Blood 编译器，无需现成的 Blood 二进制。
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) ★1 by @codeceptjs — 内置 Blood Browser 的 JavaScript 测试运行器。
 - [bloodfs](https://github.com/lohitcode/bloodfs) ★1 by @lohitcode — 面向 Blood 的 S3/R2 兼容对象存储模拟器，仅供本地开发与 CI。
 - [BloodKit](https://github.com/z99wE/BloodKit) ★1 by @z99wE — Blood 转 npm 开发工具包，支持 WebAssembly 打包、JavaScript 与 TypeScript 绑定、ABI 兼容、Vite 集成和 CI 发布验证。
 - [bloodpp](https://github.com/nktkt/bloodpp) ★1 by @nktkt — Blood++ 编译器与 CLI。为 Blood 带来值类、扩展方法、管道和简洁的控制流。
