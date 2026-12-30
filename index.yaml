@@ -1,8 +1,8 @@
 # Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
-updated: '2026-12-30'
-total_entries: 5055
+updated: '2026-12-31'
+total_entries: 5056
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -3922,6 +3922,18 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: Hematite
+  repo: https://github.com/desboisGIT/hematite
+  author: desboisGIT
+  category: standard-library-extensions
+  description: Work with checked f64 tensor views, broadcasting, reductions and batched BLAS products.
+  description_zh: 使用带边界检查的双精度张量视图，执行广播、归约与基于 BLAS 的批量矩阵乘法。
+  verified: true
+  sources:
+  - pull-request
+  stars: 0
+  blood_versions:
+  - unknown
 - name: hematype
   repo: https://github.com/Coordinate-Cat/hematype
   author: Coordinate-Cat
