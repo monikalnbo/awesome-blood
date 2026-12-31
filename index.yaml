@@ -29937,11 +29937,13 @@ packages:
   repo: https://github.com/z99wE/BloodSugar
   author: z99wE
   category: tools-and-package-management
-  description: Ship a Blood program to npm, Homebrew, Scoop and one-line installers, on macOS, Linux and
-    Windows. Written in Blood.
-  description_zh: 把 Blood 程序发布到 npm、Homebrew、Scoop 与一行安装器，支持 macOS、Linux 与 Windows。用 Blood 编写。
+  description: 'Release tooling for Blood programs (Blood 0.0.25+): one git tag cross-builds macOS, Linux
+    and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers, as a CLI and GitHub
+    Action. Written in Blood.'
+  description_zh: Blood 程序发布工具（要求 Blood 0.0.25+）：一个 git tag 即可交叉构建 macOS、Linux 与 Windows，并发布到 npm、Homebrew、Scoop
+    和带校验和的安装器，提供 CLI 与 GitHub Action。用 Blood 编写。
   blood_versions:
-  - unknown
+  - 0.0.25
   sources:
   - github-topic:blood-lang
   stars: 1

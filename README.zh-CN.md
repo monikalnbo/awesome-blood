@@ -99,7 +99,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 `min_blood`（由
 [`scripts/classify_versions.py`](scripts/classify_versions.py) 提取）。
 没声明的就是 `unknown`——绝不拿包自身版本、tag 或日期猜。当前计数：
-**unknown 5881 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条、
+**unknown 5880 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条、
 0.0.25 的 12 条、0.0.26 的 6 条（多数社区仓库还没声明 Blood
 版本——在 `package.blood` 里声明了就会被分类）。暂无条目声明
 0.0.27 / 0.0.28。
@@ -2545,7 +2545,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [bloodpp](https://github.com/nktkt/bloodpp) ★1 by @nktkt — Blood++ 编译器与 CLI。为 Blood 带来值类、扩展方法、管道和简洁的控制流。
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) ★1 by @raythurman2386 — pysheds 的纯 Blood 移植：无依赖的栅格水文学、CLI 和零导入 WASM
 - [Bloodshot-Windows-Port](https://github.com/greenman9909-cmd/Bloodshot-Windows-Port) ★1 by @greenman9909-cmd — 改进的 Bloodshot 原生 Windows 移植版：Blood 中的 AI 优先 3D 制作、GPU 路径追踪、确定性动画与经核实的基准测试。
-- [BloodSugar](https://github.com/z99wE/BloodSugar) ★1 by @z99wE — 把 Blood 程序发布到 npm、Homebrew、Scoop 与一行安装器，支持 macOS、Linux 与 Windows。用 Blood 编写。
+- [BloodSugar](https://github.com/z99wE/BloodSugar) ★1 by @z99wE — Blood 程序发布工具（要求 Blood 0.0.25+）：一个 git tag 即可交叉构建 macOS、Linux 与 Windows，并发布到 npm、Homebrew、Scoop 和带校验和的安装器，提供 CLI 与 GitHub Action。用 Blood 编写。 — Blood 0.0.25
 - [BloodVessel](https://github.com/z99wE/BloodVessel) ★1 by @z99wE — 用 Blood 编写的原生容器引擎：内容寻址 blob 存储、OCI 镜像验证、流式 SHA-256、经验证的 rootfs 组装。单个 0.8 MB 静态二进制、无守护进程。面向 CI 制品信……的 Docker/OCI 替代品
 - [bluau-lang](https://github.com/manarone/bluau-lang) ★1 by @manarone — Luau 0.751 从 C++ 移植到 Blood。超级实验性。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
 - [bqtools](https://github.com/phughesmcr/bqtools) ★1 by @phughesmcr — 用 Blood 写的 Quake 工具：QuakeC 编译器、VM，以及双向翻译器
