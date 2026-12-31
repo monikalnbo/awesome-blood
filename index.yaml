@@ -38177,6 +38177,20 @@ packages:
   sources:
   - github-topic:blood+code-verified
   stars: 2
+- name: BloodTray
+  repo: https://github.com/PranshuBasak/BloodTray
+  author: PranshuBasak
+  category: applications
+  description: 103 small tools behind one icon in the Windows tray, written in Blood. Inspired by and
+    rewritten from noqter/QUANT.
+  description_zh: Windows 托盘一个图标后的 103 个小工具，用 Blood 编写。受 noqter/QUANT 启发并由其重写。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 2
+  tested_blood_version: 0.0.25
+  compat_status: pass
 - name: bloody
   repo: https://github.com/ecceddo/bloody
   author: ecceddo
@@ -39136,20 +39150,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 2
-- name: Traylit
-  repo: https://github.com/PranshuBasak/Traylit
-  author: PranshuBasak
-  category: applications
-  description: Sixty small tools behind one icon in the Windows tray, written in Blood. Inspired by and
-    rewritten from noqter/QUANT.
-  description_zh: Windows 托盘一个图标后的六十个小工具，用 Blood 编写。受 noqter/QUANT 启发并由其重写。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 2
-  tested_blood_version: 0.0.25
-  compat_status: pass
 - name: TypeO
   repo: https://github.com/kilwizac/TypeO
   author: kilwizac

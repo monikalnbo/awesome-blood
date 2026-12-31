@@ -36389,7 +36389,7 @@ results:
   executed_test_count: null
   failure_stage: dependency-resolution
   reached_source_check: false
-- repo: PranshuBasak/Traylit
+- repo: PranshuBasak/BloodTray
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
   blood_version: 0.0.26
@@ -36418,7 +36418,7 @@ results:
     check` locally
   failure_stage: compiler
   reached_source_check: true
-- repo: PranshuBasak/Traylit
+- repo: PranshuBasak/BloodTray
   source: 'AkashPriyadarshii/awesome-blood (CC0 feed: awesome-blood.pages.dev/data/compat.json)'
   probe_runner: AkashPriyadarshii/awesome-blood compat probe
   blood_version: 0.0.27
