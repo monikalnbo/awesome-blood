@@ -25,12 +25,16 @@
 这个索引的 apt（Linux + Windows 兼容）：`blood-index update`
 同步、`search` 搜索、`install <包>` 带依赖安装 + 锁文件。
 
-> Blood 仍是 pre-alpha（撰写时 0.0.25）。社区收录**不代表背书**：
+> Blood 仍是 pre-alpha（官方最新 v0.0.28，2026-12-30；本索引
+> 自己的 CI 探针与维护者五包适配到 0.0.26，0.0.27 / 0.0.28
+> 适配待做，尚未完成）。社区收录**不代表背书**：
 > 条目来自下方来源，未经证实条目逐个按仓库文件树核实
 > （.blood / package.blood 证据）——2026-12-28 核实 1035 条、移除
 > 10 条（非 Blood 或仓库不可达）；2026-12-29 再核实 6 条、移除
-> 1 条模板占位。2 条无法证实的条目（一个空仓、一个无 Blood 代码的生态相关站点）已移入单独的「空仓 / 待观望」分区，不计入正式总数。
-> 依赖前请看项目自己的 README 与测试。
+> 1 条模板占位。2 条无法证实的条目（一个空仓、一个无 Blood 代码的生态相关站点）已移入单独的「空仓 / 待观望」分区，不计入正式总数。核实没有停在那两天：
+> 每天两次同步持续复查来源、星数与 .blood 实证（最近同步
+> 2026-12-31，正式条目 5508 + 待观望 2）。依赖前请看项目自己的
+> README 与测试。
 
 ## 目录
 
@@ -95,20 +99,26 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 `min_blood`（由
 [`scripts/classify_versions.py`](scripts/classify_versions.py) 提取）。
 没声明的就是 `unknown`——绝不拿包自身版本、tag 或日期猜。当前计数：
-**unknown 5495 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条
-（维护者自己的包；多数社区仓库还没声明 Blood 版本——在
-`package.blood` 里声明了就会被分类）。
+**unknown 5495 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条、
+0.0.25 的 12 条、0.0.26 的 6 条（多数社区仓库还没声明 Blood
+版本——在 `package.blood` 里声明了就会被分类）。暂无条目声明
+0.0.27 / 0.0.28。
 
 声明不等于验证。每日 CI `blood check` 结果另记在
 `tested_blood_version` / `compat_status` 字段，数据来自
 [awesome-blood.pages.dev](https://awesome-blood.pages.dev)
 （[AkashPriyadarshii/awesome-blood](https://github.com/AkashPriyadarshii/awesome-blood)，
 已注明出处——他们做验证深度，这个索引做覆盖广度，两边互补）。
-221 条已收录条目有实测数据：32 条在 Blood 0.0.19，37 条在 Blood 0.0.23，152 条在 Blood 0.0.25（实测数据仍停在 0.0.23，暂无 0.0.24 实测）。
+221 条已收录条目有实测数据：32 条在 Blood 0.0.19，37 条在 Blood 0.0.23，152 条在 Blood 0.0.25。这是记在 `index.yaml` 里的 Akash feed 层；
+本索引自己的实测层 [`compat.yaml`](compat.yaml) 更大更新——截至
+2026-12-31 累计 1953 条记录，主体在 Blood 0.0.26（自有探针
+1540 + feed 171），另有 feed 的 0.0.27（42）与 0.0.28（79）
+记录。我们的探针仍跑 0.0.26，升 0.0.27 / 0.0.28 与五包适配
+一样待做。
 
 本地按版本筛选（声明或实测均可）：
 
-    python3 scripts/query.py --blood-version 0.0.24
+    python3 scripts/query.py --blood-version 0.0.26
     python3 scripts/query.py --blood-version unknown
 
 ## CI 校验

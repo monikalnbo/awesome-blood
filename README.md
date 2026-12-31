@@ -26,7 +26,10 @@ command. Prefer a downloadable tool?
 apt for this index (Linux & Windows): `blood-index update`,
 `search`, `install <pkg>` with dependencies + lockfile.
 
-> Blood is pre-alpha (0.0.25 at the time of writing). Community indexing
+> Blood is pre-alpha (latest official release v0.0.28, 2026-12-30;
+> this index's own CI probe and the maintainer's five packages are
+> adapted through 0.0.26, with 0.0.27 / 0.0.28 adaptation still
+> pending — not yet done). Community indexing
 > is **not endorsement**: entries are collected from the sources below,
 > and every unverified entry is individually checked against its repo
 > tree (.blood / package.blood evidence) — on 2026-12-28, 1035 were
@@ -34,8 +37,11 @@ apt for this index (Linux & Windows): `blood-index update`,
 > 2026-12-29, 6 more were verified and 1 template placeholder removed.
 > The 2 entries that could not be confirmed (an empty repo and an
 > ecosystem-adjacent site with no Blood code) now sit in the separate
-> Watchlist section, outside the official total. Check a project's
-> own README and tests before depending on it.
+> Watchlist section, outside the official total. Verification did not
+> stop there: the twice-daily sync keeps re-checking sources, stars
+> and .blood evidence (last sync 2026-12-31, 5508 formal entries +
+> 2 watchlist). Check a project's own README and tests before
+> depending on it.
 
 ## Contents
 
@@ -104,9 +110,10 @@ field, classified by Blood version. Only explicit declarations count:
 [`scripts/classify_versions.py`](scripts/classify_versions.py)).
 Anything not declared is `unknown` — never guessed from a package's
 own version, tags or dates. Current counts: **unknown 5495**,
-0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each (the maintainer's
-packages; most community repos simply don't declare a Blood version
-yet — declaring one in `package.blood` gets you classified).
+0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each,
+0.0.25 by 12 and 0.0.26 by 6 (most community repos simply don't
+declare a Blood version yet — declaring one in `package.blood`
+gets you classified). No entry declares 0.0.27 / 0.0.28 yet.
 
 Declared is not the same as verified. For daily CI `blood check`
 results, entries also carry `tested_blood_version` / `compat_status`
@@ -114,12 +121,17 @@ from [awesome-blood.pages.dev](https://awesome-blood.pages.dev)
 ([AkashPriyadarshii/awesome-blood](https://github.com/AkashPriyadarshii/awesome-blood),
 credited — their project verifies depth, this index covers breadth;
 the two are complementary). 221 indexed entries have tested data:
-32 on Blood 0.0.19, 37 on Blood 0.0.23, 152 on Blood 0.0.25 (compat data still on 0.0.23;
-no 0.0.24 tested data yet).
+32 on Blood 0.0.19, 37 on Blood 0.0.23, 152 on Blood 0.0.25.
+That is the Akash-feed layer recorded in `index.yaml`; this index's
+own measured layer in [`compat.yaml`](compat.yaml) is larger and
+newer — 1953 cumulative records as of 2026-12-31, mostly on Blood
+0.0.26 (1540 own-probe + 171 feed), plus feed records on 0.0.27
+(42) and 0.0.28 (79). Our own probe still runs 0.0.26; moving it
+to 0.0.27 / 0.0.28 is pending, same as the five packages.
 
 Filter by version locally (declared or CI-tested):
 
-    python3 scripts/query.py --blood-version 0.0.24
+    python3 scripts/query.py --blood-version 0.0.26
     python3 scripts/query.py --blood-version unknown
 
 ## CI verification
