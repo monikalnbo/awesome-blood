@@ -4,14 +4,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![条目](https://img.shields.io/badge/entries-5508-blue)](index.yaml)
+[![条目](https://img.shields.io/badge/entries-5509-blue)](index.yaml)
 [![许可证: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![参与贡献](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**5508 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**5509 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -44,7 +44,7 @@
 - [图形与 UI (332)](#图形与-ui-332)
 - [网络 (241)](#网络-241)
 - [Agent 基础设施 (614)](#agent-基础设施-614)
-- [数据与数据库 (379)](#数据与数据库-379)
+- [数据与数据库 (380)](#数据与数据库-380)
 - [工具与包管理 (295)](#工具与包管理-295)
 - [编辑器支持 (94)](#编辑器支持-94)
 - [应用 (2703)](#应用-2703)
@@ -1887,7 +1887,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [x11-bridge](https://github.com/omsubsys/x11-bridge) by @omsubsys — 通过使用 SEAM 协议的 X11 agent 列出 Linux 桌面窗口。
 - [ZLO](https://github.com/RiklloD/ZLO) by @RiklloD — 从 macOS 和 Linux 上的原生 Blood 界面管理 AI agent 和命令行工具。
 
-## 数据与数据库 (379)
+## 数据与数据库 (380)
 
 - [dormer](https://github.com/danielwh2/dormer) ★493 by @danielwh2 — Rust 编写的确定性渲染引擎，带 WebKit 视图和面向 macOS 的硬件媒体。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
 - [bloodql](https://github.com/UrosNikolic/bloodql) ★385 by @UrosNikolic — 在 macOS 与 Linux 上查询 SQL 数据库并创建仪表盘。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
@@ -2051,6 +2051,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-mask](https://github.com/rikirinjani/blood-mask) by @rikirinjani — Blood 中的实验性 mysqldump 假名化工具。
 - [blood-mem](https://github.com/KeremVona/blood-mem) by @KeremVona — 沙箱化 MCP 服务器，为编程智能体提供 SQLite 项目记忆。用 Blood 编写：会写入的读取工具无法编译。
 - [blood-mirror](https://github.com/blood-grimoire/blood-mirror) by @blood-grimoire — 比较独立账本响应并报告其不一致之处。Dancing Rune Weapon 的账本形式。
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) by @culpritsql — 基于 TDS 8.0 的 SQL Server 驱动程序，支持流式查询和大容量复制。 — Blood 0.0.28
 - [blood-nightjar](https://github.com/OneNoted/blood-nightjar) by @OneNoted — 使用 GTFS 格式的公共交通时刻表离线规划行程。 — 已测 Blood 0.0.19 (infra-error) — CI 实测 Blood 0.0.19: fail (旧版本判定) [lock-version-mismatch]
 - [blood-nn](https://github.com/0xZKnw/blood-nn) by @0xZKnw — 运行 CPU 神经网络原语，如 RMSNorm、RoPE、SwiGLU、分组查询注意力和 KV 缓存。
 - [blood-os](https://github.com/willsmanley/blood-os) by @willsmanley — 面向 Blood 0.0.26 的跨平台 OS 服务绑定（Keystore、Clipboard、Notifications、Pickers、Biometrics、Contacts、Audio、Location、Telecom，覆盖 Android、Linux、iOS 与 macOS）
