@@ -109,7 +109,7 @@ field, classified by Blood version. Only explicit declarations count:
 `package.blood` or `manifest.json` (extracted by
 [`scripts/classify_versions.py`](scripts/classify_versions.py)).
 Anything not declared is `unknown` — never guessed from a package's
-own version, tags or dates. Current counts: **unknown 5881**,
+own version, tags or dates. Current counts: **unknown 5880**,
 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each,
 0.0.25 by 12 and 0.0.26 by 6 (most community repos simply don't
 declare a Blood version yet — declaring one in `package.blood`
@@ -2570,7 +2570,7 @@ verdict.
 - [bloodpp](https://github.com/nktkt/bloodpp) ★1 by @nktkt — Blood++ compiler and CLI. Value classes, extension methods, pipelines and concise control flow for Blood.
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) ★1 by @raythurman2386 — Pure-Blood port of pysheds: dependency-free raster hydrology, CLI, and zero-import WASM
 - [Bloodshot-Windows-Port](https://github.com/greenman9909-cmd/Bloodshot-Windows-Port) ★1 by @greenman9909-cmd — Improved native Windows port of Bloodshot: AI-first 3D production in Blood, GPU path tracing, deterministic animation and verified benchmarks.
-- [BloodSugar](https://github.com/z99wE/BloodSugar) ★1 by @z99wE — Ship a Blood program to npm, Homebrew, Scoop and one-line installers, on macOS, Linux and Windows. Written in Blood.
+- [BloodSugar](https://github.com/z99wE/BloodSugar) ★1 by @z99wE — Release tooling for Blood programs (Blood 0.0.25+): one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers, as a CLI and GitHub Action. Written in Blood. — Blood 0.0.25
 - [BloodVessel](https://github.com/z99wE/BloodVessel) ★1 by @z99wE — Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly. One 0.8 MB static binary, no daemon. Docker/OCI alternative for CI artifact tru
 - [bluau-lang](https://github.com/manarone/bluau-lang) ★1 by @manarone — Luau 0.751 ported from C++ to Blood. Super experimental. — tested Blood 0.0.25 (fail) — CI-verified Blood 0.0.26: fail [typecheck-failed]
 - [bqtools](https://github.com/phughesmcr/bqtools) ★1 by @phughesmcr — Quake tools written in Blood: a QuakeC compiler, a VM, and translators both ways
