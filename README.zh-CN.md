@@ -18,6 +18,13 @@
 （`index.yaml` 的 `description_zh` 字段；新收录条目可能暂保留英文
 原文待译，同步时会报告未译条目）。
 
+🌐 **在线体验查询工具：https://monikalnbo.github.io/blood-index/**
+—— 全索引直接搜索（包名/作者/描述/README），勾选分类、标签、
+已验证/官方、Blood 版本筛选，一键复制安装命令。想要可下载工具？
+[**blood-index**](https://github.com/monikalnbo/blood-index) 是
+这个索引的 apt（Linux + Windows 兼容）：`blood-index update`
+同步、`search` 搜索、`install <包>` 带依赖安装 + 锁文件。
+
 > Blood 仍是 pre-alpha（撰写时 0.0.25）。社区收录**不代表背书**：
 > 条目来自下方来源，未经证实条目逐个按仓库文件树核实
 > （.blood / package.blood 证据）——2026-12-28 核实 1035 条、移除

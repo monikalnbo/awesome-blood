@@ -17,6 +17,15 @@ for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
 [blood-pip](https://github.com/monikalnbo/blood-pip)).
 
+🌐 **Online query tool — try it in your browser:**
+**https://monikalnbo.github.io/blood-index/** — search the whole
+index (name / author / description / README), filter by category,
+tags, verified/official and Blood version, and copy the install
+command. Prefer a downloadable tool?
+[**blood-index**](https://github.com/monikalnbo/blood-index) is
+apt for this index (Linux & Windows): `blood-index update`,
+`search`, `install <pkg>` with dependencies + lockfile.
+
 > Blood is pre-alpha (0.0.25 at the time of writing). Community indexing
 > is **not endorsement**: entries are collected from the sources below,
 > and every unverified entry is individually checked against its repo
