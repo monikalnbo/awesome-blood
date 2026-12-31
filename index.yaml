@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2026-12-31'
-total_entries: 5508
+total_entries: 5509
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -23749,6 +23749,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: blood-mssql
+  repo: https://github.com/culpritsql/blood-mssql
+  author: culpritsql
+  category: data-and-databases
+  description: SQL Server driver with streaming queries and bulk copy over TDS 8.0.
+  description_zh: 基于 TDS 8.0 的 SQL Server 驱动程序，支持流式查询和大容量复制。
+  stars: 0
+  verified: true
+  sources:
+  - pull-request
+  blood_versions:
+  - 0.0.28
 - name: blood-nightjar
   repo: https://github.com/OneNoted/blood-nightjar
   author: OneNoted

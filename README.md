@@ -4,14 +4,14 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![Entries](https://img.shields.io/badge/entries-5508-blue)](index.yaml)
+[![Entries](https://img.shields.io/badge/entries-5509-blue)](index.yaml)
 [![License: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![Contributing](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **5508 entries** — official packages, community
+ecosystem: **5509 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -45,7 +45,7 @@ apt for this index (Linux & Windows): `blood-index update`,
 - [Graphics and UI (332)](#graphics-and-ui-332)
 - [Networking (241)](#networking-241)
 - [Agent infrastructure (614)](#agent-infrastructure-614)
-- [Data and databases (379)](#data-and-databases-379)
+- [Data and databases (380)](#data-and-databases-380)
 - [Tools and package management (295)](#tools-and-package-management-295)
 - [Editor support (94)](#editor-support-94)
 - [Applications (2703)](#applications-2703)
@@ -1900,7 +1900,7 @@ verdict.
 - [x11-bridge](https://github.com/omsubsys/x11-bridge) by @omsubsys — List Linux desktop windows through an X11 agent using the SEAM protocol.
 - [ZLO](https://github.com/RiklloD/ZLO) by @RiklloD — Manage AI agents and command-line tools from a native Blood interface on macOS and Linux.
 
-## Data and databases (379)
+## Data and databases (380)
 
 - [dormer](https://github.com/danielwh2/dormer) ★493 by @danielwh2 — A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. — tested Blood 0.0.25 (pass) — CI-verified Blood 0.0.26: pass
 - [bloodql](https://github.com/UrosNikolic/bloodql) ★385 by @UrosNikolic — Query SQL databases and create dashboards on macOS and Linux. — CI-verified Blood 0.0.26: fail (subdir: app) [workspace-config]
@@ -2064,6 +2064,7 @@ verdict.
 - [blood-mask](https://github.com/rikirinjani/blood-mask) by @rikirinjani — experimental mysqldump pseudonymization in Blood
 - [blood-mem](https://github.com/KeremVona/blood-mem) by @KeremVona — Sandboxed MCP server that gives coding agents project memory in SQLite. Written in Blood: read tools that write do not compile.
 - [blood-mirror](https://github.com/blood-grimoire/blood-mirror) by @blood-grimoire — Compare independent ledger responses and report where they disagree. The ledger form of Dancing Rune Weapon.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) by @culpritsql — SQL Server driver with streaming queries and bulk copy over TDS 8.0. — Blood 0.0.28
 - [blood-nightjar](https://github.com/OneNoted/blood-nightjar) by @OneNoted — Plan trips offline using public transit schedules in GTFS format. — tested Blood 0.0.19 (infra-error) — CI-verified Blood 0.0.19: fail (stale) [lock-version-mismatch]
 - [blood-nn](https://github.com/0xZKnw/blood-nn) by @0xZKnw — Run CPU neural-network primitives such as RMSNorm, RoPE, SwiGLU, grouped-query attention and KV caching.
 - [blood-os](https://github.com/willsmanley/blood-os) by @willsmanley — Cross-platform OS service bindings for Blood 0.0.26 (Keystore, Clipboard, Notifications, Pickers, Biometrics, Contacts, Audio, Location, Telecom across Android, Linux, iOS, and macOS)
