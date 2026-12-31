@@ -3207,6 +3207,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [bloodshell](https://github.com/0x7C2f/bloodshell) ★2 by @0x7C2f — 用 Blood 编写的极简原生 GPU 终端模拟器 — CI 实测 Blood 0.0.26: pass
 - [bloodshot](https://github.com/evalexpr/bloodshot) ★2 by @evalexpr — 用 Blood 编写，从 VHS .tape 文件录制终端会话 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
 - [BloodSnap](https://github.com/margbug01/BloodSnap) ★2 by @margbug01 — macOS 与 Windows 的小型原生截图工具，支持标注、打码、OCR、滚动截屏与录屏，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (子目录: ink)
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) ★2 by @PranshuBasak — Windows 托盘一个图标后的 103 个小工具，用 Blood 编写。受 noqter/QUANT 启发并由其重写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
 - [bloody](https://github.com/ecceddo/bloody) ★2 by @ecceddo — 带可视块选择的模态终端文件编辑器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
 - [bloody-apps](https://github.com/lucasew/bloody-apps) ★2 by @lucasew — 用 lewkit 那套东西制作静态交叉编译应用，但改用 Blood — CI 实测 Blood 0.0.26: pass
 - [bloody-kotlin](https://github.com/smolcars/bloody-kotlin) ★2 by @smolcars — 为 JVM 编译 Kotlin 源代码。
@@ -3284,7 +3285,6 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [tinyasr-blood](https://github.com/grigio/tinyasr-blood) ★2 by @grigio — 基于 TinyASR 与 Blood 语言的极简 Wayland 实时语音转文字浮层。适用于系统中的每个输入框 — CI 实测 Blood 0.0.26: pass
 - [transfuse](https://github.com/DuoSRX/transfuse) ★2 by @DuoSRX — 用 Blood 编写的快速 BitTorrent 桌面客户端与 WebAssembly seedbox 控制台。 — CI 实测 Blood 0.0.26: fail (子目录: crates/transfuse_daemon) [lock-version-mismatch]
 - [trauma](https://github.com/davidsmorais/trauma) ★2 by @davidsmorais — 用 Blood 编写的会议转录工具，带 AI 笔记生成与摘要 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [Traylit](https://github.com/PranshuBasak/Traylit) ★2 by @PranshuBasak — Windows 托盘一个图标后的六十个小工具，用 Blood 编写。受 noqter/QUANT 启发并由其重写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
 - [TypeO](https://github.com/kilwizac/TypeO) ★2 by @kilwizac — 洁净室纯 Blood CAD 交换工具，用于原生 SOLIDWORKS 文件（.SLDPRT、.SLDASM、.SLDDRW）-> STEP AP242/AP214、glTF/GLB、STL、OBJ、Parasolid XT 和 BOM。 — CI 实测 Blood 0.0.26: fail (子目录: app) [typecheck-failed]
 - [vampire](https://github.com/voidwell-dev/vampire) ★2 by @voidwell-dev — 在终端中检查进程、发现端口占用者和被遗忘的开发服务器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
 - [vampyr](https://github.com/ananjaemin/vampyr) ★2 by @ananjaemin — 给 GitHub 做血液检查：吸血鬼喝掉提交并写出诊断。 — CI 实测 Blood 0.0.26: fail (子目录: card) [lock-version-mismatch]

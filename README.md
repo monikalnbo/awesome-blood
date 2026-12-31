@@ -3232,6 +3232,7 @@ verdict.
 - [bloodshell](https://github.com/0x7C2f/bloodshell) ★2 by @0x7C2f — Minimal native GPU terminal emulator written in Blood — CI-verified Blood 0.0.26: pass
 - [bloodshot](https://github.com/evalexpr/bloodshot) ★2 by @evalexpr — Record terminal sessions from VHS .tape files, written in Blood — CI-verified Blood 0.0.26: fail [lock-version-mismatch]
 - [BloodSnap](https://github.com/margbug01/BloodSnap) ★2 by @margbug01 — Small native screenshot tool for macOS and Windows. Annotate, redact, OCR, scrolling capture and screen recording, written in Blood. — CI-verified Blood 0.0.26: pass (subdir: ink)
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) ★2 by @PranshuBasak — 103 small tools behind one icon in the Windows tray, written in Blood. Inspired by and rewritten from noqter/QUANT. — tested Blood 0.0.25 (pass) — CI-verified Blood 0.0.26: fail [typecheck-failed]
 - [bloody](https://github.com/ecceddo/bloody) ★2 by @ecceddo — Edit files in a modal terminal editor with visual block selection. — CI-verified Blood 0.0.26: fail [lock-version-mismatch]
 - [bloody-apps](https://github.com/lucasew/bloody-apps) ★2 by @lucasew — The lewkit stuff to make static crosscompiled apps but in Blood — CI-verified Blood 0.0.26: pass
 - [bloody-kotlin](https://github.com/smolcars/bloody-kotlin) ★2 by @smolcars — Compile Kotlin source code for the JVM.
@@ -3309,7 +3310,6 @@ verdict.
 - [tinyasr-blood](https://github.com/grigio/tinyasr-blood) ★2 by @grigio — A minimal real-time speech-to-text overlay for Wayland based on TinyASR and Blood language. It works in every input in your system — CI-verified Blood 0.0.26: pass
 - [transfuse](https://github.com/DuoSRX/transfuse) ★2 by @DuoSRX — Fast BitTorrent desktop client and WebAssembly seedbox deck written in Blood. — CI-verified Blood 0.0.26: fail (subdir: crates/transfuse_daemon) [lock-version-mismatch]
 - [trauma](https://github.com/davidsmorais/trauma) ★2 by @davidsmorais — a meeting transcriber written in blood with AI notes generation and summaries — CI-verified Blood 0.0.26: pass (subdir: app)
-- [Traylit](https://github.com/PranshuBasak/Traylit) ★2 by @PranshuBasak — Sixty small tools behind one icon in the Windows tray, written in Blood. Inspired by and rewritten from noqter/QUANT. — tested Blood 0.0.25 (pass) — CI-verified Blood 0.0.26: fail [typecheck-failed]
 - [TypeO](https://github.com/kilwizac/TypeO) ★2 by @kilwizac — Clean-room pure-Blood CAD exchange tool for native SOLIDWORKS files (.SLDPRT, .SLDASM, .SLDDRW) -> STEP AP242/AP214, glTF/GLB, STL, OBJ, Parasolid XT, and BOM. — CI-verified Blood 0.0.26: fail (subdir: app) [typecheck-failed]
 - [vampire](https://github.com/voidwell-dev/vampire) ★2 by @voidwell-dev — Inspect processes, discover port holders and find forgotten dev servers in the terminal. — CI-verified Blood 0.0.26: fail [lock-version-mismatch]
 - [vampyr](https://github.com/ananjaemin/vampyr) ★2 by @ananjaemin — A blood test for your GitHub. A vampire drinks your commits and writes a diagnosis. — CI-verified Blood 0.0.26: fail (subdir: card) [lock-version-mismatch]
