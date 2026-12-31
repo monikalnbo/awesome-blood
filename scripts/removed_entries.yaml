@@ -69,3 +69,7 @@
   reason: template placeholder from a community list (repo 404, "What it does" stub); removed 2026-12-29
 - repo: https://github.com/marketplace/actions
   reason: GitHub Marketplace pseudo-page parsed from a community list link, not a project; removed 2026-12-29
+- repo: https://github.com/jonstuebe/bloodtorch
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-31
+- repo: https://github.com/tomharmon/b2ppanda
+  reason: repo unreachable (GitHub 404) and never verified; removed 2026-12-31
