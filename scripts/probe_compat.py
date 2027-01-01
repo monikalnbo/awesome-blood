@@ -30,7 +30,7 @@ Usage:
   probe_compat.py --shard 0/10 --out shard.yaml   # probe one shard
   probe_compat.py --probe owner/repo [...] --out compat.yaml
   probe_compat.py --merge shard*.yaml --out compat.yaml
-Env: BLOOD_BIN (default: blood), BLOOD_VERSION (default 0.0.26),
+Env: BLOOD_BIN (default: blood), BLOOD_VERSION (default 0.0.29),
      GITHUB_TOKEN for Tier C API filtering, RUN_URL for provenance.
 """
 import argparse, concurrent.futures, datetime, difflib, json, os, platform, re, shutil, subprocess, sys, tempfile, time, urllib.request
@@ -536,7 +536,7 @@ def main():
     ap.add_argument("--limit", type=int, default=250)
     ap.add_argument("--out", default="compat.yaml")
     a = ap.parse_args()
-    version = os.environ.get("BLOOD_VERSION", "0.0.26")
+    version = os.environ.get("BLOOD_VERSION", "0.0.29")
     blood_bin = os.environ.get("BLOOD_BIN", "blood")
     index = yaml.safe_load((ROOT / "index.yaml").read_text(encoding="utf-8"))
     if a.reclassify:

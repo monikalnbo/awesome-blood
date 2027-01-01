@@ -26,10 +26,10 @@ command. Prefer a downloadable tool?
 apt for this index (Linux & Windows): `blood-index update`,
 `search`, `install <pkg>` with dependencies + lockfile.
 
-> Blood is pre-alpha (latest official release v0.0.28, 2026-12-30;
-> this index's own CI probe and the maintainer's five packages are
-> adapted through 0.0.26, with 0.0.27 / 0.0.28 adaptation still
-> pending — not yet done). Community indexing
+> Blood is pre-alpha (latest official release v0.0.29, 2026-12-31;
+> this index's own CI probe runs 0.0.29 and the maintainer's five
+> packages are adapted through 0.0.27 / 0.0.28 / 0.0.29, no version
+> skipped). Community indexing
 > is **not endorsement**: entries are collected from the sources below,
 > and every unverified entry is individually checked against its repo
 > tree (.blood / package.blood evidence) — on 2026-12-28, 1035 were
@@ -113,7 +113,7 @@ own version, tags or dates. Current counts: **unknown 6272**,
 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each,
 0.0.25 by 12 and 0.0.26 by 6 (most community repos simply don't
 declare a Blood version yet — declaring one in `package.blood`
-gets you classified). No entry declares 0.0.27 / 0.0.28 yet.
+gets you classified). The maintainer's five packages declare 0.0.27 / 0.0.28 / 0.0.29 (adapted 2027-01-01).
 
 Declared is not the same as verified. For daily CI `blood check`
 results, entries also carry `tested_blood_version` / `compat_status`
@@ -126,19 +126,18 @@ That is the Akash-feed layer recorded in `index.yaml`; this index's
 own measured layer in [`compat.yaml`](compat.yaml) is larger and
 newer — 1953 cumulative records as of 2026-12-31, mostly on Blood
 0.0.26 (1540 own-probe + 171 feed), plus feed records on 0.0.27
-(42) and 0.0.28 (79). Our own probe still runs 0.0.26; moving it
-to 0.0.27 / 0.0.28 is pending, same as the five packages.
+(42) and 0.0.28 (79). Our own probe moved to 0.0.29 on 2027-01-01 (five packages adapted through 0.0.27 / 0.0.28 / 0.0.29 the same day); older records keep their measured version labels.
 
 Filter by version locally (declared or CI-tested):
 
-    python3 scripts/query.py --blood-version 0.0.26
+    python3 scripts/query.py --blood-version 0.0.29
     python3 scripts/query.py --blood-version unknown
 
 ## CI verification
 
 Breadth and depth in one place: besides the full catalogue above, a
 prioritised subset is compile-tested in CI with `blood check` on Blood
-0.0.26 (scheduled daily plus manual runs, 10 shards, fail-fast off).
+0.0.29 (scheduled daily plus manual runs, 10 shards, fail-fast off).
 Selection, capped at 250 repos: Tier A mandatory (maintainer's five
 packages, lestercrafton's six, trash-boy/vein, blood-instructor);
 Tier B entries with an explicitly declared Blood version; Tier C
