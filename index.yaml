@@ -1,8 +1,8 @@
 # Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
-updated: '2027-01-01'
-total_entries: 6470
+updated: '2027-01-02'
+total_entries: 6471
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -80934,6 +80934,18 @@ packages:
   stars: 0
   blood_versions:
   - unknown
+- name: Tokiobleeds
+  repo: https://github.com/yuriharrison/Tokiobleeds
+  author: yuriharrison
+  category: networking
+  description: Handles nonblocking TCP connections with individual deadlines and limits parallel jobs.
+  description_zh: 在一个事件循环中处理多个非阻塞 TCP 连接，分别设置超时并限制并行任务数。
+  verified: true
+  sources:
+  - pull-request
+  stars: 0
+  blood_versions:
+  - unknown
 stars_refreshed: '2027-01-01'
 version_classification:
   method: explicit blood_version/blood_versions/min_blood declaration in root package.blood or manifest.json;
@@ -80944,7 +80956,7 @@ version_classification:
     0.0.23: 5
     0.0.24: 5
     0.0.25: 6
-    unknown: 4296
+    unknown: 4297
     0.0.26: 5
   tested_counts:
     0.0.19: 32

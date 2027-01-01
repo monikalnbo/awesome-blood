@@ -4,14 +4,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![条目](https://img.shields.io/badge/entries-6470-blue)](index.yaml)
+[![条目](https://img.shields.io/badge/entries-6471-blue)](index.yaml)
 [![许可证: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![参与贡献](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 [English](README.md) | 简体中文
 
 [Blood](https://github.com/anomalyco/blood) 生态全网索引：共
-**6470 条**——官方包、社区库、工具、应用、游戏、学习资源与
+**6471 条**——官方包、社区库、工具、应用、游戏、学习资源与
 文章，为这门由 AI Agent 写代码的语言而建。机器可读版本见
 [`index.yaml`](index.yaml)（YAML，供 Agent 和
 [blood-pip](https://github.com/monikalnbo/blood-pip) 消费）。条目描述已译为中文
@@ -42,7 +42,7 @@
 - [官方包 (112)](#官方包-112)
 - [标准库扩展 (492)](#标准库扩展-492)
 - [图形与 UI (375)](#图形与-ui-375)
-- [网络 (281)](#网络-281)
+- [网络 (282)](#网络-282)
 - [Agent 基础设施 (711)](#agent-基础设施-711)
 - [数据与数据库 (471)](#数据与数据库-471)
 - [工具与包管理 (358)](#工具与包管理-358)
@@ -64,7 +64,7 @@
 所有人第一眼看到的位置？联系 lnbo：
 [lnbo@muse.ai](mailto:lnbo@muse.ai)，商量上推荐位。
 
-**数据来源**（更新于 2027-01-01）：[blood.supply/registry](https://blood.supply/registry/)
+**数据来源**（更新于 2027-01-02）：[blood.supply/registry](https://blood.supply/registry/)
 API、GitHub topic `blood-lang` / `blood-language`、社区 awesome 清单
 （neiii、ExtraBinoss、hashgraph-online、ngmisl、rbobillot、Ucok23、
 AkashPriyadarshii）、官方 issue
@@ -99,7 +99,7 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 `min_blood`（由
 [`scripts/classify_versions.py`](scripts/classify_versions.py) 提取）。
 没声明的就是 `unknown`——绝不拿包自身版本、tag 或日期猜。当前计数：
-**unknown 6455 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条、
+**unknown 6456 条**，声明 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 的各 5 条、
 0.0.25 的 12 条、0.0.26 的 6 条（多数社区仓库还没声明 Blood
 版本——在 `package.blood` 里声明了就会被分类）。维护者五包已声明 0.0.27 / 0.0.28 / 0.0.29（2027-01-01 适配）。
 
@@ -1160,7 +1160,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [ymi](https://github.com/masakiyuizzz/ymi) by @masakiyuizzz — Blood 双语终端图片查看器，支持 Kitty/Sixel/iTerm2/半块渲染、yazi 式选择器、兼容 chafa 的 CLI 与渲染缓存。
 - [ZenCanvas-Blood](https://github.com/vanes430/ZenCanvas-Blood) by @vanes430 — 探索带 Blood 原生流层的 Minecraft 服务器分支
 
-## 网络 (281)
+## 网络 (282)
 
 - [wirelab](https://github.com/davidfowl/wirelab) ★194 by @davidfowl — 用共同测试套件对比 Blood 与其他语言的 HTTP 实现 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vigil)
 - [starpc](https://github.com/aperturerobotics/starpc) ★90 by @aperturerobotics — 面向 TypeScript、Go、Rust、C++ 的 Protobuf 3 流式 RPC — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: blood)
@@ -1429,6 +1429,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [temporal-sdk-blood](https://github.com/mikeacjones/temporal-sdk-blood) by @mikeacjones — Temporal Blood SDK（非官方）
 - [tls_client](https://github.com/ahmethacibalgil/blood-tls-client) by @ahmethacibalgil — 纯 Blood 的浏览器 TLS/HTTP2/HTTP3 模拟类型、profile、codec、线性 Session 与可 mock 的 Transport（零 FFI）。
 - [tls_client.native](https://github.com/ahmethacibalgil/blood-tls-client) by @ahmethacibalgil — 到 bogdanfinn/tls-client v1.18.1 的薄 C-ABI 绑定，为 tls_client.Transport 提供 tls_client.native.Live。
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) by @yuriharrison — 在一个事件循环中处理多个非阻塞 TCP 连接，分别设置超时并限制并行任务数。
 - [torem-website](https://github.com/dipak-01/torem-website) by @dipak-01 — 研究用 Blood 通过 HTTP 提供的极简网站。
 - [TraceKit](https://github.com/Lawrence1719/TraceKit) by @Lawrence1719 — 离线 CLI，把嘈杂的应用日志变成一屏摘要：严重级别、错误窗口、高频消息、HTTP 状态码。用 Blood 编写。
 - [tuxes-web-blood](https://github.com/Ya7yaOwnGit/tuxes-web-blood) by @Ya7yaOwnGit — 用 AI 在一种快得更离谱的语言中重写的离谱网站。原项目：https://github.com/Ya7yaOwnGit/Tuxes-web • https://blood-lang.org

@@ -4,14 +4,14 @@ If you find the index useful, feel free to drop a ⭐ on the repo!
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![CI](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml/badge.svg)](https://github.com/monikalnbo/awesome-blood/actions/workflows/ci.yml)
-[![Entries](https://img.shields.io/badge/entries-6470-blue)](index.yaml)
+[![Entries](https://img.shields.io/badge/entries-6471-blue)](index.yaml)
 [![License: APACHENC-1.0](https://img.shields.io/badge/license-APACHENC--1.0-lightgrey)](LICENSE)
 [![Contributing](https://img.shields.io/badge/contributing-guide-brightgreen)](CONTRIBUTING.md)
 
 English | [简体中文](README.zh-CN.md)
 
 The whole-web index of the [Blood](https://github.com/anomalyco/blood)
-ecosystem: **6470 entries** — official packages, community
+ecosystem: **6471 entries** — official packages, community
 libraries, tools, applications, games, learning resources and articles
 for the language AI agents write. Machine-readable version:
 [`index.yaml`](index.yaml) (YAML, for agents and
@@ -49,7 +49,7 @@ apt for this index (Linux & Windows): `blood-index update`,
 - [Official packages (112)](#official-packages-112)
 - [Standard-library extensions (492)](#standard-library-extensions-492)
 - [Graphics and UI (375)](#graphics-and-ui-375)
-- [Networking (281)](#networking-281)
+- [Networking (282)](#networking-282)
 - [Agent infrastructure (711)](#agent-infrastructure-711)
 - [Data and databases (471)](#data-and-databases-471)
 - [Tools and package management (358)](#tools-and-package-management-358)
@@ -72,7 +72,7 @@ apt for this index (Linux & Windows): `blood-index update`,
 the top of the index where everyone lands first? Contact lnbo at
 [lnbo@muse.ai](mailto:lnbo@muse.ai) to arrange a featured spot.
 
-**Sources** (updated 2027-01-01): [blood.supply/registry](https://blood.supply/registry/)
+**Sources** (updated 2027-01-02): [blood.supply/registry](https://blood.supply/registry/)
 API, GitHub topics `blood-lang` / `blood-language`, the community
 awesome lists (neiii, ExtraBinoss, hashgraph-online, ngmisl, rbobillot,
 Ucok23, AkashPriyadarshii), official issues
@@ -109,7 +109,7 @@ field, classified by Blood version. Only explicit declarations count:
 `package.blood` or `manifest.json` (extracted by
 [`scripts/classify_versions.py`](scripts/classify_versions.py)).
 Anything not declared is `unknown` — never guessed from a package's
-own version, tags or dates. Current counts: **unknown 6455**,
+own version, tags or dates. Current counts: **unknown 6456**,
 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 declared by 5 entries each,
 0.0.25 by 12 and 0.0.26 by 6 (most community repos simply don't
 declare a Blood version yet — declaring one in `package.blood`
@@ -1186,7 +1186,7 @@ verdict.
 - [ymi](https://github.com/masakiyuizzz/ymi) by @masakiyuizzz — A bilingual terminal image viewer in Blood: Kitty/Sixel/iTerm2/half-block rendering, yazi-style picker, chafa-compatible CLI, and render cache.
 - [ZenCanvas-Blood](https://github.com/vanes430/ZenCanvas-Blood) by @vanes430 — Explore a Minecraft server fork with a native stream layer written in Blood.
 
-## Networking (281)
+## Networking (282)
 
 - [wirelab](https://github.com/davidfowl/wirelab) ★194 by @davidfowl — Compare HTTP implementations in Blood and other languages against a common test suite. — CI-verified Blood 0.0.26: pass (stale) (subdir: vigil)
 - [starpc](https://github.com/aperturerobotics/starpc) ★90 by @aperturerobotics — Protobuf 3 streaming RPCs for TypeScript, Go, Rust, C++ — tested Blood 0.0.19 (pass) — CI-verified Blood 0.0.19: pass (stale) (subdir: blood)
@@ -1455,6 +1455,7 @@ verdict.
 - [temporal-sdk-blood](https://github.com/mikeacjones/temporal-sdk-blood) by @mikeacjones — Temporal Blood SDK (unofficial)
 - [tls_client](https://github.com/ahmethacibalgil/blood-tls-client) by @ahmethacibalgil — Pure-Blood browser TLS/HTTP2/HTTP3 impersonation types, profiles, codecs, linear Session, and mockable Transport (zero FFI).
 - [tls_client.native](https://github.com/ahmethacibalgil/blood-tls-client) by @ahmethacibalgil — Thin C-ABI bindings to bogdanfinn/tls-client v1.18.1 providing tls_client.native.Live for tls_client.Transport.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) by @yuriharrison — Handles nonblocking TCP connections with individual deadlines and limits parallel jobs.
 - [torem-website](https://github.com/dipak-01/torem-website) by @dipak-01 — Study a minimal website served over HTTP in Blood.
 - [TraceKit](https://github.com/Lawrence1719/TraceKit) by @Lawrence1719 — Offline CLI that turns a noisy application log into a one-screen summary: severities, error window, top messages, HTTP codes. Written in Blood.
 - [tuxes-web-blood](https://github.com/Ya7yaOwnGit/tuxes-web-blood) by @Ya7yaOwnGit — A stupid website rewritten in an even more stupidly fast language using AI. original project: https://github.com/Ya7yaOwnGit/Tuxes-web • https://blood-lang.org
