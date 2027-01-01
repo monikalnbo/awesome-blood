@@ -64,7 +64,7 @@
 所有人第一眼看到的位置？联系 lnbo：
 [lnbo@muse.ai](mailto:lnbo@muse.ai)，商量上推荐位。
 
-**数据来源**（更新于 2027-01-01）：[blood.supply/registry](https://blood.supply/registry/)
+**数据来源**（更新于 2027-01-02）：[blood.supply/registry](https://blood.supply/registry/)
 API、GitHub topic `blood-lang` / `blood-language`、社区 awesome 清单
 （neiii、ExtraBinoss、hashgraph-online、ngmisl、rbobillot、Ucok23、
 AkashPriyadarshii）、官方 issue
@@ -957,7 +957,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-glyphs](https://github.com/zachgrayio/blood-glyphs) by @zachgrayio — 在 Blood 中使用 Linux 系统字体，将整形后的字素栅格化为 RGBA 位图
 - [blood-gpu-lexer](https://github.com/celeroncoder/blood-gpu-lexer) by @celeroncoder — 探索一个 GPU 词法分析器，其 CPU 组件移植到 Blood，着色器用 WebGPU。
 - [blood-gpui](https://github.com/gmlewis/blood-gpui) by @gmlewis — gpui 桌面应用的实验性 Blood 绑定。
-- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — 面向 Blood 的软件图形：按模块分 render/model/ui，无头 PPM/OBJ 导出。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
+- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — 面向 Blood 的软件图形：按模块分 render/model/ui，无头 PPM/OBJ 导出。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 (支持 0.0.21–0.0.29) — CI 实测 Blood 0.0.29: pass
 - [blood-ico](https://github.com/msalexms/blood-ico) by @msalexms — Windows 图标和光标转 RGBA，面向 Blood 程序
 - [blood-jinja](https://github.com/0xZKnw/blood-jinja) by @0xZKnw — 从 JSON 上下文渲染受限的 Jinja 模板，支持循环、条件和表达式。
 - [blood-klokkekabal](https://github.com/balmli/blood-klokkekabal) by @balmli — 在 Apple silicon Mac 的 CPU 与 GPU 上模拟时钟接龙
@@ -1763,7 +1763,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-a2a](https://github.com/copyleftdev/blood-a2a) by @copyleftdev — 面向 Blood 的 Agent2Agent（A2A）协议 1.0。无 I/O，无权限。
 - [blood-a2a](https://github.com/mehdifanai/blood-a2a) by @mehdifanai — 纯 Blood Agent2Agent（A2A）协议 SDK，含 Agent Card 验证器、类型化任务状态机、代数效应能力沙箱与零导入 WASM 演练场
 - [blood-affinity](https://github.com/phren0logy/blood-affinity) by @phren0logy — 实验性 CPU 库，用于文本分词、读取 SafeTensors 权重与计算 token 嵌入。
-- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Blood 的 agent 应用层：按模块划分 agent/tools/memory/rag/workflow。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
+- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Blood 的 agent 应用层：按模块划分 agent/tools/memory/rag/workflow。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 (支持 0.0.21–0.0.29) — CI 实测 Blood 0.0.29: pass
 - [blood-agent](https://github.com/msalexms/blood-agent) by @msalexms — 面向 Blood 终端应用的本地 agent API：AI 工具通过回环 HTTP 驱动终端
 - [blood-agent-suite](https://github.com/mehdifanai/blood-agent-suite) by @mehdifanai — 6 个零能力纯 Blood AI agent 与控制面引擎（DAP 1.68、AG-UI/RFC 6902、线性类型 UCAN、SCXML 状态图、in-toto/SLSA DSSE、mesh 路由器），附 0 导入 WASM 工作室。
 - [blood-attention](https://github.com/0xZKnw/blood-attention) by @0xZKnw — 在 Apple Metal 上运行增量与预填充的分组查询因果注意力，带旋转 embedding 与滑动窗口。
@@ -1782,7 +1782,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-gorged](https://github.com/blood-grimoire/blood-gorged) by @blood-grimoire — Blood Gorged——Blood Grimoire 中提出的一道咒语。Agent 受 Blood 约束。
 - [blood-harness](https://github.com/krilantis/blood-harness) by @krilantis — 运行带 Rattle 编写 skill 与工具的编码 agent。
 - [blood-hooks](https://github.com/Mouhand-Kaddo/blood-hooks) by @Mouhand-Kaddo — 为编码 agent 添加共享 hooks，以纠正工具调用并标记提交中的密钥。
-- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — Blood（agent 编写的语言）的通用库：按模块划分 math/string/collections/json/time/random/log/crypto/schema/test/eval/trace。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
+- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — Blood（agent 编写的语言）的通用库：按模块划分 math/string/collections/json/time/random/log/crypto/schema/test/eval/trace。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 (支持 0.0.21–0.0.29) — CI 实测 Blood 0.0.29: pass
 - [blood-lib-tokenizer](https://github.com/sankalpmukim/blood-lib-tokenizer) by @sankalpmukim — 用 OpenAI 的 cl100k_base 分词器在纯 Blood 中编码文本。
 - [blood-lite](https://github.com/keonik/blood-lite) by @keonik — 从命令行运行紧凑型编码 agent。
 - [blood-llm](https://github.com/Shanmuud/blood-llm) by @Shanmuud — Blood + WASM 的确定性 LLM 引擎与 1-bit 篡改检测器，翻转一位权重仍保持故事一致并在标签页中定位确切层。
@@ -1798,7 +1798,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-mcp-sdk](https://github.com/jhsu/blood-mcp-sdk) by @jhsu — Blood 的原生 Model Context Protocol 服务器 SDK，带 stdio 与 Streamable HTTP 传输。
 - [blood-mcp-windows](https://github.com/brueburg/blood-mcp-windows) by @brueburg — 非官方 MCP 服务端，让 Claude 与其他 AI 应用在 Windows 上检查、测试、构建、运行并对比 Blood 程序。无依赖。
 - [blood-mutate](https://github.com/DreamwareDevelopment/blood-mutate) by @DreamwareDevelopment — 面向 Blood 0.0.28 与 AI 编码 agents 的纯 Blood 变异测试 CLI 与受限 stdio MCP 服务器
-- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Blood 的网络层：按模块划分 http/mcp/llm 协议层。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
+- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Blood 的网络层：按模块划分 http/mcp/llm 协议层。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 (支持 0.0.21–0.0.29) — CI 实测 Blood 0.0.29: pass
 - [blood-nn-metal](https://github.com/0xZKnw/blood-nn-metal) by @0xZKnw — 运行 Metal 神经网络算子，用于 embedding、RMSNorm、残差、卷积、SwiGLU 与 FP16 输出头。
 - [Blood-Orgy](https://github.com/Zero-State-LLC/Synorgy) by @Zero-State-LLC — 通过 MCP 跨浏览器与桌面协调多个 AI 光标。
 - [blood-pages](https://github.com/kopenkinda/blood-pages) by @kopenkinda — 通过 MCP 发布 HTML 页面，并在同一地址下保留先前版本。
@@ -2850,7 +2850,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-master](https://github.com/ThePerfectOrangePeel/blood-master) by @ThePerfectOrangePeel — anomalyco/blood 的编译器验证 overlay skill 与运行时循环（固定 v0.0.30）
 - [blood-nldate](https://github.com/JellyPork/blood-nldate) by @JellyPork — 面向 Blood 编程语言，可从英文与西班牙文文本中识别日期和时间，实验性项目
 - [blood-onnx](https://github.com/adonm/blood-onnx) by @adonm — 纯 Blood（caps: []、零 unsafe、零 FFI）ONNX 推理引擎——protobuf ModelProto 解码器、静态槽位图编译器与 AVX2/FMA FastBlas 张量执行器
-- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip 形态的 Blood 生态包管理器：本地索引、vendored 安装、工作区接线。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: fail [no-blood-source]
+- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip 形态的 Blood 生态包管理器：本地索引、vendored 安装、工作区接线。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 (支持 0.0.21–0.0.29) — CI 实测 Blood 0.0.29: fail [no-blood-source]
 - [blood-playground](https://github.com/audryus/blood-playground) by @audryus — 研究小型 Blood 实验、测试和基准。
 - [blood-pq](https://github.com/thevilledev/blood-pq) by @thevilledev — Blood 编程语言的后量子密钥交换：ML-KEM（FIPS 203）和 X-Wing 混合 KEM
 - [blood-probe](https://github.com/liqdmetal/blood-probe) by @liqdmetal — 用针对性测试用例复现 Blood 编译器行为的差异。
