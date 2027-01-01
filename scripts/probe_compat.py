@@ -25,12 +25,32 @@ Observations are retained keyed by (repo, head_sha, blood_version,
 command, subdir, probe_runner, lockfile_state) per lestercrafton's
 schema suggestion: one scope's conclusion never overwrites another's.
 
+Version ladder (maintainer, 2027-01-02): every selected repo rotates
+through CI versions from the newest Blood downwards (0.0.30, 0.0.29,
+... floor 0.0.21 or the entry's declared min, whichever is higher) to
+measure BOTH support bounds: the first pass going down is the tested
+maximum supported version; continuing down, the last pass before the
+first fail is the tested minimum supported version. Cost cap: at most
+BLOOD_LADDER_MAX_NEW (default 6) newly measured versions per repo per
+run; observations already recorded for the same head_sha are reused
+(not re-measured), so an unfinished bracket resumes next run instead
+of restarting. as-shipped is the ladder mode; upgrade-trial runs only
+at the ladder top under the existing Tier A / dependency-resolution
+rule. Tested bounds land in compat.yaml `tested_windows`, kept
+separate from the declared min/max window in index.yaml -- measured
+is never written as declared.
+
 Usage:
   probe_compat.py --select [--limit 250]          # print selected repos JSON
   probe_compat.py --shard 0/10 --out shard.yaml   # probe one shard
   probe_compat.py --probe owner/repo [...] --out compat.yaml
   probe_compat.py --merge shard*.yaml --out compat.yaml
-Env: BLOOD_BIN (default: blood), BLOOD_VERSION (default 0.0.29),
+Env: BLOOD_VERSION ladder top (default 0.0.30),
+     BLOOD_BIN_DIR dir with <version>/blood binaries, or
+     BLOOD_BINS "0.0.30=/path,0.0.29=/path", or BLOOD_BIN single binary
+     (ladder then covers only BLOOD_VERSION),
+     BLOOD_LADDER_FLOOR (default 0.0.21),
+     BLOOD_LADDER_MAX_NEW (default 6),
      GITHUB_TOKEN for Tier C API filtering, RUN_URL for provenance.
 """
 import argparse, concurrent.futures, datetime, difflib, json, os, platform, re, shutil, subprocess, sys, tempfile, time, urllib.request
@@ -209,7 +229,10 @@ def select(index, limit=250):
         if key in seen or key in watch or len(picked) >= limit:
             return
         seen.add(key)
-        picked.append({"repo": by_full.get(key, (full, {}))[0], "tier": tier})
+        entry = by_full.get(key, (full, {}))[1]
+        picked.append({"repo": by_full.get(key, (full, {}))[0], "tier": tier,
+                       "declared_min": entry.get("min_blood_version", "unknown"),
+                       "declared_max": entry.get("max_blood_version", "unknown")})
 
     for f in MANDATORY:
         take(f, "A-mandatory")
@@ -367,84 +390,158 @@ def upgrade_trial(base, dest, check_dir, blood_bin, version, env, td):
                       f"executed={rec['executed_test_count']})")
     return annotate(rec, version)
 
-def probe(full, blood_bin, version, tier=""):
-    """Returns [as-shipped] or [as-shipped, upgrade-trial]."""
-    rec = {"repo": full, "source": OWN_SOURCE,
-           "probe_runner": "monikalnbo/awesome-blood probe.yml",
-           "blood_version": version, "command": "blood check",
-           "mode": "as-shipped", "lockfile_state": "none",
-           "os_arch": f"{platform.system().lower()}-{platform.machine()}",
-           "executed_test_count": None, "reached_source_check": False,
-           "checked_at": datetime.datetime.now(datetime.timezone.utc)
-           .strftime("%Y-%m-%dT%H:%M:%SZ"),
-           "run_url": os.environ.get("RUN_URL", "")}
+def _vnum(v):
+    return int(str(v).rsplit(".", 1)[1])
+
+def ladder_versions(top, floor):
+    return [f"0.0.{n}" for n in range(_vnum(top), _vnum(floor) - 1, -1)]
+
+def blood_bins(top):
+    """{version: binary path} from BLOOD_BINS / BLOOD_BIN_DIR / BLOOD_BIN."""
+    bins = {}
+    for pair in os.environ.get("BLOOD_BINS", "").split(","):
+        if "=" in pair:
+            v, path = pair.split("=", 1)
+            bins[v.strip()] = path.strip()
+    bindir = os.environ.get("BLOOD_BIN_DIR", "")
+    if bindir:
+        for d in Path(bindir).iterdir():
+            if (d / "blood").exists():
+                bins.setdefault(d.name, str(d / "blood"))
+    if not bins:
+        bins[top] = os.environ.get("BLOOD_BIN", "blood")
+    return bins
+
+def prior_verdicts(full, sha):
+    """Existing own-probe as-shipped verdicts for this repo+head_sha,
+    {blood_version: verdict}; reused so the ladder resumes across runs
+    instead of re-measuring (cost cap) or overwriting observations."""
+    cf = ROOT / "compat.yaml"
+    if not cf.exists() or not sha:
+        return {}
+    doc = yaml.safe_load(cf.read_text(encoding="utf-8")) or {}
+    return {r["blood_version"]: r["verdict"] for r in doc.get("results", [])
+            if r.get("repo", "").lower() == full.lower()
+            and r.get("head_sha") == sha
+            and r.get("mode") == "as-shipped"
+            and r.get("command") == "blood check"
+            and r.get("source") == OWN_SOURCE
+            and r.get("verdict") in REAL}
+
+def _check_candidates(base, dest, candidates, blood_bin, version, env):
+    """as-shipped blood check for one version on a disposable copy.
+    Returns (record, check_dir)."""
+    rec = dict(base, blood_version=version)
+    for idx, cand in enumerate(candidates[:5]):
+        check_dir = dest if cand == "." else dest / cand
+        rec["subdir"] = cand if cand != "." else ""
+        rec["lockfile_state"] = "original" if (check_dir / "package.lock").exists() else "none"
+        code, out, budget = _check(blood_bin, check_dir, env)
+        if code is None:
+            rec.update(verdict="error", detail=out)
+            return annotate(rec, version), check_dir
+        lines = [l for l in out.splitlines() if l.strip()]
+        rec["detail"] = lines[-1][:200] if lines else f"exit {code}"
+        rec["error_head"] = "\n".join(lines[:6])[:600] if code else ""
+        if code == 0:
+            rec["verdict"] = "pass"
+            rec["reached_source_check"] = True
+            if idx:
+                rec["detail"] = f"pass after subdir re-selection ({rec['subdir']})"
+            return annotate(rec, version), check_dir
+        cat, _ = classify_error(out, "fail")
+        if cat in ("no-package-blood", "subdir-selection") \
+                and idx + 1 < len(candidates[:5]):
+            continue  # fix selection, re-measure
+        rec["verdict"] = "fail"
+        return annotate(rec, version), check_dir
+    rec.update(verdict="error", detail="no candidate directory checked")
+    return annotate(rec, version), dest
+
+def probe(full, bins, top, tier="", declared_min="unknown"):
+    """Version ladder for one repo. Returns one as-shipped record per
+    newly measured version (+ upgrade-trial at the ladder top when the
+    existing rule fires). Bracket: first pass going down = tested max,
+    last pass before first fail below it = tested min."""
+    floor = os.environ.get("BLOOD_LADDER_FLOOR", "0.0.21")
+    if declared_min not in (None, "", "unknown") and _vnum(declared_min) > _vnum(floor):
+        floor = declared_min
+    versions = [v for v in ladder_versions(top, floor) if v in bins]
+    if not versions:
+        versions = [top]
+    max_new = int(os.environ.get("BLOOD_LADDER_MAX_NEW", "6"))
+    base = {"repo": full, "source": OWN_SOURCE,
+            "probe_runner": "monikalnbo/awesome-blood probe.yml",
+            "blood_version": top, "command": "blood check",
+            "mode": "as-shipped", "lockfile_state": "none",
+            "os_arch": f"{platform.system().lower()}-{platform.machine()}",
+            "executed_test_count": None, "reached_source_check": False,
+            "checked_at": datetime.datetime.now(datetime.timezone.utc)
+            .strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "run_url": os.environ.get("RUN_URL", ""),
+            "ladder_top": top, "ladder_floor": floor}
     with tempfile.TemporaryDirectory(prefix="blood-probe-") as td:
         dest = Path(td) / "repo"
         err, attempts = _clone(full, dest)
         if attempts:
-            rec["clone_attempts"] = attempts + 1
+            base["clone_attempts"] = attempts + 1
         if err:
-            rec.update(verdict="error" if err.startswith("clone failed") else "fail",
-                       head_sha="", detail=err)
-            return [annotate(rec, version)]
+            base.update(verdict="error" if err.startswith("clone failed") else "fail",
+                        head_sha="", detail=err)
+            return [annotate(base, top)]
         rev = subprocess.run(["git", "-C", str(dest), "rev-parse", "HEAD"],
                              capture_output=True, text=True)
         sha = rev.stdout.strip() if rev.returncode == 0 else ""
-        rec["head_sha"] = sha
+        base["head_sha"] = sha
         if not sha:
-            rec.update(verdict="fail", detail="empty repository (no commits)")
-            return [annotate(rec, version)]
+            base.update(verdict="fail", detail="empty repository (no commits)")
+            return [annotate(base, top)]
         manifests = sorted(dest.rglob("package.blood"),
                              key=lambda x: len(x.parts))
-        rec["has_package_blood"] = bool(manifests)
+        base["has_package_blood"] = bool(manifests)
         if not any(dest.rglob("*.blood")):
-            rec.update(verdict="fail", subdir="",
-                       detail="no .blood files in tree")
-            return [annotate(rec, version)]
+            base.update(verdict="fail", subdir="",
+                        detail="no .blood files in tree")
+            return [annotate(base, top)]
         candidates = []
         if (dest / "package.blood").exists():
-            candidates.append(dest)
+            candidates.append(".")
         for m in manifests:
-            if m.parent not in candidates:
-                candidates.append(m.parent)
+            rel = str(m.parent.relative_to(dest))
+            if rel not in candidates:
+                candidates.append(rel)
         if not candidates:
-            candidates = [dest]
-        env = dict(os.environ, BLOOD_CACHE_DIR=str(Path(td) / "cache"),
-                   BLOOD_TOOLCHAIN="local")  # measure code vs this compiler, not pin policy
-        for idx, check_dir in enumerate(candidates[:5]):
-            rec["subdir"] = "" if check_dir == dest else \
-                str(check_dir.relative_to(dest))
-            # As shipped: published lockfile untouched.
-            rec["lockfile_state"] = "original" if (check_dir / "package.lock").exists() else "none"
-            code, out, budget = _check(blood_bin, check_dir, env)
-            if code is None:
-                rec.update(verdict="error", detail=out)
-                return [annotate(rec, version)]
-            lines = [l for l in out.splitlines() if l.strip()]
-            rec["detail"] = lines[-1][:200] if lines else f"exit {code}"
-            rec["error_head"] = "\n".join(lines[:6])[:600] if code else ""
-            if code == 0:
-                rec["verdict"] = "pass"
-                rec["reached_source_check"] = True
-                if idx:
-                    rec["detail"] = f"pass after subdir re-selection ({rec['subdir']})"
-            else:
-                cat, _ = classify_error(out, "fail")
-                if cat in ("no-package-blood", "subdir-selection") \
-                        and idx + 1 < len(candidates[:5]):
-                    continue  # fix selection, re-measure
-                rec["verdict"] = "fail"
-            shipped = annotate(dict(rec), version)
-            records = [shipped]
-            # Upgrade trial: Tier A always; others when as-shipped died
-            # in dependency resolution (the question the trial answers).
-            if (check_dir / "package.blood").exists() and (
-                    tier.startswith("A") or not tier
-                    or shipped.get("failure_stage") == "dependency-resolution"):
-                records.append(upgrade_trial(
-                    shipped, dest, check_dir, blood_bin, version, env, td))
-            return records
-    return [annotate(rec, version)]
+            candidates = ["."]
+        prior = prior_verdicts(full, sha)
+        records, measured = [], 0
+        seen_pass = False
+        for version in versions:
+            verdict = prior.get(version)
+            if verdict is None:
+                if measured >= max_new:
+                    break  # cap: bracket resumes next run via prior
+                measured += 1
+                work = Path(td) / f"v-{version}"
+                shutil.copytree(dest, work)
+                env = dict(os.environ,
+                           BLOOD_CACHE_DIR=str(Path(td) / f"cache-{version}"),
+                           BLOOD_TOOLCHAIN="local")
+                rec, check_dir = _check_candidates(
+                    base, work, candidates, bins[version], version, env)
+                records.append(rec)
+                verdict = rec["verdict"]
+                # Upgrade trial only at the ladder top, existing rule.
+                if version == top and (check_dir / "package.blood").exists() and (
+                        tier.startswith("A") or not tier
+                        or rec.get("failure_stage") == "dependency-resolution"):
+                    records.append(upgrade_trial(
+                        rec, work, check_dir, bins[version], version, env, td))
+            if verdict == "pass":
+                seen_pass = True
+            elif verdict == "fail" and seen_pass:
+                break  # fail below the lowest pass: both bounds bracketed
+            # fail/error above any pass: keep descending to find the max
+        return records
 
 
 def merge_records(existing, new):
@@ -494,6 +591,43 @@ def akash_records(src=AKASH_FEED):
     return out
 
 
+def tested_windows(records, top):
+    """Per-repo measured support window from own as-shipped blood-check
+    observations at the latest head_sha: tested max = highest pass,
+    tested min = lowest pass. Separate from index.yaml's declared
+    window; an unmeasured/unpassed bound stays 'unknown'."""
+    floor = os.environ.get("BLOOD_LADDER_FLOOR", "0.0.21")
+    by_repo = {}
+    for r in records:
+        if r.get("source") != OWN_SOURCE or r.get("mode") != "as-shipped" \
+                or r.get("command") != "blood check" or not r.get("head_sha"):
+            continue
+        by_repo.setdefault(r["repo"].lower(), []).append(r)
+    windows = []
+    for repo, rs in sorted(by_repo.items()):
+        latest_sha = max(rs, key=lambda r: str(r.get("checked_at", "")))["head_sha"]
+        rs = [r for r in rs if r["head_sha"] == latest_sha
+              and r.get("verdict") in REAL]
+        if not rs:
+            continue
+        passes = sorted((r["blood_version"] for r in rs
+                         if r["verdict"] == "pass"), key=_vnum)
+        fails = [r["blood_version"] for r in rs if r["verdict"] == "fail"]
+        lo = passes[0] if passes else "unknown"
+        hi = passes[-1] if passes else "unknown"
+        closed_above = bool(passes) and (
+            hi == top or any(_vnum(f) > _vnum(hi) for f in fails))
+        closed_below = bool(passes) and (
+            lo == floor or any(_vnum(f) < _vnum(lo) for f in fails))
+        windows.append({
+            "repo": rs[0]["repo"], "head_sha": latest_sha,
+            "tested_min_blood_version": lo,
+            "tested_max_blood_version": hi,
+            "window_complete": closed_above and closed_below,
+            "measured_versions": sorted({r["blood_version"] for r in rs},
+                                        key=_vnum)})
+    return windows
+
 def dump(records, out, version):
     for r in records:
         annotate(r, version)
@@ -501,7 +635,12 @@ def dump(records, out, version):
         r.setdefault("probe_runner", "monikalnbo/awesome-blood probe.yml")
     records = sorted(records, key=lambda r: r["repo"].lower())
     doc = {"blood_version": version,
-           "probe": "as-shipped blood check + upgrade-trial (pkg update, check, test, build)",
+           "probe": "version ladder as-shipped blood check (newest down, both support bounds) + upgrade-trial at ladder top (pkg update, check, test, build)",
+           "ladder": {"top": version,
+                      "floor": os.environ.get("BLOOD_LADDER_FLOOR", "0.0.21"),
+                      "max_new_per_repo_per_run":
+                          int(os.environ.get("BLOOD_LADDER_MAX_NEW", "6"))},
+           "tested_windows": tested_windows(records, version),
            "observation_key": ["repo", "head_sha", "blood_version", "command",
                                "subdir", "probe_runner", "lockfile_state"],
            "sources": [OWN_SOURCE, AKASH_SOURCE],
@@ -536,8 +675,8 @@ def main():
     ap.add_argument("--limit", type=int, default=250)
     ap.add_argument("--out", default="compat.yaml")
     a = ap.parse_args()
-    version = os.environ.get("BLOOD_VERSION", "0.0.29")
-    blood_bin = os.environ.get("BLOOD_BIN", "blood")
+    version = os.environ.get("BLOOD_VERSION", "0.0.30")
+    bins = blood_bins(version)
     index = yaml.safe_load((ROOT / "index.yaml").read_text(encoding="utf-8"))
     if a.reclassify:
         existing = ROOT / "compat.yaml"
@@ -566,7 +705,15 @@ def main():
         dump(records, a.out, version)
         return 0
     if a.probe:
-        dump([r for f in a.probe for r in probe(f, blood_bin, version)], a.out, version)
+        declared = {}
+        for e in index.get("packages", []):
+            f = full_name(e)
+            if f:
+                declared[f.lower()] = e.get("min_blood_version", "unknown")
+        dump([r for f in a.probe
+              for r in probe(f, bins, version, "",
+                             declared.get(f.lower(), "unknown"))],
+             a.out, version)
         return 0
     if a.selection:
         picked = json.loads(Path(a.selection).read_text(encoding="utf-8"))
@@ -584,7 +731,8 @@ def main():
         print(f"shard {i}/{n}: {len(mine)} repos")
         records = []
         for p in mine:
-            for r in probe(p["repo"], blood_bin, version, p["tier"]):
+            for r in probe(p["repo"], bins, version, p["tier"],
+                           p.get("declared_min", "unknown")):
                 r["tier"] = p["tier"]
                 records.append(r)
                 print(f"  {r['verdict']:5} {p['repo']} [{r.get('mode')}]")

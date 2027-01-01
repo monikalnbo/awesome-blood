@@ -2,16 +2,25 @@ name: CI verification probe
 
 # Measured `blood check` verdicts for a prioritised subset (cap 250),
 # written to compat.yaml. Declared versions stay in index.yaml.
+# Version ladder: each repo is measured from the newest Blood (0.0.30)
+# downwards to bracket its tested min/max supported versions
+# (see scripts/probe_compat.py header for the cap/resume strategy).
 on:
   schedule:
     - cron: "47 1 * * *" # daily 09:47 Asia/Shanghai
   workflow_dispatch:
+    inputs:
+      limit:
+        description: "Repos to select (small values verify the workflow itself)"
+        default: "250"
 
 permissions:
   contents: write
 
 env:
-  BLOOD_VERSION: "0.0.29"
+  BLOOD_VERSION: "0.0.30"
+  BLOOD_LADDER_FLOOR: "0.0.21"
+  BLOOD_LADDER_MAX_NEW: "6"
 
 jobs:
   select:
@@ -27,12 +36,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           pip install pyyaml
-          python3 scripts/probe_compat.py --select --out selection.json > /dev/null
+          python3 scripts/probe_compat.py --select --limit "${{ inputs.limit || 250 }}" --out selection.json > /dev/null
           python3 -c "import json; print('selected', len(json.load(open('selection.json'))))"
       - uses: actions/upload-artifact@v4
         with:
           name: compat-selection
           path: selection.json
+          retention-days: 3
 
   probe:
     needs: select
@@ -48,12 +58,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Blood ${{ env.BLOOD_VERSION }}
+      - name: Install Blood ladder versions 0.0.21-0.0.30
         run: |
-          curl -fsSL -o blood.tar.gz "https://github.com/anomalyco/blood/releases/download/v${BLOOD_VERSION}/blood-${BLOOD_VERSION}-linux-x86_64.tar.gz"
-          mkdir -p "$HOME/.local/blood" && tar -xzf blood.tar.gz -C "$HOME/.local/blood"
-          echo "$HOME/.local/blood" >> "$GITHUB_PATH"
-      - run: blood --version
+          for n in 21 22 23 24 25 26 27 28 29 30; do
+            v="0.0.$n"
+            curl -fsSL -o "blood-$v.tar.gz" "https://github.com/anomalyco/blood/releases/download/v$v/blood-$v-linux-x86_64.tar.gz"
+            mkdir -p "$HOME/.local/blood-versions/$v"
+            tar -xzf "blood-$v.tar.gz" -C "$HOME/.local/blood-versions/$v"
+            "$HOME/.local/blood-versions/$v/blood" --version
+          done
+          echo "BLOOD_BIN_DIR=$HOME/.local/blood-versions" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v4
         with:
           name: compat-selection
@@ -68,6 +82,7 @@ jobs:
         with:
           name: compat-shard-${{ matrix.shard }}
           path: shard-${{ matrix.shard }}.yaml
+          retention-days: 3
 
   merge:
     needs: probe
@@ -93,6 +108,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "no compat changes"
           else
-            git commit -m "CI verification: blood check verdicts on Blood ${BLOOD_VERSION} (compat.yaml)"
+            git commit -m "CI verification: version-ladder blood check verdicts, top Blood ${BLOOD_VERSION} (compat.yaml)"
             git push
           fi

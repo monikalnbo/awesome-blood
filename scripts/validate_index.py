@@ -147,6 +147,29 @@ def main() -> int:
                      r.get("lockfile_state", "unknown")) for r in results]
         if len(obs_keys) != len(set(obs_keys)):
             errors.append("compat.yaml duplicate observation keys")
+        # Tested support windows (ladder): measured bounds only, kept
+        # separate from index.yaml's declared window. Unmeasured bound
+        # is 'unknown'; min must not exceed max; one window per repo.
+        win_repos = set()
+        for w in compat.get("tested_windows", []):
+            repo = str(w.get("repo", "")).lower()
+            if repo in win_repos:
+                errors.append(f"compat tested_windows duplicate repo {repo}")
+            win_repos.add(repo)
+            for bound in ("tested_min_blood_version",
+                          "tested_max_blood_version"):
+                v = w.get(bound)
+                if v != "unknown" and not re.fullmatch(r"0\.0\.\d+", str(v)):
+                    errors.append(f"compat {repo}: {bound} must be "
+                                  f"'unknown' or 0.0.x, got {v!r}")
+            lo, hi = (w.get("tested_min_blood_version"),
+                      w.get("tested_max_blood_version"))
+            if all(isinstance(x, str) and re.fullmatch(r"0\.0\.\d+", x)
+                   for x in (lo, hi)) and \
+                    int(lo.rsplit(".", 1)[1]) > int(hi.rsplit(".", 1)[1]):
+                errors.append(f"compat {repo}: tested min {lo} > tested max {hi}")
+            if not isinstance(w.get("window_complete"), bool):
+                errors.append(f"compat {repo}: window_complete must be bool")
         # No ||true-style downgrading anywhere in CI: failures stay red.
         for wf in (ROOT / ".github/workflows").glob("*.yml"):
             text = wf.read_text(encoding="utf-8")

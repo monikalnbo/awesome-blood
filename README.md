@@ -136,8 +136,10 @@ Filter by version locally (declared or CI-tested):
 ## CI verification
 
 Breadth and depth in one place: besides the full catalogue above, a
-prioritised subset is compile-tested in CI with `blood check` on Blood
-0.0.29 (scheduled daily plus manual runs, 10 shards, fail-fast off).
+prioritised subset is compile-tested in CI with `blood check` on a
+Blood version ladder from 0.0.30 downwards, bracketing each repo's
+tested minimum/maximum supported versions (scheduled daily plus
+manual runs, 10 shards, fail-fast off).
 Selection, capped at 250 repos: Tier A mandatory (maintainer's five
 packages, lestercrafton's six, trash-boy/vein, blood-instructor);
 Tier B entries with an explicitly declared Blood version; Tier C
@@ -1417,7 +1419,7 @@ verdict.
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) by @inboxjot — Experiment with an SDK for the Inboxjot transactional email API.
 - [iris](https://github.com/OrbitDynamics/iris) by @OrbitDynamics — A tiny MCP host written in Blood: spawns your stdio MCP servers and serves every tool behind one Streamable HTTP endpoint.
 - [laserio](https://github.com/MarrowMC/laserio) by @MarrowMC — Build the unofficial LaserIO mod for Minecraft with the Marrow SDK.
-- [live.blood](https://github.com/calionauta/live.blood) by @calionauta — Typed live state codec and SSE transport for Blood servers and zero-import ui.web Wasm clients, with Native and Datastar wire formats. — Blood 0.0.26 — CI-verified Blood 0.0.29: pass
+- [live.blood](https://github.com/calionauta/live.blood) by @calionauta — Typed live state codec and SSE transport for Blood servers and zero-import ui.web Wasm clients, with Native and Datastar wire formats. — Blood 0.0.26 — tested 0.0.26–0.0.29 — CI-verified Blood 0.0.29: pass
 - [marduk](https://github.com/jamesthelivingplanet/marduk) by @jamesthelivingplanet — A Commander deck tool for AI agents. UTCP and MCP on one port. Written in Blood.
 - [modbus-wire](https://github.com/Blood-Libs/modbus-wire) by @Blood-Libs — Pure-Blood (caps: [], 0 unsafe, freestanding wasm32) zero-alloc industrial SCADA Modbus TCP (MBAP), RTU (CRC-16/MODBUS 0xA001) & ASCII (LRC) wire codec, FC01-FC17, Exceptions & stack-backed server context
 - [money-bot](https://github.com/drew-harris/money-bot) by @drew-harris — Practice stock trading on Discord with a simulated portfolio and Yahoo Finance prices.
@@ -1666,9 +1668,9 @@ verdict.
 - [blood-context](https://github.com/ibraschwan/blood-context) ★1 by @ibraschwan — Packs a source tree into one XML, Markdown or JSON file for LLMs, following .gitignore and leaving out binaries and likely secrets. — CI-verified Blood 0.0.26: pass (stale)
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) ★1 by @ayayaQ — Arrange tracks and control the FL Studio mixer from an MCP client on Apple Silicon. — CI-verified Blood 0.0.29: pass
 - [blood-mcp](https://github.com/DivanEzadinMuhammadAmin/blood-mcp) ★1 by @DivanEzadinMuhammadAmin — Native Blood port of the MCP knowledge-graph memory server (verified parity, up to 40x faster cold start, ~90% less RAM) — CI-verified Blood 0.0.26: pass (stale) (subdir: blood/mcp-memory)
-- [blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) ★1 by @lestercrafton — Spec-complete MCP (2025-03-26 to 2026-07-28) Streamable HTTP protocol core, trap-safe loopback bridge, and conformance suite in Blood — Blood 0.0.25 — CI-verified Blood 0.0.29: pass (subdir: core)
+- [blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) ★1 by @lestercrafton — Spec-complete MCP (2025-03-26 to 2026-07-28) Streamable HTTP protocol core, trap-safe loopback bridge, and conformance suite in Blood — Blood 0.0.25 — tested 0.0.26–0.0.29 — CI-verified Blood 0.0.29: pass (subdir: core)
 - [blood-media-mcp](https://github.com/hariomp1/blood-media-mcp) ★1 by @hariomp1 — Single-binary FFmpeg/FFprobe MCP server written in Blood using pkg/mcp — CI-verified Blood 0.0.29: fail [lock-version-mismatch]
-- [blood-meter](https://github.com/lestercrafton/blood-meter) ★1 by @lestercrafton — Overflow-safe micro-USD/token budget ledger (linear BudgetTicket), idempotent-safe retry/circuit-breaker (#1535), and JSON Schema Draft 2020-12 validator in Blood — Blood 0.0.25 — CI-verified Blood 0.0.29: pass (subdir: cli)
+- [blood-meter](https://github.com/lestercrafton/blood-meter) ★1 by @lestercrafton — Overflow-safe micro-USD/token budget ledger (linear BudgetTicket), idempotent-safe retry/circuit-breaker (#1535), and JSON Schema Draft 2020-12 validator in Blood — Blood 0.0.25 — tested 0.0.26–0.0.29 — CI-verified Blood 0.0.29: pass (subdir: cli)
 - [blood-pdf](https://github.com/ngmisl/blood-pdf) ★1 by @ngmisl — Reads PDF files for language models, written in Blood: maps the structure, finds words, and prints only the needed pages as clean text. — CI-verified Blood 0.0.26: fail (stale) [typecheck-failed]
 - [blood-repl](https://github.com/leviathofnoesia/blood-repl) ★1 by @leviathofnoesia — Experimental Windows JavaScript REPL and MCP server written in Blood. Persistent sessions, partial Node.js compatibility, no Node installation required. — CI-verified Blood 0.0.26: pass (stale)
 - [blood-runner](https://github.com/ogabrielluiz/blood-runner) ★1 by @ogabrielluiz — Runs language models on your Mac. A local LLM runner for Apple Silicon with chat, image input, tool calls, JSON schemas and an OpenAI-compatible server. Only Qwen models work so far. The largest has 33 GB and runs on a M — CI-verified Blood 0.0.29: fail [typecheck-failed]
@@ -1799,7 +1801,7 @@ verdict.
 - [blood-brain](https://github.com/Kedhareswer/blood-brain) by @Kedhareswer — I rewrote my second brain (a knowledge graph) in Blood. Ask it something and watch the blood reach the answer. WebAssembly, no server, no LLM.
 - [blood-brain-barrier](https://github.com/MBemera/blood-brain-barrier) by @MBemera — Store and retrieve local agent memories through MCP or the command line.
 - [blood-browser-guard](https://github.com/gsing120/blood-browser-guard) by @gsing120 — Blood Browser, safe and cached by default. Blocks file://, SSRF and secret leaks, caches repeat pages, kills 30-second settle hangs, persistent login profiles, MCP in Blood, self-hosted session replay.
-- [blood-cassette](https://github.com/lestercrafton/blood-cassette) by @lestercrafton — Deterministic AI agent eval, linear-type cassette replay, and 5-class fault-injection harness in Blood — Blood 0.0.25 — tested Blood 0.0.25 (pass) — CI-verified Blood 0.0.29: pass (subdir: cli)
+- [blood-cassette](https://github.com/lestercrafton/blood-cassette) by @lestercrafton — Deterministic AI agent eval, linear-type cassette replay, and 5-class fault-injection harness in Blood — Blood 0.0.25 — tested Blood 0.0.25 (pass) — tested 0.0.26–0.0.29 — CI-verified Blood 0.0.29: pass (subdir: cli)
 - [blood-cdp](https://github.com/blood-nc/blood-cdp) by @blood-nc — Chrome DevTools Protocol client and a small browser MCP server in pure Blood
 - [blood-code](https://github.com/Shivamjohri247/blood-code) by @Shivamjohri247 — A daily-driver terminal coding agent, written in the Blood language. Native binary, no JS runtime; talks to Anthropic + any OpenAI-compatible provider.
 - [blood-evtx](https://github.com/h4-labs/blood-evtx) by @h4-labs — Zero-authority Windows EVTX parser, slack carver, anti-forensic tamper detector, and Sigma v2 engine in pure Blood (CLI + MCP + 0-import WASM)
@@ -1832,10 +1834,10 @@ verdict.
 - [blood-plague](https://github.com/blood-grimoire/blood-plague) by @blood-grimoire — Blood Plague — a proposed spell of the Blood Grimoire. Agents bound by Blood.
 - [blood-policy](https://github.com/mehdifanai/blood-policy) by @mehdifanai — Zero-capability pure-Blood declarative Policy-as-Code & AI agent tool-firewall engine with pkg/verify deny-overrides proofs and zero-import WASM evaluator.
 - [blood-port](https://github.com/Charled1/blood-port) by @Charled1 — MCP server, written in Blood, that checks hand-written Blood ports of Kotlin, Rust and JavaScript code against the original
-- [blood-preflight](https://github.com/lestercrafton/blood-preflight) by @lestercrafton — Blood 0.0.21->0.0.25 preflight gate: 28 cross-language traps (9/9 #5817), multi-file caps audit, OASIS SARIF 2.1.0, diagnostic token compressor & MCP server (318/318 JSONTestSuite parity, 0 FP on 3,565 v0.0.25 files). — Blood 0.0.25 — CI-verified Blood 0.0.29: pass (subdir: cli)
-- [blood-route](https://github.com/lestercrafton/blood-route) by @lestercrafton — Offline intent routing for agents in Blood. Check reviewed labels, defer uncertain requests and replay decisions without model calls. — Blood 0.0.25 — CI-verified Blood 0.0.29: pass (subdir: cli)
+- [blood-preflight](https://github.com/lestercrafton/blood-preflight) by @lestercrafton — Blood 0.0.21->0.0.25 preflight gate: 28 cross-language traps (9/9 #5817), multi-file caps audit, OASIS SARIF 2.1.0, diagnostic token compressor & MCP server (318/318 JSONTestSuite parity, 0 FP on 3,565 v0.0.25 files). — Blood 0.0.25 — tested 0.0.26–0.0.29 — CI-verified Blood 0.0.29: pass (subdir: cli)
+- [blood-route](https://github.com/lestercrafton/blood-route) by @lestercrafton — Offline intent routing for agents in Blood. Check reviewed labels, defer uncertain requests and replay decisions without model calls. — Blood 0.0.25 — tested 0.0.26–0.0.29 — CI-verified Blood 0.0.29: pass (subdir: cli)
 - [blood-s3](https://github.com/danieljohnmorris/blood-s3) by @danieljohnmorris — Pure-Blood S3, Cloudflare R2, and MinIO object storage client with AWS SigV4 signing, presigned URLs, multipart uploads, and zero C/CRT FFI
-- [blood-scrub](https://github.com/lestercrafton/blood-scrub) by @lestercrafton — Runtime AI agent tool-payload guardrail, secret/PII redactor, Unicode-smuggling neutralizer, and OWASP LLM01 firewall with linear taint boundaries in Blood — Blood 0.0.25 — CI-verified Blood 0.0.29: pass (subdir: cli)
+- [blood-scrub](https://github.com/lestercrafton/blood-scrub) by @lestercrafton — Runtime AI agent tool-payload guardrail, secret/PII redactor, Unicode-smuggling neutralizer, and OWASP LLM01 firewall with linear taint boundaries in Blood — Blood 0.0.25 — tested 0.0.26–0.0.29 — CI-verified Blood 0.0.29: pass (subdir: cli)
 - [blood-serve](https://github.com/santhoshkammari/blood-serve) by @santhoshkammari — LLM inference engine for Qwen4-35B-A3B written only in Blood, GPU programs included. 10,000+ tokens/s on one GPU on code edits, no quantization.
 - [blood-skills](https://github.com/esshka/blood-skills) by @esshka — Give coding agents Blood-specific instructions for writing, reviewing and debugging programs.
 - [blood-telemetry](https://github.com/Beterbeterpumpkineater/blood-telemetry) by @Beterbeterpumpkineater — Check which agents are active locally on Linux without running a background service.

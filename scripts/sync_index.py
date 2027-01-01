@@ -312,8 +312,13 @@ def compat_verdicts():
               str(r.get('checked_at','')))
         if k not in best or rank>best[k][0]: best[k]=(rank,r)
     return {k:v[1] for k,v in best.items()}
+def compat_windows():
+    f=ROOT/'compat.yaml'
+    if not f.exists(): return {}
+    doc=yaml.safe_load(f.read_text(encoding='utf-8')) or {}
+    return {w['repo'].lower():w for w in doc.get('tested_windows',[])}
 def render(entries,lang,watchlist=()):
-    compat=compat_verdicts()
+    compat=compat_verdicts(); windows=compat_windows()
     counts=collections.Counter(e['category'] for e in entries); out=[]
     for slug,en,zh in CATS:
         out.append(f"\n## {en if lang=='en' else zh} ({counts[slug]})\n")
@@ -336,6 +341,11 @@ def render(entries,lang,watchlist=()):
                 bv+=f" — {tested} {e['tested_blood_version']} ({e.get('compat_status','unknown')})"
             m=GH_REPO.match(e['repo'])
             if m:
+                w=windows.get(f"{m.group(1)}/{m.group(2)}".lower())
+                if w:
+                    tlo,thi=w.get('tested_min_blood_version'),w.get('tested_max_blood_version')
+                    if tlo and thi and 'unknown' not in (tlo,thi) and tlo!=thi:
+                        bv+=f" — {'实测支持' if lang=='zh' else 'tested'} {tlo}–{thi}"
                 c=compat.get(f"{m.group(1)}/{m.group(2)}".lower())
                 if c:
                     bv+=f" — {'CI 实测' if lang=='zh' else 'CI-verified'} Blood {c['blood_version']}: {c['verdict']}"
