@@ -46,6 +46,14 @@ def main() -> int:
                 v != "unknown" and not re.fullmatch(r"0\.0\.\d+", str(v)) for v in bv):
             errors.append(f"{name}: blood_versions must be a non-empty list of "
                           f"0.0.x versions or 'unknown', got {bv!r}")
+        for bound in ("min_blood_version", "max_blood_version"):
+            v = pkg.get(bound)
+            if v != "unknown" and not re.fullmatch(r"0\.0\.\d+", str(v)):
+                errors.append(f"{name}: {bound} must be 'unknown' or 0.0.x, got {v!r}")
+        lo, hi = pkg.get("min_blood_version"), pkg.get("max_blood_version")
+        if all(isinstance(x, str) and re.fullmatch(r"0\.0\.\d+", x) for x in (lo, hi)) \
+                and int(lo.rsplit(".", 1)[1]) > int(hi.rsplit(".", 1)[1]):
+            errors.append(f"{name}: min_blood_version {lo} > max_blood_version {hi}")
         tv = pkg.get("tested_blood_version")
         if tv is not None and not re.fullmatch(r"0\.0\.\d+", str(tv)):
             errors.append(f"{name}: tested_blood_version malformed {tv!r}")

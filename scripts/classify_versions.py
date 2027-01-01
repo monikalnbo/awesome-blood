@@ -37,6 +37,14 @@ def token():
             t = ''
     return t
 
+MIN_PATTERNS=[re.compile(r'"?(?:min_blood|min_toolchain|min_blood_version)"?\s*[:=]\s*"?v?('+VER+r')"')]
+MAX_PATTERNS=[re.compile(r'"?(?:max_blood|max_toolchain|max_blood_version)"?\s*[:=]\s*"?v?('+VER+r')"')]
+def extract_bounds(text):
+    lo=[m.group(1) for pat in MIN_PATTERNS for m in pat.finditer(text or '')]
+    hi=[m.group(1) for pat in MAX_PATTERNS for m in pat.finditer(text or '')]
+    key=lambda v:int(v.rsplit('.',1)[1])
+    return (min(lo,key=key) if lo else None, max(hi,key=key) if hi else None)
+
 def extract(text):
     found = set()
     for pat in PATTERNS:
@@ -97,6 +105,12 @@ def main():
         merged = sorted(set(existing) | set(found),
                         key=lambda v: int(v.rsplit('.', 1)[1]))
         e['blood_versions'] = merged or ['unknown']
+        lo, hi = extract_bounds(blobs.get(e['repo'].lower(), ''))
+        # Declared support window: explicit min/max declaration wins;
+        # otherwise derive from the declared version list. A bound that
+        # was never declared stays 'unknown' -- never guessed.
+        e['min_blood_version'] = lo or (merged[0] if merged else 'unknown')
+        e['max_blood_version'] = hi or (merged[-1] if merged else 'unknown')
         stats['declared' if merged else 'unknown'] += 1
         if set(found) - set(existing):
             stats['newly_declared'] += 1
@@ -139,7 +153,7 @@ def main():
     if dry:
         return
     index['version_classification'] = {
-        'method': 'explicit blood_version/blood_versions/min_blood declaration '
+        'method': 'explicit blood_version/blood_versions/min_blood/max_blood declaration; min_blood_version/max_blood_version from explicit bounds or declared list, undeclared bound = unknown; '
                   'in root package.blood or manifest.json; otherwise unknown',
         'counts': dict(sorted(counts.items())),
         'tested_counts': dict(sorted(tested_counts.items())),

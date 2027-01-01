@@ -104,7 +104,7 @@ def fetch_new(existing,existing_repos):
            # render() falls back to the English text and main() reports
            # every untranslated entry so it never silently stays English.
            'description_zh':'',
-           'blood_versions':['unknown'],
+           'blood_versions':['unknown'],'min_blood_version':'unknown','max_blood_version':'unknown',
            'sources':[source]}
         if stars: e['stars']=stars
         if official: e['official']=True
@@ -328,6 +328,9 @@ def render(entries,lang,watchlist=()):
                 unv=' *(unverified)*' if e.get('verified') is False else ''
             declared=[v for v in e.get('blood_versions') or [] if v!='unknown']
             bv=f" — Blood {' / '.join(declared)}" if declared else ''
+            lo,hi=e.get('min_blood_version'),e.get('max_blood_version')
+            if lo and hi and lo!='unknown' and hi!='unknown' and lo!=hi:
+                bv+=f" ({'支持' if lang=='zh' else 'supports'} {lo}–{hi})"
             if e.get('tested_blood_version'):
                 tested='已测 Blood' if lang=='zh' else 'tested Blood'
                 bv+=f" — {tested} {e['tested_blood_version']} ({e.get('compat_status','unknown')})"
