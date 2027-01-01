@@ -289,96 +289,96 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 标准库扩展 (485)
 
-- [stlaplus](https://github.com/vjeux/stlaplus) ★84 by @vjeux — 探索 TLA+ 解析器、模型检查器及相关工具的移植。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: cpp/z3)
-- [bloodspark](https://github.com/gl00mt1t4n/bloodspark) ★67 by @gl00mt1t4n — 用 Blood 编写的张量、自动微分与神经网络库。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [3Bloodicom](https://github.com/threebdev/3Bloodicom) ★20 by @threebdev — 用 Blood 编写的快速 DICOM 库与查看器，支持 X 射线、CT 和 MRI。不可用于诊断。 — CI 实测 Blood 0.0.26: pass (子目录: tools)
-- [casket](https://github.com/anomalyco/casket) ★19 by @anomalyco — 用库或独立可执行文件在全新原生工作区中运行构建。 — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [bliggity](https://github.com/Den1zzDev/bliggity) ★15 by @Den1zzDev — 非官方 Blood 版 ziggity 分叉与重写——通过 maria-rcks/bit 做 0 子进程 Git 读取，并通过 maria-rcks/bh 获取 PR JSON — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blueblood](https://github.com/0xBreadguy/blueblood) ★15 by @0xBreadguy — 用 Blood 编写的带类型 Telegram MTProto 2.0 客户端和 C 库，已针对 localhost mock DC 做端到端测试 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [open-library](https://github.com/future-church-company/open-library) ★15 by @future-church-company — 从终端下载、验证和阅读开放许可的《圣经》译本。 — CI 实测 Blood 0.0.26: fail (子目录: blood/syriac) [lock-version-mismatch]
-- [bruit](https://github.com/paralin/bruit) ★10 by @paralin — Blood 声音处理库
-- [blood-dsp](https://github.com/HelgeSverre/blood-dsp) ★8 by @HelgeSverre — 用 Anomaly Blood 编写的单代码库音频插件框架与 DSP 标准库——一次编译到 CLAP、VST3、AUv2/AUv3、LV2、Standalone、WAM 2.0 与 WCLAP32，支持 MIDI 2.0、MPE、SysEx 与编译期检查的实时安全性。 — CI 实测 Blood 0.0.26: fail (子目录: packages/blood_dsp_params) [lock-version-mismatch]
-- [Hematite](https://github.com/desboisGIT/hematite) ★7 by @desboisGIT — 使用带边界检查的双精度张量视图，执行广播、归约与基于 BLAS 的批量矩阵乘法。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [manifold](https://github.com/ShamanicArts/manifold) ★7 by @ShamanicArts — 音频插件与乐器库：Rust DSP 引擎、共享图契约、Rust/JS/TS 创作、原生与 Wasm 宿主 — CI 实测 Blood 0.0.26: fail (子目录: examples/blood-tape-saturator) [lock-version-mismatch]
-- [ShareX-Blood](https://github.com/ShareX/ShareX-Blood) ★7 by @ShareX — 用独立 ShareX 工具索引文件夹、检查文件哈希并生成 QR 码。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [blake3](https://github.com/lukeed/blake3) ★6 by @lukeed — 用 WebAssembly 在浏览器和边缘 worker 中以 BLAKE3 哈希数据。 — CI 实测 Blood 0.0.26: pass (子目录: bench/blood)
-- [bloodvh](https://github.com/lassenordahl/bloodvh) ★6 by @lassenordahl — Blood 语言的包围体层次（BVH）库：三角网格的光线投射、鼠标拾取、最近点与碰撞检测 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [thirtyfour-blood](https://github.com/stevepryde/thirtyfour-blood) ★6 by @stevepryde — Thirtyfour——面向 Blood 的 W3C WebDriver、CDP、BiDi 与浏览器自动化库及工具 — CI 实测 Blood 0.0.26: pass (子目录: examples/remote_and_options)
-- [xxh3](https://github.com/vercel-labs/blood-xxh3) ★6 by @vercel-labs — xxh3：XXH3 非加密哈希算法的纯 Blood 实现（64 位 XXH3_64bits 与 128 位 XXH3_128bits / XXH128 变体）。纯计算：无能力、无… — CI 实测 Blood 0.0.26: pass
-- [blood-hangul](https://github.com/1uv0cean/blood-hangul) ★5 by @1uv0cean — 纯 Blood 实现的韩文文本处理。按首字母和音节搜索谚文、高亮匹配、选择助词，并转换双式键盘输入。可在 WebAssembly 中试用。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [macml-blood](https://github.com/pottekkat/macml-blood) ★5 by @pottekkat — 面向 macOS 上 Apple 设备端 Vision、Speech、Natural Language、Translation 与 Foundation Models 框架的 Blood 库 — CI 实测 Blood 0.0.26: fail (子目录: macml) [lock-version-mismatch]
-- [s2replay](https://github.com/paralin/s2replay) ★5 by @paralin — 现代 Source 2 回放解析器。 — CI 实测 Blood 0.0.26: fail (子目录: analysis) [lock-version-mismatch]
-- [xxhash](https://github.com/lukeed/xxhash) ★5 by @lukeed — 用 WebAssembly 在浏览器和 JavaScript 运行时中以 XXH64、XXH3 或 XXH128 哈希数据。 — CI 实测 Blood 0.0.26: pass (子目录: bench/blood)
-- [zstd](https://github.com/lukeed/zstd) ★5 by @lukeed — 通过 WebAssembly 在浏览器和 JavaScript 运行时中使用 Zstandard 压缩。 — CI 实测 Blood 0.0.26: pass (子目录: bench/blood)
-- [bgron](https://github.com/vzkn/bgron) ★4 by @vzkn — 将 JSON 展平为可搜索行，并将过滤结果转回 JSON。 — CI 实测 Blood 0.0.26: pass
-- [gush](https://github.com/Grandbusta/gush) ★4 by @Grandbusta — Gush 🩸 从共享存储快速安装 npm。用 Blood 编写的 npm 直接替代品：相同的 package-lock.json，安装速度最高快 13 倍。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [markula](https://github.com/magimetal/markula) ★4 by @magimetal — 用 Blood 编写的 Markdown 吸血鬼。用该库或 CLI 从 HTML 提取干净的 Markdown 和文章元数据。 — CI 实测 Blood 0.0.26: pass
+- [stlaplus](https://github.com/vjeux/stlaplus) ★84 by @vjeux — 探索 TLA+ 解析器、模型检查器及相关工具的移植。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: cpp/z3)
+- [bloodspark](https://github.com/gl00mt1t4n/bloodspark) ★67 by @gl00mt1t4n — 用 Blood 编写的张量、自动微分与神经网络库。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [3Bloodicom](https://github.com/threebdev/3Bloodicom) ★20 by @threebdev — 用 Blood 编写的快速 DICOM 库与查看器，支持 X 射线、CT 和 MRI。不可用于诊断。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools)
+- [casket](https://github.com/anomalyco/casket) ★19 by @anomalyco — 用库或独立可执行文件在全新原生工作区中运行构建。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [bliggity](https://github.com/Den1zzDev/bliggity) ★15 by @Den1zzDev — 非官方 Blood 版 ziggity 分叉与重写——通过 maria-rcks/bit 做 0 子进程 Git 读取，并通过 maria-rcks/bh 获取 PR JSON — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blueblood](https://github.com/0xBreadguy/blueblood) ★15 by @0xBreadguy — 用 Blood 编写的带类型 Telegram MTProto 2.0 客户端和 C 库，已针对 localhost mock DC 做端到端测试 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [open-library](https://github.com/future-church-company/open-library) ★15 by @future-church-company — 从终端下载、验证和阅读开放许可的《圣经》译本。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/syriac) [lock-version-mismatch]
+- [bruit](https://github.com/paralin/bruit) ★10 by @paralin — Blood 声音处理库 — CI 实测 Blood 0.0.29: pass
+- [blood-dsp](https://github.com/HelgeSverre/blood-dsp) ★8 by @HelgeSverre — 用 Anomaly Blood 编写的单代码库音频插件框架与 DSP 标准库——一次编译到 CLAP、VST3、AUv2/AUv3、LV2、Standalone、WAM 2.0 与 WCLAP32，支持 MIDI 2.0、MPE、SysEx 与编译期检查的实时安全性。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/blood_dsp_params) [lock-version-mismatch]
+- [Hematite](https://github.com/desboisGIT/hematite) ★7 by @desboisGIT — 使用带边界检查的双精度张量视图，执行广播、归约与基于 BLAS 的批量矩阵乘法。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [manifold](https://github.com/ShamanicArts/manifold) ★7 by @ShamanicArts — 音频插件与乐器库：Rust DSP 引擎、共享图契约、Rust/JS/TS 创作、原生与 Wasm 宿主 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/blood-tape-saturator) [lock-version-mismatch]
+- [ShareX-Blood](https://github.com/ShareX/ShareX-Blood) ★7 by @ShareX — 用独立 ShareX 工具索引文件夹、检查文件哈希并生成 QR 码。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [blake3](https://github.com/lukeed/blake3) ★6 by @lukeed — 用 WebAssembly 在浏览器和边缘 worker 中以 BLAKE3 哈希数据。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/blood)
+- [bloodvh](https://github.com/lassenordahl/bloodvh) ★6 by @lassenordahl — Blood 语言的包围体层次（BVH）库：三角网格的光线投射、鼠标拾取、最近点与碰撞检测 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [thirtyfour-blood](https://github.com/stevepryde/thirtyfour-blood) ★6 by @stevepryde — Thirtyfour——面向 Blood 的 W3C WebDriver、CDP、BiDi 与浏览器自动化库及工具 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/remote_and_options)
+- [xxh3](https://github.com/vercel-labs/blood-xxh3) ★6 by @vercel-labs — xxh3：XXH3 非加密哈希算法的纯 Blood 实现（64 位 XXH3_64bits 与 128 位 XXH3_128bits / XXH128 变体）。纯计算：无能力、无… — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-hangul](https://github.com/1uv0cean/blood-hangul) ★5 by @1uv0cean — 纯 Blood 实现的韩文文本处理。按首字母和音节搜索谚文、高亮匹配、选择助词，并转换双式键盘输入。可在 WebAssembly 中试用。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [macml-blood](https://github.com/pottekkat/macml-blood) ★5 by @pottekkat — 面向 macOS 上 Apple 设备端 Vision、Speech、Natural Language、Translation 与 Foundation Models 框架的 Blood 库 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: macml) [lock-version-mismatch]
+- [s2replay](https://github.com/paralin/s2replay) ★5 by @paralin — 现代 Source 2 回放解析器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: analysis) [lock-version-mismatch]
+- [xxhash](https://github.com/lukeed/xxhash) ★5 by @lukeed — 用 WebAssembly 在浏览器和 JavaScript 运行时中以 XXH64、XXH3 或 XXH128 哈希数据。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/blood)
+- [zstd](https://github.com/lukeed/zstd) ★5 by @lukeed — 通过 WebAssembly 在浏览器和 JavaScript 运行时中使用 Zstandard 压缩。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/blood)
+- [bgron](https://github.com/vzkn/bgron) ★4 by @vzkn — 将 JSON 展平为可搜索行，并将过滤结果转回 JSON。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [gush](https://github.com/Grandbusta/gush) ★4 by @Grandbusta — Gush 🩸 从共享存储快速安装 npm。用 Blood 编写的 npm 直接替代品：相同的 package-lock.json，安装速度最高快 13 倍。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [markula](https://github.com/magimetal/markula) ★4 by @magimetal — 用 Blood 编写的 Markdown 吸血鬼。用该库或 CLI 从 HTML 提取干净的 Markdown 和文章元数据。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) ★4 by @distortriver — Blood 语言的 Telegram Bot API 库：每个方法与类型、长轮询、webhook、文件上传与离线测试 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
-- [bigatoken](https://github.com/bhavnicksm/bigatoken) ★3 by @bhavnicksm — 用字节级字节对编码将文本编码为 token。 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [blood-deflate](https://github.com/wolfiesch/ferroflate) ★3 by @wolfiesch — 安全 Rust 中的快速 DEFLATE 与 zlib 压缩和解压缩。 — CI 实测 Blood 0.0.26: pass (子目录: parity)
+- [bigatoken](https://github.com/bhavnicksm/bigatoken) ★3 by @bhavnicksm — 用字节级字节对编码将文本编码为 token。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [blood-deflate](https://github.com/wolfiesch/ferroflate) ★3 by @wolfiesch — 安全 Rust 中的快速 DEFLATE 与 zlib 压缩和解压缩。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: parity)
 - [blood-folio](https://github.com/OneNoted/blood-folio) ★3 by @OneNoted — 离线编辑 Excel、OpenDocument 与 CSV 电子表格。 — 已测 Blood 0.0.19 (infra-error) — CI 实测 Blood 0.0.19: fail (旧版本判定) [lock-version-mismatch]
-- [blood-pda](https://github.com/echohtp/blood-pda) ★3 by @echohtp — 一次导入让 @solana/web3.js 中的 Solana PDA 与 token 地址快许多倍。用 Blood 编写，以 WebAssembly 运行。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodparse](https://github.com/doug-andrade/bloodparse) ★3 by @doug-andrade — 在你自己的机器上将 PDF、扫描件、Word、Excel 和 PowerPoint 转为 Markdown、文本或 JSON。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [bqr](https://github.com/B-Kingston/bqr) ★3 by @B-Kingston — Blood 的 QR 码：终端、SVG 与 PNG。与 fast_qr 一致。 — CI 实测 Blood 0.0.26: fail (子目录: image) [lock-version-mismatch]
-- [hemocyte](https://github.com/Fred-grais/hemocyte) ★3 by @Fred-grais — Blood 后台任务库，将任务存入应用自身的 PostgreSQL 或 SQLite 数据库，支持重试、延迟与事务性入队 — CI 实测 Blood 0.0.26: fail (子目录: hemocyte) [lock-version-mismatch]
-- [MockingBlood](https://github.com/RazanTandan/MockingBlood) ★3 by @RazanTandan — 可查看和编辑的模拟 REST API。一个 JSON 文件、一条命令、零编码。（用 Blood-lang 编写）🐦 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [raylib-blood-bindings](https://github.com/spinualexandru/raylib-blood-bindings) ★3 by @spinualexandru — 用其原始函数名从 Blood 调用 raylib C 库。 — CI 实测 Blood 0.0.26: pass
-- [redfacet](https://github.com/leomariga/redfacet) ★3 by @leomariga — 用 Blood 编写的极速 3D 数据处理与可视化库：点云、网格、ICP、RANSAC、Poisson 重建与查看器。 — CI 实测 Blood 0.0.26: fail (子目录: examples) [lock-version-mismatch]
-- [blood-codemode](https://github.com/magimetal/blood-codemode) ★2 by @magimetal — 用 PsychoScript 引擎在子进程中运行 JavaScript，在父进程调用 Blood 函数并收集 JSON 结果与控制台输出，可设时间、堆和消息上限。
-- [blood-raft](https://github.com/mr-karan/blood-raft) ★2 by @mr-karan — 用 Blood 编写的实验性 Sans-I/O Raft 共识库，与 hashicorp/raft v3 线协议兼容，用 pkg/verify 验证 — CI 实测 Blood 0.0.26: pass
-- [bloodbridge](https://github.com/WumboLabs/bloodbridge) ★2 by @WumboLabs — 用 Blood 编写的 CLI，为可信的 Blood 编译器生成头文件与原生库生成 C shim 及 Python/Go 绑定 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [BloodModel](https://github.com/snkh0111/BloodModel) ★2 by @snkh0111 — 面向 Blood 的原生数学建模库，具熵权法、TOPSIS 与高精度数值验证。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [fibrine](https://github.com/elcoosp/fibrine) ★2 by @elcoosp — Blood 的参考 CRDT 库：语言内证明收敛性（pkg/verify）、Merkle 同步（pkg/merkle），无 GC、无 unsafe。 — CI 实测 Blood 0.0.26: pass
+- [blood-pda](https://github.com/echohtp/blood-pda) ★3 by @echohtp — 一次导入让 @solana/web3.js 中的 Solana PDA 与 token 地址快许多倍。用 Blood 编写，以 WebAssembly 运行。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodparse](https://github.com/doug-andrade/bloodparse) ★3 by @doug-andrade — 在你自己的机器上将 PDF、扫描件、Word、Excel 和 PowerPoint 转为 Markdown、文本或 JSON。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [bqr](https://github.com/B-Kingston/bqr) ★3 by @B-Kingston — Blood 的 QR 码：终端、SVG 与 PNG。与 fast_qr 一致。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: image) [lock-version-mismatch]
+- [hemocyte](https://github.com/Fred-grais/hemocyte) ★3 by @Fred-grais — Blood 后台任务库，将任务存入应用自身的 PostgreSQL 或 SQLite 数据库，支持重试、延迟与事务性入队 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: hemocyte) [lock-version-mismatch]
+- [MockingBlood](https://github.com/RazanTandan/MockingBlood) ★3 by @RazanTandan — 可查看和编辑的模拟 REST API。一个 JSON 文件、一条命令、零编码。（用 Blood-lang 编写）🐦 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [raylib-blood-bindings](https://github.com/spinualexandru/raylib-blood-bindings) ★3 by @spinualexandru — 用其原始函数名从 Blood 调用 raylib C 库。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [redfacet](https://github.com/leomariga/redfacet) ★3 by @leomariga — 用 Blood 编写的极速 3D 数据处理与可视化库：点云、网格、ICP、RANSAC、Poisson 重建与查看器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples) [lock-version-mismatch]
+- [blood-codemode](https://github.com/magimetal/blood-codemode) ★2 by @magimetal — 用 PsychoScript 引擎在子进程中运行 JavaScript，在父进程调用 Blood 函数并收集 JSON 结果与控制台输出，可设时间、堆和消息上限。 — CI 实测 Blood 0.0.29: pass (子目录: vendor/psychoscript)
+- [blood-raft](https://github.com/mr-karan/blood-raft) ★2 by @mr-karan — 用 Blood 编写的实验性 Sans-I/O Raft 共识库，与 hashicorp/raft v3 线协议兼容，用 pkg/verify 验证 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodbridge](https://github.com/WumboLabs/bloodbridge) ★2 by @WumboLabs — 用 Blood 编写的 CLI，为可信的 Blood 编译器生成头文件与原生库生成 C shim 及 Python/Go 绑定 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [BloodModel](https://github.com/snkh0111/BloodModel) ★2 by @snkh0111 — 面向 Blood 的原生数学建模库，具熵权法、TOPSIS 与高精度数值验证。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
+- [fibrine](https://github.com/elcoosp/fibrine) ★2 by @elcoosp — Blood 的参考 CRDT 库：语言内证明收敛性（pkg/verify）、Merkle 同步（pkg/merkle），无 GC、无 unsafe。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [marrow](https://github.com/RustByHand/marrow) ★2 by @RustByHand — 以纯 Rust 库形式实现 Blood 的核心思想。概念验证。
-- [partial_json](https://github.com/satyakwok/partial_json) ★2 by @satyakwok — 在 JSON 仍在到达时读取它。面向 Blood 的部分与流式 JSON 解析器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [autoharness-blood](https://github.com/Angroys/autoharness-blood) ★1 by @Angroys — autoharness 在 Blood 中重建：一个维护技能库的 Claude Code 插件，行为相同。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bgit](https://github.com/vilmerfrost/bgit) ★1 by @vilmerfrost — 纯 Blood 0.0.25、零进程派生的 Git 库、CLI 与 .bext 引擎，带内存中的 merge-tree 与 bsafe 密钥隔离
-- [bjsonpath](https://github.com/vedantdadhich21/bjsonpath) ★1 by @vedantdadhich21 — Blood 中的 RFC 9535 JSONPath——753/753 合规，比 Rust serde_json_path 快 2.75 倍 — CI 实测 Blood 0.0.26: pass
+- [partial_json](https://github.com/satyakwok/partial_json) ★2 by @satyakwok — 在 JSON 仍在到达时读取它。面向 Blood 的部分与流式 JSON 解析器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [autoharness-blood](https://github.com/Angroys/autoharness-blood) ★1 by @Angroys — autoharness 在 Blood 中重建：一个维护技能库的 Claude Code 插件，行为相同。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bgit](https://github.com/vilmerfrost/bgit) ★1 by @vilmerfrost — 纯 Blood 0.0.25、零进程派生的 Git 库、CLI 与 .bext 引擎，带内存中的 merge-tree 与 bsafe 密钥隔离 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bjsonpath](https://github.com/vedantdadhich21/bjsonpath) ★1 by @vedantdadhich21 — Blood 中的 RFC 9535 JSONPath——753/753 合规，比 Rust serde_json_path 快 2.75 倍 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [blood-conc](https://github.com/sourcegraph-community/blood-conc) ★1 by @sourcegraph-community — Sourcegraph Go 并发库的 Blood 移植版
-- [blood-diff](https://github.com/ibraschwan/blood-diff) ★1 by @ibraschwan — 带 patch 与 git apply 可接受的统一输出的行 diff，以及统计、JSON 块和独立 HTML 页面。 — CI 实测 Blood 0.0.26: pass
-- [blood-docs](https://github.com/dbettin/blood-docs) ★1 by @dbettin — 浏览非官方标准库参考，并在 WebAssembly 演练场试用 Blood 示例。 — CI 实测 Blood 0.0.26: fail (子目录: examples) [workspace-config]
-- [blood-incantation](https://github.com/thevilledev/blood-incantation) ★1 by @thevilledev — 搜索、索引与图算法的纯 Blood 实现 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [blood-json-patch](https://github.com/Zul-Qarnain/blood-json-patch) ★1 by @Zul-Qarnain — JSON Patch (RFC 6902)、JSON Merge Patch (RFC 7396)、JSON Pointer (RFC 6901)，以及面向 Blood 的 diff 与 merge-diff 生成。纯 Blood，无能力。 — CI 实测 Blood 0.0.26: pass
-- [blood-jsonschema](https://github.com/NusretOzates/blood-jsonschema) ★1 by @NusretOzates — 检查 JSON 模式，并按 2020-12 规范验证文档。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-jwt](https://github.com/jamesward/blood-jwt) ★1 by @jamesward — 实验用轮换密钥集签名和验证 JSON Web Tokens。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [blood-diff](https://github.com/ibraschwan/blood-diff) ★1 by @ibraschwan — 带 patch 与 git apply 可接受的统一输出的行 diff，以及统计、JSON 块和独立 HTML 页面。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-docs](https://github.com/dbettin/blood-docs) ★1 by @dbettin — 浏览非官方标准库参考，并在 WebAssembly 演练场试用 Blood 示例。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples) [workspace-config]
+- [blood-incantation](https://github.com/thevilledev/blood-incantation) ★1 by @thevilledev — 搜索、索引与图算法的纯 Blood 实现 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [blood-json-patch](https://github.com/Zul-Qarnain/blood-json-patch) ★1 by @Zul-Qarnain — JSON Patch (RFC 6902)、JSON Merge Patch (RFC 7396)、JSON Pointer (RFC 6901)，以及面向 Blood 的 diff 与 merge-diff 生成。纯 Blood，无能力。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-jsonschema](https://github.com/NusretOzates/blood-jsonschema) ★1 by @NusretOzates — 检查 JSON 模式，并按 2020-12 规范验证文档。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-jwt](https://github.com/jamesward/blood-jwt) ★1 by @jamesward — 实验用轮换密钥集签名和验证 JSON Web Tokens。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [blood-minecraft-minimessage](https://github.com/sanguinemc/blood-minecraft-minimessage) ★1 by @sanguinemc — Blood 中的 MiniMessage：面向 mc.chat 上 Minecraft 聊天组件的原创快速解析器/序列化器。仅文本，MIT 许可。
 - [blood-minecraft-nbt](https://github.com/sanguinemc/blood-minecraft-nbt) ★1 by @sanguinemc — 面向 Blood 语言的原创 NBT、Network NBT、SNBT 与 Java 修改版 UTF-8 库（mc.nbt）。除 std 外零依赖，MIT。与 Mojang 无关联。
 - [blood-minecraft-protocol](https://github.com/sanguinemc/blood-minecraft-protocol) ★1 by @sanguinemc — 面向 Minecraft: Java Edition 的原创 Blood 库：数据包编解码、传输、加密、韧性解码、聊天签名。Pre-alpha；密码学未经审计。MIT。
 - [blood-minecraft-registry](https://github.com/sanguinemc/blood-minecraft-registry) ★1 by @sanguinemc — 面向 Minecraft: Java Edition 的原创 Blood 注册表库（mc.registry）：方块/方块状态、物品、实体、数据包、版本。Pre-alpha。
-- [blood-subsonic](https://github.com/alex-hjkl/blood-subsonic) ★1 by @alex-hjkl — OpenSubsonic / Subsonic REST API 的纯 Blood 客户端库（Navidrome、Gonic、Airsonic） — CI 实测 Blood 0.0.26: pass
-- [blood-zxcvbn](https://github.com/Zul-Qarnain/blood-zxcvbn) ★1 by @Zul-Qarnain — 面向 Blood 的密码强度估算：0-4 分、猜测次数、破解时间估算和文字反馈，移植自 Rust zxcvbn crate（Dropbox 的 zxcvbn 算法）。纯 Blood，无能力。 — CI 实测 Blood 0.0.26: pass
-- [bloodlight](https://github.com/nicolasmertens/bloodlight) ★1 by @nicolasmertens — 用 Blood 写的实验性内存文件名搜索库，支持结果排序、增量更新和拼写纠错建议。 — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [bloodmark](https://github.com/farhanmansurii/bloodmark) ★1 by @farhanmansurii — 用共享 Blood 引擎布局 JSON 文档，用于 PDF 导出与浏览器预览。 — CI 实测 Blood 0.0.26: fail (子目录: engine) [lock-version-mismatch]
-- [bloodsheet](https://github.com/santhoshkammari/bloodsheet) ★1 by @santhoshkammari — 打开大型 CSV 文件，并在 Linux 电子表格中处理其行。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BloodXL](https://github.com/GoBloxy/BloodXL) ★1 by @GoBloxy — 在恒定内存下按 ID 比较两个已排序的 10M 行 CSV 导出文件。纯 Blood 0.0.25 核心、pkg/verify 证明、CLI 与原生 UI。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bpdf](https://github.com/aligunesv/bpdf) ★1 by @aligunesv — 用纯 Blood（anomalyco/blood）编写的零依赖、超快速、单二进制 PDF 转 Markdown 转换器与库。 — CI 实测 Blood 0.0.26: pass
-- [btmpl](https://github.com/Markgatcha/btmpl) ★1 by @Markgatcha — Blood 中的 Jinja2 兼容模板引擎：库、CLI、50 用例兼容套件、基准测试 — CI 实测 Blood 0.0.26: pass
-- [csvstride](https://github.com/Bloodstride-Labs/csvstride) ★1 by @Bloodstride-Labs — 解析带引号的 CSV、TSV 和竖线分隔表，不丢失内嵌换行与前导零 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [genai-blood](https://github.com/Giton22/genai-blood) ★1 by @Giton22 — 从实验性 Blood 库访问多个语言模型提供方
-- [harpeek](https://github.com/rvanhoepen/harpeek) ★1 by @rvanhoepen — 快速本地 HAR 文件 CLI，可分析单个抓包或对比两个抓包，并扫描泄漏的令牌、Cookie 与个人数据 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [hemodoc](https://github.com/PauloFranco/hemodoc) ★1 by @PauloFranco — 与领域无关的纯 Blood 0.0.25 网页/PDF 爬虫，基于 Bloodletting 的文档提取与结构化评估解析工具，含库与 CLI。 — CI 实测 Blood 0.0.26: pass
-- [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) ★1 by @Hebilicious — 纯 Blood 的 JSON Schema Draft 2020-12 验证器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [jsonstride](https://github.com/Bloodstride-Labs/jsonstride) ★1 by @Bloodstride-Labs — 用 JSON Pointer 选取嵌套值，并压缩 JSON 而不舍入大标识符 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [media-scrub](https://github.com/willbohn/media-scrub) ★1 by @willbohn — 用 Blood 绑定到 Rust 库，剥离媒体文件元数据。 — CI 实测 Blood 0.0.26: fail (子目录: bindings/blood) [typecheck-failed]
-- [noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) ★1 by @tunnckoCoreHQ — Blood 加密库：哈希、签名、加密、密钥派生与后量子密钥交换。 — CI 实测 Blood 0.0.26: fail (子目录: bench/calls) [workspace-config]
-- [onegig](https://github.com/eladser/onegig) ★1 by @eladser — 在浏览器标签页中打开 1 GB JSON 文件：查看其体积大的原因、浏览和搜索。阅读器用 Blood 编写并编译为 WebAssembly。 — CI 实测 Blood 0.0.26: pass (子目录: kernel)
-- [ontzip](https://github.com/Timmy6942025/ontzip) ★1 by @Timmy6942025 — 用 Blood 写的 Oxford Nanopore 数据无损压缩引擎，支持原始信号（POD5/ONTR）、FASTQ、BAM、VCF 与 Parquet 表 — CI 实测 Blood 0.0.26: pass
-- [oxia-blood](https://github.com/aahmed-se/oxia-blood) ★1 by @aahmed-se — 通过同步客户端和 JSON 命令行操作 Oxia 键值数据 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [php-parser-in-blood](https://github.com/TomasVotruba/php-parser-in-blood) ★1 by @TomasVotruba — 将 PHP 8 源代码解析为抽象语法树，用于代码分析。 — CI 实测 Blood 0.0.26: pass
-- [pipx-platelet](https://github.com/swagrid-agent/pipx-platelet) ★1 by @swagrid-agent — pipx list 的快速直接替代品（text、--short、--json）：在 Linux 上显示 pipx 安装的程序，速度快 130 倍以上。输出完全一致，并有对比脚本证明。用 Blood 语言编写。MIT。 — CI 实测 Blood 0.0.26: pass
-- [pulsepad](https://github.com/Xeven777/pulsepad) ★1 by @Xeven777 — 边写笔记边检查 JSON — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Redspine](https://github.com/lifk/Redspine) ★1 by @lifk — 自托管的记录库与原生 Android 阅读器，知道你实际读过什么。用 Blood 编写；个人测试项目，不作保证。 — CI 实测 Blood 0.0.26: pass (子目录: packages/client)
-- [sera](https://github.com/m-srk/sera) ★1 by @m-srk — 序列化库，可将单个 Blood 类型读写为 JSON、TOML、YAML、MessagePack 或 CBOR — CI 实测 Blood 0.0.26: pass (子目录: bench)
-- [singswitch](https://github.com/dasun-sathsara/singswitch) ★1 by @dasun-sathsara — 用 Blood 编写的原生 macOS GUI，用于管理 sing-box 配置，带菜单栏托盘和 JSON CLI。
-- [soret](https://github.com/DuoSRX/soret) ★1 by @DuoSRX — 用 Blood 写的原生 RAW 暗房与照片库
-- [ssim-blood](https://github.com/oliverjessner/ssim-blood) ★1 by @oliverjessner — 🩸 用 Blood 编写的轻量、SIMD 加速结构图像相似度库，提供 Node.js 与 Rust 原生绑定、WebAssembly 支持，零运行时依赖。 — CI 实测 Blood 0.0.26: fail (子目录: bench/blood) [workspace-config]
-- [telegore](https://github.com/Arzaroth/telegore) ★1 by @Arzaroth — 用 Blood 编写的 Telegram 客户端库，包含 API 的全部方法且无依赖
-- [transfuse](https://github.com/jzluo/transfuse) ★1 by @jzluo — Python 与 Blood 之间的绑定 — CI 实测 Blood 0.0.26: fail (子目录: tests/packages/deep) [workspace-config]
-- [uuid](https://github.com/superintelligenceco/uuid) ★1 by @superintelligenceco — 解析和生成 UUID、ULID 和 NanoID。有些构造函数需要时钟或随机数访问。 — CI 实测 Blood 0.0.26: pass
-- [uuix-blood](https://github.com/krthr/uuix-blood) ★1 by @krthr — 在 Blood 中生成版本 4 UUID。 — CI 实测 Blood 0.0.26: pass
-- [vite-plugin-blood](https://github.com/blazee5/vite-plugin-blood) ★1 by @blazee5 — Vite 插件，可从 TypeScript 导入 .blood 文件，将其编译为 WebAssembly 并生成类型声明。 — CI 实测 Blood 0.0.26: pass (子目录: demo)
-- [yamlkeep](https://github.com/Hilani/yamlkeep) ★1 by @Hilani — 更改 YAML 文件中的一个值，得到一行 diff。注释、引号与间距逐字节保持不变。Python 库与命令行工具。 — CI 实测 Blood 0.0.26: fail (子目录: core) [lock-version-mismatch]
-- [yamllint-blood](https://github.com/Angroys/yamllint-blood) ★1 by @Angroys — yamllint 1.38.0 的独立 Pre-alpha 移植，用 Blood 编写，用于从命令行 lint YAML 文件。支持全部 23 条规则，省略 Python 库 API，仅在 macOS Apple silicon 上运行过。 — CI 实测 Blood 0.0.26: pass
+- [blood-subsonic](https://github.com/alex-hjkl/blood-subsonic) ★1 by @alex-hjkl — OpenSubsonic / Subsonic REST API 的纯 Blood 客户端库（Navidrome、Gonic、Airsonic） — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-zxcvbn](https://github.com/Zul-Qarnain/blood-zxcvbn) ★1 by @Zul-Qarnain — 面向 Blood 的密码强度估算：0-4 分、猜测次数、破解时间估算和文字反馈，移植自 Rust zxcvbn crate（Dropbox 的 zxcvbn 算法）。纯 Blood，无能力。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodlight](https://github.com/nicolasmertens/bloodlight) ★1 by @nicolasmertens — 用 Blood 写的实验性内存文件名搜索库，支持结果排序、增量更新和拼写纠错建议。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [bloodmark](https://github.com/farhanmansurii/bloodmark) ★1 by @farhanmansurii — 用共享 Blood 引擎布局 JSON 文档，用于 PDF 导出与浏览器预览。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine) [lock-version-mismatch]
+- [bloodsheet](https://github.com/santhoshkammari/bloodsheet) ★1 by @santhoshkammari — 打开大型 CSV 文件，并在 Linux 电子表格中处理其行。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BloodXL](https://github.com/GoBloxy/BloodXL) ★1 by @GoBloxy — 在恒定内存下按 ID 比较两个已排序的 10M 行 CSV 导出文件。纯 Blood 0.0.25 核心、pkg/verify 证明、CLI 与原生 UI。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bpdf](https://github.com/aligunesv/bpdf) ★1 by @aligunesv — 用纯 Blood（anomalyco/blood）编写的零依赖、超快速、单二进制 PDF 转 Markdown 转换器与库。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [btmpl](https://github.com/Markgatcha/btmpl) ★1 by @Markgatcha — Blood 中的 Jinja2 兼容模板引擎：库、CLI、50 用例兼容套件、基准测试 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [csvstride](https://github.com/Bloodstride-Labs/csvstride) ★1 by @Bloodstride-Labs — 解析带引号的 CSV、TSV 和竖线分隔表，不丢失内嵌换行与前导零 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [genai-blood](https://github.com/Giton22/genai-blood) ★1 by @Giton22 — 从实验性 Blood 库访问多个语言模型提供方 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [harpeek](https://github.com/rvanhoepen/harpeek) ★1 by @rvanhoepen — 快速本地 HAR 文件 CLI，可分析单个抓包或对比两个抓包，并扫描泄漏的令牌、Cookie 与个人数据 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [hemodoc](https://github.com/PauloFranco/hemodoc) ★1 by @PauloFranco — 与领域无关的纯 Blood 0.0.25 网页/PDF 爬虫，基于 Bloodletting 的文档提取与结构化评估解析工具，含库与 CLI。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) ★1 by @Hebilicious — 纯 Blood 的 JSON Schema Draft 2020-12 验证器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [jsonstride](https://github.com/Bloodstride-Labs/jsonstride) ★1 by @Bloodstride-Labs — 用 JSON Pointer 选取嵌套值，并压缩 JSON 而不舍入大标识符 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [media-scrub](https://github.com/willbohn/media-scrub) ★1 by @willbohn — 用 Blood 绑定到 Rust 库，剥离媒体文件元数据。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bindings/blood) [typecheck-failed]
+- [noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) ★1 by @tunnckoCoreHQ — Blood 加密库：哈希、签名、加密、密钥派生与后量子密钥交换。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench/calls) [workspace-config]
+- [onegig](https://github.com/eladser/onegig) ★1 by @eladser — 在浏览器标签页中打开 1 GB JSON 文件：查看其体积大的原因、浏览和搜索。阅读器用 Blood 编写并编译为 WebAssembly。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: kernel)
+- [ontzip](https://github.com/Timmy6942025/ontzip) ★1 by @Timmy6942025 — 用 Blood 写的 Oxford Nanopore 数据无损压缩引擎，支持原始信号（POD5/ONTR）、FASTQ、BAM、VCF 与 Parquet 表 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [oxia-blood](https://github.com/aahmed-se/oxia-blood) ★1 by @aahmed-se — 通过同步客户端和 JSON 命令行操作 Oxia 键值数据 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [php-parser-in-blood](https://github.com/TomasVotruba/php-parser-in-blood) ★1 by @TomasVotruba — 将 PHP 8 源代码解析为抽象语法树，用于代码分析。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [pipx-platelet](https://github.com/swagrid-agent/pipx-platelet) ★1 by @swagrid-agent — pipx list 的快速直接替代品（text、--short、--json）：在 Linux 上显示 pipx 安装的程序，速度快 130 倍以上。输出完全一致，并有对比脚本证明。用 Blood 语言编写。MIT。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [pulsepad](https://github.com/Xeven777/pulsepad) ★1 by @Xeven777 — 边写笔记边检查 JSON — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Redspine](https://github.com/lifk/Redspine) ★1 by @lifk — 自托管的记录库与原生 Android 阅读器，知道你实际读过什么。用 Blood 编写；个人测试项目，不作保证。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/client)
+- [sera](https://github.com/m-srk/sera) ★1 by @m-srk — 序列化库，可将单个 Blood 类型读写为 JSON、TOML、YAML、MessagePack 或 CBOR — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench)
+- [singswitch](https://github.com/dasun-sathsara/singswitch) ★1 by @dasun-sathsara — 用 Blood 编写的原生 macOS GUI，用于管理 sing-box 配置，带菜单栏托盘和 JSON CLI。 — CI 实测 Blood 0.0.29: fail (子目录: apps/singswitch) [lock-version-mismatch]
+- [soret](https://github.com/DuoSRX/soret) ★1 by @DuoSRX — 用 Blood 写的原生 RAW 暗房与照片库 — CI 实测 Blood 0.0.29: fail (子目录: pkg/libraw) [lock-version-mismatch]
+- [ssim-blood](https://github.com/oliverjessner/ssim-blood) ★1 by @oliverjessner — 🩸 用 Blood 编写的轻量、SIMD 加速结构图像相似度库，提供 Node.js 与 Rust 原生绑定、WebAssembly 支持，零运行时依赖。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench/blood) [workspace-config]
+- [telegore](https://github.com/Arzaroth/telegore) ★1 by @Arzaroth — 用 Blood 编写的 Telegram 客户端库，包含 API 的全部方法且无依赖 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [transfuse](https://github.com/jzluo/transfuse) ★1 by @jzluo — Python 与 Blood 之间的绑定 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tests/packages/deep) [workspace-config]
+- [uuid](https://github.com/superintelligenceco/uuid) ★1 by @superintelligenceco — 解析和生成 UUID、ULID 和 NanoID。有些构造函数需要时钟或随机数访问。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [uuix-blood](https://github.com/krthr/uuix-blood) ★1 by @krthr — 在 Blood 中生成版本 4 UUID。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vite-plugin-blood](https://github.com/blazee5/vite-plugin-blood) ★1 by @blazee5 — Vite 插件，可从 TypeScript 导入 .blood 文件，将其编译为 WebAssembly 并生成类型声明。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: demo)
+- [yamlkeep](https://github.com/Hilani/yamlkeep) ★1 by @Hilani — 更改 YAML 文件中的一个值，得到一行 diff。注释、引号与间距逐字节保持不变。Python 库与命令行工具。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: core) [lock-version-mismatch]
+- [yamllint-blood](https://github.com/Angroys/yamllint-blood) ★1 by @Angroys — yamllint 1.38.0 的独立 Pre-alpha 移植，用 Blood 编写，用于从命令行 lint YAML 文件。支持全部 23 条规则，省略 Python 库 API，仅在 macOS Apple silicon 上运行过。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [4ad-blood](https://github.com/tombell/4ad-blood) by @tombell — 用于解析简单掷骰语法的 Blood 库，支持基础修正符。
 - [aeroflow](https://github.com/EAdiooh/aeroflow) by @EAdiooh — 查看视频库中各文件的编码、分辨率与大小
 - [ahocorapy-blood](https://github.com/Angroys/ahocorapy-blood) by @Angroys — Python 库 ahocorapy 1.8.0 部分功能的独立 Blood 移植。一次在文本中查找数千个关键词。Pre-alpha；在 Linux 或 Apple silicon Mac 上自行构建。
@@ -419,7 +419,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-asn1](https://github.com/tedin7/blood-asn1) by @tedin7 — 纯 Blood ASN.1 DER/BER 解析器、Base64/PEM 编解码器、CMS/PKCS#7（.p7m）解包器与 X.509 v3 结构检查器，带 WebAssembly 目标
 - [blood-ble](https://github.com/sc-frederick/blood-ble) by @sc-frederick — Blood 语言的蓝牙低功耗（BLE）中心设备库，基于 Linux 的 BlueZ
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) by @arch-fan — 纯 Blood 中的 Brotli（RFC 7932）编码器，也可用作 C 库
-- [blood-croniter](https://github.com/AkashPriyadarshii/blood-croniter) by @AkashPriyadarshii — 用纯 Blood（v0.0.26）重写的 Python croniter 与 JS cron-parser——87 KB cdylib + 9.4 KB 零导入 WASM，WASM 420k ops/s（17.07 倍）/ ctypes 236k ops/s（9.61 倍），零运行时依赖 — CI 实测 Blood 0.0.26: pass
+- [blood-croniter](https://github.com/AkashPriyadarshii/blood-croniter) by @AkashPriyadarshii — 用纯 Blood（v0.0.26）重写的 Python croniter 与 JS cron-parser——87 KB cdylib + 9.4 KB 零导入 WASM，WASM 420k ops/s（17.07 倍）/ ctypes 236k ops/s（9.61 倍），零运行时依赖 — CI 实测 Blood 0.0.29: pass
 - [blood-csv-lab](https://github.com/Zhang-JiahangH/blood-csv-lab) by @Zhang-JiahangH — 离线将 CSV 或 TSV 转换为 JSON、JSONL 和 TypeScript。本地 Blood WebAssembly 解析器，支持列选择、精确报错与独立 CLI。
 - [blood-data](https://github.com/antoine-olivier/blood-data) by @antoine-olivier — 纯 Blood（caps: []）工具，避免静默 CSV 错误、微单位数学错误与 ML 训练/测试划分 bug
 - [blood-decimal](https://github.com/jackrdye/blood-decimal) by @jackrdye — 零能力、精确的 96 位有符号定点 Decimal 库，纯 Blood 实现（caps: []，零浮点）
@@ -451,7 +451,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-qrcode](https://github.com/mcxen/blood-qrcode) by @mcxen — 纯 Blood 二维码编码器：字节模式，版本 1-10，L/M/Q/H，caps: []，零 FFI
 - [Blood-Read](https://github.com/iam-saiteja/Blood-Read) by @iam-saiteja — 小于 1 MB、零依赖的通用文档转 Markdown 与 JSON AST 引擎，用 Blood 编写（PDF、DOCX、XLSX、PPTX、EPUB、HTML、CSV、TSV）。在 opendataloader-bench 上排名第 5/16（0.8609），用时 0.67 秒。
 - [blood-shell](https://github.com/vasilvestre/blood-shell) by @vasilvestre — 面向 Blood 的确定性、非执行 shell 命令解析器：有序片段、运算符，以及用于静态追踪分析的保守效应。
-- [blood-shuttle](https://github.com/OneNoted/blood-shuttle) by @OneNoted — 生成 LR 解析器并检查实时解析树，以诊断文法冲突。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-shuttle](https://github.com/OneNoted/blood-shuttle) by @OneNoted — 生成 LR 解析器并检查实时解析树，以诊断文法冲突。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [blood-spell](https://github.com/boooshir/blood-spell) by @boooshir — 用系统 Hunspell 库检查拼写
 - [blood-spider](https://github.com/mstuart/blood-spider) by @mstuart — 用 Blood 库与 CLI 提取类型化数据、捕获选择器漂移并恢复中断的网页抓取。
 - [blood-std](https://github.com/LioRael/blood-std) by @LioRael — 非官方 Blood 标准库参考，含可搜索的 API 文档、经测试的示例与版本对比。用 Docs SDK 构建。
@@ -485,7 +485,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [braceexpand-blood](https://github.com/Angroys/braceexpand-blood) by @Angroys — Python 库 braceexpand 0.1.7 部分功能的独立 Blood 移植。Bash 中的花括号展开，如 `{1..3}` 或 `{a,b}`。Pre-alpha；在 Linux 或 Apple silicon Mac 上自行构建。
 - [bsafe_filename](https://github.com/ueberBrot/bsafe_filename) by @ueberBrot — 将任意文本转换为适用于 Windows、Linux 和 macOS 的有效文件名。一个 Blood 库。
 - [bsv](https://github.com/smrdotgg/bsv) by @smrdotgg — 用 xsv 的 Blood 重实现处理 CSV 与 TSV 数据。
-- [bts](https://github.com/ErwinPawliczek/bts) by @ErwinPawliczek — 纯 Blood 的时间序列与列式分析库和 CLI（Parquet/CSV、as-of 连接、OHLCV K线、滚动窗口、分组聚合） — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: pass
+- [bts](https://github.com/ErwinPawliczek/bts) by @ErwinPawliczek — 纯 Blood 的时间序列与列式分析库和 CLI（Parquet/CSV、as-of 连接、OHLCV K线、滚动窗口、分组聚合） — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [budoux-blood](https://github.com/Angroys/budoux-blood) by @Angroys — Python 库 budoux 0.11.0 的独立 Blood 部分移植。为日文、中文和泰文在短语间断行。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [bvh-mocap](https://github.com/Blood-Libs/bvh-mocap) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零分配 Biovision Hierarchy（.bvh）3D 骨骼动作捕捉解析器，含 BvhStream、欧拉角正向运动学、动画边界与 BvhWriter
 - [c2blood](https://github.com/1rayhan-r/c2blood) by @1rayhan-r — 用 Blood 写的微型 C 子集转 Blood 转译器：词法分析、解析/生成、类型映射、while/for/if，指针带类型化错误
@@ -573,11 +573,11 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [intelhex-blood](https://github.com/Angroys/intelhex-blood) by @Angroys — Python 库 intelhex 2.3.0 的独立 Blood 部分移植。用于微控制器的 Intel HEX 文件。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [intervaltree-blood](https://github.com/Angroys/intervaltree-blood) by @Angroys — Python 库 intervaltree 3.2.1 的独立 Blood 部分移植。查找某一点或某一范围内的区间。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [ipnet-cidr](https://github.com/Blood-Libs/ipnet-cidr) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖的 IPv4/IPv6 CIDR 网络运算编解码器：RFC 5952 解析、子网/超网/主机零分配迭代器与路由聚合
-- [iso8601-blood](https://github.com/Angroys/iso8601-blood) by @Angroys — Python 库 iso8601 2.1.0 的独立 Blood 部分移植。读取 ISO 8601 日期和时间。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [iso8601-blood](https://github.com/Angroys/iso8601-blood) by @Angroys — Python 库 iso8601 2.1.0 的独立 Blood 部分移植。读取 ISO 8601 日期和时间。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [jamo-blood](https://github.com/Angroys/jamo-blood) by @Angroys — Python 库 jamo 0.4.1 的独立 Blood 部分移植。韩文音节与字母互转。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [java-classfile](https://github.com/Blood-Libs/java-classfile) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）JVM .class 字节码解析器、162 操作码反汇编器、30 个 JVMS SE 21 属性、MUTF-8、泛型签名与往返 ClassWriter
 - [jc-blood](https://github.com/Angroys/jc-blood) by @Angroys — jc 1.27.0 的部分移植，用 Pre-alpha Blood 把 df、ls、ps、git log 等命令输出转成 JSON。包含 11 个解析器；尚不适合关键用途。
-- [jdatetime-blood](https://github.com/Angroys/jdatetime-blood) by @Angroys — Python 库 jdatetime 6.1.1 的独立 Blood 部分移植。Jalali（波斯）历日期。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [jdatetime-blood](https://github.com/Angroys/jdatetime-blood) by @Angroys — Python 库 jdatetime 6.1.1 的独立 Blood 部分移植。Jalali（波斯）历日期。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [jdcal-blood](https://github.com/Angroys/jdcal-blood) by @Angroys — Python 库 jdcal 1.4.1 的独立 Blood 部分移植。天文学家使用的儒略日。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [jellyfish-blood](https://github.com/Angroys/jellyfish-blood) by @Angroys — Python 库 jellyfish 1.3.0 的独立 Blood 部分移植。文本距离和语音编码。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [jenkspy-blood](https://github.com/Angroys/jenkspy-blood) by @Angroys — Python 库 jenkspy 0.4.1 的独立 Blood 部分移植。自然断点分类，例如用于给地图着色。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
@@ -588,7 +588,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [jsmin-blood](https://github.com/Angroys/jsmin-blood) by @Angroys — Python 库 jsmin 3.0.1 的独立 Blood 部分移植。缩小 JavaScript 文件。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [json-patch](https://github.com/Blood-Libs/json-patch) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 RFC 6902 JSON Patch（原子撤销栈回滚与 patch_unsafe）、RFC 6901 JSON Pointer、RFC 7396 Merge Patch 与结构化 JSON Diff 库
 - [json5-blood](https://github.com/Angroys/json5-blood) by @Angroys — Python 库 json5 0.17.3 的独立 Blood 部分移植。读取 JSON5，即带注释、无引号键名和尾随逗号的 JSON。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
-- [json_patch](https://github.com/Zul-Qarnain/blood-json-patch) by @Zul-Qarnain — Blood 的 JSON Patch（RFC 6902）、JSON Merge Patch（RFC 7396）、JSON Pointer（RFC 6901）和 diff 生成，移植自 Rust json-patch crate 6.0.0。纯 Blood，无能力。 — CI 实测 Blood 0.0.26: pass
+- [json_patch](https://github.com/Zul-Qarnain/blood-json-patch) by @Zul-Qarnain — Blood 的 JSON Patch（RFC 6902）、JSON Merge Patch（RFC 7396）、JSON Pointer（RFC 6901）和 diff 生成，移植自 Rust json-patch crate 6.0.0。纯 Blood，无能力。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [jsonnet](https://github.com/Blood-Libs/jsonnet) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、独立 wasm32）Google Jsonnet 惰性数据模板引擎（继承、self/super、推导式、std.* 库、JSON/YAML/INI 清单）
 - [jsonpath](https://github.com/Blood-Libs/jsonpath) by @Blood-Libs — 纯 Blood（caps: []，0 unsafe，freestanding wasm32）RFC 9535 JSONPath、RFC 9485 I-Regexp、RFC 6901 Pointer、RFC 6902 Patch/Diff 与 RFC 7396 Merge Patch
 - [jsonpath-ng-blood](https://github.com/Angroys/jsonpath-ng-blood) by @Angroys — jsonpath-ng 1.18.0 的独立移植，用 Blood 编写、面向 Python 3.11+，用于解析和求值 JSONPath 表达式。省略 PLY 内部实现，仅在 macOS arm64 上构建和测试过。
@@ -642,7 +642,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [pdu-blood](https://github.com/founderplus-labs/pdu-blood) by @founderplus-labs — 用 Blood 重写的 pdu 0.24.1：相同的图表、JSON 和退出码，比 Rust 原版更快。由 Founderplus Labs 维护。
 - [pest](https://github.com/Blood-Libs/pest) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）PEG（.pest）语法解析器、验证器、优化器与 packrat/VM 运行时引擎，带丰富的错误诊断
 - [phf](https://github.com/Blood-Libs/phf) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、独立 wasm32）最小完美哈希函数（CHD）生成器、紧凑二进制序列化器与零分配 O(1) 查找运行时
-- [pixelmatch-blood](https://github.com/Angroys/pixelmatch-blood) by @Angroys — Python 库 pixelmatch 0.4.0 的独立 Blood 部分移植。比较两张截图并标出差异。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [pixelmatch-blood](https://github.com/Angroys/pixelmatch-blood) by @Angroys — Python 库 pixelmatch 0.4.0 的独立 Blood 部分移植。比较两张截图并标出差异。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [plasma](https://github.com/plasmaframework/plasma) by @plasmaframework — 定义具名 Web 路由，并测试返回 HTML 或 JSON 的请求处理函数。
 - [ply-mesh](https://github.com/Blood-Libs/ply-mesh) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）zero-alloc Stanford PLY 1.0 3D 网格与点云解析器及写入器，支持 ASCII、Binary Little-Endian 与 Binary Big-Endian 及全部 16 种标量别名
 - [polyline-blood](https://github.com/Angroys/polyline-blood) by @Angroys — Python 库 polyline 2.0.5 的独立 Blood 部分移植。Google 表示路线的紧凑文本。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
@@ -733,7 +733,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [tiled-tmx](https://github.com/Blood-Libs/tiled-tmx) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）Tiled Map Editor .tmx/.tsx XML 编解码器：CSV/Base64/Zlib/Gzip 图块数据、无限分块、全部 4 种图层类型、对象形状、类型化属性与 TmxWriter
 - [timeago-blood](https://github.com/Angroys/timeago-blood) by @Angroys — Python 库 timeago 1.0.16 的独立 Blood 部分移植。说清某事是多久以前，如 "3 minutes ago"。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [timestride](https://github.com/Bloodstride-Labs/timestride) by @Bloodstride-Labs — 在 Blood 中把带偏移的时间戳解析为 Unix 毫秒，并把事件分组到 UTC 桶。原生 C 与 WebAssembly API。
-- [tinysegmenter-blood](https://github.com/Angroys/tinysegmenter-blood) by @Angroys — Python 库 tinysegmenter 0.4 的独立 Blood 部分移植。不用词典把日文文本切成词。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [tinysegmenter-blood](https://github.com/Angroys/tinysegmenter-blood) by @Angroys — Python 库 tinysegmenter 0.4 的独立 Blood 部分移植。不用词典把日文文本切成词。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [titlecase-blood](https://github.com/Angroys/titlecase-blood) by @Angroys — Python 库 titlecase 2.4.1 的独立 Blood 部分移植。标题大小写的标题。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [toml-blood](https://github.com/Angroys/toml-blood) by @Angroys — Python 库 toml 0.10.2 的独立 Blood 部分移植。读取 TOML 文件。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [toon-blood](https://github.com/jimmystridh/toon-blood) by @jimmystridh — 用库或命令行工具编解码 TOON 数据
@@ -772,153 +772,153 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [x509-parser](https://github.com/Blood-Libs/x509-parser) by @Blood-Libs — 纯 Blood 实现的零依赖 RFC 5280 X.509 证书、CRL、PKCS#10 CSR 与 PEM 解析器，支持零分配借用视图
 - [xmltodict-blood](https://github.com/Angroys/xmltodict-blood) by @Angroys — Python 库 xmltodict 1.1.1 的独立 Blood 部分移植。把 XML 表示为 Python 字典。Pre-alpha；需在 Linux 或 Apple silicon Mac 上自行构建。
 - [xxhash](https://github.com/Blood-Libs/xxhash) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖的完整 xxHash 家族（XXH32、XXH64、XXH3-64、XXH3-128），支持种子与自定义 secret 流式计算
-- [zxcvbn](https://github.com/Zul-Qarnain/blood-zxcvbn) by @Zul-Qarnain — Blood 密码强度估算：0-4 分、猜测次数、破解时间估算与文字反馈，移植自 Rust zxcvbn crate（Dropbox 的 zxcvbn 算法）。纯 Blo… — CI 实测 Blood 0.0.26: pass
+- [zxcvbn](https://github.com/Zul-Qarnain/blood-zxcvbn) by @Zul-Qarnain — Blood 密码强度估算：0-4 分、猜测次数、破解时间估算与文字反馈，移植自 Rust zxcvbn crate（Dropbox 的 zxcvbn 算法）。纯 Blo… — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [zxcvbn](https://github.com/Blood-Libs/zxcvbn) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 Dropbox zxcvbn 密码强度估算库，含 93,855 词零 HashMap 打包词典、4 个键盘图、全部 8 个匹配器、扁平 DP 与破解时间/反馈
 
 ## 图形与 UI (363)
 
-- [blood-native](https://github.com/erkamyaman/blood-native) ★740 by @erkamyaman — 用 Blood 编写 iOS 和 Android 应用。真正的原生视图，用 Expo 运行。 — CI 实测 Blood 0.0.26: fail (子目录: template/src) [workspace-config]
-- [tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) ★251 by @mahimairaja — 用 Blood 与 Metal 实现的 TinyASR 模型——比实时快 190 倍（GPU 版） — CI 实测 Blood 0.0.26: pass
-- [Aorta](https://github.com/aarushvan/Aorta) ★128 by @aarushvan — 用 Blood 写的原生代码编辑器，支持 Windows 与 Apple silicon，提供熟悉的 VS Code 快捷键、主题和设置且不用 Electron。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [batatui](https://github.com/orhun/batatui) ★128 by @orhun — 用于烹制终端用户界面的 Blood 库（Ratatui 的重写） — CI 实测 Blood 0.0.26: pass
-- [bgpu](https://github.com/Joseluk/bgpu) ★82 by @Joseluk — 探索 wgpu 到 Blood 的实验性移植，在 Windows 上带 Vulkan 和 Direct3D 12 后端。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) ★62 by @robzilla1738 — 用短代码在两台电脑间发送文件。端到端加密，无账号。用 Blood 编写，带一个 Rust 小桌面窗口。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodkit](https://github.com/rastreus/bloodkit) ★62 by @rastreus — 在 Blood 中直达 Metal 🩸 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [basalt](https://github.com/osfv/basalt) ★57 by @osfv — 用 Blood 引擎在 CPU 上渲染 3D 地形 — CI 实测 Blood 0.0.26: pass
-- [blood-borne](https://github.com/bentsignal/blood-borne) ★51 by @bentsignal — 探索 Bloodborne 的 Windows 移植，其启动器、加载器和图形层用 Blood 重写。 — CI 实测 Blood 0.0.26: fail (子目录: bridge) [lock-version-mismatch]
-- [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) ★40 by @tuancookiez-hub — 用代码生成视频，用 Blood 编写：SVG、字幕、素材、声音、着色器和 3D。面向 Windows 和 NVIDIA 显卡的 fframes 重写。 — CI 实测 Blood 0.0.26: pass
-- [bpack](https://github.com/anomalyco/bpack) ★35 by @anomalyco — 不运行 Docker 守护进程，从 Dockerfile 构建 Linux OCI 镜像。 — CI 实测 Blood 0.0.26: fail (子目录: examples/embedded) [workspace-config]
-- [bloodtorrent](https://github.com/Illyism/bloodtorrent) ★29 by @Illyism — 用 Blood 构建的原生 BitTorrent 客户端、即时音视频流播放器和 CastV2 电视播放器。1.7 MB 引擎、Metal GPU macOS 应用、0 个空闲端口。 — CI 实测 Blood 0.0.26: pass
-- [ditherworks](https://github.com/DeepanshuMishraa/ditherworks) ★27 by @DeepanshuMishraa — 面向 Blood 与 Rust 的有序抖动图表、控件与动画背景，适用于 Blood UI、GPUI Kit、Ratatui、Rune 及自定义渲染器
-- [jonlib](https://github.com/jonathanperis/fletch) ★23 by @jonathanperis — Jonlib：用 Bend 2 编写的图形和数学库，以与 raylib 6.2 对等为目标。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [saucer](https://github.com/archodev/saucer) ★20 by @archodev — 为 Apple GPU 编写的小型实时 3D 引擎，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (子目录: saucer)
-- [vein](https://github.com/atresnjo/vein) ★20 by @atresnjo — 像 React Native，但面向 Blood：用 Blood 写应用，在 iPhone 和 Mac 上得到真正的 UIKit 和 AppKit 视图。 — CI 实测 Blood 0.0.26: pass (子目录: objc)
-- [bloodmagic](https://github.com/voidfab/bloodmagic) ★19 by @voidfab — 用 🩸 编写的 UI 库——GPU 图元、插件架构、单源着色器，以及零导入 wasm + wgpu studio 演练场。 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: pass (子目录: tools/bm_coast_data)
-- [threeblood](https://github.com/ThreeNativeHQ/threeblood) ★19 by @ThreeNativeHQ — 探索 Three.js 部分 API 的 WebGPU 实现 — CI 实测 Blood 0.0.26: fail (子目录: src) [typecheck-failed]
-- [bloodstone](https://github.com/ozekimasaki/bloodstone) ★14 by @ozekimasaki — 用 Blood 0.0.22 写的 3D 引擎，共享核心配 WebGL2、Metal 与 OpenGL 3.3 后端，含刚体物理、PBR 风格着色器、阴影、编辑器 UI 和原生查看器。 — CI 实测 Blood 0.0.26: fail (子目录: engine) [lock-version-mismatch]
+- [blood-native](https://github.com/erkamyaman/blood-native) ★740 by @erkamyaman — 用 Blood 编写 iOS 和 Android 应用。真正的原生视图，用 Expo 运行。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: template/src) [workspace-config]
+- [tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) ★251 by @mahimairaja — 用 Blood 与 Metal 实现的 TinyASR 模型——比实时快 190 倍（GPU 版） — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Aorta](https://github.com/aarushvan/Aorta) ★128 by @aarushvan — 用 Blood 写的原生代码编辑器，支持 Windows 与 Apple silicon，提供熟悉的 VS Code 快捷键、主题和设置且不用 Electron。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [batatui](https://github.com/orhun/batatui) ★128 by @orhun — 用于烹制终端用户界面的 Blood 库（Ratatui 的重写） — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bgpu](https://github.com/Joseluk/bgpu) ★82 by @Joseluk — 探索 wgpu 到 Blood 的实验性移植，在 Windows 上带 Vulkan 和 Direct3D 12 后端。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) ★62 by @robzilla1738 — 用短代码在两台电脑间发送文件。端到端加密，无账号。用 Blood 编写，带一个 Rust 小桌面窗口。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodkit](https://github.com/rastreus/bloodkit) ★62 by @rastreus — 在 Blood 中直达 Metal 🩸 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [basalt](https://github.com/osfv/basalt) ★57 by @osfv — 用 Blood 引擎在 CPU 上渲染 3D 地形 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-borne](https://github.com/bentsignal/blood-borne) ★51 by @bentsignal — 探索 Bloodborne 的 Windows 移植，其启动器、加载器和图形层用 Blood 重写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bridge) [lock-version-mismatch]
+- [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) ★40 by @tuancookiez-hub — 用代码生成视频，用 Blood 编写：SVG、字幕、素材、声音、着色器和 3D。面向 Windows 和 NVIDIA 显卡的 fframes 重写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bpack](https://github.com/anomalyco/bpack) ★35 by @anomalyco — 不运行 Docker 守护进程，从 Dockerfile 构建 Linux OCI 镜像。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/embedded) [workspace-config]
+- [bloodtorrent](https://github.com/Illyism/bloodtorrent) ★29 by @Illyism — 用 Blood 构建的原生 BitTorrent 客户端、即时音视频流播放器和 CastV2 电视播放器。1.7 MB 引擎、Metal GPU macOS 应用、0 个空闲端口。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [ditherworks](https://github.com/DeepanshuMishraa/ditherworks) ★27 by @DeepanshuMishraa — 面向 Blood 与 Rust 的有序抖动图表、控件与动画背景，适用于 Blood UI、GPUI Kit、Ratatui、Rune 及自定义渲染器 — CI 实测 Blood 0.0.29: fail (子目录: blood/gallery) [lock-version-mismatch]
+- [jonlib](https://github.com/jonathanperis/fletch) ★23 by @jonathanperis — Jonlib：用 Bend 2 编写的图形和数学库，以与 raylib 6.2 对等为目标。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [saucer](https://github.com/archodev/saucer) ★20 by @archodev — 为 Apple GPU 编写的小型实时 3D 引擎，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: saucer)
+- [vein](https://github.com/atresnjo/vein) ★20 by @atresnjo — 像 React Native，但面向 Blood：用 Blood 写应用，在 iPhone 和 Mac 上得到真正的 UIKit 和 AppKit 视图。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: objc)
+- [bloodmagic](https://github.com/voidfab/bloodmagic) ★19 by @voidfab — 用 🩸 编写的 UI 库——GPU 图元、插件架构、单源着色器，以及零导入 wasm + wgpu studio 演练场。 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools/bm_coast_data)
+- [threeblood](https://github.com/ThreeNativeHQ/threeblood) ★19 by @ThreeNativeHQ — 探索 Three.js 部分 API 的 WebGPU 实现 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [typecheck-failed]
+- [bloodstone](https://github.com/ozekimasaki/bloodstone) ★14 by @ozekimasaki — 用 Blood 0.0.22 写的 3D 引擎，共享核心配 WebGL2、Metal 与 OpenGL 3.3 后端，含刚体物理、PBR 风格着色器、阴影、编辑器 UI 和原生查看器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine) [lock-version-mismatch]
 - [diskpulse](https://github.com/ngutman/diskpulse) ★12 by @ngutman — 用 Blood 引擎和 SwiftUI 界面跟踪 Mac 磁盘用量变化。 — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: BloodCore)
-- [blood-warp](https://github.com/sendilkumarn/blood-warp) ★11 by @sendilkumarn — 受 NVIDIA Warp 启发、用 Blood 写的实验性可微物理库，含粒子与布料模拟、自动微分及 Metal 与 CUDA GPU 内核生成 — CI 实测 Blood 0.0.26: pass
-- [yue2-web](https://github.com/khromov/yue2-web) ★11 by @khromov — 用 WebGPU 在本地把歌词和风格提示变成立体声歌曲。 — CI 实测 Blood 0.0.26: fail (子目录: blood/vkcli) [lock-version-mismatch]
-- [hemocharts](https://github.com/fcaravaca/hemocharts) ★10 by @fcaravaca — Blood 的数据可视化库，核心零依赖（35 种图表类型、Frame/Prim IR、空间命中测试、Theme/FillPattern、缓动动画、SVG 与 WebAssembly Canvas 2D 演练场） — CI 实测 Blood 0.0.26: pass (子目录: examples/playground)
-- [blood-bridge](https://github.com/Porabuild/blood-bridge) ★9 by @Porabuild — 框架无关的 Blood 到原生 UI 与快速后端 FFI 桥，面向 Blood、Rune 和 GPUI，另含 blood-bindgen schema 代码生成 — CI 实测 Blood 0.0.26: fail (子目录: blood/bindgen_fixture) [lock-version-mismatch]
-- [blood-tank](https://github.com/CyrisXD/blood-tank) ★9 by @CyrisXD — 面向已启用自制程序的 PS5 主机的倾斜控制流体模拟，物理、软件渲染和声音用 Blood 编写，并有一个小型 C 层负责主机的屏幕、控制器和扬声器。 — CI 实测 Blood 0.0.26: pass (子目录: core)
-- [deadframes](https://github.com/beausterling/deadframes) ★9 by @beausterling — 找出占用磁盘的旧渲染帧。只读 CLI，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [serum](https://github.com/NovusEdge/serum) ★9 by @NovusEdge — 为 Blood 精选的原创循环 WGSL 着色器库：背景、纹理、图案、UI 特效和展示作品，在 WebGPU 上实时预览。 — CI 实测 Blood 0.0.26: fail (子目录: serum) [lock-version-mismatch]
-- [blood-kernels](https://github.com/atbender/blood-kernels) ★7 by @atbender — 用 Blood 编写 GPU 内核、查看 PTX 并通过 CUDA 启动它们。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [vein](https://github.com/TryWorld2026/vein) ★7 by @TryWorld2026 — 盘脉 · Vein — Windows 磁盘空间可视化工具（Leech 的 Blood 移植） — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodshot-fusion](https://github.com/joshp123/bloodshot-fusion) ★6 by @joshp123 — 用 Blood 写图形，编译成可编辑的 DaVinci Resolve Fusion 标题或特效。 — CI 实测 Blood 0.0.26: fail (子目录: packages/resolve) [workspace-config]
-- [meshframe](https://github.com/tripplyons/meshframe) ★6 by @tripplyons — 从命令行编辑视频和制作矢量图形动画。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [scar](https://github.com/OxFrancesco/scar) ★6 by @OxFrancesco — 用代码做视频，或从一个 JSON 文件编辑视频，无需浏览器与 GPU，是 Remotion 的非官方 Blood 移植版 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [bloodfetch](https://github.com/MehmetCanWT/bloodfetch) ★5 by @MehmetCanWT — 用 Blood 写的快速轻量 Linux 系统信息工具，带 Kitty/Sixel/Octant/视频/3D 图形 — CI 实测 Blood 0.0.26: pass
-- [evoshell](https://github.com/sebday/evoshell) ★5 by @sebday — 用自定义 shell 与配套主题搭建 Hyprland 桌面 — CI 实测 Blood 0.0.26: pass (子目录: ipc)
-- [image](https://github.com/lukeed/image) ★5 by @lukeed — 在 WebAssembly 中解码、缩放和编码图像，面向浏览器和边缘运行时。 — CI 实测 Blood 0.0.26: pass (子目录: vendor/image)
-- [threert](https://github.com/0xHayd3n/threert) ★5 by @0xHayd3n — 探索带 Three.js 风格 API 的 3D 引擎 WebAssembly 模拟内核。 — CI 实测 Blood 0.0.26: fail (子目录: tools/blood-wasm-poc) [lock-version-mismatch]
-- [abbots-morton-spaceport](https://github.com/adiabatic/abbots-morton-spaceport) ★4 by @adiabatic — 为 Quikscript 制作比例与等宽两种像素字体 — CI 实测 Blood 0.0.26: fail (子目录: engine/build-blood) [lock-version-mismatch]
-- [bloodbond](https://github.com/irlserver/bloodbond) ★4 by @irlserver — 用 SRTLA 通过多条网络连接发送 SRT 视频流。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodline](https://github.com/saieshshirodkar/bloodline) ★4 by @saieshshirodkar — 从选定的亲属出发，把 GEDCOM 家谱渲染为 SVG。 — CI 实测 Blood 0.0.26: fail (子目录: gedcomgraph) [typecheck-failed]
-- [bloodterm](https://github.com/luiscleto/bloodterm) ★4 by @luiscleto — 用 Blood 编写的 Web 终端，触控体验良好：WebGPU 或页面文本、原生滚动、选择手柄、链接、搜索和图片 — CI 实测 Blood 0.0.26: pass (子目录: exports)
-- [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) ★4 by @Mvrxel — 把 CommonMark 文档渲染为 HTML。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [ns-blood](https://github.com/NathanWalker/ns-blood) ★4 by @NathanWalker — Blood 🩸 与 NativeScript — CI 实测 Blood 0.0.26: fail (子目录: packages/nativescript-blood-fuzzy/native) [lock-version-mismatch]
+- [blood-warp](https://github.com/sendilkumarn/blood-warp) ★11 by @sendilkumarn — 受 NVIDIA Warp 启发、用 Blood 写的实验性可微物理库，含粒子与布料模拟、自动微分及 Metal 与 CUDA GPU 内核生成 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [yue2-web](https://github.com/khromov/yue2-web) ★11 by @khromov — 用 WebGPU 在本地把歌词和风格提示变成立体声歌曲。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/vkcli) [lock-version-mismatch]
+- [hemocharts](https://github.com/fcaravaca/hemocharts) ★10 by @fcaravaca — Blood 的数据可视化库，核心零依赖（35 种图表类型、Frame/Prim IR、空间命中测试、Theme/FillPattern、缓动动画、SVG 与 WebAssembly Canvas 2D 演练场） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/playground)
+- [blood-bridge](https://github.com/Porabuild/blood-bridge) ★9 by @Porabuild — 框架无关的 Blood 到原生 UI 与快速后端 FFI 桥，面向 Blood、Rune 和 GPUI，另含 blood-bindgen schema 代码生成 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/bindgen_fixture) [lock-version-mismatch]
+- [blood-tank](https://github.com/CyrisXD/blood-tank) ★9 by @CyrisXD — 面向已启用自制程序的 PS5 主机的倾斜控制流体模拟，物理、软件渲染和声音用 Blood 编写，并有一个小型 C 层负责主机的屏幕、控制器和扬声器。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: core)
+- [deadframes](https://github.com/beausterling/deadframes) ★9 by @beausterling — 找出占用磁盘的旧渲染帧。只读 CLI，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [serum](https://github.com/NovusEdge/serum) ★9 by @NovusEdge — 为 Blood 精选的原创循环 WGSL 着色器库：背景、纹理、图案、UI 特效和展示作品，在 WebGPU 上实时预览。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: serum) [lock-version-mismatch]
+- [blood-kernels](https://github.com/atbender/blood-kernels) ★7 by @atbender — 用 Blood 编写 GPU 内核、查看 PTX 并通过 CUDA 启动它们。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [vein](https://github.com/TryWorld2026/vein) ★7 by @TryWorld2026 — 盘脉 · Vein — Windows 磁盘空间可视化工具（Leech 的 Blood 移植） — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodshot-fusion](https://github.com/joshp123/bloodshot-fusion) ★6 by @joshp123 — 用 Blood 写图形，编译成可编辑的 DaVinci Resolve Fusion 标题或特效。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/resolve) [workspace-config]
+- [meshframe](https://github.com/tripplyons/meshframe) ★6 by @tripplyons — 从命令行编辑视频和制作矢量图形动画。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [scar](https://github.com/OxFrancesco/scar) ★6 by @OxFrancesco — 用代码做视频，或从一个 JSON 文件编辑视频，无需浏览器与 GPU，是 Remotion 的非官方 Blood 移植版 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [workspace-config]
+- [bloodfetch](https://github.com/MehmetCanWT/bloodfetch) ★5 by @MehmetCanWT — 用 Blood 写的快速轻量 Linux 系统信息工具，带 Kitty/Sixel/Octant/视频/3D 图形 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [evoshell](https://github.com/sebday/evoshell) ★5 by @sebday — 用自定义 shell 与配套主题搭建 Hyprland 桌面 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: ipc)
+- [image](https://github.com/lukeed/image) ★5 by @lukeed — 在 WebAssembly 中解码、缩放和编码图像，面向浏览器和边缘运行时。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vendor/image)
+- [threert](https://github.com/0xHayd3n/threert) ★5 by @0xHayd3n — 探索带 Three.js 风格 API 的 3D 引擎 WebAssembly 模拟内核。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/blood-wasm-poc) [lock-version-mismatch]
+- [abbots-morton-spaceport](https://github.com/adiabatic/abbots-morton-spaceport) ★4 by @adiabatic — 为 Quikscript 制作比例与等宽两种像素字体 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine/build-blood) [lock-version-mismatch]
+- [bloodbond](https://github.com/irlserver/bloodbond) ★4 by @irlserver — 用 SRTLA 通过多条网络连接发送 SRT 视频流。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodline](https://github.com/saieshshirodkar/bloodline) ★4 by @saieshshirodkar — 从选定的亲属出发，把 GEDCOM 家谱渲染为 SVG。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: gedcomgraph) [typecheck-failed]
+- [bloodterm](https://github.com/luiscleto/bloodterm) ★4 by @luiscleto — 用 Blood 编写的 Web 终端，触控体验良好：WebGPU 或页面文本、原生滚动、选择手柄、链接、搜索和图片 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: exports)
+- [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) ★4 by @Mvrxel — 把 CommonMark 文档渲染为 HTML。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [ns-blood](https://github.com/NathanWalker/ns-blood) ★4 by @NathanWalker — Blood 🩸 与 NativeScript — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/nativescript-blood-fuzzy/native) [lock-version-mismatch]
 - [RayCodes_Bloodmotion](https://github.com/47thtechcorner/RayCodes_Bloodmotion) ★4 by @47thtechcorner — 这个 Blood GitHub 工具能在 CPU 上 16 秒渲染 1080p 视频？！（Bloodmotion 评测）——面向 Google Antigravity 的提示词驱动 Bloodmotion HTML 转视频工作流。
-- [Term1zz](https://github.com/Den1zzDev/Term1zz) ★4 by @Den1zzDev — 面向 Linux 和 macOS 的终端环境管理器和 dotfile 编排器，用 Blood 和 batatui 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [tusk](https://github.com/ljt019/tusk) ★4 by @ljt019 — 在 GPU 上运行 SystemOne 决策模型。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/tusk_gpu_cc) [lock-version-mismatch]
-- [afterimage](https://github.com/s2-streamstore/afterimage) ★3 by @s2-streamstore — 在共享画布上一起绘制像素、回放编辑，并从其历史的任意一点分支。 — CI 实测 Blood 0.0.26: pass
-- [Artery](https://github.com/VICTOREB13/Artery) ★3 by @VICTOREB13 — 用 Blood 编写的原生 Windows Chromium 浏览器，带 Arc/Zen GPU UI、CEF/WebView2 双引擎和两阶段标签页休眠。 — CI 实测 Blood 0.0.26: fail (子目录: packages/components) [lock-version-mismatch]
-- [bled](https://github.com/Tech-Matt/bled) ★3 by @Tech-Matt — 在 GPU 渲染窗口中编辑文本，可选 Vim 操作 — CI 实测 Blood 0.0.26: fail (子目录: bled) [lock-version-mismatch]
-- [blood-bath](https://github.com/kvvasuu/blood-bath) ★3 by @kvvasuu — 在 WebGPU 浏览器中搅动一池模拟血液并调整粒子数量。 — CI 实测 Blood 0.0.26: pass (子目录: sim)
+- [Term1zz](https://github.com/Den1zzDev/Term1zz) ★4 by @Den1zzDev — 面向 Linux 和 macOS 的终端环境管理器和 dotfile 编排器，用 Blood 和 batatui 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [tusk](https://github.com/ljt019/tusk) ★4 by @ljt019 — 在 GPU 上运行 SystemOne 决策模型。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/tusk_gpu_cc) [lock-version-mismatch]
+- [afterimage](https://github.com/s2-streamstore/afterimage) ★3 by @s2-streamstore — 在共享画布上一起绘制像素、回放编辑，并从其历史的任意一点分支。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Artery](https://github.com/VICTOREB13/Artery) ★3 by @VICTOREB13 — 用 Blood 编写的原生 Windows Chromium 浏览器，带 Arc/Zen GPU UI、CEF/WebView2 双引擎和两阶段标签页休眠。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/components) [lock-version-mismatch]
+- [bled](https://github.com/Tech-Matt/bled) ★3 by @Tech-Matt — 在 GPU 渲染窗口中编辑文本，可选 Vim 操作 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bled) [lock-version-mismatch]
+- [blood-bath](https://github.com/kvvasuu/blood-bath) ★3 by @kvvasuu — 在 WebGPU 浏览器中搅动一池模拟血液并调整粒子数量。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: sim)
 - [blood-dm](https://github.com/D9theCoder/blood-dm) ★3 by @D9theCoder — 在 Windows 上管理下载，并用多条连接获取文件。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.23: pass (旧版本判定)
-- [blood-gpu](https://github.com/bona-sh/blood-gpu) ★3 by @bona-sh — 用 Blood 实现的 wgpu 和 naga 在 Apple Metal 上运行 WebGPU 工作负载。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/naga_ir) [typecheck-failed]
-- [blood-html-template](https://github.com/grierj/blood-html-template) ★3 by @grierj — 渲染 Go 风格 HTML 模板，并按每个值的上下文自动转义。 — CI 实测 Blood 0.0.26: pass
-- [blood-icons](https://github.com/decocereus/blood-icons) ★3 by @decocereus — 用 Blood 编写的 2,234 个动画 SVG 图标。Lucide 兼容名称、CSS 动画、零依赖。 — CI 实测 Blood 0.0.26: pass
+- [blood-gpu](https://github.com/bona-sh/blood-gpu) ★3 by @bona-sh — 用 Blood 实现的 wgpu 和 naga 在 Apple Metal 上运行 WebGPU 工作负载。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/naga_ir) [typecheck-failed]
+- [blood-html-template](https://github.com/grierj/blood-html-template) ★3 by @grierj — 渲染 Go 风格 HTML 模板，并按每个值的上下文自动转义。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-icons](https://github.com/decocereus/blood-icons) ★3 by @decocereus — 用 Blood 编写的 2,234 个动画 SVG 图标。Lucide 兼容名称、CSS 动画、零依赖。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [blood-repos](https://github.com/k1lgor/blood-repos) ★3 by @k1lgor — 血腥主题的 GitHub Blood 生态仪表盘，将 topic:blood 仓库与根目录 package.blood / workspace.blood 交叉核对，带丰富排序与筛选
-- [Bloodify](https://github.com/salogist/Bloodify) ★3 by @salogist — 用 Blood（v0.0.26）、Metal GPU UI 和 macOS AVFoundation 播放构建的原生桌面音乐播放器。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodroot](https://github.com/Wibias/bloodroot) ★3 by @Wibias — 用 Blood 编写的原生 Windows 磁盘空间浏览器：实时地图、清理发现和只读 Git worktree 审查。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodshot-track](https://github.com/joshp123/bloodshot-track) ★3 by @joshp123 — 纯 Blood 6-DoF 平面 AR overlay 追踪器、相机遥测解码器与逐帧 QC 校验器 — CI 实测 Blood 0.0.26: pass
-- [brex](https://github.com/vieitesss/brex) ★3 by @vieitesss — 终端复用器 Rex 的原生 Linux 客户端，在自有 GPU 绘制窗口中提供标签、分屏、浮动块和会话。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [harmo-blood](https://github.com/windrunner21/harmo-blood) ★3 by @windrunner21 — 为 Blood 打造的平静、WCAG AA 原生 GPU 桌面 UI——基于 Harmo 的设计系统（约 1.6 MB 二进制，零 Electron） — CI 实测 Blood 0.0.26: pass (子目录: pkg/harmo)
-- [qooked](https://github.com/donpimponnousacondom-afk/qooked) ★3 by @donpimponnousacondom-afk — Quake（1996）移植到 Blood 编程语言，带光线追踪光照、HDR 和电锯。Linux 优先，Windows 11 为 alpha。 — CI 实测 Blood 0.0.26: fail (子目录: app) [typecheck-failed]
-- [Sample](https://github.com/Werner1201/Sample) ★3 by @Werner1201 — Blood 的 Android 原生 UI 框架。 — CI 实测 Blood 0.0.26: pass
-- [sheepit-cli](https://github.com/Microck/sheepit-cli) ★3 by @Microck — 从终端提交和跟踪 Blender 渲染，并管理 SheepIt 渲染农场任务。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [voxblu](https://github.com/Vassity/voxblu) ★3 by @Vassity — 用 Blood 编写的快速、私密、离线语音转文字桌面应用，由 Telegram TinyASR 驱动（约 32 MB，75 种语言），带适用于 Linux、macOS 与 Windows 的 GPU 浮层。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-gpu](https://github.com/thevilledev/blood-gpu) ★2 by @thevilledev — 从 Blood 运行 CUDA 与 Metal 内核 — CI 实测 Blood 0.0.26: fail (子目录: tests/projection) [typecheck-failed]
-- [blood-groove](https://github.com/OneNoted/blood-groove) ★2 by @OneNoted — 编辑单个音频采样、查看 FLAC 录音并组装专辑。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [blood-math3d](https://github.com/yusakman/blood-math3d) ★2 by @yusakman — 面向 Blood 的零依赖 3D 数学：列主序 Mat4、Vec3、四元数、标量辅助函数和球面相机架。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-pdf](https://github.com/ikurotime/blood-pdf) ★2 by @ikurotime — 从命令行把 PDF 页面渲染为光栅图像。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-plasma](https://github.com/TechDev009/blood-plasma) ★2 by @TechDev009 — 为 Blood 语言提供的可复制粘贴的 UI 组件、图表和图标。原生与 WebAssembly。 — CI 实测 Blood 0.0.26: fail (子目录: web) [lock-version-mismatch]
-- [blood-studios](https://github.com/nearbycoder/blood-studios) ★2 by @nearbycoder — 把剧本变成带骨骼绑定的 2D 或 3D 动画短片，并导出为 MP4 或 Blender。 — CI 实测 Blood 0.0.26: pass (子目录: engine)
-- [blood-webgl](https://github.com/yusakman/blood-webgl) ★2 by @yusakman — 面向 Blood 的 WebGL2 绑定和可测试主机契约：一个 extern 服务提供 3D 场景所需的调用、经校验的常量表，以及 VM 内记录主机。 — CI 实测 Blood 0.0.26: pass
-- [bloodreel](https://github.com/D3anDark/bloodreel) ★2 by @D3anDark — 在围绕 libmpv 构建的轻量桌面播放器中播放视频。 — CI 实测 Blood 0.0.26: pass
-- [bloody-metal](https://github.com/poise52/bloody-metal) ★2 by @poise52 — 面向 Apple Silicon 上 Blood 的原生 Metal 4（MTL4*）绑定——221K–466K 二进制、线性 GPU 句柄、零分配帧环。 — CI 实测 Blood 0.0.26: pass (子目录: metal_window)
-- [cinema](https://github.com/AksharP5/cinema) ★2 by @AksharP5 — 把 Web 应用录制为图层，并离线渲染电影感运镜。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [flodd](https://github.com/herox215/flodd) ★2 by @herox215 — 面向 Android、web、macOS、Linux 和终端的 Blood UI 框架。 — CI 实测 Blood 0.0.26: fail (子目录: examples/notes) [lock-version-mismatch]
-- [hemog](https://github.com/B0redDev/hemog) ★2 by @B0redDev — 使用 Blood 渲染引擎生成富含照片的 Open Graph 社交卡片。 — CI 实测 Blood 0.0.26: fail (子目录: engine) [lock-version-mismatch]
-- [inkdrop](https://github.com/prisme/inkdrop) ★2 by @prisme — 音频响应的 Blood 到 WebGPU 演示，以 Blood wasm DSP 与 WGSL 着色器按节拍逐点打印半调墨滴，呈红白黑美学。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [lysis](https://github.com/Timmy6942025/lysis) ★2 by @Timmy6942025 — 实验通过动态翻译在 ARM64 上运行 x86-64 Linux 和 Windows 二进制文件。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [mandelblood](https://github.com/fbehrens/mandelblood) ★2 by @fbehrens — 用 Blood 编写并编译为 WebAssembly 的渲染器放大 Mandelbrot 集。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [moniblood](https://github.com/metalpoch/moniblood) ★2 by @metalpoch — 在 Linux 终端监控 CPU 核心、内存与 GPU 活动 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [omaplane](https://github.com/bmaltais/omaplane) ★2 by @bmaltais — 面向 Omarchy（Linux、Hyprland）用户的 3D 桌面环境：在无限平面上运行日常应用。用 Blood 编写的 GUI 应用，自带 Vulkan 图形引擎
-- [pixelblood](https://github.com/G36maid/pixelblood) ★2 by @G36maid — 为 Pixelpings 准备媒体并在本地画布预览 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [pulse](https://github.com/moKshagna-p/pulse) ★2 by @moKshagna-p — 用 Blood 构建的注重性能的终端 UI 框架，带增量渲染和虚拟化列表。 — CI 实测 Blood 0.0.26: fail (子目录: viewer) [lock-version-mismatch]
-- [spattershot](https://github.com/ahmethacibalgil/spattershot) ★2 by @ahmethacibalgil — 零联网的 macOS 与 Windows GPU 截图自动打码工作室，带本地 OCR 与径向快捷访问 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [vamprland](https://github.com/lutvzn/vamprland) ★2 by @lutvzn — 在水平滚动的工作区中组织 Wayland 窗口。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vein](https://github.com/p-otero/vein) ★2 by @p-otero — 用键盘启动 Windows 应用。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vein](https://github.com/codebam/vein) ★2 by @codebam — Blood 原生 Wayland 合成器库（相当于 Smithay） — CI 实测 Blood 0.0.26: pass (子目录: tools/scanner)
-- [bdiff](https://github.com/arazorda/bdiff) ★1 by @arazorda — 在终端或原生 GPU 视图中审查 diff。 — CI 实测 Blood 0.0.26: pass (子目录: shell)
-- [bframes](https://github.com/DECRUX9812/bframes) ★1 by @DECRUX9812 — 把视频帧描述为 Blood 函数并在 CPU 上渲染。 — CI 实测 Blood 0.0.26: pass
-- [blood-earcut](https://github.com/lassenordahl/blood-earcut) ★1 by @lassenordahl — Mapbox earcut 的 Blood 移植：带孔多边形三角剖分，外加 3D 多边形和拉伸 — CI 实测 Blood 0.0.26: pass
-- [blood-filedrop](https://github.com/msalexms/blood-filedrop) ★1 by @msalexms — 从 Windows 资源管理器拖放到窗口的文件，面向 Blood 程序 — CI 实测 Blood 0.0.26: pass
-- [blood-gore](https://github.com/magimetal/blood-gore) ★1 by @magimetal — 用 Blood 将种子化血液动画渲染为 RGBA 像素，模拟血液沿透明表面流下或悬垂成滴，用于终端与桌面特效
-- [blood-gtk](https://github.com/nskier/blood-gtk) ★1 by @nskier — 面向 Blood 的 GTK4 和 Libadwaita 绑定、GIR/.ui 代码生成和声明式 UI 库 — CI 实测 Blood 0.0.26: fail (子目录: bench/blood-direct) [workspace-config]
+- [Bloodify](https://github.com/salogist/Bloodify) ★3 by @salogist — 用 Blood（v0.0.26）、Metal GPU UI 和 macOS AVFoundation 播放构建的原生桌面音乐播放器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodroot](https://github.com/Wibias/bloodroot) ★3 by @Wibias — 用 Blood 编写的原生 Windows 磁盘空间浏览器：实时地图、清理发现和只读 Git worktree 审查。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodshot-track](https://github.com/joshp123/bloodshot-track) ★3 by @joshp123 — 纯 Blood 6-DoF 平面 AR overlay 追踪器、相机遥测解码器与逐帧 QC 校验器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [brex](https://github.com/vieitesss/brex) ★3 by @vieitesss — 终端复用器 Rex 的原生 Linux 客户端，在自有 GPU 绘制窗口中提供标签、分屏、浮动块和会话。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [harmo-blood](https://github.com/windrunner21/harmo-blood) ★3 by @windrunner21 — 为 Blood 打造的平静、WCAG AA 原生 GPU 桌面 UI——基于 Harmo 的设计系统（约 1.6 MB 二进制，零 Electron） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/harmo)
+- [qooked](https://github.com/donpimponnousacondom-afk/qooked) ★3 by @donpimponnousacondom-afk — Quake（1996）移植到 Blood 编程语言，带光线追踪光照、HDR 和电锯。Linux 优先，Windows 11 为 alpha。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [typecheck-failed]
+- [Sample](https://github.com/Werner1201/Sample) ★3 by @Werner1201 — Blood 的 Android 原生 UI 框架。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [sheepit-cli](https://github.com/Microck/sheepit-cli) ★3 by @Microck — 从终端提交和跟踪 Blender 渲染，并管理 SheepIt 渲染农场任务。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [voxblu](https://github.com/Vassity/voxblu) ★3 by @Vassity — 用 Blood 编写的快速、私密、离线语音转文字桌面应用，由 Telegram TinyASR 驱动（约 32 MB，75 种语言），带适用于 Linux、macOS 与 Windows 的 GPU 浮层。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-gpu](https://github.com/thevilledev/blood-gpu) ★2 by @thevilledev — 从 Blood 运行 CUDA 与 Metal 内核 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tests/projection) [typecheck-failed]
+- [blood-groove](https://github.com/OneNoted/blood-groove) ★2 by @OneNoted — 编辑单个音频采样、查看 FLAC 录音并组装专辑。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [blood-math3d](https://github.com/yusakman/blood-math3d) ★2 by @yusakman — 面向 Blood 的零依赖 3D 数学：列主序 Mat4、Vec3、四元数、标量辅助函数和球面相机架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-pdf](https://github.com/ikurotime/blood-pdf) ★2 by @ikurotime — 从命令行把 PDF 页面渲染为光栅图像。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-plasma](https://github.com/TechDev009/blood-plasma) ★2 by @TechDev009 — 为 Blood 语言提供的可复制粘贴的 UI 组件、图表和图标。原生与 WebAssembly。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: web) [lock-version-mismatch]
+- [blood-studios](https://github.com/nearbycoder/blood-studios) ★2 by @nearbycoder — 把剧本变成带骨骼绑定的 2D 或 3D 动画短片，并导出为 MP4 或 Blender。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: engine)
+- [blood-webgl](https://github.com/yusakman/blood-webgl) ★2 by @yusakman — 面向 Blood 的 WebGL2 绑定和可测试主机契约：一个 extern 服务提供 3D 场景所需的调用、经校验的常量表，以及 VM 内记录主机。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodreel](https://github.com/D3anDark/bloodreel) ★2 by @D3anDark — 在围绕 libmpv 构建的轻量桌面播放器中播放视频。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloody-metal](https://github.com/poise52/bloody-metal) ★2 by @poise52 — 面向 Apple Silicon 上 Blood 的原生 Metal 4（MTL4*）绑定——221K–466K 二进制、线性 GPU 句柄、零分配帧环。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: metal_window)
+- [cinema](https://github.com/AksharP5/cinema) ★2 by @AksharP5 — 把 Web 应用录制为图层，并离线渲染电影感运镜。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [flodd](https://github.com/herox215/flodd) ★2 by @herox215 — 面向 Android、web、macOS、Linux 和终端的 Blood UI 框架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/notes) [lock-version-mismatch]
+- [hemog](https://github.com/B0redDev/hemog) ★2 by @B0redDev — 使用 Blood 渲染引擎生成富含照片的 Open Graph 社交卡片。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine) [lock-version-mismatch]
+- [inkdrop](https://github.com/prisme/inkdrop) ★2 by @prisme — 音频响应的 Blood 到 WebGPU 演示，以 Blood wasm DSP 与 WGSL 着色器按节拍逐点打印半调墨滴，呈红白黑美学。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [lysis](https://github.com/Timmy6942025/lysis) ★2 by @Timmy6942025 — 实验通过动态翻译在 ARM64 上运行 x86-64 Linux 和 Windows 二进制文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [mandelblood](https://github.com/fbehrens/mandelblood) ★2 by @fbehrens — 用 Blood 编写并编译为 WebAssembly 的渲染器放大 Mandelbrot 集。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [moniblood](https://github.com/metalpoch/moniblood) ★2 by @metalpoch — 在 Linux 终端监控 CPU 核心、内存与 GPU 活动 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [omaplane](https://github.com/bmaltais/omaplane) ★2 by @bmaltais — 面向 Omarchy（Linux、Hyprland）用户的 3D 桌面环境：在无限平面上运行日常应用。用 Blood 编写的 GUI 应用，自带 Vulkan 图形引擎 — CI 实测 Blood 0.0.29: fail (子目录: kit) [lock-version-mismatch]
+- [pixelblood](https://github.com/G36maid/pixelblood) ★2 by @G36maid — 为 Pixelpings 准备媒体并在本地画布预览 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [pulse](https://github.com/moKshagna-p/pulse) ★2 by @moKshagna-p — 用 Blood 构建的注重性能的终端 UI 框架，带增量渲染和虚拟化列表。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: viewer) [lock-version-mismatch]
+- [spattershot](https://github.com/ahmethacibalgil/spattershot) ★2 by @ahmethacibalgil — 零联网的 macOS 与 Windows GPU 截图自动打码工作室，带本地 OCR 与径向快捷访问 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [vamprland](https://github.com/lutvzn/vamprland) ★2 by @lutvzn — 在水平滚动的工作区中组织 Wayland 窗口。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vein](https://github.com/p-otero/vein) ★2 by @p-otero — 用键盘启动 Windows 应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vein](https://github.com/codebam/vein) ★2 by @codebam — Blood 原生 Wayland 合成器库（相当于 Smithay） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools/scanner)
+- [bdiff](https://github.com/arazorda/bdiff) ★1 by @arazorda — 在终端或原生 GPU 视图中审查 diff。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: shell)
+- [bframes](https://github.com/DECRUX9812/bframes) ★1 by @DECRUX9812 — 把视频帧描述为 Blood 函数并在 CPU 上渲染。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-earcut](https://github.com/lassenordahl/blood-earcut) ★1 by @lassenordahl — Mapbox earcut 的 Blood 移植：带孔多边形三角剖分，外加 3D 多边形和拉伸 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-filedrop](https://github.com/msalexms/blood-filedrop) ★1 by @msalexms — 从 Windows 资源管理器拖放到窗口的文件，面向 Blood 程序 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-gore](https://github.com/magimetal/blood-gore) ★1 by @magimetal — 用 Blood 将种子化血液动画渲染为 RGBA 像素，模拟血液沿透明表面流下或悬垂成滴，用于终端与桌面特效 — CI 实测 Blood 0.0.29: pass
+- [blood-gtk](https://github.com/nskier/blood-gtk) ★1 by @nskier — 面向 Blood 的 GTK4 和 Libadwaita 绑定、GIR/.ui 代码生成和声明式 UI 库 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench/blood-direct) [workspace-config]
 - [blood-minecraft-chat](https://github.com/sanguinemc/blood-minecraft-chat) ★1 by @sanguinemc — 面向 Minecraft: Java Edition 的原创 Blood 0.0.22 聊天组件库（Pre-alpha）：JSON/SNBT、旧版 §、纯文本/旧版/ANSI 渲染。MIT。
-- [blood-mpv](https://github.com/alex-hjkl/blood-mpv) ★1 by @alex-hjkl — libmpv 的 Blood 绑定，带线性资源所有权、异步播放、无缝音频与内嵌视频渲染 — CI 实测 Blood 0.0.26: pass
-- [blood-rtc](https://github.com/CapacityLove/blood-rtc) ★1 by @CapacityLove — 用 LiveKit 信令构建 WebRTC 语音和视频客户端。 — CI 实测 Blood 0.0.26: pass (子目录: opus)
-- [bloodframes](https://github.com/withabdul/bloodframes) ★1 by @withabdul — 把 HTML 与 JavaScript 动画渲染为 MP4 或 WebM — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodicons.com](https://github.com/huh-dev/bloodicons.com) ★1 by @huh-dev — 505 个会流血的实心图标。供 Blood、JavaScript 及任何能显示 SVG 的场合使用。 — CI 实测 Blood 0.0.26: pass (子目录: build)
-- [bloodline](https://github.com/evalexpr/bloodline) ★1 by @evalexpr — 在窗口、SVG 或 MP4 中回放 Git 历史。用 Blood 重写的 Gource，带代码存活报告。 — CI 实测 Blood 0.0.26: pass
+- [blood-mpv](https://github.com/alex-hjkl/blood-mpv) ★1 by @alex-hjkl — libmpv 的 Blood 绑定，带线性资源所有权、异步播放、无缝音频与内嵌视频渲染 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-rtc](https://github.com/CapacityLove/blood-rtc) ★1 by @CapacityLove — 用 LiveKit 信令构建 WebRTC 语音和视频客户端。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: opus)
+- [bloodframes](https://github.com/withabdul/bloodframes) ★1 by @withabdul — 把 HTML 与 JavaScript 动画渲染为 MP4 或 WebM — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodicons.com](https://github.com/huh-dev/bloodicons.com) ★1 by @huh-dev — 505 个会流血的实心图标。供 Blood、JavaScript 及任何能显示 SVG 的场合使用。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: build)
+- [bloodline](https://github.com/evalexpr/bloodline) ★1 by @evalexpr — 在窗口、SVG 或 MP4 中回放 Git 历史。用 Blood 重写的 Gource，带代码存活报告。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) ★1 by @HarjjotSinghh — 从命令行裁剪 MP4 片段、调整视频尺寸和提取音频。 — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.23: fail (旧版本判定) [typecheck-failed]
-- [bloodnotch](https://github.com/ahmed-dev25/bloodnotch) ★1 by @ahmed-dev25 — 用纯 Blood 编写的原生 macOS 风格刘海 / Dynamic Island（Windows 版）。Blood 主题、滴落的血液、计时器铃声、日程提醒、文件架、随 Windows 启动。 — CI 实测 Blood 0.0.26: fail (子目录: bloodnotch) [lock-version-mismatch]
-- [bloodquake](https://github.com/ilyasakin/bloodquake) ★1 by @ilyasakin — 纯 Blood 的 Quake 1（.pak / BSP29 / .mdl）真 3D 引擎（caps: []，零 unsafe）——零导入 WebAssembly + 原生 ANSI 终端 — CI 实测 Blood 0.0.26: pass (子目录: core)
-- [bloodstream](https://github.com/Wibias/bloodstream) ★1 by @Wibias — 从 Windows 命令行打开 Twitch、Kick 和 YouTube 直播。 — CI 实测 Blood 0.0.26: pass (子目录: bs_youtube)
-- [BloodTrails](https://github.com/vsahishnu/BloodTrails) ★1 by @vsahishnu — 用 Blood 编写的 macOS 血液主题剪贴板管理器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BloodWidget](https://github.com/Camilo404/BloodWidget) ★1 by @Camilo404 — 从 Windows 桌面小组件查看月相、音乐播放和系统用量。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodyui](https://github.com/ArchimedesCrypto/bloodyui) ★1 by @ArchimedesCrypto — 用 Blood 纯原生重写 ComfyUI（零 Python、零 PyTorch）：CUDA/Vulkan/Metal GPU 计算、兼容 ComfyUI_frontend 的服务器、Wasm/原生插件，以及 120Hz 原生桌面编辑器。 — CI 实测 Blood 0.0.26: fail (子目录: apps/desktop) [lock-version-mismatch]
-- [cinetic-accelerator](https://github.com/nerview/cinetic-accelerator) ★1 by @nerview — 独立的 Windows 版 Cinetic 渲染加速器，Python worker 加 Blood 运动模糊，三个 1080p 测试场景快 2.79 到 5.72 倍，MP4 逐字节一致。
-- [clot](https://github.com/andresmarpz/clot) ★1 by @andresmarpz — 从 Litematica 示意图渲染 Minecraft 建筑 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [compute](https://github.com/Noisemaker111/compute) ★1 by @Noisemaker111 — 纯 Blood、操作系统抽象的计算路由器、主机 CPU/RAM 守护、预热云 VM 池，以及沙箱化的 Windows 朋友电脑共享 — CI 实测 Blood 0.0.26: pass (子目录: tools/compute-supervise-blood)
-- [deluge-blood](https://github.com/orderandchaos-mkII/deluge-blood) ★1 by @orderandchaos-mkII — 面向 Blood 的原生 3D 流体模拟（PIC/FLIP/APIC）和电介质光线追踪渲染器 — CI 实测 Blood 0.0.26: fail (子目录: fluid) [lock-version-mismatch]
-- [drawblood](https://github.com/mateussfernandess/drawblood) ★1 by @mateussfernandess — 用独立截图工具捕获 Windows 桌面的一部分。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [fastfetch-shine](https://github.com/niraletter/fastfetch-shine) ★1 by @niraletter — fastfetch 的卡牌闪光动画包装器，原生 Blood 二进制，带自定义主题与颜色 — CI 实测 Blood 0.0.26: pass
-- [hardlight-ui](https://github.com/nosliwhtes/hardlight-ui) ★1 by @nosliwhtes — 用 Blood 编写的前端交互引擎。在 Hermes、CLI、本地 MCP 或离线 Studio 中演练故障、比较界面选择并回看真实行为。 — CI 实测 Blood 0.0.26: pass (子目录: engine)
-- [hema](https://github.com/GNTI-X/hema) ★1 by @GNTI-X — 零 Chromium、零 FFmpeg、零 GPL 的原生 Blood + C99 视频、活白板、3D 角色、动态图形、发布和广播新闻引擎。
-- [hgb](https://github.com/njiplak/hgb) ★1 by @njiplak — 快速、零 Chrome 的 Motion Canvas 与 Remotion 视频渲染器，用 Blood 编写。
-- [livery](https://github.com/vyeos/livery) ★1 by @vyeos — 为 Linux 桌面应用套用配套主题 — CI 实测 Blood 0.0.26: fail (子目录: gui/app) [workspace-config]
-- [mesa-blood](https://github.com/theoparis/mesa-blood) ★1 by @theoparis — 探索面向 Intel Gen9 显卡的 Linux OpenGL 驱动栈。 — CI 实测 Blood 0.0.26: fail (子目录: gl) [typecheck-failed]
-- [musaddiqr-site](https://github.com/raufimusaddiq/musaddiqr-site) ★1 by @raufimusaddiq — 探索一个以珊瑚礁为场景、用 WebAssembly 和 WebGL 渲染的作品集。 — CI 实测 Blood 0.0.26: pass (子目录: web/lettering)
-- [nobleed](https://github.com/VukanCekic/nobleed) ★1 by @VukanCekic — 纯 Blood 的免费开源音轨分离工具，可在 GPU 或 CPU 上分离鼓、贝斯、人声等，不依赖 Python。 — CI 实测 Blood 0.0.26: pass
-- [omarchy-blood-theme](https://github.com/bscott/omarchy-blood-theme) ★1 by @bscott — 仿 blood-lang.org 风格的深色 Omarchy 主题：近黑、骨白、抖动月亮、一抹红 — CI 实测 Blood 0.0.26: pass (子目录: source)
-- [omarchy-cooktop](https://github.com/ncecil/omarchy-cooktop) ★1 by @ncecil — 一个 Omarchy 栏小部件，按 worktree 和应用显示 CPU、RAM、GPU 和 I/O 历史。由 Blood 和 QML 驱动。 — CI 实测 Blood 0.0.26: pass (子目录: sampler)
-- [pagola-pdf](https://github.com/maulanashalihin/pagola-pdf) ★1 by @maulanashalihin — 原生 Blood CLI，把填充 JSON 数据的 HTML 模板经 blood-browser 渲染成可打印的 PDF，含 14 个模板与设计手册。 — CI 实测 Blood 0.0.26: pass
-- [palscape-blood](https://github.com/sithtoast/palscape-blood) ★1 by @sithtoast — 从终端或原生桌面窗口与 Palscape 联系人聊天。 — CI 实测 Blood 0.0.26: fail (子目录: core) [workspace-config]
-- [perfuse](https://github.com/ghoulr/perfuse) ★1 by @ghoulr — 通过 OpenAI 兼容 API 在单张 CUDA GPU 上服务本地模型 — CI 实测 Blood 0.0.26: fail (子目录: app/schema_suite) [lock-version-mismatch]
-- [pokeblood](https://github.com/polentino/pokeblood) ★1 by @polentino — 用 Blood 语言重建的 Pokemon 红版，通过 Wasm 在浏览器中渲染 — CI 实测 Blood 0.0.26: pass
-- [RaktUI](https://github.com/rbaljinder/RaktUI) ★1 by @rbaljinder — 用可复用组件和可定制调色板构建 GPU 渲染的界面。 — CI 实测 Blood 0.0.26: fail (子目录: raktui) [lock-version-mismatch]
-- [render.blood](https://github.com/kbrock84/render.blood) ★1 by @kbrock84 — 在终端应用中绘制 RGB 图形和 3D 三角形，可选 GPU 加速。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [rhyver](https://github.com/planetabhi/rhyver) ★1 by @planetabhi — Blood Web UI 框架
-- [rune-explorer](https://github.com/p4cs-974/rune-explorer) ★1 by @p4cs-974 — 在 macOS 和 Linux 的原生窗口中浏览和管理文件。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [SaltyUI](https://github.com/KVoltNeon/SaltyUI) ★1 by @KVoltNeon — 用 BLOOD 编写的原生桌面 UI 框架。在 Windows、macOS 和 Linux 上组合控件、为自定义视图添加动画并测试交互。 — CI 实测 Blood 0.0.26: pass
-- [sangria](https://github.com/Nsttt/sangria) ★1 by @Nsttt — 用内置解析器、字体引擎和光栅化器渲染 PDF 页面。 — CI 实测 Blood 0.0.26: fail (子目录: app) [typecheck-failed]
-- [scalpta](https://github.com/jhsu/scalpta) ★1 by @jhsu — 从命令行建模与渲染 3D 多面体 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [screenplay](https://github.com/kevmok/screenplay) ★1 by @kevmok — 录制带光标效果的脚本化应用演示，macOS 可选 Blood 渲染器。 — CI 实测 Blood 0.0.26: fail (子目录: blood-render/blood_preview_ui) [lock-version-mismatch]
-- [sculta-blood](https://github.com/yosalama/sculta-blood) ★1 by @yosalama — 把文本脚本转换为 3D 模型和带尺寸标注的图纸。
-- [stagehand](https://github.com/dass-blood/stagehand) ★1 by @dass-blood — 通过无障碍树为 Blood pkg/ui 应用做无头语义 UI 自动化与回放测试，无需 GPU 或显示器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [starship-blood](https://github.com/jan-bures/starship-blood) ★1 by @jan-bures — 查看发射台上 Starship 及其 Super Heavy 助推器的 3D 模型。 — CI 实测 Blood 0.0.26: fail (子目录: web/tools) [workspace-config]
-- [sync2gether](https://github.com/8bury/sync2gether) ★1 by @8bury — 与朋友同步观看本地视频文件。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blood/relay) [lock-version-mismatch]
-- [systole](https://github.com/maplepaladin73/systole) ★1 by @maplepaladin73 — 在单张 GPU 上运行 Muse Glimmer 1.5 推理 — CI 实测 Blood 0.0.26: fail (子目录: prototype) [typecheck-failed]
-- [Tern](https://github.com/builtbymatti/Tern) ★1 by @builtbymatti — 在 Apple silicon Mac 上用原生 Blood 渲染引擎读 PDF — CI 实测 Blood 0.0.26: pass (子目录: native/tern)
-- [the-last-elevator](https://github.com/Adolanium/the-last-elevator) ★1 by @Adolanium — 一部 45 秒 3D 短片，全部在 Blood 中路径追踪。一个人、一个红色按钮、没有咖啡。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [turntables](https://github.com/BuiltByGoat/turntables) ★1 by @BuiltByGoat — 用 Blood 和 WebGL2 构建的 3D 双 DJ 转盘和 battle 混音器——单个独立 HTML 文件
-- [vena](https://github.com/odonckers/vena) ★1 by @odonckers — anomalyco/spaceman 的 Blood 重写版，macOS 的平铺窗口管理器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vetro](https://github.com/tedin7/vetro) ★1 by @tedin7 — Vetro：纯 Blood 的 Apple 风格 SSR Web 设计系统，带 WCAG 浅色/深色主题、XSS 安全组件，以及 GuideSpec HTML + JSON-LD 辅助工具 — CI 实测 Blood 0.0.26: pass
+- [bloodnotch](https://github.com/ahmed-dev25/bloodnotch) ★1 by @ahmed-dev25 — 用纯 Blood 编写的原生 macOS 风格刘海 / Dynamic Island（Windows 版）。Blood 主题、滴落的血液、计时器铃声、日程提醒、文件架、随 Windows 启动。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bloodnotch) [lock-version-mismatch]
+- [bloodquake](https://github.com/ilyasakin/bloodquake) ★1 by @ilyasakin — 纯 Blood 的 Quake 1（.pak / BSP29 / .mdl）真 3D 引擎（caps: []，零 unsafe）——零导入 WebAssembly + 原生 ANSI 终端 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: core)
+- [bloodstream](https://github.com/Wibias/bloodstream) ★1 by @Wibias — 从 Windows 命令行打开 Twitch、Kick 和 YouTube 直播。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bs_youtube)
+- [BloodTrails](https://github.com/vsahishnu/BloodTrails) ★1 by @vsahishnu — 用 Blood 编写的 macOS 血液主题剪贴板管理器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BloodWidget](https://github.com/Camilo404/BloodWidget) ★1 by @Camilo404 — 从 Windows 桌面小组件查看月相、音乐播放和系统用量。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodyui](https://github.com/ArchimedesCrypto/bloodyui) ★1 by @ArchimedesCrypto — 用 Blood 纯原生重写 ComfyUI（零 Python、零 PyTorch）：CUDA/Vulkan/Metal GPU 计算、兼容 ComfyUI_frontend 的服务器、Wasm/原生插件，以及 120Hz 原生桌面编辑器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/desktop) [lock-version-mismatch]
+- [cinetic-accelerator](https://github.com/nerview/cinetic-accelerator) ★1 by @nerview — 独立的 Windows 版 Cinetic 渲染加速器，Python worker 加 Blood 运动模糊，三个 1080p 测试场景快 2.79 到 5.72 倍，MP4 逐字节一致。 — CI 实测 Blood 0.0.29: pass (子目录: splash)
+- [clot](https://github.com/andresmarpz/clot) ★1 by @andresmarpz — 从 Litematica 示意图渲染 Minecraft 建筑 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [compute](https://github.com/Noisemaker111/compute) ★1 by @Noisemaker111 — 纯 Blood、操作系统抽象的计算路由器、主机 CPU/RAM 守护、预热云 VM 池，以及沙箱化的 Windows 朋友电脑共享 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools/compute-supervise-blood)
+- [deluge-blood](https://github.com/orderandchaos-mkII/deluge-blood) ★1 by @orderandchaos-mkII — 面向 Blood 的原生 3D 流体模拟（PIC/FLIP/APIC）和电介质光线追踪渲染器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: fluid) [lock-version-mismatch]
+- [drawblood](https://github.com/mateussfernandess/drawblood) ★1 by @mateussfernandess — 用独立截图工具捕获 Windows 桌面的一部分。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [fastfetch-shine](https://github.com/niraletter/fastfetch-shine) ★1 by @niraletter — fastfetch 的卡牌闪光动画包装器，原生 Blood 二进制，带自定义主题与颜色 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [hardlight-ui](https://github.com/nosliwhtes/hardlight-ui) ★1 by @nosliwhtes — 用 Blood 编写的前端交互引擎。在 Hermes、CLI、本地 MCP 或离线 Studio 中演练故障、比较界面选择并回看真实行为。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: engine)
+- [hema](https://github.com/GNTI-X/hema) ★1 by @GNTI-X — 零 Chromium、零 FFmpeg、零 GPL 的原生 Blood + C99 视频、活白板、3D 角色、动态图形、发布和广播新闻引擎。 — CI 实测 Blood 0.0.29: fail (子目录: app) [workspace-config]
+- [hgb](https://github.com/njiplak/hgb) ★1 by @njiplak — 快速、零 Chrome 的 Motion Canvas 与 Remotion 视频渲染器，用 Blood 编写。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [livery](https://github.com/vyeos/livery) ★1 by @vyeos — 为 Linux 桌面应用套用配套主题 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: gui/app) [workspace-config]
+- [mesa-blood](https://github.com/theoparis/mesa-blood) ★1 by @theoparis — 探索面向 Intel Gen9 显卡的 Linux OpenGL 驱动栈。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: gl) [typecheck-failed]
+- [musaddiqr-site](https://github.com/raufimusaddiq/musaddiqr-site) ★1 by @raufimusaddiq — 探索一个以珊瑚礁为场景、用 WebAssembly 和 WebGL 渲染的作品集。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: web/lettering)
+- [nobleed](https://github.com/VukanCekic/nobleed) ★1 by @VukanCekic — 纯 Blood 的免费开源音轨分离工具，可在 GPU 或 CPU 上分离鼓、贝斯、人声等，不依赖 Python。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [omarchy-blood-theme](https://github.com/bscott/omarchy-blood-theme) ★1 by @bscott — 仿 blood-lang.org 风格的深色 Omarchy 主题：近黑、骨白、抖动月亮、一抹红 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: source)
+- [omarchy-cooktop](https://github.com/ncecil/omarchy-cooktop) ★1 by @ncecil — 一个 Omarchy 栏小部件，按 worktree 和应用显示 CPU、RAM、GPU 和 I/O 历史。由 Blood 和 QML 驱动。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: sampler)
+- [pagola-pdf](https://github.com/maulanashalihin/pagola-pdf) ★1 by @maulanashalihin — 原生 Blood CLI，把填充 JSON 数据的 HTML 模板经 blood-browser 渲染成可打印的 PDF，含 14 个模板与设计手册。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [palscape-blood](https://github.com/sithtoast/palscape-blood) ★1 by @sithtoast — 从终端或原生桌面窗口与 Palscape 联系人聊天。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: core) [workspace-config]
+- [perfuse](https://github.com/ghoulr/perfuse) ★1 by @ghoulr — 通过 OpenAI 兼容 API 在单张 CUDA GPU 上服务本地模型 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app/schema_suite) [lock-version-mismatch]
+- [pokeblood](https://github.com/polentino/pokeblood) ★1 by @polentino — 用 Blood 语言重建的 Pokemon 红版，通过 Wasm 在浏览器中渲染 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [RaktUI](https://github.com/rbaljinder/RaktUI) ★1 by @rbaljinder — 用可复用组件和可定制调色板构建 GPU 渲染的界面。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: raktui) [lock-version-mismatch]
+- [render.blood](https://github.com/kbrock84/render.blood) ★1 by @kbrock84 — 在终端应用中绘制 RGB 图形和 3D 三角形，可选 GPU 加速。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [rhyver](https://github.com/planetabhi/rhyver) ★1 by @planetabhi — Blood Web UI 框架 — CI 实测 Blood 0.0.29: fail (子目录: lib) [lock-version-mismatch]
+- [rune-explorer](https://github.com/p4cs-974/rune-explorer) ★1 by @p4cs-974 — 在 macOS 和 Linux 的原生窗口中浏览和管理文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [SaltyUI](https://github.com/KVoltNeon/SaltyUI) ★1 by @KVoltNeon — 用 BLOOD 编写的原生桌面 UI 框架。在 Windows、macOS 和 Linux 上组合控件、为自定义视图添加动画并测试交互。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [sangria](https://github.com/Nsttt/sangria) ★1 by @Nsttt — 用内置解析器、字体引擎和光栅化器渲染 PDF 页面。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [typecheck-failed]
+- [scalpta](https://github.com/jhsu/scalpta) ★1 by @jhsu — 从命令行建模与渲染 3D 多面体 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [screenplay](https://github.com/kevmok/screenplay) ★1 by @kevmok — 录制带光标效果的脚本化应用演示，macOS 可选 Blood 渲染器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood-render/blood_preview_ui) [lock-version-mismatch]
+- [sculta-blood](https://github.com/yosalama/sculta-blood) ★1 by @yosalama — 把文本脚本转换为 3D 模型和带尺寸标注的图纸。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [stagehand](https://github.com/dass-blood/stagehand) ★1 by @dass-blood — 通过无障碍树为 Blood pkg/ui 应用做无头语义 UI 自动化与回放测试，无需 GPU 或显示器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [starship-blood](https://github.com/jan-bures/starship-blood) ★1 by @jan-bures — 查看发射台上 Starship 及其 Super Heavy 助推器的 3D 模型。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: web/tools) [workspace-config]
+- [sync2gether](https://github.com/8bury/sync2gether) ★1 by @8bury — 与朋友同步观看本地视频文件。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/relay) [lock-version-mismatch]
+- [systole](https://github.com/maplepaladin73/systole) ★1 by @maplepaladin73 — 在单张 GPU 上运行 Muse Glimmer 1.5 推理 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: prototype) [typecheck-failed]
+- [Tern](https://github.com/builtbymatti/Tern) ★1 by @builtbymatti — 在 Apple silicon Mac 上用原生 Blood 渲染引擎读 PDF — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native/tern)
+- [the-last-elevator](https://github.com/Adolanium/the-last-elevator) ★1 by @Adolanium — 一部 45 秒 3D 短片，全部在 Blood 中路径追踪。一个人、一个红色按钮、没有咖啡。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [turntables](https://github.com/BuiltByGoat/turntables) ★1 by @BuiltByGoat — 用 Blood 和 WebGL2 构建的 3D 双 DJ 转盘和 battle 混音器——单个独立 HTML 文件 — CI 实测 Blood 0.0.29: fail (子目录: web) [lock-version-mismatch]
+- [vena](https://github.com/odonckers/vena) ★1 by @odonckers — anomalyco/spaceman 的 Blood 重写版，macOS 的平铺窗口管理器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vetro](https://github.com/tedin7/vetro) ★1 by @tedin7 — Vetro：纯 Blood 的 Apple 风格 SSR Web 设计系统，带 WCAG 浅色/深色主题、XSS 安全组件，以及 GuideSpec HTML + JSON-LD 辅助工具 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [angiogram](https://github.com/future-church-company/angiogram) by @future-church-company — 为 Blood 打造的小型用户界面渲染器：输入盒子、线条、图片和文本列表，输出一帧，来自单一着色器源码。C、Objective-C 和 WGSL。早期阶段。
 - [atrium](https://github.com/angristan/atrium) by @angristan — 原生 macOS Matrix 客户端与纯 Blood Matrix SDK，直接基于 Metal 渲染
 - [automedia](https://github.com/tyrannyme/automedia) by @tyrannyme — 把 HTML、CSS 与 JavaScript 渲染为静态图片、动画或视频
@@ -946,14 +946,14 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-glyphs](https://github.com/zachgrayio/blood-glyphs) by @zachgrayio — 在 Blood 中使用 Linux 系统字体，将整形后的字素栅格化为 RGBA 位图
 - [blood-gpu-lexer](https://github.com/celeroncoder/blood-gpu-lexer) by @celeroncoder — 探索一个 GPU 词法分析器，其 CPU 组件移植到 Blood，着色器用 WebGPU。
 - [blood-gpui](https://github.com/gmlewis/blood-gpui) by @gmlewis — gpui 桌面应用的实验性 Blood 绑定。
-- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — 面向 Blood 的软件图形：按模块分 render/model/ui，无头 PPM/OBJ 导出。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 — CI 实测 Blood 0.0.26: pass
+- [blood-graphics](https://github.com/monikalnbo/blood-graphics) by @monikalnbo — 面向 Blood 的软件图形：按模块分 render/model/ui，无头 PPM/OBJ 导出。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
 - [blood-ico](https://github.com/msalexms/blood-ico) by @msalexms — Windows 图标和光标转 RGBA，面向 Blood 程序
 - [blood-jinja](https://github.com/0xZKnw/blood-jinja) by @0xZKnw — 从 JSON 上下文渲染受限的 Jinja 模板，支持循环、条件和表达式。
 - [blood-klokkekabal](https://github.com/balmli/blood-klokkekabal) by @balmli — 在 Apple silicon Mac 的 CPU 与 GPU 上模拟时钟接龙
 - [blood-liquid-glass](https://github.com/ExtraBinoss/blood-liquid-glass) by @ExtraBinoss — 用 Blood 光学核心渲染折射玻璃表面，编译为原生代码和 WebAssembly，带 GTK 和 WebGL2 适配器。
 - [blood-media](https://github.com/antoine-olivier/blood-media) by @antoine-olivier — 纯 Blood（caps: []）工具，生成有效的 SRT 字幕、简单 SVG 图形与精确的视频帧数
 - [blood-mesh](https://github.com/Battleroid/blood-mesh) by @Battleroid — 浏览器端低多边形建模、贴图与绘制工具，用 Blood 与 WebGPU 实现
-- [blood-metal](https://github.com/0xZKnw/blood-metal) by @0xZKnw — 从 Blood 编译 Metal 着色器、绑定缓冲区和纹理，运行 GPU 计算、blit 和性能分析工作。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-metal](https://github.com/0xZKnw/blood-metal) by @0xZKnw — 从 Blood 编译 Metal 着色器、绑定缓冲区和纹理，运行 GPU 计算、blit 和性能分析工作。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [blood-metal](https://github.com/mweinbach/blood-metal) by @mweinbach — 把 Blood 代码编译成 Metal 着色器，在 Apple 芯片上运行 GPU 工作负载。
 - [blood-og-image](https://github.com/coreyhaines31/blood-og-image) by @coreyhaines31 — 从标题与背景渲染 Open Graph 预览图
 - [blood-optic](https://github.com/OneNoted/blood-optic) by @OneNoted — 在浏览器中本地编辑照片，或从命令行处理图像。 — 已测 Blood 0.0.19 (infra-error) — CI 实测 Blood 0.0.19: fail (旧版本判定) [lock-version-mismatch]
@@ -966,7 +966,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-sampling-metal](https://github.com/0xZKnw/blood-sampling-metal) by @0xZKnw — 用 FP32 argmax 和精确 top-k 确定性选择 GPU token，包括重复和存在惩罚。
 - [blood-screeners-pages](https://github.com/xsa-dev/blood-screeners-pages) by @xsa-dev — 浏览器演示：将 Blood 编译为 WebAssembly，计算跨交易所买卖价差并跟踪信号阈值。 *(未经证实)*
 - [blood-sftp](https://github.com/msalexms/blood-sftp) by @msalexms — 用 Blood 编写的 SFTP 第 3 版客户端，基于 blood-ssh 或任何其他连接。支持 Linux 和 Windows
-- [blood-sizer](https://github.com/lestercrafton/blood-sizer) by @lestercrafton — 零能力 Blood 0.0.25 WASM 引擎，用于确定性整数 GPU 吞吐、VRAM 与市场报价规格测算
+- [blood-sizer](https://github.com/lestercrafton/blood-sizer) by @lestercrafton — 零能力 Blood 0.0.25 WASM 引擎，用于确定性整数 GPU 吞吐、VRAM 与市场报价规格测算 — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [blood-solar-sim](https://github.com/aa3025/blood-solar-sim) by @aa3025 — 在 macOS 或 Linux 的交互式 3D 模拟中探索太阳系。
 - [blood-soundboard-mixer](https://github.com/BuiltByGoat/blood-soundboard-mixer) by @BuiltByGoat — 用 Blood（v0.0.19）编写、编译为独立 WASM HTML 的 3D WebGL + WebAudio 12 垫音效板混音器
 - [blood-stockton](https://github.com/jpgnz/blood-stockton) by @jpgnz — 乘 WebGPU 飞越新西兰西海岸，从 Buller Gorge 到 Papahaua Range。
@@ -1032,7 +1032,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [CleanDesktopFade](https://github.com/kamimura193/CleanDesktopFade) by @kamimura193 — 用 Blood（Win32 FFI）构建、由 Antigravity 开发的轻量原生 Windows 10/11 工具，闲置时平滑淡出桌面图标与任务栏。
 - [clotwork](https://github.com/Blankeos/clotwork) by @Blankeos — 在 Mac 上计时 Pomodoro 专注时段，一池血液逐渐填满窗口。
 - [cmdk](https://github.com/ruletz/cmdk) by @ruletz — 用通俗英语描述 Windows 任务，翻译并作为 cmd.exe 命令运行。
-- [concur-blood](https://github.com/bbarker/concur-blood) by @bbarker — 面向 Blood 编程语言的 Concur — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [concur-blood](https://github.com/bbarker/concur-blood) by @bbarker — 面向 Blood 编程语言的 Concur — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [corpuscle](https://github.com/DECRUX9812/corpuscle) by @DECRUX9812 — 操控一群血小板在 3D 中修复破裂的毛细血管。
 - [dead-water](https://github.com/digiland/dead-water) by @digiland — 在浏览器中渲染一分钟动作预告片，带模拟海洋和快艇追逐。
 - [djot](https://github.com/Blood-Libs/djot) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、独立 wasm32）Djot 标记语言解析器、AST、属性/脚注/表格/智能标点与 HTML5 渲染器
@@ -1059,7 +1059,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [hollyblood](https://github.com/henriquemeireles7/hollyblood) by @henriquemeireles7 — 用 Blood 编写的 100% 无头视频编辑、自带密钥的 AI 媒体生成与 3D 动态图形引擎。
 - [home](https://github.com/natlus/home) by @natlus — 用 Blood WebAssembly 生成器在个人站预览 nice-shot 主题
 - [hoofy-reader](https://github.com/HendryAvila/hoofy-reader) by @HendryAvila — 原生 GPU 加速桌面阅读器（PDF、EPUB、MOBI、漫画），带锚定笔记、Atelier Editorial 设计与实时 Omarchy 同步——用 Blood 编写。
-- [ichor](https://github.com/pc-style/ichor) by @pc-style — 用 GPU 渲染构建原生界面。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [ichor](https://github.com/pc-style/ichor) by @pc-style — 用 GPU 渲染构建原生界面。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) [typecheck-failed]
 - [instantWM-blood](https://github.com/paperbenni-bot/instantWM-blood) by @paperbenni-bot — 在 X11 上平铺窗口，或试试嵌套 Wayland 后端。
 - [jade-marrow](https://github.com/dillyyss/jade-marrow) by @dillyyss — 面向 Minecraft 26.4.1 上 Marrow 的 Jade 非官方原生 Blood 移植。方块和生物提示、物品栏预览、熔炉进度和可配置 HUD 主题。
 - [jxl.blood](https://github.com/jfalava/jxl.blood) by @jfalava — 从终端或 WebAssembly 把图像编码为有损 JPEG XL 文件。
@@ -1100,7 +1100,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [purpura](https://github.com/ouaickaka/purpura) by @ouaickaka — 面向终端应用和网站的图标，用 Blood 编写。两处同样的圆点。无依赖。
 - [reel](https://github.com/juanibiapina/reel) by @juanibiapina — 在专用 macOS 播放器中观看你账户的 YouTube 视频。
 - [reelterm](https://github.com/AksharP5/reelterm) by @AksharP5 — 录制终端会话，渲染视频时选择字体、镜头移动和分辨率。
-- [remux.blood](https://github.com/8bury/remux.blood) by @8bury — 用纯 Blood 读取、写入和重封装 MKV、WebM、MP4 和 MOV。视频文件的输血。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [remux.blood](https://github.com/8bury/remux.blood) by @8bury — 用纯 Blood 读取、写入和重封装 MKV、WebM、MP4 和 MOV。视频文件的输血。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [rewind-vr](https://github.com/nearbycoder/rewind-vr) by @nearbycoder — 在桌面、移动端或 VR 中经营一家 1998 年的社区录像带租赁店。
 - [roomy](https://github.com/lulacoder/roomy) by @lulacoder — 检查磁盘和内存使用情况，在 macOS 和 Windows 上从可重建文件回收空间。
 - [rose](https://github.com/rtzll/rose) by @rtzll — 与 WebAssembly 渲染的脉动 ASCII 玫瑰互动
@@ -1143,108 +1143,108 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 网络 (274)
 
-- [wirelab](https://github.com/davidfowl/wirelab) ★194 by @davidfowl — 用共同测试套件对比 Blood 与其他语言的 HTTP 实现 — CI 实测 Blood 0.0.26: pass (子目录: vigil)
+- [wirelab](https://github.com/davidfowl/wirelab) ★194 by @davidfowl — 用共同测试套件对比 Blood 与其他语言的 HTTP 实现 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vigil)
 - [starpc](https://github.com/aperturerobotics/starpc) ★90 by @aperturerobotics — 面向 TypeScript、Go、Rust、C++ 的 Protobuf 3 流式 RPC — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: blood)
-- [artery](https://github.com/matthewp/artery) ★50 by @matthewp — 面向 Cloudflare Workers 的类型化路由、HTML 模板和绑定服务。此包安装核心库。Artery CLI 和 Worker shim 是分开的。 — CI 实测 Blood 0.0.26: pass (子目录: artery)
-- [clevernet](https://github.com/cleverlang/clevernet) ★45 by @cleverlang — 用 100% CleverLang 从零编写的网络栈：HTTP/3、HTTP/2、HTTP/1.1、QUIC 和 TLS 1.3。实验性。 — CI 实测 Blood 0.0.26: fail (子目录: bench/rivals/blood/bbench/w5) [workspace-config]
-- [blust](https://github.com/amragaey/blust) ★24 by @amragaey — 路由快到飞起，Blood 的极小 Web 框架 — CI 实测 Blood 0.0.26: pass (子目录: blust)
-- [discord](https://github.com/infinitytmbots/discord.blood) ★23 by @infinitytmbots — 一个 Discord 机器人库。尚不适合生产：Blood 的密码学和 TLS 未经审计。 — CI 实测 Blood 0.0.26: fail (子目录: discord) [lock-version-mismatch]
-- [bloodmta](https://github.com/Sequenzy/bloodmta) ★21 by @Sequenzy — Blood 的实验性出站邮件传输代理，带 SMTP、本地 HTTP 提交、磁盘队列与 DKIM — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) ★18 by @guizmaii-opensource — 面向 Blood 语言的非官方 AWS SDK：每个 AWS 服务一个客户端，由 AWS 的 Smithy 模型生成，基于 AWS Common Runtime。 — CI 实测 Blood 0.0.26: pass (子目录: aws)
-- [bludcord](https://github.com/binoverfl0w/bludcord) ★17 by @binoverfl0w — 从 Linux、macOS 和 Windows 的原生客户端在 Discord 上聊天。 — CI 实测 Blood 0.0.26: fail (子目录: apps/bludcord) [lock-version-mismatch]
-- [discord_rpc](https://github.com/nntechnn/discord_rpc) ★12 by @nntechnn — 用 Blood 写的 Discord RPC 客户端 — CI 实测 Blood 0.0.26: pass
-- [blood-golem](https://github.com/golemcloud/blood-golem) ★10 by @golemcloud — 用 Blood SDK 构建 Golem 组件。 — CI 实测 Blood 0.0.26: fail (子目录: tools) [lock-version-mismatch]
-- [vein](https://github.com/psnwd/vein) ★10 by @psnwd — 面向 Blood 的快得离谱的 HTTP 框架——类型化绑定、中间件、流式、SSE/WebSockets。 — CI 实测 Blood 0.0.26: pass
-- [vena](https://github.com/aahmed-se/vena) ★9 by @aahmed-se — 用带注解的处理器与 Blood HTTP 服务器构建 Python API — CI 实测 Blood 0.0.26: fail (子目录: native) [lock-version-mismatch]
-- [datastar.blood](https://github.com/calionauta/datastar.blood) ★8 by @calionauta — Blood 的零依赖 Datastar v1 SDK：官方 ADR 一致性、内嵌 v1.0.5 客户端 bundle、类型化构建器、结构化 SSE 事件与内置 datastar.lint。 — CI 实测 Blood 0.0.26: pass (子目录: pkg/sugar)
-- [blood-githttp](https://github.com/jamesward/blood-githttp) ★7 by @jamesward — 用协议版本 2 通过 smart HTTP 读取远程 Git 仓库 — CI 实测 Blood 0.0.26: pass
-- [blood-solana](https://github.com/emberet/blood-solana) ★7 by @emberet — Blood 语言的 Solana 库：地址、交易（legacy、v0、v1）、token 账户和 RPC。实验性，未经审计。 — CI 实测 Blood 0.0.26: pass (子目录: yellowstone)
-- [type-o](https://github.com/oorestisime/type-o) ★7 by @oorestisime — Blood 版 AI SDK。兼容每种类型。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodstone](https://github.com/Psycarlo/bloodstone) ★6 by @Psycarlo — 🩸 面向团队的 Nostr 中继，私有或公开，用 Blood 编写 — CI 实测 Blood 0.0.26: pass
-- [discord-blood](https://github.com/ayoubboto/discord-blood) ★6 by @ayoubboto — Discord Blood——完全用 Blood 编写的 Discord 机器人：REST、gateway、斜杠命令、按钮。Ayouboto 用 ♥ 制作 — CI 实测 Blood 0.0.26: fail (子目录: apps/bdiscord-bench-effect) [lock-version-mismatch]
+- [artery](https://github.com/matthewp/artery) ★50 by @matthewp — 面向 Cloudflare Workers 的类型化路由、HTML 模板和绑定服务。此包安装核心库。Artery CLI 和 Worker shim 是分开的。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: artery)
+- [clevernet](https://github.com/cleverlang/clevernet) ★45 by @cleverlang — 用 100% CleverLang 从零编写的网络栈：HTTP/3、HTTP/2、HTTP/1.1、QUIC 和 TLS 1.3。实验性。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench/rivals/blood/bbench/w5) [workspace-config]
+- [blust](https://github.com/amragaey/blust) ★24 by @amragaey — 路由快到飞起，Blood 的极小 Web 框架 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blust)
+- [discord](https://github.com/infinitytmbots/discord.blood) ★23 by @infinitytmbots — 一个 Discord 机器人库。尚不适合生产：Blood 的密码学和 TLS 未经审计。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: discord) [lock-version-mismatch]
+- [bloodmta](https://github.com/Sequenzy/bloodmta) ★21 by @Sequenzy — Blood 的实验性出站邮件传输代理，带 SMTP、本地 HTTP 提交、磁盘队列与 DKIM — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) ★18 by @guizmaii-opensource — 面向 Blood 语言的非官方 AWS SDK：每个 AWS 服务一个客户端，由 AWS 的 Smithy 模型生成，基于 AWS Common Runtime。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: aws)
+- [bludcord](https://github.com/binoverfl0w/bludcord) ★17 by @binoverfl0w — 从 Linux、macOS 和 Windows 的原生客户端在 Discord 上聊天。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/bludcord) [lock-version-mismatch]
+- [discord_rpc](https://github.com/nntechnn/discord_rpc) ★12 by @nntechnn — 用 Blood 写的 Discord RPC 客户端 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-golem](https://github.com/golemcloud/blood-golem) ★10 by @golemcloud — 用 Blood SDK 构建 Golem 组件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools) [lock-version-mismatch]
+- [vein](https://github.com/psnwd/vein) ★10 by @psnwd — 面向 Blood 的快得离谱的 HTTP 框架——类型化绑定、中间件、流式、SSE/WebSockets。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vena](https://github.com/aahmed-se/vena) ★9 by @aahmed-se — 用带注解的处理器与 Blood HTTP 服务器构建 Python API — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: native) [lock-version-mismatch]
+- [datastar.blood](https://github.com/calionauta/datastar.blood) ★8 by @calionauta — Blood 的零依赖 Datastar v1 SDK：官方 ADR 一致性、内嵌 v1.0.5 客户端 bundle、类型化构建器、结构化 SSE 事件与内置 datastar.lint。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/sugar)
+- [blood-githttp](https://github.com/jamesward/blood-githttp) ★7 by @jamesward — 用协议版本 2 通过 smart HTTP 读取远程 Git 仓库 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-solana](https://github.com/emberet/blood-solana) ★7 by @emberet — Blood 语言的 Solana 库：地址、交易（legacy、v0、v1）、token 账户和 RPC。实验性，未经审计。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: yellowstone)
+- [type-o](https://github.com/oorestisime/type-o) ★7 by @oorestisime — Blood 版 AI SDK。兼容每种类型。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [bloodstone](https://github.com/Psycarlo/bloodstone) ★6 by @Psycarlo — 🩸 面向团队的 Nostr 中继，私有或公开，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [discord-blood](https://github.com/ayoubboto/discord-blood) ★6 by @ayoubboto — Discord Blood——完全用 Blood 编写的 Discord 机器人：REST、gateway、斜杠命令、按钮。Ayouboto 用 ♥ 制作 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/bdiscord-bench-effect) [lock-version-mismatch]
 - [pong](https://github.com/obviyus/pong) ★6 by @obviyus — 在终端表格中比较各 AWS 区域的实时 HTTP 延迟。 — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定)
-- [blood-red](https://github.com/rubys/blood-red) ★5 by @rubys — 探索受 Rails 启发的 Web 框架原型 — CI 实测 Blood 0.0.26: fail (子目录: html) [lock-version-mismatch]
-- [blood-rpc](https://github.com/kulterryan/blood-rpc) ★5 by @kulterryan — 类型化 RPC 框架：服务端和客户端共享过程、精炼类型校验、OpenAPI 3.1 和内存测试，无代码生成。 — CI 实测 Blood 0.0.26: fail (子目录: rpc) [lock-version-mismatch]
-- [transfusion](https://github.com/KirinDave/transfusion) ★5 by @KirinDave — 在单一 HTTP 端点后加载和卸载本地推理模型。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bxum](https://github.com/ryuzcorp/bxum) ★4 by @ryuzcorp — Blood 的 Web 框架：axum 的路由、提取器与中间件，仅基于标准库 — CI 实测 Blood 0.0.26: fail (子目录: tests/bench) [lock-version-mismatch]
-- [kardio](https://github.com/dzmitrys-dev/kardio) ★4 by @dzmitrys-dev — 面向 Blood 的全栈 Web 框架：显式 needs/fails、无生命周期的 view、智能体优先的 CLI（WIP） — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) ★4 by @s2-streamstore — 通过 HTTP 在持久的 S2 流中追加和读取记录。 — CI 实测 Blood 0.0.26: fail (子目录: starter) [typecheck-failed]
-- [vampiric-web](https://github.com/VampiricHQ/web) ★4 by @VampiricHQ — Blood 的 agent 优先 Web 框架，开源实验，旨在让应用对编码 agent 友好、对客户端快速且易于维护 — CI 实测 Blood 0.0.26: pass (子目录: examples/effects)
-- [vitals](https://github.com/cabrinha/vitals) ★4 by @cabrinha — 通过 OTLP/HTTP（Protobuf 和 JSON）面向 Blood 的全谱 OpenTelemetry（Traces、Metrics、Logs） — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-bench](https://github.com/javierbits/blood-bench) ★3 by @javierbits — Blood vs Rust vs C 基准对比：整数解析、JSON、排序、CSV、HTTP、构建时间和二进制大小——外加一段 51 秒动画视频 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [blood-client](https://github.com/blood-client/blood-client) ★3 by @blood-client — 用 Blood 编写的 Solana 客户端。不用 RPC 读每个区块，校验每个签名。 — CI 实测 Blood 0.0.26: pass (子目录: blood-solana)
-- [bloodstream](https://github.com/voidfab/bloodstream) ★3 by @voidfab — Blood 中的真实操作系统、网络、媒体与硬件连接适配器（TCP/HTTP/WS/WireRPC 套接字、UDP DNS/SSDP、ffmpeg 视频管道、macOS CoreAudio），接线到 voidfab/bloodmagic。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [discordblood](https://github.com/0x00-sys/discordblood) ★3 by @0x00-sys — Blood 编程语言的 Discord 库，小巧快速且为并发而生。 — CI 实测 Blood 0.0.26: fail (子目录: native) [typecheck-failed]
-- [mac-on-blood](https://github.com/Angroys/mac-on-blood) ★3 by @Angroys — 用 Blood 编程语言重写的流行开源工具与 Python 库，占用更少内存与处理器时间：HTTPie、git-crypt、usbfluxd 等。实验性，面向 Apple silicon Mac。贡献者 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [plasma](https://github.com/hlix-ai/plasma) ★3 by @hlix-ai — 受 FastAPI 启发、Blood 原生的 Web 框架 — CI 实测 Blood 0.0.26: pass (子目录: packages/serve)
-- [redweft](https://github.com/danjdewhurst/redweft) ★3 by @danjdewhurst — 用 Blood 写的 agent 优先 Web 框架，无需启动服务器即可检查路由并对本地夹具运行 HTTP 请求 — CI 实测 Blood 0.0.26: fail (子目录: tests) [lock-version-mismatch]
-- [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) ★3 by @MohamedBassem — 编写 Restate 服务、虚拟对象和持久工作流。 — CI 实测 Blood 0.0.26: fail (子目录: e2e) [lock-version-mismatch]
-- [amqp.blood](https://github.com/infinitytmbots/amqp.blood) ★2 by @infinitytmbots — 面向 Blood 的 RabbitMQ 客户端 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-acs](https://github.com/z23/blood-acs) ★2 by @z23 — 用 Blood 构建于 z23/blood-net 之上的净室 AAA 服务器——TACACS+（RFC 8907 / TLS 1.3 RFC 9887）、原生 LDAPv3/AD 认证、RBAC 与 syslog/JSONL 审计 — CI 实测 Blood 0.0.26: fail (子目录: cmd/blood-acs) [lock-version-mismatch]
+- [blood-red](https://github.com/rubys/blood-red) ★5 by @rubys — 探索受 Rails 启发的 Web 框架原型 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: html) [lock-version-mismatch]
+- [blood-rpc](https://github.com/kulterryan/blood-rpc) ★5 by @kulterryan — 类型化 RPC 框架：服务端和客户端共享过程、精炼类型校验、OpenAPI 3.1 和内存测试，无代码生成。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: rpc) [lock-version-mismatch]
+- [transfusion](https://github.com/KirinDave/transfusion) ★5 by @KirinDave — 在单一 HTTP 端点后加载和卸载本地推理模型。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bxum](https://github.com/ryuzcorp/bxum) ★4 by @ryuzcorp — Blood 的 Web 框架：axum 的路由、提取器与中间件，仅基于标准库 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tests/bench) [lock-version-mismatch]
+- [kardio](https://github.com/dzmitrys-dev/kardio) ★4 by @dzmitrys-dev — 面向 Blood 的全栈 Web 框架：显式 needs/fails、无生命周期的 view、智能体优先的 CLI（WIP） — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) ★4 by @s2-streamstore — 通过 HTTP 在持久的 S2 流中追加和读取记录。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: starter) [typecheck-failed]
+- [vampiric-web](https://github.com/VampiricHQ/web) ★4 by @VampiricHQ — Blood 的 agent 优先 Web 框架，开源实验，旨在让应用对编码 agent 友好、对客户端快速且易于维护 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/effects)
+- [vitals](https://github.com/cabrinha/vitals) ★4 by @cabrinha — 通过 OTLP/HTTP（Protobuf 和 JSON）面向 Blood 的全谱 OpenTelemetry（Traces、Metrics、Logs） — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-bench](https://github.com/javierbits/blood-bench) ★3 by @javierbits — Blood vs Rust vs C 基准对比：整数解析、JSON、排序、CSV、HTTP、构建时间和二进制大小——外加一段 51 秒动画视频 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [blood-client](https://github.com/blood-client/blood-client) ★3 by @blood-client — 用 Blood 编写的 Solana 客户端。不用 RPC 读每个区块，校验每个签名。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood-solana)
+- [bloodstream](https://github.com/voidfab/bloodstream) ★3 by @voidfab — Blood 中的真实操作系统、网络、媒体与硬件连接适配器（TCP/HTTP/WS/WireRPC 套接字、UDP DNS/SSDP、ffmpeg 视频管道、macOS CoreAudio），接线到 voidfab/bloodmagic。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [discordblood](https://github.com/0x00-sys/discordblood) ★3 by @0x00-sys — Blood 编程语言的 Discord 库，小巧快速且为并发而生。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: native) [typecheck-failed]
+- [mac-on-blood](https://github.com/Angroys/mac-on-blood) ★3 by @Angroys — 用 Blood 编程语言重写的流行开源工具与 Python 库，占用更少内存与处理器时间：HTTPie、git-crypt、usbfluxd 等。实验性，面向 Apple silicon Mac。贡献者 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [plasma](https://github.com/hlix-ai/plasma) ★3 by @hlix-ai — 受 FastAPI 启发、Blood 原生的 Web 框架 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/serve)
+- [redweft](https://github.com/danjdewhurst/redweft) ★3 by @danjdewhurst — 用 Blood 写的 agent 优先 Web 框架，无需启动服务器即可检查路由并对本地夹具运行 HTTP 请求 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tests) [lock-version-mismatch]
+- [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) ★3 by @MohamedBassem — 编写 Restate 服务、虚拟对象和持久工作流。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: e2e) [lock-version-mismatch]
+- [amqp.blood](https://github.com/infinitytmbots/amqp.blood) ★2 by @infinitytmbots — 面向 Blood 的 RabbitMQ 客户端 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-acs](https://github.com/z23/blood-acs) ★2 by @z23 — 用 Blood 构建于 z23/blood-net 之上的净室 AAA 服务器——TACACS+（RFC 8907 / TLS 1.3 RFC 9887）、原生 LDAPv3/AD 认证、RBAC 与 syslog/JSONL 审计 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cmd/blood-acs) [lock-version-mismatch]
 - [blood-ebook](https://github.com/rezhajulio/blood-ebook) ★2 by @rezhajulio — Blood 版 EPUB 与 CBZ 解析、搜索与 CFI 库。 *(未经证实)*
-- [blood-pmtiles](https://github.com/adonm/blood-pmtiles) ★2 by @adonm — 已归档：合并到 https://github.com/adonm/blood-geo — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-tls](https://github.com/0xMassi/blood-tls) ★2 by @0xMassi — 实验性 TLS 1.2 和 1.3、HTTP/2 客户端，用 Blood 从零编写，与 rustls、Go、OpenSSL 和 BoringSSL 做基准对比 — CI 实测 Blood 0.0.26: pass
-- [Bloodcord](https://github.com/Logan9312/Bloodcord) ★2 by @Logan9312 — 面向 Blood 的 Discord 库 — CI 实测 Blood 0.0.26: pass
-- [bx](https://github.com/EdwardJoke/BloodExpress) ★2 by @EdwardJoke — 一条命令通过 HTTP 分享文件或目录 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [content-disposition.blood](https://github.com/alexxuyang/content-disposition.blood) ★2 by @alexxuyang — 用纯 Blood 生成与解析 HTTP Content-Disposition 头与 multipart 字段，零运行时依赖 — CI 实测 Blood 0.0.26: pass
-- [graphql-blood](https://github.com/bl42/graphql-blood) ★2 by @bl42 — 通过 HTTP 提供 GraphQL schema，解析器用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: dataloader) [lock-version-mismatch]
-- [ichor](https://github.com/CrowderSoup/ichor) ★2 by @CrowderSoup — 在 Cloudflare Workers 上发布 IndieWeb 站点。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [kakuzu](https://github.com/utachicodes/kakuzu) ★2 by @utachicodes — 为 Blood 构建、号称优于 Next.js 的 Web 框架，无 JavaScript。 — CI 实测 Blood 0.0.26: pass (子目录: blood/server)
-- [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) ★2 by @infinitytmbots — 面向 Blood 的 MQTT 客户端 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [nodash](https://github.com/MemerGamer/nodash) ★2 by @MemerGamer — 现代终端式 nvm Node 项目启动与管理工具，快速极简且用 Blood 写成，此为镜像仓。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [pulse-asgi](https://github.com/Bloodstride-Labs/pulse-asgi) ★2 by @Bloodstride-Labs — 用 Blood 为 Python 应用写的 HTTP/1.1 与 WebSocket ASGI 服务器 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [redd](https://github.com/its-ernest/redd) ★2 by @its-ernest — 为 Blood 打造的快速、安全、省心的 HTTP 框架
-- [sentry-blood](https://github.com/rahulchhabria/sentry-blood) ★2 by @rahulchhabria — 用非官方 SDK 把应用错误发送到 Sentry。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vein](https://github.com/tsiresymila1/vein) ★2 by @tsiresymila1 — 一程序全应用：用 Blood 编写的全栈 Web 框架。 — CI 实测 Blood 0.0.26: fail (子目录: vein) [lock-version-mismatch]
-- [venule](https://github.com/ssraavi/venule) ★2 by @ssraavi — 用 Blood 编写的快速原生 API 客户端：HTTP、WebSocket、gRPC、脚本、mock 和 CLI 运行器 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [vessel](https://github.com/cabrinha/vessel) ★2 by @cabrinha — 面向 Blood 的原生 Kubernetes 客户端。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [aorta](https://github.com/mejiasd3v/aorta) ★1 by @mejiasd3v — 在内存预算内跨 CPU 核心服务类型化 HTTP API — CI 实测 Blood 0.0.26: fail (子目录: aorta) [lock-version-mismatch]
-- [aorta](https://github.com/NarHakobyan/aorta) ★1 by @NarHakobyan — 面向喜欢 NestJS 应用组织方式者的 Blood Web 框架，目前为实验性。 — CI 实测 Blood 0.0.26: fail (子目录: packages/config) [lock-version-mismatch]
-- [aortix](https://github.com/pichxyaponn/aortix) ★1 by @pichxyaponn — 人体工学高速的 Blood HTTP/1.1 Web 框架，支持流畅路由与零分配静态分发。 — CI 实测 Blood 0.0.26: pass (子目录: template)
-- [bitblood](https://github.com/rogersau/bitblood) ★1 by @rogersau — 纯 Blood BitTorrent 客户端与守护进程，支持 Transmission RPC v17/v18、qBittorrent Web API v2、Web UI v2.5、BitTorrent v2/hybrid 与媒体流
-- [blood-aws](https://github.com/adonm/blood-aws) ★1 by @adonm — 纯 Blood（caps: []）AWS SigV4 请求签名器、S3 ListObjectsV2/multipart XML、S3 Tables ARN 和多云 URI 库 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-aws](https://github.com/hsyntax/blood-aws) ★1 by @hsyntax — 测试 AWS 集成时在原生 Blood、libcurl 和离线 mock 后端之间切换。 — CI 实测 Blood 0.0.26: fail (子目录: codegen) [lock-version-mismatch]
-- [blood-bag](https://github.com/jramirez-codes/blood-bag) ★1 by @jramirez-codes — 把文件嵌入 Blood 程序，只发布一个二进制。支持整文件夹、压缩、HTTP 服务与 CI 检查，类似 Rust 的 rust-embed 或 Go 的 go:embed。 — CI 实测 Blood 0.0.26: fail (子目录: disk) [workspace-config]
-- [blood-cookie](https://github.com/Zul-Qarnain/blood-cookie) ★1 by @Zul-Qarnain — 面向 Blood 的 HTTP cookie 解析、构建与 cookie jar 管理：Set-Cookie/Cookie 头解析、属性（Secure、HttpOnly、SameSite、Partitioned、Path、Domain、Max-Age、Expires）、百分号编码、增量追踪 — CI 实测 Blood 0.0.26: pass
-- [blood-datastar](https://github.com/logres-io/blood-datastar) ★1 by @logres-io — Blood 版 Datastar，基于其自有 http 包（实验性，非官方） — CI 实测 Blood 0.0.26: fail (子目录: datastar) [lock-version-mismatch]
-- [blood-discord-http](https://github.com/Kyza/blood-discord-http) ★1 by @Kyza — 通过 HTTP 构建响应式 Discord 界面。 — CI 实测 Blood 0.0.26: fail (子目录: discord) [lock-version-mismatch]
-- [blood-etcd](https://github.com/wythe-ve/blood-etcd) ★1 by @wythe-ve — 面向 Blood 的 etcd v3 KV 客户端，带双向 TLS、比较并交换事务、按修订版固定的扫描和内存测试后端。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-evm](https://github.com/AlifRetro19/blood-evm) ★1 by @AlifRetro19 — 只读 EVM JSON-RPC 客户端，通过 HTTP 查询区块高度、原生代币余额和 ERC-20 balanceOf，U256 十进制输出精确，不涉及签名或密钥。 — CI 实测 Blood 0.0.26: fail (子目录: evm) [lock-version-mismatch]
-- [blood-http](https://github.com/Vivalldi/blood-http) ★1 by @Vivalldi — 在 Linux 上用 io_uring 服务 Blood HTTP 应用 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-mqtt](https://github.com/ananddub/blood-mqtt) ★1 by @ananddub — Blood 高吞吐 MQTT 3.1.1 与 5.0 broker 及客户端——Docker 空闲 1.25 MiB / 峰值 93.9 MiB 内存，单核 2.89M msg/s，支持 QoS 0/1/2、TLS/mTLS、WebSockets、ACL 与持久化
-- [blood-sdk](https://github.com/dagger/blood-sdk) ★1 by @dagger — 编写 Dagger 模块并从 Blood 程序调用它们。 — CI 实测 Blood 0.0.26: pass (子目录: codegen)
-- [blood-search](https://github.com/lkukec22/blood-search) ★1 by @lkukec22 — 用 Blood 写的快速零密钥开发者与 AI agent 网页搜索 CLI、MCP server 及兼容 SearXNG 的 HTTP 守护进程。 — CI 实测 Blood 0.0.26: pass
+- [blood-pmtiles](https://github.com/adonm/blood-pmtiles) ★2 by @adonm — 已归档：合并到 https://github.com/adonm/blood-geo — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-tls](https://github.com/0xMassi/blood-tls) ★2 by @0xMassi — 实验性 TLS 1.2 和 1.3、HTTP/2 客户端，用 Blood 从零编写，与 rustls、Go、OpenSSL 和 BoringSSL 做基准对比 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Bloodcord](https://github.com/Logan9312/Bloodcord) ★2 by @Logan9312 — 面向 Blood 的 Discord 库 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bx](https://github.com/EdwardJoke/BloodExpress) ★2 by @EdwardJoke — 一条命令通过 HTTP 分享文件或目录 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [content-disposition.blood](https://github.com/alexxuyang/content-disposition.blood) ★2 by @alexxuyang — 用纯 Blood 生成与解析 HTTP Content-Disposition 头与 multipart 字段，零运行时依赖 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [graphql-blood](https://github.com/bl42/graphql-blood) ★2 by @bl42 — 通过 HTTP 提供 GraphQL schema，解析器用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: dataloader) [lock-version-mismatch]
+- [ichor](https://github.com/CrowderSoup/ichor) ★2 by @CrowderSoup — 在 Cloudflare Workers 上发布 IndieWeb 站点。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [kakuzu](https://github.com/utachicodes/kakuzu) ★2 by @utachicodes — 为 Blood 构建、号称优于 Next.js 的 Web 框架，无 JavaScript。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/server)
+- [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) ★2 by @infinitytmbots — 面向 Blood 的 MQTT 客户端 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [nodash](https://github.com/MemerGamer/nodash) ★2 by @MemerGamer — 现代终端式 nvm Node 项目启动与管理工具，快速极简且用 Blood 写成，此为镜像仓。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [pulse-asgi](https://github.com/Bloodstride-Labs/pulse-asgi) ★2 by @Bloodstride-Labs — 用 Blood 为 Python 应用写的 HTTP/1.1 与 WebSocket ASGI 服务器 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [redd](https://github.com/its-ernest/redd) ★2 by @its-ernest — 为 Blood 打造的快速、安全、省心的 HTTP 框架 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [sentry-blood](https://github.com/rahulchhabria/sentry-blood) ★2 by @rahulchhabria — 用非官方 SDK 把应用错误发送到 Sentry。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vein](https://github.com/tsiresymila1/vein) ★2 by @tsiresymila1 — 一程序全应用：用 Blood 编写的全栈 Web 框架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: vein) [lock-version-mismatch]
+- [venule](https://github.com/ssraavi/venule) ★2 by @ssraavi — 用 Blood 编写的快速原生 API 客户端：HTTP、WebSocket、gRPC、脚本、mock 和 CLI 运行器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [vessel](https://github.com/cabrinha/vessel) ★2 by @cabrinha — 面向 Blood 的原生 Kubernetes 客户端。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [aorta](https://github.com/mejiasd3v/aorta) ★1 by @mejiasd3v — 在内存预算内跨 CPU 核心服务类型化 HTTP API — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: aorta) [lock-version-mismatch]
+- [aorta](https://github.com/NarHakobyan/aorta) ★1 by @NarHakobyan — 面向喜欢 NestJS 应用组织方式者的 Blood Web 框架，目前为实验性。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/config) [lock-version-mismatch]
+- [aortix](https://github.com/pichxyaponn/aortix) ★1 by @pichxyaponn — 人体工学高速的 Blood HTTP/1.1 Web 框架，支持流畅路由与零分配静态分发。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: template)
+- [bitblood](https://github.com/rogersau/bitblood) ★1 by @rogersau — 纯 Blood BitTorrent 客户端与守护进程，支持 Transmission RPC v17/v18、qBittorrent Web API v2、Web UI v2.5、BitTorrent v2/hybrid 与媒体流 — CI 实测 Blood 0.0.29: pass (子目录: packages/bloodvpn)
+- [blood-aws](https://github.com/adonm/blood-aws) ★1 by @adonm — 纯 Blood（caps: []）AWS SigV4 请求签名器、S3 ListObjectsV2/multipart XML、S3 Tables ARN 和多云 URI 库 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-aws](https://github.com/hsyntax/blood-aws) ★1 by @hsyntax — 测试 AWS 集成时在原生 Blood、libcurl 和离线 mock 后端之间切换。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: codegen) [lock-version-mismatch]
+- [blood-bag](https://github.com/jramirez-codes/blood-bag) ★1 by @jramirez-codes — 把文件嵌入 Blood 程序，只发布一个二进制。支持整文件夹、压缩、HTTP 服务与 CI 检查，类似 Rust 的 rust-embed 或 Go 的 go:embed。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: disk) [workspace-config]
+- [blood-cookie](https://github.com/Zul-Qarnain/blood-cookie) ★1 by @Zul-Qarnain — 面向 Blood 的 HTTP cookie 解析、构建与 cookie jar 管理：Set-Cookie/Cookie 头解析、属性（Secure、HttpOnly、SameSite、Partitioned、Path、Domain、Max-Age、Expires）、百分号编码、增量追踪 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-datastar](https://github.com/logres-io/blood-datastar) ★1 by @logres-io — Blood 版 Datastar，基于其自有 http 包（实验性，非官方） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: datastar) [lock-version-mismatch]
+- [blood-discord-http](https://github.com/Kyza/blood-discord-http) ★1 by @Kyza — 通过 HTTP 构建响应式 Discord 界面。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: discord) [lock-version-mismatch]
+- [blood-etcd](https://github.com/wythe-ve/blood-etcd) ★1 by @wythe-ve — 面向 Blood 的 etcd v3 KV 客户端，带双向 TLS、比较并交换事务、按修订版固定的扫描和内存测试后端。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-evm](https://github.com/AlifRetro19/blood-evm) ★1 by @AlifRetro19 — 只读 EVM JSON-RPC 客户端，通过 HTTP 查询区块高度、原生代币余额和 ERC-20 balanceOf，U256 十进制输出精确，不涉及签名或密钥。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: evm) [lock-version-mismatch]
+- [blood-http](https://github.com/Vivalldi/blood-http) ★1 by @Vivalldi — 在 Linux 上用 io_uring 服务 Blood HTTP 应用 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-mqtt](https://github.com/ananddub/blood-mqtt) ★1 by @ananddub — Blood 高吞吐 MQTT 3.1.1 与 5.0 broker 及客户端——Docker 空闲 1.25 MiB / 峰值 93.9 MiB 内存，单核 2.89M msg/s，支持 QoS 0/1/2、TLS/mTLS、WebSockets、ACL 与持久化 — CI 实测 Blood 0.0.29: pass
+- [blood-sdk](https://github.com/dagger/blood-sdk) ★1 by @dagger — 编写 Dagger 模块并从 Blood 程序调用它们。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: codegen)
+- [blood-search](https://github.com/lkukec22/blood-search) ★1 by @lkukec22 — 用 Blood 写的快速零密钥开发者与 AI agent 网页搜索 CLI、MCP server 及兼容 SearXNG 的 HTTP 守护进程。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [blood-wireguard](https://github.com/zaneenders/blood-wireguard) ★1 by @zaneenders — Blood 版 WireGuard 🩸
-- [blood-x402](https://github.com/blood-finance/blood-x402) ★1 by @blood-finance — 用 Blood 实现的 HTTP 402（x402 v1）智能体稳定币支付 SDK，带零能力（caps: []）、零 FFI 的离线 EIP-3009 签名器与支出上限客户端中间件。
-- [bloodapi](https://github.com/edwinjosechittilappilly/bloodapi) ★1 by @edwinjosechittilappilly — 受 FastAPI 启发的 Blood 编程语言框架。类型化 HTTP、OpenAPI 3.1 与可运行示例。源码预览。
-- [bloodgate](https://github.com/Everyday-Workflows/bloodgate) ★1 by @Everyday-Workflows — 用 Blood 编写的原生 Streamable HTTP MCP 网关与 OAuth 2.1 桥——启动快 14 倍，内存占用约为 Node 封装的二十分之一 — CI 实测 Blood 0.0.26: fail (子目录: jsonkit) [lock-version-mismatch]
-- [bloodline](https://github.com/anything-that-has-blood/bloodline) ★1 by @anything-that-has-blood — 用 Blood 编程语言编写的小型 Web 框架 — CI 实测 Blood 0.0.26: pass (子目录: docs)
-- [bloodreq](https://github.com/sn41lz/bloodreq) ★1 by @sn41lz — 无 Electron 的 Postman，用 Blood 编写：原生 HTTP/REST/GraphQL 客户端、.http 和 Postman v2.1 运行器、115k req/s 负载测试器，以及 4.2 MiB 本地 Web UI。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodwire](https://github.com/BenMcH/bloodwire) ★1 by @BenMcH — 通过自托管 Web 界面管理 WireGuard 隧道
-- [bloody-impersonate](https://github.com/moxw/bloody-impersonate) ★1 by @moxw — 纯 Blood 的浏览器伪装 TLS + HTTP/2 客户端，零 C — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloody-k8s](https://github.com/samueltorres/bloody-k8s) ★1 by @samueltorres — 在交互式终端界面中浏览 Kubernetes 资源。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloody-mary](https://github.com/nboeger/bloody-mary) ★1 by @nboeger — 用 Blood 写的端到端 Web 框架
-- [bloody-octra-litenote](https://github.com/chiefautism/bloody-octra-litenote) ★1 by @chiefautism — 运行 Octra 轻节点并通过 HTTP 查询它。 — CI 实测 Blood 0.0.26: pass (子目录: node)
-- [bloodycord](https://github.com/fishyrene/bloodycord) ★1 by @fishyrene — 构建处理 gateway 事件和斜杠命令的 Discord 机器人。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BloodyLaravel](https://github.com/mattmiranda55/BloodyLaravel) ★1 by @mattmiranda55 — Laravel……但 Bloody 版 — CI 实测 Blood 0.0.26: fail (子目录: skeleton) [lock-version-mismatch]
-- [bopenapi](https://github.com/fahrradflucht/bopenapi) ★1 by @fahrradflucht — 从 OpenAPI 规范生成类型化 HTTP 客户端。 — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [bspent-pay](https://github.com/tomismeta/bspent-pay) ★1 by @tomismeta — 用 Blood 编写的、面向智能体的至多一次 HTTP 402 支付 — CI 实测 Blood 0.0.26: fail (子目录: config) [workspace-config]
-- [cascade](https://github.com/rshagiev/cascade) ★1 by @rshagiev — Cascade · 面向 Keenetic 与 Netcraze 的 WireGuard 和 AmneziaWG Blood 原生应用，支持 macOS、Windows 与 Linux · BETA
-- [clot](https://github.com/B0redDev/clot) ★1 by @B0redDev — 用网站前的反向代理缓存 HTTP 响应 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Collideicators](https://github.com/TechnoColliderCode/Collideicators) ★1 by @TechnoColliderCode — 这是我的第一个项目，所以这会是我正在做的名为 Galaxia Star Communicators 的应用的一次测试。基本上是 Discord、Whatsapp、Imessage 和 Google Meet 的混合体。 — CI 实测 Blood 0.0.26: pass (子目录: native)
+- [blood-x402](https://github.com/blood-finance/blood-x402) ★1 by @blood-finance — 用 Blood 实现的 HTTP 402（x402 v1）智能体稳定币支付 SDK，带零能力（caps: []）、零 FFI 的离线 EIP-3009 签名器与支出上限客户端中间件。 — CI 实测 Blood 0.0.29: fail (子目录: packages/x402-core) [typecheck-failed]
+- [bloodapi](https://github.com/edwinjosechittilappilly/bloodapi) ★1 by @edwinjosechittilappilly — 受 FastAPI 启发的 Blood 编程语言框架。类型化 HTTP、OpenAPI 3.1 与可运行示例。源码预览。 — CI 实测 Blood 0.0.29: pass
+- [bloodgate](https://github.com/Everyday-Workflows/bloodgate) ★1 by @Everyday-Workflows — 用 Blood 编写的原生 Streamable HTTP MCP 网关与 OAuth 2.1 桥——启动快 14 倍，内存占用约为 Node 封装的二十分之一 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: jsonkit) [lock-version-mismatch]
+- [bloodline](https://github.com/anything-that-has-blood/bloodline) ★1 by @anything-that-has-blood — 用 Blood 编程语言编写的小型 Web 框架 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: docs)
+- [bloodreq](https://github.com/sn41lz/bloodreq) ★1 by @sn41lz — 无 Electron 的 Postman，用 Blood 编写：原生 HTTP/REST/GraphQL 客户端、.http 和 Postman v2.1 运行器、115k req/s 负载测试器，以及 4.2 MiB 本地 Web UI。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodwire](https://github.com/BenMcH/bloodwire) ★1 by @BenMcH — 通过自托管 Web 界面管理 WireGuard 隧道 — CI 实测 Blood 0.0.29: pass
+- [bloody-impersonate](https://github.com/moxw/bloody-impersonate) ★1 by @moxw — 纯 Blood 的浏览器伪装 TLS + HTTP/2 客户端，零 C — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloody-k8s](https://github.com/samueltorres/bloody-k8s) ★1 by @samueltorres — 在交互式终端界面中浏览 Kubernetes 资源。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloody-mary](https://github.com/nboeger/bloody-mary) ★1 by @nboeger — 用 Blood 写的端到端 Web 框架 — CI 实测 Blood 0.0.29: fail (子目录: mary.client) [lock-version-mismatch]
+- [bloody-octra-litenote](https://github.com/chiefautism/bloody-octra-litenote) ★1 by @chiefautism — 运行 Octra 轻节点并通过 HTTP 查询它。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: node)
+- [bloodycord](https://github.com/fishyrene/bloodycord) ★1 by @fishyrene — 构建处理 gateway 事件和斜杠命令的 Discord 机器人。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BloodyLaravel](https://github.com/mattmiranda55/BloodyLaravel) ★1 by @mattmiranda55 — Laravel……但 Bloody 版 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: skeleton) [lock-version-mismatch]
+- [bopenapi](https://github.com/fahrradflucht/bopenapi) ★1 by @fahrradflucht — 从 OpenAPI 规范生成类型化 HTTP 客户端。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [bspent-pay](https://github.com/tomismeta/bspent-pay) ★1 by @tomismeta — 用 Blood 编写的、面向智能体的至多一次 HTTP 402 支付 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: config) [workspace-config]
+- [cascade](https://github.com/rshagiev/cascade) ★1 by @rshagiev — Cascade · 面向 Keenetic 与 Netcraze 的 WireGuard 和 AmneziaWG Blood 原生应用，支持 macOS、Windows 与 Linux · BETA — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [clot](https://github.com/B0redDev/clot) ★1 by @B0redDev — 用网站前的反向代理缓存 HTTP 响应 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Collideicators](https://github.com/TechnoColliderCode/Collideicators) ★1 by @TechnoColliderCode — 这是我的第一个项目，所以这会是我正在做的名为 Galaxia Star Communicators 的应用的一次测试。基本上是 Discord、Whatsapp、Imessage 和 Google Meet 的混合体。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
 - [discord_rpc](https://github.com/mrunup/discord_rpc) ★1 by @mrunup — 用 Blood 编写的 Discord RPC（Discord Rich Presence）客户端。 *(未经证实)*
-- [euphony](https://github.com/emira076/euphony) ★1 by @emira076 — Euphony——用 Blood 编写的快速原生 YouTube Music 与本地音频桌面客户端，带无边框 D3D12 界面、逐词歌词、EQ 和可自定义的 Discord Rich Presence。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [everos-blood](https://github.com/Angroys/everos-blood) ★1 by @Angroys — EverOS 本地、无模型 Markdown 记忆部分的独立移植，用 Blood 编写，带 BM25 关键词搜索与 stdio MCP 服务器。Blood 处于 pre-alpha；无语义搜索、embedding 或 HTTP 服务器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [fasttp](https://github.com/PhrolovaMoe/fasttp) ★1 by @PhrolovaMoe — 实验一个用 Blood 编写的 HTTPS 服务器和 Web 框架。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [first-blood](https://github.com/southpolesteve/first-blood) ★1 by @southpolesteve — 研究 Blood WebAssembly 模块如何在 Cloudflare Workers 上运行。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [hydraulics](https://github.com/fairly-certain/hydraulics) ★1 by @fairly-certain — 低延迟 Android 屏幕镜像、常驻 HYD1 守护进程与 agent RPC 运行时，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (子目录: android/server) [lock-version-mismatch]
-- [llm-honeypot](https://github.com/ngmisl/llm-honeypot) ★1 by @ngmisl — 第一个 Blood — CI 实测 Blood 0.0.26: fail (子目录: sinkhole) [typecheck-failed]
-- [OpenShelf](https://github.com/Marusame00/OpenShelf) ★1 by @Marusame00 — 轻量级自托管媒体服务器：支持完整 Range 的直接 HTTP 流式传输、无转码、按文件夹记忆排序、Web UI，以及面向电视和游戏主机的 DLNA/UPnP。提供 Node.js 版（零 npm 依赖），另有其他形式 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [stratos](https://github.com/konardev/stratos) ★1 by @konardev — 快速内存安全的无损压缩工具与 C 库，可替代 LZ4、Zstd 与 libbsc，从小型 RPC 包到多 GB/s 流和密集归档。 — CI 实测 Blood 0.0.26: pass
-- [tldr-blood](https://github.com/Angroys/tldr-blood) ★1 by @Angroys — tldr Python 客户端的独立 Blood 移植，用于在 Apple silicon Mac 上阅读 tldr-pages 帮助示例。使用相同的缓存与选项；Blood 处于 pre-alpha，仅支持未经审计的 TLS 1.3，且缺少 ftp:// 来源 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [trellis-blood](https://github.com/0xZKnw/trellis-blood) ★1 by @0xZKnw — 通过桌面应用或 HTTP 服务器在 Apple silicon 上运行本地推理 — CI 实测 Blood 0.0.26: fail (子目录: desktop/app) [lock-version-mismatch]
-- [vein](https://github.com/jamesthelivingplanet/vein) ★1 by @jamesthelivingplanet — 给你的 agent 用的小收件箱。HTTP、UTCP 与 MCP 共用一个端口。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [vial](https://github.com/cabrinha/vial) ★1 by @cabrinha — 一个小巧快速的纯 Blood OpenTelemetry（OTLP/HTTP）收集器，面向 Traces、Metrics 和 Logs，带 YAML/JSON/TOML 配置、多分片批处理、Prometheus /metrics 和内置负载生成器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [euphony](https://github.com/emira076/euphony) ★1 by @emira076 — Euphony——用 Blood 编写的快速原生 YouTube Music 与本地音频桌面客户端，带无边框 D3D12 界面、逐词歌词、EQ 和可自定义的 Discord Rich Presence。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [everos-blood](https://github.com/Angroys/everos-blood) ★1 by @Angroys — EverOS 本地、无模型 Markdown 记忆部分的独立移植，用 Blood 编写，带 BM25 关键词搜索与 stdio MCP 服务器。Blood 处于 pre-alpha；无语义搜索、embedding 或 HTTP 服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [fasttp](https://github.com/PhrolovaMoe/fasttp) ★1 by @PhrolovaMoe — 实验一个用 Blood 编写的 HTTPS 服务器和 Web 框架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [first-blood](https://github.com/southpolesteve/first-blood) ★1 by @southpolesteve — 研究 Blood WebAssembly 模块如何在 Cloudflare Workers 上运行。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [hydraulics](https://github.com/fairly-certain/hydraulics) ★1 by @fairly-certain — 低延迟 Android 屏幕镜像、常驻 HYD1 守护进程与 agent RPC 运行时，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: android/server) [lock-version-mismatch]
+- [llm-honeypot](https://github.com/ngmisl/llm-honeypot) ★1 by @ngmisl — 第一个 Blood — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: sinkhole) [typecheck-failed]
+- [OpenShelf](https://github.com/Marusame00/OpenShelf) ★1 by @Marusame00 — 轻量级自托管媒体服务器：支持完整 Range 的直接 HTTP 流式传输、无转码、按文件夹记忆排序、Web UI，以及面向电视和游戏主机的 DLNA/UPnP。提供 Node.js 版（零 npm 依赖），另有其他形式 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [stratos](https://github.com/konardev/stratos) ★1 by @konardev — 快速内存安全的无损压缩工具与 C 库，可替代 LZ4、Zstd 与 libbsc，从小型 RPC 包到多 GB/s 流和密集归档。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [tldr-blood](https://github.com/Angroys/tldr-blood) ★1 by @Angroys — tldr Python 客户端的独立 Blood 移植，用于在 Apple silicon Mac 上阅读 tldr-pages 帮助示例。使用相同的缓存与选项；Blood 处于 pre-alpha，仅支持未经审计的 TLS 1.3，且缺少 ftp:// 来源 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [trellis-blood](https://github.com/0xZKnw/trellis-blood) ★1 by @0xZKnw — 通过桌面应用或 HTTP 服务器在 Apple silicon 上运行本地推理 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: desktop/app) [lock-version-mismatch]
+- [vein](https://github.com/jamesthelivingplanet/vein) ★1 by @jamesthelivingplanet — 给你的 agent 用的小收件箱。HTTP、UTCP 与 MCP 共用一个端口。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vial](https://github.com/cabrinha/vial) ★1 by @cabrinha — 一个小巧快速的纯 Blood OpenTelemetry（OTLP/HTTP）收集器，面向 Traces、Metrics 和 Logs，带 YAML/JSON/TOML 配置、多分片批处理、Prometheus /metrics 和内置负载生成器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
 - [aedr](https://github.com/aoprisan/aedr) by @aoprisan — 用实验性库构建 Modbus TCP 客户端和服务器。
 - [akayubi](https://github.com/andiasrafil/akayubi) by @andiasrafil — 用 Blood 编写——Crimson Finger：统一的原生 iOS 模拟器（IndigoHID）与 Android 模拟器（ADB TCP）UI 自动化 CLI，基于 Blood 0.0.22。
 - [akhal](https://github.com/atomsprout/akhal) by @atomsprout — 面向 Blood 的 Express 风格 HTTP 框架，在 Linux 上支持 HTTP/1.1、HTTP/2、WebSocket、gRPC 与 TLS 1.3。
@@ -1337,11 +1337,11 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [discord.blood](https://github.com/RimunAce/discord.blood) by @RimunAce — Blood 的 Discord API v10 库与 bot 运行时。
 - [discord.blood](https://github.com/ENC4YP7ED/discord.blood) by @ENC4YP7ED — 用 Blood 写的早期 Discord API v10 SDK，带测试支撑的覆盖路线图
 - [discord.blood](https://github.com/otal-labs/discord.blood) by @otal-labs — Blood 语言的 Discord 机器人库：REST、网关、交互与语音
-- [discord.gateway](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord 的网关：通过 WebSocket 传输事件，支持心跳、恢复与分片。 — CI 实测 Blood 0.0.26: fail (子目录: discord) [lock-version-mismatch]
-- [discord.model](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord 的数据：id、消息、用户、embed、组件、交互、事件与权限。 — CI 实测 Blood 0.0.26: fail (子目录: discord) [lock-version-mismatch]
-- [discord.redis](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — 让多个进程运行同一个 bot：它们通过 Redis 共享状态，并互相传递事件。 — CI 实测 Blood 0.0.26: fail (子目录: discord) [lock-version-mismatch]
-- [discord.rest](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord 的 REST API：类型化调用、速率限制、重试与文件上传。 — CI 实测 Blood 0.0.26: fail (子目录: discord) [lock-version-mismatch]
-- [discord.store](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — bot 保存其必须记住内容的地方。默认在内存中，除非插入其他存储。 — CI 实测 Blood 0.0.26: fail (子目录: discord) [lock-version-mismatch]
+- [discord.gateway](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord 的网关：通过 WebSocket 传输事件，支持心跳、恢复与分片。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: discord) [lock-version-mismatch]
+- [discord.model](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord 的数据：id、消息、用户、embed、组件、交互、事件与权限。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: discord) [lock-version-mismatch]
+- [discord.redis](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — 让多个进程运行同一个 bot：它们通过 Redis 共享状态，并互相传递事件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: discord) [lock-version-mismatch]
+- [discord.rest](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — Discord 的 REST API：类型化调用、速率限制、重试与文件上传。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: discord) [lock-version-mismatch]
+- [discord.store](https://github.com/infinitytmbots/discord.blood) by @infinitytmbots — bot 保存其必须记住内容的地方。默认在内存中，除非插入其他存储。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: discord) [lock-version-mismatch]
 - [distilled-blood](https://github.com/nicu-chiciuc/distilled-blood) by @nicu-chiciuc — 用类型化 Blood 客户端读取和更新 Cloudflare Workers KV。
 - [doppler](https://github.com/mdrzn/doppler) by @mdrzn — Windows 与 WSL 2 的原生 Windows 任务管理器，用 Blood 写成，可追踪 TCP 端口到进程、编码 agent 与 Git 工作树
 - [dracula](https://github.com/RanXom/dracula) by @RanXom — 用 Express 风格路由在 Blood 的 HTTP 包上构建 HTTP 服务
@@ -1367,7 +1367,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) by @inboxjot — 实验 Inboxjot 事务性邮件 API 的 SDK。
 - [iris](https://github.com/OrbitDynamics/iris) by @OrbitDynamics — 用 Blood 写的小型 MCP host，启动 stdio MCP server 并在一个 Streamable HTTP 端点后提供全部工具。
 - [laserio](https://github.com/MarrowMC/laserio) by @MarrowMC — 用 Marrow SDK 构建非官方的 Minecraft LaserIO mod。
-- [live.blood](https://github.com/calionauta/live.blood) by @calionauta — 面向 Blood 服务端与零导入 ui.web Wasm 客户端的类型化实时状态编解码与 SSE 传输库，支持 Native 与 Datastar 协议格式。 — Blood 0.0.26 — CI 实测 Blood 0.0.26: pass
+- [live.blood](https://github.com/calionauta/live.blood) by @calionauta — 面向 Blood 服务端与零导入 ui.web Wasm 客户端的类型化实时状态编解码与 SSE 传输库，支持 Native 与 Datastar 协议格式。 — Blood 0.0.26 — CI 实测 Blood 0.0.29: pass
 - [marduk](https://github.com/jamesthelivingplanet/marduk) by @jamesthelivingplanet — 面向 AI agent 的 Commander 牌组工具，UTCP 与 MCP 共用一个端口，用 Blood 编写
 - [modbus-wire](https://github.com/Blood-Libs/modbus-wire) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零分配工业 SCADA Modbus TCP（MBAP）、RTU（CRC-16/MODBUS 0xA001）与 ASCII（LRC）线缆编解码器，FC01-FC17、异常与栈支撑的服务器上下文
 - [money-bot](https://github.com/drew-harris/money-bot) by @drew-harris — 在 Discord 上用模拟投资组合与 Yahoo Finance 价格练习股票交易。
@@ -1420,283 +1420,283 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## Agent 基础设施 (694)
 
-- [opencode](https://github.com/anomalyco/opencode) ★238346 by @anomalyco — 开源编程 Agent
-- [blood-browser](https://github.com/context-dot-dev/blood-browser) ★5918 by @context-dot-dev — 从零用 Blood 编写的无头浏览器：HTML、Markdown、截图、Playwright、Puppeteer、Selenium 与 MCP 集于一文件 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (子目录: bench/memory) [lock-version-mismatch]
-- [lusor](https://github.com/lusor-ai/lusor) ★3305 by @lusor-ai — 把 agent 带到移动端。抓取、爬取、映射并与每个屏幕交互。用你的手机，或在云端获取真实 iPhone 与 Android 设备。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: experimental/lusor-blood)
-- [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) ★1182 by @MoizIbnYousaf — AI 编程智能体的通用技能安装器与包管理器。一条命令，12+ 运行时。npx ai-agent-skills — CI 实测 Blood 0.0.26: pass
-- [PiG](https://github.com/Pi-in-Go/PiG) ★1014 by @Pi-in-Go — PiG（Pi in Go）是上游 Pi 的忠实 Go 移植，Pi 是 Pi 编码 agent 背后的 TypeScript 代码库。它是等价性绑定的翻译而非重写：上游行为是契约，Go 是实现层。
-- [bleed](https://github.com/anomalyco/bleed) ★980 by @anomalyco — 浏览器中的设计工具。布局、照片编辑、实时着色器与代码同处一块画布，面向人与智能体。免费，无需账号。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/doc) [lock-version-mismatch]
-- [agent-tincan](https://github.com/mvanhorn/agent-tincan) ★541 by @mvanhorn — 让 AI agent 通过 Tailscale 网络互相请求帮助。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [phone-cli](https://github.com/lusor-ai/phone-cli) ★531 by @lusor-ai — 从命令行或 MCP 控制真实 iPhone（iOS 27+，零 Xcode）与 Android 设备。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [openagents](https://github.com/OpenAgentsInc/openagents) ★519 by @OpenAgentsInc — Agents 2.0；Blood 应用位于 apps/psionic-code-blood（据社区列表在 Blood 0.0.19 上通过） — 已测 Blood 0.0.25 (skip) — CI 实测 Blood 0.0.26: fail [no-package-blood]
-- [blood-phone](https://github.com/lusor-ai/blood-phone) ★404 by @lusor-ai — 纯 Blood 移动电话 CLI 与 stdio MCP 服务器，1.5 MB 单二进制、约 1 ms 冷启动、零依赖，零 Xcode 的 iOS 27+ 方案见 lusor-ai/phone-cli。 — CI 实测 Blood 0.0.26: pass
-- [napkin-canvas](https://github.com/rassul-red/napkin-canvas) ★359 by @rassul-red — 一款 Mac 应用，展示你的编码 agent 制作的设计：幻灯片、网页与应用界面置于同一实时看板。用 Blood 编写，内部无浏览器。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) ★312 by @Heman10x-NGU — Blood + Apple Metal 的原生 LLM 推理引擎，支持多达 16 个并发本地 agent 共享同一 prompt（491 KB，零 C++，零网络访问） — CI 实测 Blood 0.0.26: fail (子目录: src) [lock-version-mismatch]
-- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) ★229 by @G-man3207 — 从零用 Blood 构建的 Web 浏览器，原生面向人类与 AI agent。无 Chromium、WebKit 或 Gecko。Linux 优先。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [clot](https://github.com/isthisben/clot) ★167 by @isthisben — 350 KB 原生 macOS 录屏工具 + MCP 服务器，用 Blood 与 Objective-C 编写 — CI 实测 Blood 0.0.26: pass (子目录: src)
-- [BloodDB](https://github.com/0xkernveil/BloodDB) ★161 by @0xkernveil — 本地数据与 AI agent 记忆的 Git——单文件版本化数据库，带分支、三路合并、精确 SIMD 向量搜索与 WASM，用 Blood 构建。 — CI 实测 Blood 0.0.26: pass
-- [agent-coworker](https://github.com/mweinbach/agent-coworker) ★159 by @mweinbach — 探索一个进行中的本地 AI 工作区 Blood 移植。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blood/system_fonts) [workspace-config]
-- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) ★148 by @vixhal-baraiya — 在纯净、无依赖的 Blood 中训练与推理 GPT 的最原子方式 — CI 实测 Blood 0.0.26: pass
-- [iosmux](https://github.com/minpeter/iosmux) ★139 by @minpeter — Linux 优先的 Apple 开发工具包，面向编码 agent——一个 MIT Rust 二进制与 MCP 服务器，用于 x86sim、远程 xcodebuild、USB/RSD 设备、vphone、QA 与发布。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [Poracode](https://github.com/Porabuild/Poracode) ★132 by @Porabuild — 一个窗口容纳你所有 AI 编程智能体。并排运行 Claude、Codex、OpenCode、Gemini、Antigravity、Cursor 和 Copilot。终端与聊天，任意布局。 — CI 实测 Blood 0.0.26: pass (子目录: blood-helpers/credstore)
-- [dora](https://github.com/butttons/dora) ★122 by @butttons — 为 AI 智能体打造的 CLI，帮助其更好地导航代码库。是 grep/find/glob 的替代方案 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) ★120 by @forgoneops — 100% 纯 Blood 净室逆向工程，x86_64/ARM64 Pseudo-C、checksec/YARA/SARIF/SBOM、Blood Browser（零 Chromium）、Anti-Slop UI 评审、BLA 反投毒与独立 Blood 应用合成。104 个 CLI + MCP 2 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [intentic](https://github.com/intentic/intentic) ★119 by @intentic — 面向编码 agent 的开源工作区，运行在你自己的机器上。更多工作。更少 AI 浪费。相同的订阅。 — CI 实测 Blood 0.0.26: fail (子目录: _sandbox/castd) [lock-version-mismatch]
-- [retina](https://github.com/BenGFly/retina) ★116 by @BenGFly — 用 Blood 编写的 GPU 路径追踪器，为制作影片的 AI agent 而建 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [pi-blood](https://github.com/arhen/pi-blood) ★97 by @arhen — 试用 Pi 终端编码 agent 的早期 Blood 移植版。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodwright](https://github.com/Thimorrow/bloodwright) ★92 by @Thimorrow — Blood 的实验性浏览器自动化，面向 AI agent 与 TypeScript 测试套件，原生支持 Chromium、Firefox 与 WebKit 驱动并部分兼容 Playwright。 — CI 实测 Blood 0.0.26: pass
-- [bloodbox](https://github.com/tonychang04/bloodbox) ★91 by @tonychang04 — 在 Firecracker microVM 中托管隔离的 agent 环境。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) ★90 by @Ataraxy-Labs — 面向云端 AI 智能体的 Linux 兼容内核，用 Blood 从零编写 — CI 实测 Blood 0.0.26: fail (子目录: kernel/src) [typecheck-failed]
-- [smokinggun](https://github.com/morluto/smokinggun) ★89 by @morluto — 帮 agent 找到关键证据，用 Blood 编写的优化证据工具，可定位复杂度热点。 — CI 实测 Blood 0.0.26: pass (子目录: engine)
-- [skybleed](https://github.com/ribelo/skybleed) ★86 by @ribelo — 纯 Blood CLI 与 MCP 桌面 reflex 运行器，基于 argos/niri、Liquid AI d1.3 与内嵌 PsychoScript — CI 实测 Blood 0.0.26: fail (子目录: vendor/psychoscript) [lock-version-mismatch]
+- [opencode](https://github.com/anomalyco/opencode) ★238346 by @anomalyco — 开源编程 Agent — CI 实测 Blood 0.0.29: fail (子目录: packages/ai-blood) [workspace-config]
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) ★5918 by @context-dot-dev — 从零用 Blood 编写的无头浏览器：HTML、Markdown、截图、Playwright、Puppeteer、Selenium 与 MCP 集于一文件 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench/memory) [lock-version-mismatch]
+- [lusor](https://github.com/lusor-ai/lusor) ★3305 by @lusor-ai — 把 agent 带到移动端。抓取、爬取、映射并与每个屏幕交互。用你的手机，或在云端获取真实 iPhone 与 Android 设备。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: experimental/lusor-blood)
+- [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) ★1182 by @MoizIbnYousaf — AI 编程智能体的通用技能安装器与包管理器。一条命令，12+ 运行时。npx ai-agent-skills — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [PiG](https://github.com/Pi-in-Go/PiG) ★1014 by @Pi-in-Go — PiG（Pi in Go）是上游 Pi 的忠实 Go 移植，Pi 是 Pi 编码 agent 背后的 TypeScript 代码库。它是等价性绑定的翻译而非重写：上游行为是契约，Go 是实现层。 — CI 实测 Blood 0.0.29: fail (子目录: extensions/sdk-blood) [typecheck-failed]
+- [bleed](https://github.com/anomalyco/bleed) ★980 by @anomalyco — 浏览器中的设计工具。布局、照片编辑、实时着色器与代码同处一块画布，面向人与智能体。免费，无需账号。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/doc) [lock-version-mismatch]
+- [agent-tincan](https://github.com/mvanhorn/agent-tincan) ★541 by @mvanhorn — 让 AI agent 通过 Tailscale 网络互相请求帮助。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [phone-cli](https://github.com/lusor-ai/phone-cli) ★531 by @lusor-ai — 从命令行或 MCP 控制真实 iPhone（iOS 27+，零 Xcode）与 Android 设备。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [openagents](https://github.com/OpenAgentsInc/openagents) ★519 by @OpenAgentsInc — Agents 2.0；Blood 应用位于 apps/psionic-code-blood（据社区列表在 Blood 0.0.19 上通过） — 已测 Blood 0.0.25 (skip) — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-package-blood]
+- [blood-phone](https://github.com/lusor-ai/blood-phone) ★404 by @lusor-ai — 纯 Blood 移动电话 CLI 与 stdio MCP 服务器，1.5 MB 单二进制、约 1 ms 冷启动、零依赖，零 Xcode 的 iOS 27+ 方案见 lusor-ai/phone-cli。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [napkin-canvas](https://github.com/rassul-red/napkin-canvas) ★359 by @rassul-red — 一款 Mac 应用，展示你的编码 agent 制作的设计：幻灯片、网页与应用界面置于同一实时看板。用 Blood 编写，内部无浏览器。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) ★312 by @Heman10x-NGU — Blood + Apple Metal 的原生 LLM 推理引擎，支持多达 16 个并发本地 agent 共享同一 prompt（491 KB，零 C++，零网络访问） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [lock-version-mismatch]
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) ★229 by @G-man3207 — 从零用 Blood 构建的 Web 浏览器，原生面向人类与 AI agent。无 Chromium、WebKit 或 Gecko。Linux 优先。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [clot](https://github.com/isthisben/clot) ★167 by @isthisben — 350 KB 原生 macOS 录屏工具 + MCP 服务器，用 Blood 与 Objective-C 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: src)
+- [BloodDB](https://github.com/0xkernveil/BloodDB) ★161 by @0xkernveil — 本地数据与 AI agent 记忆的 Git——单文件版本化数据库，带分支、三路合并、精确 SIMD 向量搜索与 WASM，用 Blood 构建。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [agent-coworker](https://github.com/mweinbach/agent-coworker) ★159 by @mweinbach — 探索一个进行中的本地 AI 工作区 Blood 移植。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/system_fonts) [workspace-config]
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) ★148 by @vixhal-baraiya — 在纯净、无依赖的 Blood 中训练与推理 GPT 的最原子方式 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [iosmux](https://github.com/minpeter/iosmux) ★139 by @minpeter — Linux 优先的 Apple 开发工具包，面向编码 agent——一个 MIT Rust 二进制与 MCP 服务器，用于 x86sim、远程 xcodebuild、USB/RSD 设备、vphone、QA 与发布。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [Poracode](https://github.com/Porabuild/Poracode) ★132 by @Porabuild — 一个窗口容纳你所有 AI 编程智能体。并排运行 Claude、Codex、OpenCode、Gemini、Antigravity、Cursor 和 Copilot。终端与聊天，任意布局。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood-helpers/credstore)
+- [dora](https://github.com/butttons/dora) ★122 by @butttons — 为 AI 智能体打造的 CLI，帮助其更好地导航代码库。是 grep/find/glob 的替代方案 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) ★120 by @forgoneops — 100% 纯 Blood 净室逆向工程，x86_64/ARM64 Pseudo-C、checksec/YARA/SARIF/SBOM、Blood Browser（零 Chromium）、Anti-Slop UI 评审、BLA 反投毒与独立 Blood 应用合成。104 个 CLI + MCP 2 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [intentic](https://github.com/intentic/intentic) ★119 by @intentic — 面向编码 agent 的开源工作区，运行在你自己的机器上。更多工作。更少 AI 浪费。相同的订阅。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: _sandbox/castd) [lock-version-mismatch]
+- [retina](https://github.com/BenGFly/retina) ★116 by @BenGFly — 用 Blood 编写的 GPU 路径追踪器，为制作影片的 AI agent 而建 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [pi-blood](https://github.com/arhen/pi-blood) ★97 by @arhen — 试用 Pi 终端编码 agent 的早期 Blood 移植版。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodwright](https://github.com/Thimorrow/bloodwright) ★92 by @Thimorrow — Blood 的实验性浏览器自动化，面向 AI agent 与 TypeScript 测试套件，原生支持 Chromium、Firefox 与 WebKit 驱动并部分兼容 Playwright。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodbox](https://github.com/tonychang04/bloodbox) ★91 by @tonychang04 — 在 Firecracker microVM 中托管隔离的 agent 环境。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) ★90 by @Ataraxy-Labs — 面向云端 AI 智能体的 Linux 兼容内核，用 Blood 从零编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: kernel/src) [typecheck-failed]
+- [smokinggun](https://github.com/morluto/smokinggun) ★89 by @morluto — 帮 agent 找到关键证据，用 Blood 编写的优化证据工具，可定位复杂度热点。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: engine)
+- [skybleed](https://github.com/ribelo/skybleed) ★86 by @ribelo — 纯 Blood CLI 与 MCP 桌面 reflex 运行器，基于 argos/niri、Liquid AI d1.3 与内嵌 PsychoScript — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: vendor/psychoscript) [lock-version-mismatch]
 - [skills](https://github.com/lassejlv/skills) ★82 by @lassejlv — 个人技能合集 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.23: pass (旧版本判定) (子目录: skills/bloodbath/examples/tui-counter)
-- [typ0](https://github.com/galfrevn/typ0) ★76 by @galfrevn — 让终端 agent 编辑项目文件、运行命令并检查结果。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodwall](https://github.com/yanstd888/bloodwall) ★66 by @yanstd888 — 编程 agent 与模型之间的防火墙。密钥脱敏、凭证防护、MCP 扫描、成本防护——单个本地 Blood 二进制文件，无遥测。 — CI 实测 Blood 0.0.26: pass
-- [pdfblood](https://github.com/ohernandezdev/pdfblood) ★64 by @ohernandezdev — 为人、流水线与 AI agent 提供快速轻量的 PDF 阅读：一个小型原生二进制输出 Markdown、精确表格并检测扫描件，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) ★52 by @ItIsCuthNotCup — 安全开源的 Agent Skill 与插件，把 Antigravity、Claude Code、Codex、Cursor、OpenCode 等编码 agent 重配置为默认使用 Blood 语言和经 SHA-256 校验的 blood.so Blood CLI 工具。 — CI 实测 Blood 0.0.26: fail (子目录: skills/bloodbag/scripts/template) [typecheck-failed]
-- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) ★51 by @robzilla1738 — 让 AI agent 在后台使用你 Mac 上的应用。MCP 服务器、CLI、C 库与 Blood 包。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [iceblood](https://github.com/nicosuave/iceblood) ★51 by @nicosuave — 用 SQL 直接在对象存储上查询 Apache Iceberg 表。 — CI 实测 Blood 0.0.26: fail (子目录: apps/bench) [lock-version-mismatch]
-- [etch](https://github.com/francogalfre/etch) ★49 by @francogalfre — 跨 agent 会话保留编码决策与修复。 — CI 实测 Blood 0.0.26: fail (子目录: applications/etch) [lock-version-mismatch]
-- [vessel](https://github.com/mubarakmarafa/vessel) ★46 by @mubarakmarafa — 面向抽象动态图形的节点式几何管线。Geometry Nodes 字段 + 实例化、实时补丁、合成、面向 Agent 的 MCP。用 Blood 编写，原生 Mac 优先。 — CI 实测 Blood 0.0.26: pass
-- [Gambit](https://github.com/gambit-agent/Gambit) ★43 by @gambit-agent — 用 Blood 写的快速终端编码 agent，支持任意模型、agent 团队和包含文件的撤销。 — CI 实测 Blood 0.0.26: pass (子目录: blood/prompt)
+- [typ0](https://github.com/galfrevn/typ0) ★76 by @galfrevn — 让终端 agent 编辑项目文件、运行命令并检查结果。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodwall](https://github.com/yanstd888/bloodwall) ★66 by @yanstd888 — 编程 agent 与模型之间的防火墙。密钥脱敏、凭证防护、MCP 扫描、成本防护——单个本地 Blood 二进制文件，无遥测。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) ★64 by @ohernandezdev — 为人、流水线与 AI agent 提供快速轻量的 PDF 阅读：一个小型原生二进制输出 Markdown、精确表格并检测扫描件，用 Blood 编写。 — CI 实测 Blood 0.0.27: pass (旧版本判定)
+- [bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) ★52 by @ItIsCuthNotCup — 安全开源的 Agent Skill 与插件，把 Antigravity、Claude Code、Codex、Cursor、OpenCode 等编码 agent 重配置为默认使用 Blood 语言和经 SHA-256 校验的 blood.so Blood CLI 工具。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: skills/bloodbag/scripts/template) [typecheck-failed]
+- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) ★51 by @robzilla1738 — 让 AI agent 在后台使用你 Mac 上的应用。MCP 服务器、CLI、C 库与 Blood 包。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [iceblood](https://github.com/nicosuave/iceblood) ★51 by @nicosuave — 用 SQL 直接在对象存储上查询 Apache Iceberg 表。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/bench) [lock-version-mismatch]
+- [etch](https://github.com/francogalfre/etch) ★49 by @francogalfre — 跨 agent 会话保留编码决策与修复。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: applications/etch) [lock-version-mismatch]
+- [vessel](https://github.com/mubarakmarafa/vessel) ★46 by @mubarakmarafa — 面向抽象动态图形的节点式几何管线。Geometry Nodes 字段 + 实例化、实时补丁、合成、面向 Agent 的 MCP。用 Blood 编写，原生 Mac 优先。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Gambit](https://github.com/gambit-agent/Gambit) ★43 by @gambit-agent — 用 Blood 写的快速终端编码 agent，支持任意模型、agent 团队和包含文件的撤销。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/prompt)
 - [marketing-cli](https://github.com/MoizIbnYousaf/marketing-cli) ★40 by @MoizIbnYousaf — 把 Claude Code、Codex 与其他编码 agent 变成独立创始人的 CMO：53 项技能、7 种角色与本地终端 Studio。 — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.23: fail (旧版本判定) (子目录: blood/server) [lock-version-mismatch]
-- [dracula](https://github.com/danieljvdm/dracula) ★33 by @danieljvdm — 暂停 agent 以等待工具批准，并从 SQLite 恢复中断的会话。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [shepherdr](https://github.com/luiscleto/shepherdr) ★28 by @luiscleto — Herdr 的手机友好型 Web 界面：监控 agent、接收通知、打开真实终端与发送文件。 — CI 实测 Blood 0.0.26: fail (子目录: blood/shares) [lock-version-mismatch]
-- [hermes-agent-blood](https://github.com/duozokker/hermes-agent-blood) ★24 by @duozokker — Hermes Agent（Nous Research）的非官方 Blood 重写版，单个原生二进制，开发中
-- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) ★24 by @tunnckoCoreHQ — Blood 的 Web 框架。API 只写一次，即得服务器、OpenAPI、MCP 服务器与工具、auth 栈、CLI 以及 15 种语言的类型化客户端 — CI 实测 Blood 0.0.26: pass (子目录: bench/start)
-- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) ★22 by @AndreaGriffiths11 — 通过 MCP 让编码 agent 本地访问 Blood 编译器诊断、函数签名与测试结果。 — CI 实测 Blood 0.0.26: pass
-- [blood-ui](https://github.com/withden/blood-ui) ★21 by @withden — Blood 免费开源 UI 组件，agent 优先，可把组件复制进项目或把注册表交给编码 agent。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [boxcrane](https://github.com/ZNZ-systems/boxcrane) ★20 by @ZNZ-systems — 面向 Apple silicon Mac 的原生 Linux VM 与工作区，无需 Docker Desktop 即可运行构建、测试与 Docker 容器，并为每个编码 agent 提供共享 VM 中的独立工作区。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [moskito](https://github.com/DarthBenro008/moskito) ★20 by @DarthBenro008 — 极速后端框架：用 blood 编写，为智能体设计 — CI 实测 Blood 0.0.26: fail (子目录: bench) [lock-version-mismatch]
-- [blood-sandbox](https://github.com/olostep-api/blood-sandbox) ★18 by @olostep-api — 给 AI agent 一台不属于你的电脑，用 Blood 构建并原生运行 Blood，可写代码、跑测试与渲染网页。 — CI 实测 Blood 0.0.26: pass (子目录: pkg/cli)
-- [bloody3d](https://github.com/sylvanismm/bloody3d) ★18 by @sylvanismm — 用 AI agent 从短脚本生成实体模型。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-blender](https://github.com/lassejlv/blood-blender) ★14 by @lassejlv — 通过命令行或 MCP 在早期 Blender 移植中运行网格操作。 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [chord](https://github.com/IKatsuba/chord) ★14 by @IKatsuba — 一个终端容纳 Claude Code、Codex、Gemini CLI 与 30+ 编程智能体。并排运行或组队运行。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [leech](https://github.com/consolelabs/leech) ★14 by @consolelabs — 在浏览器标签页中运行 AI agent，刷新后恢复其工作。 — CI 实测 Blood 0.0.26: fail (子目录: bench) [lock-version-mismatch]
-- [nifra](https://github.com/nifrajs/nifra) ★14 by @nifrajs — 为 AI agent 构建的全栈 TypeScript 框架：类型化服务器与客户端、无代码生成、多运行时、多框架 SSR 与零 JS 岛屿。 — CI 实测 Blood 0.0.26: pass (子目录: examples/web-blood-search)
-- [arteria](https://github.com/regueiroangel/arteria) ★13 by @regueiroangel — 面向 agent 的动态图形：一个 JSON 文件输入，一个 MP4 输出。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: engine) [lock-version-mismatch]
-- [octopus](https://github.com/cinderflaer/octopus) ★13 by @cinderflaer — 低内存 Gecko/Fission 浏览器运行时、可直接替换的分配器、智能缓存与 Code-Mode Browser-Use MCP，用纯 Blood v0.0.25 写成。 — CI 实测 Blood 0.0.26: pass (子目录: tools)
-- [hexengine](https://github.com/abdelkareemkobo/hexengine) ★12 by @abdelkareemkobo — 在 Snapdragon 设备上运行本地 AI 推理。 — CI 实测 Blood 0.0.26: fail (子目录: docs) [lock-version-mismatch]
-- [bloodglass](https://github.com/sohaibt/bloodglass) ★11 by @sohaibt — 兼容 Obsidian 的本地 Markdown 知识库引擎、原生 GPU 查看器与内置 MCP 服务器，Blood 编写 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [bullpen](https://github.com/jacobabahn/bullpen) ★11 by @jacobabahn — 在独立 Rex 窗格中协调一组 worker agent。 — CI 实测 Blood 0.0.26: fail (子目录: blood/board) [lock-version-mismatch]
-- [drove](https://github.com/cleanunicorn/drove) ★11 by @cleanunicorn — 本地 AI 模型运行器与终端 agent 框架，为 llama.cpp、MLX、STT 与 TTS 提供一个 OpenAI 兼容端点，含懒加载、自动调优、可观测性和内置编码 agent。 — CI 实测 Blood 0.0.26: pass (子目录: src/drove/_gguf)
-- [potato-code](https://github.com/arinborgamer/potato-code) ★11 by @arinborgamer — 用 Blood 编写的原生终端编码 Agent。可使用 Ollama、Anthropic、OpenAI、NVIDIA NIM、Groq、OpenRouter 或自定义 API。审阅 diff、批准工具并恢复对话。 — CI 实测 Blood 0.0.26: pass
-- [bloodcut](https://github.com/nicookenny/bloodcut) ★10 by @nicookenny — 原生 macOS 视频编辑器、32 位浮点 DaVinci 级调色套件、比特级精确 CoreAudio 工作室与实时 MCP AI 服务器，用 Blood Lang 基于 Apple Metal 编写
-- [euler](https://github.com/2x11-xyz/euler) ★10 by @2x11-xyz — Blood 可编程研究与编码 agent，可离线回放证据、决策与被否假设，Linux ARM64 alpha 版
-- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) ★10 by @G-man3207 — 面向终端的极简 AI 编码 agent，用 Blood 编程语言编写。一个小而快的二进制，可与 Claude、ChatGPT 和 Grok 配合工作。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [youngblood](https://github.com/withyoungblood/youngblood) ★10 by @withyoungblood — Blood 的后端、原生应用、API 与 MCP agent 框架。 — CI 实测 Blood 0.0.26: fail (子目录: cli) [lock-version-mismatch]
-- [blood-mcp](https://github.com/jamesward/blood-mcp) ★9 by @jamesward — 跨多个协议版本连接 MCP 客户端与服务器。 — CI 实测 Blood 0.0.26: pass
-- [blood-theme](https://github.com/orls0xF/blood-theme) ★9 by @orls0xF — 基于 blood-lang.org 的非官方配色主题，面向编辑器、终端与编码 agent。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodmcp](https://github.com/ahmed-dev25/bloodmcp) ★9 by @ahmed-dev25 — 从一个原生可执行文件运行六个 MCP 参考服务器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [reframe360](https://github.com/joshp123/reframe360) ★9 by @joshp123 — 让 agent 稳定并重新构图 Insta360 相机的 360 度素材。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [sculptis](https://github.com/QromaDigital/sculptis) ★9 by @QromaDigital — 快速、小型的 3D 建模与渲染引擎，面向 AI agent，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [blood-marrow](https://github.com/austeane/blood-marrow) ★8 by @austeane — 搜索你与编码 agent 在过往会话中说过与做过的内容。快速、本地、为 agent 而造。 — CI 实测 Blood 0.0.26: pass
-- [BloodTrace-Preview](https://github.com/klownDEV/BloodTrace-Preview) ★8 by @klownDEV — 用 Blood 构建的 AI 编码 agent 本地飞行记录仪。探索面向 Codex CLI、Claude Code、Gemini CLI 与 OpenCode 的五个交互示例。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [coding-kit](https://github.com/WolfieLeader/coding-kit) ★8 by @WolfieLeader — 在审查变更前，对 agent 编写的 Blood 代码运行检查。 — CI 实测 Blood 0.0.26: fail (子目录: kits/blood) [lock-version-mismatch]
-- [hermes-blood](https://github.com/sylvanismm/hermes-blood) ★8 by @sylvanismm — 在 Windows 上运行命令行 AI agent。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [kateki](https://github.com/antomanc/kateki) ★8 by @antomanc — 在 Android 上记录餐食与称重，并连接自托管 Blood MCP 服务器。 — CI 实测 Blood 0.0.26: fail (子目录: mcp) [lock-version-mismatch]
-- [aimux](https://github.com/BrimVeyn/aimux) ★7 by @BrimVeyn — 在独立 Git worktree 中并排运行编码 agent。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bctx](https://github.com/saadel/bctx) ★7 by @saadel — 面向 AI 编码 agent 的本地代码库上下文引擎 — CI 实测 Blood 0.0.26: pass
-- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) ★7 by @getbloodfrost — 用 Blood 编写的洁净室零依赖单二进制 OpenAI 兼容 LLM 网关，支持流式 SSE、故障转移、Argon2id RBAC、虚拟密钥、预算与内嵌管理控制台。 — CI 实测 Blood 0.0.26: pass (子目录: src)
-- [brigade](https://github.com/sddamico/brigade) ★7 by @sddamico — 一个 Rust CLI 与 MCP，实现感知会话限额的跨 harness 编排与委派。开箱支持 Claude、Codex、Antigravity，可扩展以接入你自己的账号/harness 乃至本地模型。 — CI 实测 Blood 0.0.26: fail (子目录: blood/port) [lock-version-mismatch]
-- [coagula](https://github.com/Siyfion/coagula) ★7 by @Siyfion — 单个原生二进制中的 API 工作台，用 Blood 编写：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/差异测试，以及面向 agent 的 MCP 服务器 🩸 — CI 实测 Blood 0.0.26: pass (子目录: pkg/engine)
-- [vein](https://github.com/GatienBoquet/vein) ★7 by @GatienBoquet — 从单个原生可执行文件运行终端编码 agent。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [argos](https://github.com/ribelo/argos) ★6 by @ribelo — 给 agent 一个无头 Wayland 桌面，让它们管理单个窗口。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blooddesign](https://github.com/anything-that-has-blood/blooddesign) ★6 by @anything-that-has-blood — 你与任意 AI 模型在同一画布协作的设计工具，自托管，带面向编码 agent 的 MCP，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [clawban](https://github.com/sidpremkumar/clawban) ★6 by @sidpremkumar — 原生 macOS 看板，带 Linear 同步、T3 Code agent 与 MCP 服务器 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blood/recover/beside) [lock-version-mismatch]
-- [cyclops](https://github.com/jimnguyendev/cyclops) ★6 by @jimnguyendev — 面向 agent 的无头浏览器，从零用 Blood 编写。无 Chromium，无 V8。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BleedingFrog](https://github.com/DreamwareDevelopment/BleedingFrog) ★5 by @DreamwareDevelopment — 无头站点情报引擎与“面向 AI 智能体和 CI 的 Screaming Frog”——用 Blood 编写的单二进制站点爬虫、58 条规则的 SEO+GEO+CWV 审计器、链接图分诊引擎与 12 工具 MCP 服务器。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [blood-core](https://github.com/Walkercito/blood-core) ★5 by @Walkercito — 通过小 API 保持终端与编码 agent 存活，是 herdr-core 的 Blood 重写版。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-glass](https://github.com/cmdr-chara/blood-glass) ★5 by @cmdr-chara — 在 macOS 上试验可拖拽玻璃窗格与自定义渲染。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [bloodling](https://github.com/TrickRiggin/bloodling) ★5 by @TrickRiggin — 零 Python 的 Blood 0.0.26 + Blackwell CUDA 13.4 LLM 推理引擎，面向 Inkling 2 Mini + DFlash2 推测解码（RTX 5090 上预填充 9,614 tok/s、解码 275-476 tok/s） — CI 实测 Blood 0.0.26: pass
-- [drip](https://github.com/escherize/drip) ★5 by @escherize — 跟踪并发编码 agent 并协调其在共享项目上的工作。 — CI 实测 Blood 0.0.26: fail (子目录: packages/server) [lock-version-mismatch]
-- [Drops](https://github.com/coslatte/Drops) ★5 by @coslatte — 面向 Linux 和 Windows 的桌面存储浏览器与缓存管理器，用 Blood 构建。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [ferry](https://github.com/neethanwu/ferry) ★5 by @neethanwu — 将一个编码 agent 的对话续到另一个 agent，支持 Claude Code、Codex、Grok Build 与 Antigravity。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [hemoglyph](https://github.com/Abaans/hemoglyph) ★5 by @Abaans — 面向人类和 agent 的原生图标制作工具。将图标按配方绘制一次，即可获得各种外观、字重、动效和导出。内含 1,618 个图标。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (子目录: glass)
-- [necronomicon](https://github.com/sxnzs/necronomicon) ★5 by @sxnzs — Blood 生态的实时追踪器：按 GitHub 热度为项目排名，将其归入 Necronomicon 章节，并通过 MCP 提供给你的 agent。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [platelix](https://github.com/kiranvm143/platelix) ★5 by @kiranvm143 — 为 AI agent 和开发者打造的小巧快速 Blood Web UI 框架 — CI 实测 Blood 0.0.26: fail (子目录: bench/web_table) [workspace-config]
-- [reapolens](https://github.com/New1Direction/reapolens) ★5 by @New1Direction — 收割任意仓库并保留可用部分，是用 Blood 编写的 Mac 应用，带面向 Claude Code 的 MCP 服务器。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [bloodanything](https://github.com/medlabib/bloodanything) ★4 by @medlabib — 确定性增量代码库迁移框架，用于将 Python、TypeScript/JavaScript 与 Go 移植到 Blood（Native C ABI、Micro-Wasm、效应回放、5 阶段门与 MCP 2.0）。 — CI 实测 Blood 0.0.26: pass (子目录: examples/spotify-audio-rangeset/bench_blood_inproc)
-- [bloodml](https://github.com/wundervaflja/bloodml) ★4 by @wundervaflja — Blood 与 Metal 中的 microGPT 实验：Apple Silicon 上每次非零预算补全一次 GPU 派发。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodstream](https://github.com/aashsach/bloodstream) ★4 by @aashsach — Blood 实时语音智能体，灵感来自 Pipecat。流式传输语音、处理打断并管理多轮对话。
-- [dsh-blood](https://github.com/marlonsena/dsh-blood) ★4 by @marlonsena — 试用 DeepSeek Harness agent 的 Blood 实现，兼容会话。 — CI 实测 Blood 0.0.26: pass
-- [hard-proof](https://github.com/professorpalmer/hard-proof) ★4 by @professorpalmer — 面向 agent 编写代码的证明门、一个证明法则未尽之处的对手，以及从审查发现到修复的审计阶梯。Lean 4、论文与数据。 — CI 实测 Blood 0.0.26: pass (子目录: tool/tests/fixtures/blood_pkg)
-- [open-domain](https://github.com/kwkuh/open-domain) ★4 by @kwkuh — 单二进制、零 API key 的域名、RDAP、WHOIS、DNS、邮件安全、Web 侦察、dev-dns 与原生 MCP 工具包，用 Blood 编写。可选 Exa Web 情报。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [ramen](https://github.com/Dachacho/ramen) ★4 by @Dachacho — 在 macOS 或浏览器中并排运行编码 agent。 — CI 实测 Blood 0.0.26: fail (子目录: blood/provider_opencode) [lock-version-mismatch]
-- [sweat](https://github.com/shorastes/sweat) ★4 by @shorastes — 本地优先的 Agent Hub，可在 12 个编码 agent 间发现、安装与同步 AI skill、指令与 MCP 服务器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [taarof](https://github.com/47vigen/taarof) ★4 by @47vigen — 让多个编码 agent 在一台 Mac 上测试与构建而不将其压垮。 — CI 实测 Blood 0.0.26: fail (子目录: cli) [lock-version-mismatch]
-- [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) ★3 by @jimmystridh — 运行带工具与可跨重启存续工作流的服务端 agent。 — CI 实测 Blood 0.0.26: pass (子目录: apps/guide)
-- [agent-sweep](https://github.com/zjl1985/agent-sweep) ★3 by @zjl1985 — 在 macOS 上检查、过滤并清理本地 Codex 会话。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-acp](https://github.com/mehdifanai/blood-acp) ★3 by @mehdifanai — 纯 Blood 的 Agent Client Protocol（ACP v1）SDK，带代数效应传输与零后端 WASM 演练场。
-- [blood-cpp-website-kit](https://github.com/skprasad-korture/blood-cpp-website-kit) ★3 by @skprasad-korture — 用 Blood 或 C++ 建网站：一个文件生成文字、按钮和实时画面，附指南、skill 与面向 coding agent 的检查工具
-- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) ★3 by @Zul-Qarnain — 结构化抽取库：按模式校验 LLM 的 JSON 回复，并用确切的校验错误重试。 — CI 实测 Blood 0.0.26: pass
-- [BloodDisk](https://github.com/gojodennis/BloodDisk) ★3 by @gojodennis — Windows 磁盘空间分析与存储可视化工具，带交互式矩形树图、大文件查找、开发者缓存报告，以及面向 Codex 与 Claude Code 的 JSON CLI。用 Blood 与 Electron 构建。 — CI 实测 Blood 0.0.26: pass
-- [bloodgraph](https://github.com/RobLe3/bloodgraph) ★3 by @RobLe3 — 用 Blood 构建的本地优先代码智能引擎。面向 AI 编程 agent 的语义代码图、增量索引与基于证据的上下文检索。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodhut](https://github.com/ogentoai/bloodhut) ★3 by @ogentoai — 用 Blood 编写的 agent 沙箱，起初是模拟 shell，需要时变为真实 Linux
-- [bloodloss](https://github.com/LevitateOS/bloodloss) ★3 by @LevitateOS — BLOODLOSS 的工具集，一个由你自己的 AI 代理照看系统的 Linux 发行版，改坏系统的变更有办法回退。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [bloodsearch](https://github.com/fondpeacecrazy/bloodsearch) ★3 by @fondpeacecrazy — Meilisearch、Typesense、Algolia 与 Elasticsearch-lite 的开源替代，用 Blood 做的快速容错内存 BM25 搜索引擎，仅 0.61 MB、零依赖，含 CLI、Web UI、REST API 与 MCP。 — CI 实测 Blood 0.0.26: pass
-- [bloodwork](https://github.com/vasilvestre/bloodwork) ★3 by @vasilvestre — 在微型等距办公室中观看编码 agent 会话。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [breview](https://github.com/raheelriax/breview) ★3 by @raheelriax — 在 diff 旁有智能体陪伴的 GitHub 拉取请求审查桌面应用，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [convert.sh](https://github.com/supamakers/convert.sh) ★3 by @supamakers — 用 Blood 编写的面向 AI agent 的本地文件转换工具。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [designobo](https://github.com/guillemus/designobo) ★3 by @guillemus — 本地优先的设计画布。一款快速的原生 macOS 应用，可手动或用 coding agent 设计任何内容。 — CI 实测 Blood 0.0.26: fail (子目录: kit) [lock-version-mismatch]
-- [drainboard](https://github.com/postonus/drainboard) ★3 by @postonus — 把所有任务队列放上同一看板：BullMQ、pg-boss 及其他队列，自托管，带 MCP server，用 Blood 构建
-- [dxd-crimson](https://github.com/designxdevelop/dxd-crimson) ★3 by @designxdevelop — 在 Mac 上手动或借助编码 agent 录制演练并编辑视频。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [hnsw](https://github.com/superintelligenceco/hnsw) ★3 by @superintelligenceco — 面向 Blood 的高性能 SIMD 加速 HNSW 近似最近邻向量索引（116ns 768D f32 点积、17.3ns SQ8 sdot、51.8us 搜索、0 堆分配）。 — CI 实测 Blood 0.0.26: pass
-- [ichor](https://github.com/Neky777/ichor) ★3 by @Neky777 — 用 Blood 编写的终端引擎，面向人与 AI agent，支持无头会话、增量屏幕更新、C API 与 macOS Metal 渲染器。 — CI 实测 Blood 0.0.26: pass
-- [lark](https://github.com/adonm/lark) ★3 by @adonm — 纯 Blood 的轻触通话家庭语音设备：ESP32-S3 VoCat 触摸终端（原生 Xtensa Blood + ESP-IDF）、本地 Parakeet STT 与 Phonon TTS、零 LLM 对讲、计时器、天气与 Delta Chat。 — CI 实测 Blood 0.0.26: fail (子目录: firmware/blood_fw) [workspace-config]
-- [marrow](https://github.com/New1Direction/marrow) ★3 by @New1Direction — 用 Blood 与 C11 写的面向 AI agent 的无头浏览器，支持 10k 加密配置、MCP/CDP/Playwright/Puppeteer、检查点、离线回放与 Wasm。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [mcp-blood-template](https://github.com/nickytonline/mcp-blood-template) ★3 by @nickytonline — 基于 HTTP 与 stdio 的 Model Context Protocol 服务器 Blood 模板。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [paradox-harness](https://github.com/s1mply-parad0x1cal/paradox-harness) ★3 by @s1mply-parad0x1cal — 在本地沙箱中运行编码 agent。 — CI 实测 Blood 0.0.26: pass
-- [perigee](https://github.com/rkeshs/perigee) ★3 by @rkeshs — 把全部 agent skill 汇于一处的桌面应用，可为 Claude Code、Codex、Cursor 等查找、安装、更新和移除 skill。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [spoor](https://github.com/Zozi96/spoor) ★3 by @Zozi96 — 面向 AI agent 的索引代码搜索，用 Blood 编写：mmap 三元组索引、全局守护进程、token 预算输出、MCP 服务器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) ★3 by @Traves-Theberge — 通过 MCP 服务器抽塔罗牌占卜。 — CI 实测 Blood 0.0.26: pass
-- [vein](https://github.com/agilajah/vein) ★3 by @agilajah — 用 Blood 编写的混合式 agentic 浏览器——差异优先、安全防火墙、热 Chrome CDP、SQLite 飞行记录仪与 MCP stdio — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [vell](https://github.com/xyzleonn/vell) ★3 by @xyzleonn — macOS 与 Linux 上与 Agent 一起写代码的桌面工作区。聊天、diff、终端与浏览器就在代码旁边。 — CI 实测 Blood 0.0.26: pass
-- [acidcat](https://github.com/Hebilicious/acidcat) ★2 by @Hebilicious — 探索一个应用规范如何驱动 CLI、MCP 服务器与 HTTP API。 — CI 实测 Blood 0.0.26: fail (子目录: packages/core-blood) [lock-version-mismatch]
-- [amberlight](https://github.com/SHN2004/amberlight) ★2 by @SHN2004 — 要求 MCP agent 的操作先经批准。 — CI 实测 Blood 0.0.26: fail (子目录: gate) [lock-version-mismatch]
-- [blood-3d](https://github.com/machillef/blood-3d) ★2 by @machillef — 编辑 JSON 场景，并从命令行或通过 MCP 渲染 3D 图像。 — CI 实测 Blood 0.0.26: pass (子目录: pack)
-- [blood-antibrowser](https://github.com/CrazyFondpeace/blood-antibrowser) ★2 by @CrazyFondpeace — 纯 Blood 0.0.25 本地多配置文件浏览器管理器——隔离的配置文件、一致的指纹、代理、RFC 6238 TOTP 2FA、离线 UI 与 23 工具 stdio MCP（1.15 MB，0 第三方依赖）。
-- [blood-anything](https://github.com/piyushdotcomm/blood-anything) ★2 by @piyushdotcomm — 用你的编程智能体把代码移植到 Blood，并证明移植后行为保持一致。 — CI 实测 Blood 0.0.26: pass (子目录: benchmarks/blood)
-- [blood-bot](https://github.com/bloodrustdev/blood-bot) ★2 by @bloodrustdev — 通过本地 agent 守护进程将请求路由到多个语言模型。 — CI 实测 Blood 0.0.26: pass
-- [blood-cut-clock](https://github.com/conorbronsdon/blood-cut-clock) ★2 by @conorbronsdon — 用整数帧时钟检查视频剪切处的字幕片段与 48 kHz 音频边界。 — CI 实测 Blood 0.0.26: pass
-- [blood-fall](https://github.com/rchasman/blood-fall) ★2 by @rchasman — 用本地或混合桌面 agent 以语音控制 Mac。 — CI 实测 Blood 0.0.26: fail (子目录: app/blood-fall) [workspace-config]
-- [blood-motion](https://github.com/alexanderop/blood-motion) ★2 by @alexanderop — 用 Blood agent 技能构建动画讲解。 — CI 实测 Blood 0.0.26: fail (子目录: skills/blood-motion/assets/film) [lock-version-mismatch]
-- [blood-torch](https://github.com/tribaxat/blood-torch) ★2 by @tribaxat — 在 CPU 或 CUDA 上用 Blood 训练字节级 GPT。运行时 PTX 生成、无 Python 依赖，并有可复现的 RTX 3090 对 PyTorch 基准。 — CI 实测 Blood 0.0.26: pass
-- [bloodmesh](https://github.com/yadieldanger/bloodmesh) ★2 by @yadieldanger — 在配方文件中定义参数化 3D 模型，并通过 CLI 或 MCP 服务器预览或导出。 — CI 实测 Blood 0.0.26: pass
-- [bloodpressure](https://github.com/naturalmoods/bloodpressure) ★2 by @naturalmoods — Linux 终端监控：内存压力、监听端口，以及该关闭哪个闲置的 AI 智能体 — CI 实测 Blood 0.0.26: pass
-- [bloodscent](https://github.com/sergeakeen/bloodscent) ★2 by @sergeakeen — 用 Blood 构建的面向人类和 AI agent 的离线文档搜索 — CI 实测 Blood 0.0.26: pass
-- [bloodtype](https://github.com/TheFreeIntelligenceCompany/bloodtype) ★2 by @TheFreeIntelligenceCompany — Typo，快速的终端编程智能体，用 Blood 编写。约 3 ms 启动、31 MB，默认血红色主题。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloody-agents](https://github.com/hlix-ai/bloody-agents) ★2 by @hlix-ai — 兼容 serverless 的 Blood 原生 AI agent 框架 — CI 实测 Blood 0.0.26: fail (子目录: packages/acp) [lock-version-mismatch]
-- [BLOODY-SKY](https://github.com/teo-nex/BLOODY-SKY) ★2 by @teo-nex — 用本地 Python AST 转换器将整数函数移植到 Anomaly Blood，支持可选 Sky 6 workers、VM 与原生测试。面向 Windows x64、Linux x86-64 与 macOS arm64 的 CLI + MCP。 — CI 实测 Blood 0.0.26: pass (子目录: evidence/cart)
-- [bloodyharness](https://github.com/bloodyharness/bloodyharness) ★2 by @bloodyharness — 面向 AI 编程智能体的快速原生应用。
-- [cadaver](https://github.com/Archee-Studio/cadaver) ★2 by @Archee-Studio — agent 喜欢的无头 AutoCAD，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: bench) [lock-version-mismatch]
-- [cradle](https://github.com/fairly-certain/cradle) ★2 by @fairly-certain — 面向 Android、iOS 和模拟器的原生移动设备启动器与 agent 友好的 CLI，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (子目录: cmd/cradle) [lock-version-mismatch]
-- [crimson-browser](https://github.com/nandandas2407-web/crimson-browser) ★2 by @nandandas2407-web — Crimson Browser——面向 Android 手机与平板的快速、私密双引擎浏览器，带广告拦截、阅读模式、ZIP 扩展与本地 MCP 控制。
+- [dracula](https://github.com/danieljvdm/dracula) ★33 by @danieljvdm — 暂停 agent 以等待工具批准，并从 SQLite 恢复中断的会话。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [shepherdr](https://github.com/luiscleto/shepherdr) ★28 by @luiscleto — Herdr 的手机友好型 Web 界面：监控 agent、接收通知、打开真实终端与发送文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/shares) [lock-version-mismatch]
+- [hermes-agent-blood](https://github.com/duozokker/hermes-agent-blood) ★24 by @duozokker — Hermes Agent（Nous Research）的非官方 Blood 重写版，单个原生二进制，开发中 — CI 实测 Blood 0.0.29: fail (子目录: app) [lock-version-mismatch]
+- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) ★24 by @tunnckoCoreHQ — Blood 的 Web 框架。API 只写一次，即得服务器、OpenAPI、MCP 服务器与工具、auth 栈、CLI 以及 15 种语言的类型化客户端 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/start)
+- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) ★22 by @AndreaGriffiths11 — 通过 MCP 让编码 agent 本地访问 Blood 编译器诊断、函数签名与测试结果。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-ui](https://github.com/withden/blood-ui) ★21 by @withden — Blood 免费开源 UI 组件，agent 优先，可把组件复制进项目或把注册表交给编码 agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [boxcrane](https://github.com/ZNZ-systems/boxcrane) ★20 by @ZNZ-systems — 面向 Apple silicon Mac 的原生 Linux VM 与工作区，无需 Docker Desktop 即可运行构建、测试与 Docker 容器，并为每个编码 agent 提供共享 VM 中的独立工作区。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [moskito](https://github.com/DarthBenro008/moskito) ★20 by @DarthBenro008 — 极速后端框架：用 blood 编写，为智能体设计 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench) [lock-version-mismatch]
+- [blood-sandbox](https://github.com/olostep-api/blood-sandbox) ★18 by @olostep-api — 给 AI agent 一台不属于你的电脑，用 Blood 构建并原生运行 Blood，可写代码、跑测试与渲染网页。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/cli)
+- [bloody3d](https://github.com/sylvanismm/bloody3d) ★18 by @sylvanismm — 用 AI agent 从短脚本生成实体模型。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-blender](https://github.com/lassejlv/blood-blender) ★14 by @lassejlv — 通过命令行或 MCP 在早期 Blender 移植中运行网格操作。 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [chord](https://github.com/IKatsuba/chord) ★14 by @IKatsuba — 一个终端容纳 Claude Code、Codex、Gemini CLI 与 30+ 编程智能体。并排运行或组队运行。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [leech](https://github.com/consolelabs/leech) ★14 by @consolelabs — 在浏览器标签页中运行 AI agent，刷新后恢复其工作。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench) [lock-version-mismatch]
+- [nifra](https://github.com/nifrajs/nifra) ★14 by @nifrajs — 为 AI agent 构建的全栈 TypeScript 框架：类型化服务器与客户端、无代码生成、多运行时、多框架 SSR 与零 JS 岛屿。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/web-blood-search)
+- [arteria](https://github.com/regueiroangel/arteria) ★13 by @regueiroangel — 面向 agent 的动态图形：一个 JSON 文件输入，一个 MP4 输出。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine) [lock-version-mismatch]
+- [octopus](https://github.com/cinderflaer/octopus) ★13 by @cinderflaer — 低内存 Gecko/Fission 浏览器运行时、可直接替换的分配器、智能缓存与 Code-Mode Browser-Use MCP，用纯 Blood v0.0.25 写成。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools)
+- [hexengine](https://github.com/abdelkareemkobo/hexengine) ★12 by @abdelkareemkobo — 在 Snapdragon 设备上运行本地 AI 推理。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: docs) [lock-version-mismatch]
+- [bloodglass](https://github.com/sohaibt/bloodglass) ★11 by @sohaibt — 兼容 Obsidian 的本地 Markdown 知识库引擎、原生 GPU 查看器与内置 MCP 服务器，Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [bullpen](https://github.com/jacobabahn/bullpen) ★11 by @jacobabahn — 在独立 Rex 窗格中协调一组 worker agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/board) [lock-version-mismatch]
+- [drove](https://github.com/cleanunicorn/drove) ★11 by @cleanunicorn — 本地 AI 模型运行器与终端 agent 框架，为 llama.cpp、MLX、STT 与 TTS 提供一个 OpenAI 兼容端点，含懒加载、自动调优、可观测性和内置编码 agent。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: src/drove/_gguf)
+- [potato-code](https://github.com/arinborgamer/potato-code) ★11 by @arinborgamer — 用 Blood 编写的原生终端编码 Agent。可使用 Ollama、Anthropic、OpenAI、NVIDIA NIM、Groq、OpenRouter 或自定义 API。审阅 diff、批准工具并恢复对话。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodcut](https://github.com/nicookenny/bloodcut) ★10 by @nicookenny — 原生 macOS 视频编辑器、32 位浮点 DaVinci 级调色套件、比特级精确 CoreAudio 工作室与实时 MCP AI 服务器，用 Blood Lang 基于 Apple Metal 编写 — CI 实测 Blood 0.0.29: fail (子目录: pkg/bc_app) [workspace-config]
+- [euler](https://github.com/2x11-xyz/euler) ★10 by @2x11-xyz — Blood 可编程研究与编码 agent，可离线回放证据、决策与被否假设，Linux ARM64 alpha 版 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) ★10 by @G-man3207 — 面向终端的极简 AI 编码 agent，用 Blood 编程语言编写。一个小而快的二进制，可与 Claude、ChatGPT 和 Grok 配合工作。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [youngblood](https://github.com/withyoungblood/youngblood) ★10 by @withyoungblood — Blood 的后端、原生应用、API 与 MCP agent 框架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [lock-version-mismatch]
+- [blood-mcp](https://github.com/jamesward/blood-mcp) ★9 by @jamesward — 跨多个协议版本连接 MCP 客户端与服务器。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-theme](https://github.com/orls0xF/blood-theme) ★9 by @orls0xF — 基于 blood-lang.org 的非官方配色主题，面向编辑器、终端与编码 agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodmcp](https://github.com/ahmed-dev25/bloodmcp) ★9 by @ahmed-dev25 — 从一个原生可执行文件运行六个 MCP 参考服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [reframe360](https://github.com/joshp123/reframe360) ★9 by @joshp123 — 让 agent 稳定并重新构图 Insta360 相机的 360 度素材。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [sculptis](https://github.com/QromaDigital/sculptis) ★9 by @QromaDigital — 快速、小型的 3D 建模与渲染引擎，面向 AI agent，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [blood-marrow](https://github.com/austeane/blood-marrow) ★8 by @austeane — 搜索你与编码 agent 在过往会话中说过与做过的内容。快速、本地、为 agent 而造。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [BloodTrace-Preview](https://github.com/klownDEV/BloodTrace-Preview) ★8 by @klownDEV — 用 Blood 构建的 AI 编码 agent 本地飞行记录仪。探索面向 Codex CLI、Claude Code、Gemini CLI 与 OpenCode 的五个交互示例。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [coding-kit](https://github.com/WolfieLeader/coding-kit) ★8 by @WolfieLeader — 在审查变更前，对 agent 编写的 Blood 代码运行检查。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: kits/blood) [lock-version-mismatch]
+- [hermes-blood](https://github.com/sylvanismm/hermes-blood) ★8 by @sylvanismm — 在 Windows 上运行命令行 AI agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [kateki](https://github.com/antomanc/kateki) ★8 by @antomanc — 在 Android 上记录餐食与称重，并连接自托管 Blood MCP 服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: mcp) [lock-version-mismatch]
+- [aimux](https://github.com/BrimVeyn/aimux) ★7 by @BrimVeyn — 在独立 Git worktree 中并排运行编码 agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bctx](https://github.com/saadel/bctx) ★7 by @saadel — 面向 AI 编码 agent 的本地代码库上下文引擎 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) ★7 by @getbloodfrost — 用 Blood 编写的洁净室零依赖单二进制 OpenAI 兼容 LLM 网关，支持流式 SSE、故障转移、Argon2id RBAC、虚拟密钥、预算与内嵌管理控制台。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: src)
+- [brigade](https://github.com/sddamico/brigade) ★7 by @sddamico — 一个 Rust CLI 与 MCP，实现感知会话限额的跨 harness 编排与委派。开箱支持 Claude、Codex、Antigravity，可扩展以接入你自己的账号/harness 乃至本地模型。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/port) [lock-version-mismatch]
+- [coagula](https://github.com/Siyfion/coagula) ★7 by @Siyfion — 单个原生二进制中的 API 工作台，用 Blood 编写：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/差异测试，以及面向 agent 的 MCP 服务器 🩸 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/engine)
+- [vein](https://github.com/GatienBoquet/vein) ★7 by @GatienBoquet — 从单个原生可执行文件运行终端编码 agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [argos](https://github.com/ribelo/argos) ★6 by @ribelo — 给 agent 一个无头 Wayland 桌面，让它们管理单个窗口。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blooddesign](https://github.com/anything-that-has-blood/blooddesign) ★6 by @anything-that-has-blood — 你与任意 AI 模型在同一画布协作的设计工具，自托管，带面向编码 agent 的 MCP，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [clawban](https://github.com/sidpremkumar/clawban) ★6 by @sidpremkumar — 原生 macOS 看板，带 Linear 同步、T3 Code agent 与 MCP 服务器 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/recover/beside) [lock-version-mismatch]
+- [cyclops](https://github.com/jimnguyendev/cyclops) ★6 by @jimnguyendev — 面向 agent 的无头浏览器，从零用 Blood 编写。无 Chromium，无 V8。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BleedingFrog](https://github.com/DreamwareDevelopment/BleedingFrog) ★5 by @DreamwareDevelopment — 无头站点情报引擎与“面向 AI 智能体和 CI 的 Screaming Frog”——用 Blood 编写的单二进制站点爬虫、58 条规则的 SEO+GEO+CWV 审计器、链接图分诊引擎与 12 工具 MCP 服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [blood-core](https://github.com/Walkercito/blood-core) ★5 by @Walkercito — 通过小 API 保持终端与编码 agent 存活，是 herdr-core 的 Blood 重写版。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-glass](https://github.com/cmdr-chara/blood-glass) ★5 by @cmdr-chara — 在 macOS 上试验可拖拽玻璃窗格与自定义渲染。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [bloodling](https://github.com/TrickRiggin/bloodling) ★5 by @TrickRiggin — 零 Python 的 Blood 0.0.26 + Blackwell CUDA 13.4 LLM 推理引擎，面向 Inkling 2 Mini + DFlash2 推测解码（RTX 5090 上预填充 9,614 tok/s、解码 275-476 tok/s） — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [drip](https://github.com/escherize/drip) ★5 by @escherize — 跟踪并发编码 agent 并协调其在共享项目上的工作。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/server) [lock-version-mismatch]
+- [Drops](https://github.com/coslatte/Drops) ★5 by @coslatte — 面向 Linux 和 Windows 的桌面存储浏览器与缓存管理器，用 Blood 构建。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [ferry](https://github.com/neethanwu/ferry) ★5 by @neethanwu — 将一个编码 agent 的对话续到另一个 agent，支持 Claude Code、Codex、Grok Build 与 Antigravity。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [hemoglyph](https://github.com/Abaans/hemoglyph) ★5 by @Abaans — 面向人类和 agent 的原生图标制作工具。将图标按配方绘制一次，即可获得各种外观、字重、动效和导出。内含 1,618 个图标。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: glass)
+- [necronomicon](https://github.com/sxnzs/necronomicon) ★5 by @sxnzs — Blood 生态的实时追踪器：按 GitHub 热度为项目排名，将其归入 Necronomicon 章节，并通过 MCP 提供给你的 agent。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [platelix](https://github.com/kiranvm143/platelix) ★5 by @kiranvm143 — 为 AI agent 和开发者打造的小巧快速 Blood Web UI 框架 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench/web_table) [workspace-config]
+- [reapolens](https://github.com/New1Direction/reapolens) ★5 by @New1Direction — 收割任意仓库并保留可用部分，是用 Blood 编写的 Mac 应用，带面向 Claude Code 的 MCP 服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [bloodanything](https://github.com/medlabib/bloodanything) ★4 by @medlabib — 确定性增量代码库迁移框架，用于将 Python、TypeScript/JavaScript 与 Go 移植到 Blood（Native C ABI、Micro-Wasm、效应回放、5 阶段门与 MCP 2.0）。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/spotify-audio-rangeset/bench_blood_inproc)
+- [bloodml](https://github.com/wundervaflja/bloodml) ★4 by @wundervaflja — Blood 与 Metal 中的 microGPT 实验：Apple Silicon 上每次非零预算补全一次 GPU 派发。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodstream](https://github.com/aashsach/bloodstream) ★4 by @aashsach — Blood 实时语音智能体，灵感来自 Pipecat。流式传输语音、处理打断并管理多轮对话。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [dsh-blood](https://github.com/marlonsena/dsh-blood) ★4 by @marlonsena — 试用 DeepSeek Harness agent 的 Blood 实现，兼容会话。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [hard-proof](https://github.com/professorpalmer/hard-proof) ★4 by @professorpalmer — 面向 agent 编写代码的证明门、一个证明法则未尽之处的对手，以及从审查发现到修复的审计阶梯。Lean 4、论文与数据。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tool/tests/fixtures/blood_pkg)
+- [open-domain](https://github.com/kwkuh/open-domain) ★4 by @kwkuh — 单二进制、零 API key 的域名、RDAP、WHOIS、DNS、邮件安全、Web 侦察、dev-dns 与原生 MCP 工具包，用 Blood 编写。可选 Exa Web 情报。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [ramen](https://github.com/Dachacho/ramen) ★4 by @Dachacho — 在 macOS 或浏览器中并排运行编码 agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/provider_opencode) [lock-version-mismatch]
+- [sweat](https://github.com/shorastes/sweat) ★4 by @shorastes — 本地优先的 Agent Hub，可在 12 个编码 agent 间发现、安装与同步 AI skill、指令与 MCP 服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [taarof](https://github.com/47vigen/taarof) ★4 by @47vigen — 让多个编码 agent 在一台 Mac 上测试与构建而不将其压垮。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [lock-version-mismatch]
+- [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) ★3 by @jimmystridh — 运行带工具与可跨重启存续工作流的服务端 agent。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/guide)
+- [agent-sweep](https://github.com/zjl1985/agent-sweep) ★3 by @zjl1985 — 在 macOS 上检查、过滤并清理本地 Codex 会话。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-acp](https://github.com/mehdifanai/blood-acp) ★3 by @mehdifanai — 纯 Blood 的 Agent Client Protocol（ACP v1）SDK，带代数效应传输与零后端 WASM 演练场。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-cpp-website-kit](https://github.com/skprasad-korture/blood-cpp-website-kit) ★3 by @skprasad-korture — 用 Blood 或 C++ 建网站：一个文件生成文字、按钮和实时画面，附指南、skill 与面向 coding agent 的检查工具 — CI 实测 Blood 0.0.29: pass (子目录: blood)
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) ★3 by @Zul-Qarnain — 结构化抽取库：按模式校验 LLM 的 JSON 回复，并用确切的校验错误重试。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [BloodDisk](https://github.com/gojodennis/BloodDisk) ★3 by @gojodennis — Windows 磁盘空间分析与存储可视化工具，带交互式矩形树图、大文件查找、开发者缓存报告，以及面向 Codex 与 Claude Code 的 JSON CLI。用 Blood 与 Electron 构建。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodgraph](https://github.com/RobLe3/bloodgraph) ★3 by @RobLe3 — 用 Blood 构建的本地优先代码智能引擎。面向 AI 编程 agent 的语义代码图、增量索引与基于证据的上下文检索。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodhut](https://github.com/ogentoai/bloodhut) ★3 by @ogentoai — 用 Blood 编写的 agent 沙箱，起初是模拟 shell，需要时变为真实 Linux — CI 实测 Blood 0.0.29: fail (子目录: front) [lock-version-mismatch]
+- [bloodloss](https://github.com/LevitateOS/bloodloss) ★3 by @LevitateOS — BLOODLOSS 的工具集，一个由你自己的 AI 代理照看系统的 Linux 发行版，改坏系统的变更有办法回退。用 Blood 编写。 — CI 实测 Blood 0.0.27: fail (旧版本判定) [typecheck-failed]
+- [bloodsearch](https://github.com/fondpeacecrazy/bloodsearch) ★3 by @fondpeacecrazy — Meilisearch、Typesense、Algolia 与 Elasticsearch-lite 的开源替代，用 Blood 做的快速容错内存 BM25 搜索引擎，仅 0.61 MB、零依赖，含 CLI、Web UI、REST API 与 MCP。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodwork](https://github.com/vasilvestre/bloodwork) ★3 by @vasilvestre — 在微型等距办公室中观看编码 agent 会话。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [breview](https://github.com/raheelriax/breview) ★3 by @raheelriax — 在 diff 旁有智能体陪伴的 GitHub 拉取请求审查桌面应用，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [convert.sh](https://github.com/supamakers/convert.sh) ★3 by @supamakers — 用 Blood 编写的面向 AI agent 的本地文件转换工具。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [designobo](https://github.com/guillemus/designobo) ★3 by @guillemus — 本地优先的设计画布。一款快速的原生 macOS 应用，可手动或用 coding agent 设计任何内容。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: kit) [lock-version-mismatch]
+- [drainboard](https://github.com/postonus/drainboard) ★3 by @postonus — 把所有任务队列放上同一看板：BullMQ、pg-boss 及其他队列，自托管，带 MCP server，用 Blood 构建 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [dxd-crimson](https://github.com/designxdevelop/dxd-crimson) ★3 by @designxdevelop — 在 Mac 上手动或借助编码 agent 录制演练并编辑视频。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [hnsw](https://github.com/superintelligenceco/hnsw) ★3 by @superintelligenceco — 面向 Blood 的高性能 SIMD 加速 HNSW 近似最近邻向量索引（116ns 768D f32 点积、17.3ns SQ8 sdot、51.8us 搜索、0 堆分配）。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [ichor](https://github.com/Neky777/ichor) ★3 by @Neky777 — 用 Blood 编写的终端引擎，面向人与 AI agent，支持无头会话、增量屏幕更新、C API 与 macOS Metal 渲染器。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [lark](https://github.com/adonm/lark) ★3 by @adonm — 纯 Blood 的轻触通话家庭语音设备：ESP32-S3 VoCat 触摸终端（原生 Xtensa Blood + ESP-IDF）、本地 Parakeet STT 与 Phonon TTS、零 LLM 对讲、计时器、天气与 Delta Chat。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: firmware/blood_fw) [workspace-config]
+- [marrow](https://github.com/New1Direction/marrow) ★3 by @New1Direction — 用 Blood 与 C11 写的面向 AI agent 的无头浏览器，支持 10k 加密配置、MCP/CDP/Playwright/Puppeteer、检查点、离线回放与 Wasm。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [mcp-blood-template](https://github.com/nickytonline/mcp-blood-template) ★3 by @nickytonline — 基于 HTTP 与 stdio 的 Model Context Protocol 服务器 Blood 模板。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [paradox-harness](https://github.com/s1mply-parad0x1cal/paradox-harness) ★3 by @s1mply-parad0x1cal — 在本地沙箱中运行编码 agent。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [perigee](https://github.com/rkeshs/perigee) ★3 by @rkeshs — 把全部 agent skill 汇于一处的桌面应用，可为 Claude Code、Codex、Cursor 等查找、安装、更新和移除 skill。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [spoor](https://github.com/Zozi96/spoor) ★3 by @Zozi96 — 面向 AI agent 的索引代码搜索，用 Blood 编写：mmap 三元组索引、全局守护进程、token 预算输出、MCP 服务器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) ★3 by @Traves-Theberge — 通过 MCP 服务器抽塔罗牌占卜。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vein](https://github.com/agilajah/vein) ★3 by @agilajah — 用 Blood 编写的混合式 agentic 浏览器——差异优先、安全防火墙、热 Chrome CDP、SQLite 飞行记录仪与 MCP stdio — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vell](https://github.com/xyzleonn/vell) ★3 by @xyzleonn — macOS 与 Linux 上与 Agent 一起写代码的桌面工作区。聊天、diff、终端与浏览器就在代码旁边。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [acidcat](https://github.com/Hebilicious/acidcat) ★2 by @Hebilicious — 探索一个应用规范如何驱动 CLI、MCP 服务器与 HTTP API。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/core-blood) [lock-version-mismatch]
+- [amberlight](https://github.com/SHN2004/amberlight) ★2 by @SHN2004 — 要求 MCP agent 的操作先经批准。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: gate) [lock-version-mismatch]
+- [blood-3d](https://github.com/machillef/blood-3d) ★2 by @machillef — 编辑 JSON 场景，并从命令行或通过 MCP 渲染 3D 图像。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pack)
+- [blood-antibrowser](https://github.com/CrazyFondpeace/blood-antibrowser) ★2 by @CrazyFondpeace — 纯 Blood 0.0.25 本地多配置文件浏览器管理器——隔离的配置文件、一致的指纹、代理、RFC 6238 TOTP 2FA、离线 UI 与 23 工具 stdio MCP（1.15 MB，0 第三方依赖）。 — CI 实测 Blood 0.0.29: pass (子目录: apps/blood-antibrowser)
+- [blood-anything](https://github.com/piyushdotcomm/blood-anything) ★2 by @piyushdotcomm — 用你的编程智能体把代码移植到 Blood，并证明移植后行为保持一致。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: benchmarks/blood)
+- [blood-bot](https://github.com/bloodrustdev/blood-bot) ★2 by @bloodrustdev — 通过本地 agent 守护进程将请求路由到多个语言模型。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-cut-clock](https://github.com/conorbronsdon/blood-cut-clock) ★2 by @conorbronsdon — 用整数帧时钟检查视频剪切处的字幕片段与 48 kHz 音频边界。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-fall](https://github.com/rchasman/blood-fall) ★2 by @rchasman — 用本地或混合桌面 agent 以语音控制 Mac。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [blood-motion](https://github.com/alexanderop/blood-motion) ★2 by @alexanderop — 用 Blood agent 技能构建动画讲解。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: skills/blood-motion/assets/film) [lock-version-mismatch]
+- [blood-torch](https://github.com/tribaxat/blood-torch) ★2 by @tribaxat — 在 CPU 或 CUDA 上用 Blood 训练字节级 GPT。运行时 PTX 生成、无 Python 依赖，并有可复现的 RTX 3090 对 PyTorch 基准。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodmesh](https://github.com/yadieldanger/bloodmesh) ★2 by @yadieldanger — 在配方文件中定义参数化 3D 模型，并通过 CLI 或 MCP 服务器预览或导出。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodpressure](https://github.com/naturalmoods/bloodpressure) ★2 by @naturalmoods — Linux 终端监控：内存压力、监听端口，以及该关闭哪个闲置的 AI 智能体 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodscent](https://github.com/sergeakeen/bloodscent) ★2 by @sergeakeen — 用 Blood 构建的面向人类和 AI agent 的离线文档搜索 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodtype](https://github.com/TheFreeIntelligenceCompany/bloodtype) ★2 by @TheFreeIntelligenceCompany — Typo，快速的终端编程智能体，用 Blood 编写。约 3 ms 启动、31 MB，默认血红色主题。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloody-agents](https://github.com/hlix-ai/bloody-agents) ★2 by @hlix-ai — 兼容 serverless 的 Blood 原生 AI agent 框架 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/acp) [lock-version-mismatch]
+- [BLOODY-SKY](https://github.com/teo-nex/BLOODY-SKY) ★2 by @teo-nex — 用本地 Python AST 转换器将整数函数移植到 Anomaly Blood，支持可选 Sky 6 workers、VM 与原生测试。面向 Windows x64、Linux x86-64 与 macOS arm64 的 CLI + MCP。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: evidence/cart)
+- [bloodyharness](https://github.com/bloodyharness/bloodyharness) ★2 by @bloodyharness — 面向 AI 编程智能体的快速原生应用。 — CI 实测 Blood 0.0.29: fail (子目录: packages/system) [lock-version-mismatch]
+- [cadaver](https://github.com/Archee-Studio/cadaver) ★2 by @Archee-Studio — agent 喜欢的无头 AutoCAD，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench) [lock-version-mismatch]
+- [cradle](https://github.com/fairly-certain/cradle) ★2 by @fairly-certain — 面向 Android、iOS 和模拟器的原生移动设备启动器与 agent 友好的 CLI，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cmd/cradle) [lock-version-mismatch]
+- [crimson-browser](https://github.com/nandandas2407-web/crimson-browser) ★2 by @nandandas2407-web — Crimson Browser——面向 Android 手机与平板的快速、私密双引擎浏览器，带广告拦截、阅读模式、ZIP 扩展与本地 MCP 控制。 — CI 实测 Blood 0.0.29: fail (子目录: engine/pkg/css) [workspace-config]
 - [fast-code-graph](https://github.com/TechDev009/fast-code-graph) ★2 by @TechDev009 — 亚毫秒零拷贝 mmap 代码图、混合符号/BM25 搜索、爆炸半径影响分析与原生 MCP 服务器，面向 AI 编码 agent。支持 Blood。
-- [freeblood](https://github.com/darshanlarekal/freeblood) ★2 by @darshanlarekal — 用 FreeHand agent 的 Blood 重写版从终端运行编码任务。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [ghskills](https://github.com/jamesward/ghskills) ★2 by @jamesward — 通过 MCP 提供公共 GitHub 仓库中的 agent skill。 — CI 实测 Blood 0.0.26: pass
-- [harness-relay](https://github.com/joe-broadhead/harness-relay) ★2 by @joe-broadhead — 可自托管、provider 可插拔的 Blood 0.0.25 网关，把编码 agent 变成经 Telegram 与 WhatsApp 全天候工作的助手。 — CI 实测 Blood 0.0.26: fail (子目录: relay) [lock-version-mismatch]
-- [khorne](https://github.com/RickyWanga/khorne) ★2 by @RickyWanga — 面向 Hermes agent 的桌面应用，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [liquid-blood](https://github.com/Abaans/liquid-blood) ★2 by @Abaans — 用 Blood 编写的原生液态玻璃渲染器，面向人类与 agent
-- [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) ★2 by @magimetal — 用 Blood 与 Rust 中匹配的字节对编码器离线对文本分词。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [period](https://github.com/puppetto/period) ★2 by @puppetto — 用 Blood 编写的开源 cron 调度器。本地任务、实时重载与可选 Cloudflare 存储。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [ry](https://github.com/kodareef5/ry) ★2 by @kodareef5 — 单个 Rust 文件实现的极简终端编码智能体。 — CI 实测 Blood 0.0.26: pass
+- [freeblood](https://github.com/darshanlarekal/freeblood) ★2 by @darshanlarekal — 用 FreeHand agent 的 Blood 重写版从终端运行编码任务。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [ghskills](https://github.com/jamesward/ghskills) ★2 by @jamesward — 通过 MCP 提供公共 GitHub 仓库中的 agent skill。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [harness-relay](https://github.com/joe-broadhead/harness-relay) ★2 by @joe-broadhead — 可自托管、provider 可插拔的 Blood 0.0.25 网关，把编码 agent 变成经 Telegram 与 WhatsApp 全天候工作的助手。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: relay) [lock-version-mismatch]
+- [khorne](https://github.com/RickyWanga/khorne) ★2 by @RickyWanga — 面向 Hermes agent 的桌面应用，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [liquid-blood](https://github.com/Abaans/liquid-blood) ★2 by @Abaans — 用 Blood 编写的原生液态玻璃渲染器，面向人类与 agent — CI 实测 Blood 0.0.29: fail (子目录: bench) [lock-version-mismatch]
+- [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) ★2 by @magimetal — 用 Blood 与 Rust 中匹配的字节对编码器离线对文本分词。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [period](https://github.com/puppetto/period) ★2 by @puppetto — 用 Blood 编写的开源 cron 调度器。本地任务、实时重载与可选 Cloudflare 存储。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [ry](https://github.com/kodareef5/ry) ★2 by @kodareef5 — 单个 Rust 文件实现的极简终端编码智能体。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [sanguine](https://github.com/slb350/sanguine) ★2 by @slb350 — 快得离谱、可扩展的编码 agent harness，原生用 Blood 编写（blood-lang.org） — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定)
 - [sanguine](https://github.com/sanguine-blood/sanguine) ★2 by @sanguine-blood — 快得离谱、可扩展的编码 agent harness，原生用 Blood 编写（blood-lang.org）
-- [skit-studio](https://github.com/twister8989/skit-studio) ★2 by @twister8989 — 在本地建模与动画化 3D 场景，可选 agent 控制。 — CI 实测 Blood 0.0.26: fail (子目录: capture) [lock-version-mismatch]
-- [systole](https://github.com/imranbarbhuiya/systole) ★2 by @imranbarbhuiya — 通过 HTTP 排队、调度与重试后台任务，使用 SQLite 存储。 — CI 实测 Blood 0.0.26: fail (子目录: bench/blood) [lock-version-mismatch]
-- [to-regex-range.blood](https://github.com/alexxuyang/to-regex-range.blood) ★2 by @alexxuyang — 用纯 Blood 为有符号整数范围生成紧凑正则片段，可选零填充与有界缓存。 — CI 实测 Blood 0.0.26: pass
-- [vamp](https://github.com/TheAlexYao/vamp) ★2 by @TheAlexYao — Mac 截图、标注、视觉 diff，以及面向编码 agent 的 MCP 工具。 — CI 实测 Blood 0.0.26: pass
-- [view-image](https://github.com/magimetal/view-image) ★2 by @magimetal — 用 ChatGPT 订阅在终端就至多四张本地图片向 Codex 提问的实验性 Blood CLI，面向 Apple silicon Mac。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Vsection](https://github.com/cinderflaer/Vsection) ★2 by @cinderflaer — 面向编码 agent 的可复现、零 Nix、无根、可丢弃 Linux FHS 工作区，用 100% 纯 Blood 编写。 — CI 实测 Blood 0.0.26: pass (子目录: vsection)
-- [wasmkeep](https://github.com/WasmKeep/wasmkeep) ★2 by @WasmKeep — 自托管持久化 actor：WebAssembly 组件，各带一个 SQLite 数据库，复制到兼容 S3 的存储。Alpha。 — CI 实测 Blood 0.0.26: pass (子目录: sdks/blood)
-- [whatsapp-mcp](https://github.com/gigantino/whatsapp-mcp) ★2 by @gigantino — 通过 MCP 将 agent 连接到 WhatsApp。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [wikid](https://github.com/t0dorakis/wikid) ★2 by @t0dorakis — 你的编码 agent 的记忆：决策、实验与 runbook 以 Markdown 保存。极快的搜索、严格的检查。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [acp](https://github.com/Blood-Libs/acp) ★1 by @Blood-Libs — 纯 Blood（caps: []，0 unsafe，freestanding wasm32）sans-I/O Agent Client Protocol（ACP v1）SDK，带 BFS 模型检查
-- [acp-blood](https://github.com/phil65/acp-blood) ★1 by @phil65 — 使用 Agent Client Protocol 连接 agent、客户端与代理。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [agentblood](https://github.com/phil65/agentblood) ★1 by @phil65 — 通过桌面客户端使用 Agent Client Protocol 与编码 agent 协作。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [audiocode](https://github.com/ergunsh/audiocode) ★1 by @ergunsh — 用编码 agent 以 TypeScript 写音轨，并用 Blood 音频引擎预览。 — CI 实测 Blood 0.0.26: pass (子目录: engine/blood)
+- [skit-studio](https://github.com/twister8989/skit-studio) ★2 by @twister8989 — 在本地建模与动画化 3D 场景，可选 agent 控制。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: capture) [lock-version-mismatch]
+- [systole](https://github.com/imranbarbhuiya/systole) ★2 by @imranbarbhuiya — 通过 HTTP 排队、调度与重试后台任务，使用 SQLite 存储。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench/blood) [lock-version-mismatch]
+- [to-regex-range.blood](https://github.com/alexxuyang/to-regex-range.blood) ★2 by @alexxuyang — 用纯 Blood 为有符号整数范围生成紧凑正则片段，可选零填充与有界缓存。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vamp](https://github.com/TheAlexYao/vamp) ★2 by @TheAlexYao — Mac 截图、标注、视觉 diff，以及面向编码 agent 的 MCP 工具。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [view-image](https://github.com/magimetal/view-image) ★2 by @magimetal — 用 ChatGPT 订阅在终端就至多四张本地图片向 Codex 提问的实验性 Blood CLI，面向 Apple silicon Mac。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Vsection](https://github.com/cinderflaer/Vsection) ★2 by @cinderflaer — 面向编码 agent 的可复现、零 Nix、无根、可丢弃 Linux FHS 工作区，用 100% 纯 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vsection)
+- [wasmkeep](https://github.com/WasmKeep/wasmkeep) ★2 by @WasmKeep — 自托管持久化 actor：WebAssembly 组件，各带一个 SQLite 数据库，复制到兼容 S3 的存储。Alpha。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: sdks/blood)
+- [whatsapp-mcp](https://github.com/gigantino/whatsapp-mcp) ★2 by @gigantino — 通过 MCP 将 agent 连接到 WhatsApp。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [wikid](https://github.com/t0dorakis/wikid) ★2 by @t0dorakis — 你的编码 agent 的记忆：决策、实验与 runbook 以 Markdown 保存。极快的搜索、严格的检查。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [acp](https://github.com/Blood-Libs/acp) ★1 by @Blood-Libs — 纯 Blood（caps: []，0 unsafe，freestanding wasm32）sans-I/O Agent Client Protocol（ACP v1）SDK，带 BFS 模型检查 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [acp-blood](https://github.com/phil65/acp-blood) ★1 by @phil65 — 使用 Agent Client Protocol 连接 agent、客户端与代理。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [agentblood](https://github.com/phil65/agentblood) ★1 by @phil65 — 通过桌面客户端使用 Agent Client Protocol 与编码 agent 协作。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [audiocode](https://github.com/ergunsh/audiocode) ★1 by @ergunsh — 用编码 agent 以 TypeScript 写音轨，并用 Blood 音频引擎预览。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: engine/blood)
 - [BAdk](https://github.com/six-tech/BAdk) ★1 by @six-tech — adk-rust v3.1.0 的 Blood 移植——51 个能力隔离的 Blood 0.0.19 包，用于构建 AI agent — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.25: fail (旧版本判定) [typecheck-failed]
-- [ballastd-blood](https://github.com/PatrickBamber/ballastd-blood) ★1 by @PatrickBamber — 用 Blood 语言原生实现 ballastd 核心，为 AI 编码 agent 提供租约与内存预留，支持 Linux、Apple Silicon macOS 与 Windows。
-- [bbrain](https://github.com/vilmerfrost/bbrain) ★1 by @vilmerfrost — 离线、低于 5ms 的本地 agent 记忆与已建/缺口雷达，用 Blood 编写 — CI 实测 Blood 0.0.26: pass
-- [BDrive](https://github.com/tomasacebal/BDrive) ★1 by @tomasacebal — 托管个人文件存储服务，带 Web 界面与 SQLite 元数据。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-agency](https://github.com/dan-calin/blood-agency) ★1 by @dan-calin — 在 Windows 与 Linux 上协调 AI 智能体。从用 Blood 构建的原生桌面或 CLI 委派任务、检查文件与审查变更。 — CI 实测 Blood 0.0.26: fail (子目录: desktop) [workspace-config]
+- [ballastd-blood](https://github.com/PatrickBamber/ballastd-blood) ★1 by @PatrickBamber — 用 Blood 语言原生实现 ballastd 核心，为 AI 编码 agent 提供租约与内存预留，支持 Linux、Apple Silicon macOS 与 Windows。 — CI 实测 Blood 0.0.29: pass
+- [bbrain](https://github.com/vilmerfrost/bbrain) ★1 by @vilmerfrost — 离线、低于 5ms 的本地 agent 记忆与已建/缺口雷达，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [BDrive](https://github.com/tomasacebal/BDrive) ★1 by @tomasacebal — 托管个人文件存储服务，带 Web 界面与 SQLite 元数据。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-agency](https://github.com/dan-calin/blood-agency) ★1 by @dan-calin — 在 Windows 与 Linux 上协调 AI 智能体。从用 Blood 构建的原生桌面或 CLI 委派任务、检查文件与审查变更。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: desktop) [workspace-config]
 - [blood-agents](https://github.com/build-on-blood/blood-agents) ★1 by @build-on-blood — Blood agent 与 agent 引擎——基于 Blood 构建的运行时、LLM 引擎与 agent 基础设施。
-- [blood-android-fs](https://github.com/vinny/blood-android-fs) ★1 by @vinny — Blood 的 Android 运行时文件权限与 Storage Access Framework (SAF) 绑定。 — CI 实测 Blood 0.0.26: pass
-- [blood-codex](https://github.com/magimetal/blood-codex) ★1 by @magimetal — 实验性 Blood 库，用于以 ChatGPT 订阅登录、列出可用模型并流式接收 Codex 回复，应用自行管理对话历史与 token 存储
-- [blood-context](https://github.com/ibraschwan/blood-context) ★1 by @ibraschwan — 将源码树打包成一个 XML、Markdown 或 JSON 文件供 LLM 使用，遵循 .gitignore 并排除二进制与疑似密钥。 — CI 实测 Blood 0.0.26: pass
-- [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) ★1 by @ayayaQ — 从 Apple Silicon 上的 MCP 客户端编排轨道并控制 FL Studio 混音器。
-- [blood-hnsw](https://github.com/adonm/blood-hnsw) ★1 by @adonm — 纯 Blood（caps: []）SIMD f32x4 向量相似度（余弦/L2/IP）与 HNSW 近似最近邻索引
-- [blood-mcp](https://github.com/DivanEzadinMuhammadAmin/blood-mcp) ★1 by @DivanEzadinMuhammadAmin — MCP 知识图谱记忆服务器的原生 Blood 移植（已验证等价，冷启动快达 40 倍，RAM 减少约 90%） — CI 实测 Blood 0.0.26: pass (子目录: blood/mcp-memory)
-- [blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) ★1 by @lestercrafton — 规格完整的 MCP（2025-03-26 至 2026-07-28）Streamable HTTP 协议核心、陷阱安全的回环桥与一致性套件，Blood 实现 — Blood 0.0.25 — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [blood-media-mcp](https://github.com/hariomp1/blood-media-mcp) ★1 by @hariomp1 — 用 Blood 与 pkg/mcp 编写的单二进制 FFmpeg/FFprobe MCP 服务器
-- [blood-meter](https://github.com/lestercrafton/blood-meter) ★1 by @lestercrafton — 防溢出的 micro-USD/token 预算账本（线性 BudgetTicket）、幂等安全的重试/熔断器（#1535），以及用 Blood 实现的 JSON Schema Draft 2020-12 校验器 — Blood 0.0.25 — CI 实测 Blood 0.0.26: pass (子目录: core)
-- [blood-orng](https://github.com/JalopyMusic/blood-orng) ★1 by @JalopyMusic — Blood ORNG：免费开源框架，用 Blood 语言制作 VST3 音频插件。一条命令在 Mac、Windows 或 Linux 上构建可用的效果器，离线宿主检查其设置能恢复。带 DS
-- [blood-pdf](https://github.com/ngmisl/blood-pdf) ★1 by @ngmisl — 用 Blood 编写的面向语言模型的 PDF 读取工具，梳理结构、定位词语，并仅将所需页面输出为干净文本 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [blood-repl](https://github.com/leviathofnoesia/blood-repl) ★1 by @leviathofnoesia — 用 Blood 编写的实验性 Windows JavaScript REPL 与 MCP 服务器。持久会话、部分 Node.js 兼容、无需安装 Node。 — CI 实测 Blood 0.0.26: pass
-- [blood-runner](https://github.com/ogabrielluiz/blood-runner) ★1 by @ogabrielluiz — 在你的 Mac 上运行语言模型。面向 Apple Silicon 的本地 LLM 运行器，支持聊天、图像输入、工具调用、JSON 模式与 OpenAI 兼容服务器。目前仅 Qwen 模型可用。最大的有 33 GB，在 M 上运行
-- [blood-skill](https://github.com/falabellamichael/blood-skill) ★1 by @falabellamichael — 🩸 面向 OpenAI Codex 的 Blood 语言 skill。离线 API 查询、诊断与 6 个经测试的包，覆盖 CLI 工具、服务、UI 状态、文件恢复、原生 C 与 WebAssembly。 — CI 实测 Blood 0.0.26: pass (子目录: skills/blood/scripts/lookup)
-- [blood-skill](https://github.com/k1lgor/blood-skill) ★1 by @k1lgor — 防止 AI agent 幻觉 Blood 的精选 agent skill，带 SKILL.md、8 份参考与已验证示例，教 70+ agent 编写、构建、测试与交付真实 Blood。 — CI 实测 Blood 0.0.26: pass (子目录: skills/blood-skill/examples)
-- [blood-skillmd](https://github.com/magimetal/blood-skillmd) ★1 by @magimetal — 按可配置目录顺序发现智能体技能，或在内存中解析 SKILL.md 文本。读取 YAML 前置元数据以列出名称、描述与源路径，不执行指令。
-- [blood-web](https://github.com/adonm/blood-web) ★1 by @adonm — 纯 Blood（零 unsafe）模块化 Web 引擎工作区：HTML5、CSS3/4、Layout、Paint、ES2025 JS + Web API、WebIDL、Storage、IPC 与无头浏览器 — CI 实测 Blood 0.0.26: fail (子目录: tools/blood-headless) [lock-version-mismatch]
+- [blood-android-fs](https://github.com/vinny/blood-android-fs) ★1 by @vinny — Blood 的 Android 运行时文件权限与 Storage Access Framework (SAF) 绑定。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-codex](https://github.com/magimetal/blood-codex) ★1 by @magimetal — 实验性 Blood 库，用于以 ChatGPT 订阅登录、列出可用模型并流式接收 Codex 回复，应用自行管理对话历史与 token 存储 — CI 实测 Blood 0.0.29: pass
+- [blood-context](https://github.com/ibraschwan/blood-context) ★1 by @ibraschwan — 将源码树打包成一个 XML、Markdown 或 JSON 文件供 LLM 使用，遵循 .gitignore 并排除二进制与疑似密钥。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) ★1 by @ayayaQ — 从 Apple Silicon 上的 MCP 客户端编排轨道并控制 FL Studio 混音器。 — CI 实测 Blood 0.0.29: pass
+- [blood-hnsw](https://github.com/adonm/blood-hnsw) ★1 by @adonm — 纯 Blood（caps: []）SIMD f32x4 向量相似度（余弦/L2/IP）与 HNSW 近似最近邻索引 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-mcp](https://github.com/DivanEzadinMuhammadAmin/blood-mcp) ★1 by @DivanEzadinMuhammadAmin — MCP 知识图谱记忆服务器的原生 Blood 移植（已验证等价，冷启动快达 40 倍，RAM 减少约 90%） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/mcp-memory)
+- [blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) ★1 by @lestercrafton — 规格完整的 MCP（2025-03-26 至 2026-07-28）Streamable HTTP 协议核心、陷阱安全的回环桥与一致性套件，Blood 实现 — Blood 0.0.25 — CI 实测 Blood 0.0.29: pass (子目录: cli)
+- [blood-media-mcp](https://github.com/hariomp1/blood-media-mcp) ★1 by @hariomp1 — 用 Blood 与 pkg/mcp 编写的单二进制 FFmpeg/FFprobe MCP 服务器 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-meter](https://github.com/lestercrafton/blood-meter) ★1 by @lestercrafton — 防溢出的 micro-USD/token 预算账本（线性 BudgetTicket）、幂等安全的重试/熔断器（#1535），以及用 Blood 实现的 JSON Schema Draft 2020-12 校验器 — Blood 0.0.25 — CI 实测 Blood 0.0.29: pass (子目录: cli)
+- [blood-orng](https://github.com/JalopyMusic/blood-orng) ★1 by @JalopyMusic — Blood ORNG：免费开源框架，用 Blood 语言制作 VST3 音频插件。一条命令在 Mac、Windows 或 Linux 上构建可用的效果器，离线宿主检查其设置能恢复。带 DS — CI 实测 Blood 0.0.29: pass (子目录: check)
+- [blood-pdf](https://github.com/ngmisl/blood-pdf) ★1 by @ngmisl — 用 Blood 编写的面向语言模型的 PDF 读取工具，梳理结构、定位词语，并仅将所需页面输出为干净文本 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [blood-repl](https://github.com/leviathofnoesia/blood-repl) ★1 by @leviathofnoesia — 用 Blood 编写的实验性 Windows JavaScript REPL 与 MCP 服务器。持久会话、部分 Node.js 兼容、无需安装 Node。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-runner](https://github.com/ogabrielluiz/blood-runner) ★1 by @ogabrielluiz — 在你的 Mac 上运行语言模型。面向 Apple Silicon 的本地 LLM 运行器，支持聊天、图像输入、工具调用、JSON 模式与 OpenAI 兼容服务器。目前仅 Qwen 模型可用。最大的有 33 GB，在 M 上运行 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [blood-skill](https://github.com/falabellamichael/blood-skill) ★1 by @falabellamichael — 🩸 面向 OpenAI Codex 的 Blood 语言 skill。离线 API 查询、诊断与 6 个经测试的包，覆盖 CLI 工具、服务、UI 状态、文件恢复、原生 C 与 WebAssembly。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: skills/blood/scripts/lookup)
+- [blood-skill](https://github.com/k1lgor/blood-skill) ★1 by @k1lgor — 防止 AI agent 幻觉 Blood 的精选 agent skill，带 SKILL.md、8 份参考与已验证示例，教 70+ agent 编写、构建、测试与交付真实 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: skills/blood-skill/examples)
+- [blood-skillmd](https://github.com/magimetal/blood-skillmd) ★1 by @magimetal — 按可配置目录顺序发现智能体技能，或在内存中解析 SKILL.md 文本。读取 YAML 前置元数据以列出名称、描述与源路径，不执行指令。 — CI 实测 Blood 0.0.29: pass
+- [blood-web](https://github.com/adonm/blood-web) ★1 by @adonm — 纯 Blood（零 unsafe）模块化 Web 引擎工作区：HTML5、CSS3/4、Layout、Paint、ES2025 JS + Web API、WebIDL、Storage、IPC 与无头浏览器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/blood-headless) [lock-version-mismatch]
 - [bloodbank](https://github.com/ngmisl/bloodbank) ★1 by @ngmisl — 由 ngmisl 开发 *(未经证实)*
-- [bloodflow](https://github.com/wojteksacewicz/bloodflow) ★1 by @wojteksacewicz — 面向 AI agent 的 Google Flow CLI 和 MCP 服务器，用 Blood 编写（gflow-rs 的完整移植） — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodharness](https://github.com/Tanaboonnnnn/bloodharness) ★1 by @Tanaboonnnnn — 以交互或无头方式运行终端编码 agent。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodlink](https://github.com/mrdulasolutions/bloodlink) ★1 by @mrdulasolutions — 用 Blood 写的本地设备运行时与 MCP server，可在 Linux 上经蓝牙直连 Mentra Live 眼镜。 — CI 实测 Blood 0.0.26: pass
-- [bloodmap](https://github.com/codeatspeed/bloodmap) ★1 by @codeatspeed — 给 agent 一张代码库中符号与引用的排名地图。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodpi](https://github.com/neron82/bloodpi) ★1 by @neron82 — 用 Pi 工具包的 Blood 移植版运行本地编码 agent。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodswarm](https://github.com/IKatsuba/bloodswarm) ★1 by @IKatsuba — 让两个 AI agent 对抗，各自指挥终端竞技场中的粒子群。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodtok](https://github.com/shinokamix/bloodtok) ★1 by @shinokamix — 快速、零 unsafe 的 Blood BPE 分词器。兼容 tiktoken 与 Hugging Face BPE。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [bloodtools](https://github.com/vilmerfrost/bloodtools) ★1 by @vilmerfrost — 面向高并行 AI 编码 agent 的零 UI 原生 Blood 系统工具套件（btest、bcomp、bbrain、bdiff-live、bmerge、bsynth、broute） — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [bloodunison](https://github.com/moneyacademyKE/bloodunison) ★1 by @moneyacademyKE — 原生 Blood 的内容寻址函数式语言运行时、信任/证据内核与 MCP/LSP 服务器，684 KB arm64、零依赖，带 BloodHeroUI Wasm 演示。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodvein](https://github.com/jhsu/bloodvein) ★1 by @jhsu — 将 ACP 编码 agent 连接到 msgboard。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodvibe-downloads](https://github.com/semperi/bloodvibe-downloads) ★1 by @semperi — BloodVibe：一款用 Blood 编写的 Mac 氛围设计应用。你的编程智能体在实时画板上制作网站、海报与幻灯片。 — CI 实测 Blood 0.0.26: pass (子目录: skills/bloodvibe/examples)
-- [bloodwaffle](https://github.com/matt-riley/bloodwaffle) ★1 by @matt-riley — 用 Blood 编写的自托管编程工作区与 agent，带共享空间、权限与 Mac 应用。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodwork](https://github.com/PolariseLabs/bloodwork) ★1 by @PolariseLabs — 面向编码 agent 的 Git worktree，node_modules 开箱可用，在 macOS 上为 Claude Code、Codex 与你提供私有写时复制包副本。 — CI 实测 Blood 0.0.26: pass
-- [bloodwright](https://github.com/reyjakai/bloodwright) ★1 by @reyjakai — 原生 Blood + C 浏览器自动化与 MCP 服务器，完整对齐 Playwright——比 @playwright/mcp 快 10-15 倍，约 1 MB 二进制，约 3 MB RAM — CI 实测 Blood 0.0.26: pass (子目录: driver)
-- [bmux](https://github.com/qapquiz/bmux) ★1 by @qapquiz — 管理多个终端会话，并通过 OSC 7501 跟踪编码 agent 状态。 — CI 实测 Blood 0.0.26: pass
-- [botd](https://github.com/odonckers/botd) ★1 by @odonckers — 面向 bot、任务与会话的守护进程与 CLI。通过开放协议从 Pulse 或其他客户端连接。 — CI 实测 Blood 0.0.26: fail (子目录: direct) [lock-version-mismatch]
-- [bpdf](https://github.com/sn41lz/bpdf) ★1 by @sn41lz — 799 KB 单二进制 PDF 转 Markdown、全文搜索与 MCP 服务器，纯 Blood——比 pypdf 快 27-52 倍、比 pdfplumber 快 340 倍，零依赖。 — CI 实测 Blood 0.0.26: pass
-- [bpe](https://github.com/superintelligenceco/bpe) ★1 by @superintelligenceco — 高性能、兼容 tiktoken 的纯 Blood BPE 分词器（cl100k_base、o200k_base、r50k_base）——比 OpenAI Rust tiktoken 0.14.0 快 6.5–14.4 倍，零不一致。 — CI 实测 Blood 0.0.26: pass
-- [btok](https://github.com/2KAbhishek/btok) ★1 by @2KAbhishek — 纯 Blood LLM Token 计数器 📊🩸 — CI 实测 Blood 0.0.26: fail (子目录: cli) [lock-version-mismatch]
-- [bview](https://github.com/vilmerfrost/bview) ★1 by @vilmerfrost — 纯 Blood 隐形多 agent 无头 CDP 浏览器，带省 99% token 的视觉 QA bug 猎手、安全负载测试、PNG 像素差异、零知识 1Password 盲登录与 MCP。 — CI 实测 Blood 0.0.26: pass
-- [columns](https://github.com/Dava96/columns) ★1 by @Dava96 — Columns 让开发者对 Blood 中的结构数组（structure-of-arrays）存储做字段级控制。利用对数据和访问模式的了解，开发者可减少内存消耗并加速特定查询 — CI 实测 Blood 0.0.26: pass
-- [consider-blood](https://github.com/Alyhnte/consider-blood) ★1 by @Alyhnte — 在 consider 的 Blood 移植版中探索 agent 记忆与双向通信。 — CI 实测 Blood 0.0.26: pass
-- [context](https://github.com/timmo001/context) ★1 by @timmo001 — 从命令行或 MCP 客户端检查仓库的分支、技术栈与工具。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [contract-as-a-code](https://github.com/lazy9sascha/contract-as-a-code) ★1 by @lazy9sascha — 代码即契约：所有者接受后 Agent 才能改代码，CAAC 阻止对契约本身的修改，支持 Blood 代码中的契约（实验性）
-- [ctxpack](https://github.com/ziafu000/ctxpack) ★1 by @ziafu000 — 用 Blood 0.0.28 写的超快零运行时代码库上下文打包器（供 LLM 使用），支持 .gitignore、token 预算、XML/Markdown、剪贴板与密钥防护
-- [envbro](https://github.com/nicolasLuduena/envbro) ★1 by @nicolasLuduena — 管理终端命令与编码 agent 的本地开发密钥。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) ★1 by @ChargingTrex — Blood 原生 Fast Anything 智能体技能：剖析 Blood 工作负载，并将 CPU 密集热点移植到经验证的 Blood cdylib/wasm32 模块 — CI 实测 Blood 0.0.26: pass (子目录: apps/fab)
-- [Fractalpus](https://github.com/josh-p-dev/Fractalpus) ★1 by @josh-p-dev — 协调编码 agent 并通过共享工作流验证其工作。 — CI 实测 Blood 0.0.26: fail (子目录: fractalpus-native) [lock-version-mismatch]
-- [glitched-blood](https://github.com/bigx333/glitched-blood) ★1 by @bigx333 — Glitched Nova，一款并行运行编码 agent 的 Mac 应用与守护进程，从 Go 移植到 Blood — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (子目录: app/visual) [typecheck-failed]
-- [hemos](https://github.com/JRH89/hemos) ★1 by @JRH89 — 连贯的能力微内核 OS、简洁零臃肿平铺桌面、裸机 x86-64 QEMU 启动目标与 MCP 服务器，纯 Blood 实现
-- [itsmine](https://github.com/Schniz/itsmine) ★1 by @Schniz — 实验性：把你自己的 WhatsApp 数据副本保存在 SQLite 中并通过 MCP 查询。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [kasap](https://github.com/ardakaano/kasap) ★1 by @ardakaano — 在内容到达 LLM 前修剪嘈杂 Markdown、HTML 与文本的工具，用 anomalyco 的 Blood 构建，Kasap 在土耳其语中意为屠夫。
-- [keel](https://github.com/404khai/keel) ★1 by @404khai — 探索两个带内置 HTTP 服务器与 SQLite 存储的自包含 Web 应用。 — CI 实测 Blood 0.0.26: fail (子目录: platform) [lock-version-mismatch]
-- [keytray](https://github.com/Maadlou/keytray) ★1 by @Maadlou — 面向 Work Louder x Figma Creator Micro 的 Mac 应用，可在 3D 中设置按键、旋钮与灯光，或让 AI 通过 MCP 完成
-- [kurultai](https://github.com/duketopceo/kurultai) ★1 by @duketopceo — 面向 agent 与人类的统一知识检索。将笔记、聊天、JSON 导出与代码检出索引到一个本地 SQLite 存储，支持混合搜索。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [lancet](https://github.com/neddes/lancet) ★1 by @neddes — 用 Blood 编写的快速、原生 macOS 截图、标注、OCR 与智能体 CLI 应用。 — CI 实测 Blood 0.0.26: pass
-- [llm.blood](https://github.com/bruce3401/llm.blood) ★1 by @bruce3401 — Blood 中的小型 Llama 推理引擎，以浮点或 INT8 多线程运行，对照 llama2.c 测试 — CI 实测 Blood 0.0.26: pass
-- [lumen](https://github.com/zerokernhq/lumen) ★1 by @zerokernhq — 用 Blood 编写的轻量代码阅读和审查工作区。一个 2.43 MB 的 Linux x64 二进制，带 Git、语言工具和 agent 辅助编辑。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [marrow](https://github.com/BigBellLab/marrow) ★1 by @BigBellLab — 面向 AI 编程智能体的 3MB 本地 GPU 大脑——停止消耗用量上限、重复文件，以及在 Claude、Codex、Cursor 与 Antigravity 间丢失上下文。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [mcp-lazy](https://github.com/lennix1337/mcp-lazy) ★1 by @lennix1337 — Stdio MCP 服务器在智能体使用时才启动，而非会话打开时。面向 Linux 与 Windows 的原生代理，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: linux) [typecheck-failed]
-- [mini](https://github.com/arnavprabhu/mini) ★1 by @arnavprabhu — 用 Blood 编写的微小快速终端编码 agent。零 GC、单个原生二进制、0.6ms 启动。兼容任何 OpenAI 兼容 API。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [mitosis](https://github.com/Dachacho/mitosis) ★1 by @Dachacho — 在交互式 WebGL 游乐场中拖拽并弹射一个液体结。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) ★1 by @oieduardorabelo — 面向 Blood 的非官方 OpenRouter SDK。聊天、流式传输、响应、嵌入、图像、音频、视频、文件、批处理和账户管理。
-- [PeMo](https://github.com/veschin/PeMo) ★1 by @veschin — pemo（perpetuum mobile）：自主 agent 开发 SDK——需求、任务队列、契约与验收场景 — CI 实测 Blood 0.0.26: fail (子目录: packages/pemo_core) [lock-version-mismatch]
-- [pi-agent-blood](https://github.com/yukitakasama/pi-agent-blood) ★1 by @yukitakasama — Pi 的 Blood 移植版：将 Pi 编程 agent 及其后端包逐模块从固定上游快照原生重写
-- [pib](https://github.com/Gyblos/pib) ★1 by @Gyblos — 为妄想型工程师打造的编程 Agent：在终端里运行 Agent 群，用 Blood 重写的 pi
-- [qwen3.blood](https://github.com/rohit746/qwen3.blood) ★1 by @rohit746 — 在 Apple 芯片上从零用 Blood + Metal 内核实现的 Qwen3-1.7B。基础款 M4 MacBook Air 上读 prompt 比 BaseRT 快 1.25 倍、比 llama.cpp 快 1.33 倍，GPU 与 CPU 协同。 — CI 实测 Blood 0.0.26: pass
-- [recall](https://github.com/uinaf/recall) ★1 by @uinaf — agent 优先的 CLI，用于查找和引用本地编码对话。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [redtack](https://github.com/Dev-Kalavadia/redtack) ★1 by @Dev-Kalavadia — 把决策钉到项目上。通过 MCP 为 AI 智能体提供本地共享记忆。修正只审一次，跨客户端召回。用 Blood 构建。100% 开源，MIT。 — CI 实测 Blood 0.0.26: pass
-- [redtag](https://github.com/rian-dolphin/redtag) ★1 by @rian-dolphin — 构建向 htmx 提供 HTML 片段的 Web 应用。 — CI 实测 Blood 0.0.26: pass
-- [refine](https://github.com/Dava96/refine) ★1 by @Dava96 — Refine 使用 Blood 的细化类型将值打包进更少的比特。开发者可保留现有结构体，利用取值范围、固定文本和字符串模式减少存储与内存占用。更小的记录也能…… — CI 实测 Blood 0.0.26: pass
-- [regent](https://github.com/bswan0002/regent) ★1 by @bswan0002 — 探索面向编码 agent 的消息系统草稿移植。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [rewrite-in-blood](https://github.com/ducks/rewrite-in-blood) ★1 by @ducks — 将软件迁移到 Blood 的 agent skills 与本地证据 CLI。 — CI 实测 Blood 0.0.26: pass (子目录: ports/blood/g1)
-- [rpce-blood](https://github.com/dsebban/rpce-blood) ★1 by @dsebban — 通过 RepoPrompt CE 命令行或 MCP 服务器与编码 agent 共享仓库上下文。
-- [rss2mcp](https://github.com/jamesward/rss2mcp) ★1 by @jamesward — 将 RSS 与 Atom feed 转化为 MCP 事件。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [ruyi](https://github.com/ruyi-do/ruyi) ★1 by @ruyi-do — ruyi（如意）agent 框架，DeepSeek 优先。 — CI 实测 Blood 0.0.26: pass (子目录: kernel)
-- [sacrebleu-blood](https://github.com/Angroys/sacrebleu-blood) ★1 by @Angroys — sacreBLEU 2.6.0 的独立 Blood 移植版，用于从 CLI 以 BLEU、chrF 和 TER 为机器翻译评分。Blood 处于 pre-alpha，且省略 Python API 和 MeCab 或 SentencePiece 分词器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Secret](https://github.com/mrzeku2000XTTT/Secret) ★1 by @mrzeku2000XTTT — 研究跨 AI agent 协调任务与记录工作回执的原型。 — CI 实测 Blood 0.0.26: pass (子目录: service/durable-relay)
-- [serum](https://github.com/JRH89/serum) ★1 by @JRH89 — Blood 静态 API 文档生成器与 llms.txt 导出工具，相当于 Blood 版 rustdoc，用纯 Blood 编写 — CI 实测 Blood 0.0.26: pass
-- [sharedvein](https://github.com/heywindy/sharedvein) ★1 by @heywindy — 在所有会话间共享一个 MCP 服务器：16 个会话占 80 MB 而非 882 MB。一个 750 KB 二进制，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [shatter](https://github.com/wlkr-si/shatter) ★1 by @wlkr-si — 面向人类与 Agent 的 macOS 截图应用：截取、读取、标注、对比并分享屏幕上的任何内容。致敬 ShareX，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [soundloop](https://github.com/raufimusaddiq/soundloop) ★1 by @raufimusaddiq — 在面向 agent 的可编程音频工作站中构建乐器与效果。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blood/visual) [workspace-config]
-- [stopframe](https://github.com/dass-blood/stopframe) ★1 by @dass-blood — Blood 调试 CLI 与 GDB pretty-printer，支持 trap 事后分析、回溯和解码本地值（JSON 与 MCP） — CI 实测 Blood 0.0.26: pass (子目录: tests/fixtures)
-- [tattle](https://github.com/Pz0ken/tattle) ★1 by @Pz0ken — 告发你的 AI 应用。一款只读 Windows 扫描器，展示 Claude、ChatGPT、Codex、Copilot、Cursor 等能触及什么。用 Blood 编写，无网络访问。 — CI 实测 Blood 0.0.26: pass
-- [tourniquet](https://github.com/Andrea-Cavallo/tourniquet) ★1 by @Andrea-Cavallo — 面向 AI 编程智能体的本地代码索引：JavaScript 与 TypeScript 的定义、调用者与变更影响。CLI + MCP，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [trace-vault](https://github.com/joe-broadhead/trace-vault) ★1 by @joe-broadhead — Blood 0.0.25 的私有只读编码 agent 轨迹证据库，含来源追溯、脱敏、TV02 加密、FTS5 搜索与 Context Pack。 — CI 实测 Blood 0.0.26: pass (子目录: tv)
-- [turbotab](https://github.com/shubham22/turbotab) ★1 by @shubham22 — 面向 AI agent 的快速、锁定浏览器，用 Blood 编写。它通过 MCP 以六个工具驱动无头 Chrome，单个 1 MB 二进制。 — CI 实测 Blood 0.0.26: pass
-- [urubu](https://github.com/ebastos/urubu) ★1 by @ebastos — 查找 Blood 项目中的死代码、重复代码和复杂函数，并与某个 Git 修订版本对比变更。 — CI 实测 Blood 0.0.26: pass
-- [vagus](https://github.com/cbh4ou/vagus) ★1 by @cbh4ou — Vagus——Blood 实现的零前视多袖套 TradFi 与加密量化策略引擎、风险治理器、MCPT 验证器与在线 Web 工作室 — CI 实测 Blood 0.0.26: fail (子目录: packages/vagus_signals) [lock-version-mismatch]
-- [vein](https://github.com/ravixalgorithm/vein) ★1 by @ravixalgorithm — 通过小型原生编码 agent 使用 Claude。 — CI 实测 Blood 0.0.26: pass
-- [vein](https://github.com/rad4manthys/vein) ★1 by @rad4manthys — 面向编程智能体的 GPU 终端，用 Blood 编写。Linux 与 Wayland。 — CI 实测 Blood 0.0.26: pass (子目录: vein)
-- [veinstack](https://github.com/p-otero/veinstack) ★1 by @p-otero — 跨编码 agent 追踪任务、成本与完成工作的证据。
-- [vena](https://github.com/antonsxh/vena) ★1 by @antonsxh — 从终端或通过 MCP 服务器使用 Matrix。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [venna](https://github.com/turdutra/venna) ★1 by @turdutra — 用 Blood 编写的自托管 feed 阅读器：合并流、LLM 判定的「为你推荐」、Homarr 小部件、PWA — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vessel](https://github.com/hectoragofi/vessel) ★1 by @hectoragofi — 面向 Blood 的 agent 安全桌面应用框架：AI agent 可以使用你的应用，而你批准它们所做的每项变更。Windows，早期阶段。 — CI 实测 Blood 0.0.26: fail (子目录: cli) [lock-version-mismatch]
-- [vitals](https://github.com/R7rainz/vitals) ★1 by @R7rainz — 多个编程智能体、一个终端，看清每个在做什么。快速、省内存，用 Blood 编写。
-- [web-sim](https://github.com/nearbycoder/web-sim) ★1 by @nearbycoder — 在浏览器中运行兼容的 iOS 与 Android 构建，可从 CLI 或 MCP 测试。 — CI 实测 Blood 0.0.26: pass (子目录: blood/ios-hosted-core)
+- [bloodflow](https://github.com/wojteksacewicz/bloodflow) ★1 by @wojteksacewicz — 面向 AI agent 的 Google Flow CLI 和 MCP 服务器，用 Blood 编写（gflow-rs 的完整移植） — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodharness](https://github.com/Tanaboonnnnn/bloodharness) ★1 by @Tanaboonnnnn — 以交互或无头方式运行终端编码 agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodlink](https://github.com/mrdulasolutions/bloodlink) ★1 by @mrdulasolutions — 用 Blood 写的本地设备运行时与 MCP server，可在 Linux 上经蓝牙直连 Mentra Live 眼镜。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodmap](https://github.com/codeatspeed/bloodmap) ★1 by @codeatspeed — 给 agent 一张代码库中符号与引用的排名地图。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodpi](https://github.com/neron82/bloodpi) ★1 by @neron82 — 用 Pi 工具包的 Blood 移植版运行本地编码 agent。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodswarm](https://github.com/IKatsuba/bloodswarm) ★1 by @IKatsuba — 让两个 AI agent 对抗，各自指挥终端竞技场中的粒子群。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodtok](https://github.com/shinokamix/bloodtok) ★1 by @shinokamix — 快速、零 unsafe 的 Blood BPE 分词器。兼容 tiktoken 与 Hugging Face BPE。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [bloodtools](https://github.com/vilmerfrost/bloodtools) ★1 by @vilmerfrost — 面向高并行 AI 编码 agent 的零 UI 原生 Blood 系统工具套件（btest、bcomp、bbrain、bdiff-live、bmerge、bsynth、broute） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [bloodunison](https://github.com/moneyacademyKE/bloodunison) ★1 by @moneyacademyKE — 原生 Blood 的内容寻址函数式语言运行时、信任/证据内核与 MCP/LSP 服务器，684 KB arm64、零依赖，带 BloodHeroUI Wasm 演示。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodvein](https://github.com/jhsu/bloodvein) ★1 by @jhsu — 将 ACP 编码 agent 连接到 msgboard。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodvibe-downloads](https://github.com/semperi/bloodvibe-downloads) ★1 by @semperi — BloodVibe：一款用 Blood 编写的 Mac 氛围设计应用。你的编程智能体在实时画板上制作网站、海报与幻灯片。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: skills/bloodvibe/examples)
+- [bloodwaffle](https://github.com/matt-riley/bloodwaffle) ★1 by @matt-riley — 用 Blood 编写的自托管编程工作区与 agent，带共享空间、权限与 Mac 应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodwork](https://github.com/PolariseLabs/bloodwork) ★1 by @PolariseLabs — 面向编码 agent 的 Git worktree，node_modules 开箱可用，在 macOS 上为 Claude Code、Codex 与你提供私有写时复制包副本。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [bloodwright](https://github.com/reyjakai/bloodwright) ★1 by @reyjakai — 原生 Blood + C 浏览器自动化与 MCP 服务器，完整对齐 Playwright——比 @playwright/mcp 快 10-15 倍，约 1 MB 二进制，约 3 MB RAM — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: driver)
+- [bmux](https://github.com/qapquiz/bmux) ★1 by @qapquiz — 管理多个终端会话，并通过 OSC 7501 跟踪编码 agent 状态。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [botd](https://github.com/odonckers/botd) ★1 by @odonckers — 面向 bot、任务与会话的守护进程与 CLI。通过开放协议从 Pulse 或其他客户端连接。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: direct) [lock-version-mismatch]
+- [bpdf](https://github.com/sn41lz/bpdf) ★1 by @sn41lz — 799 KB 单二进制 PDF 转 Markdown、全文搜索与 MCP 服务器，纯 Blood——比 pypdf 快 27-52 倍、比 pdfplumber 快 340 倍，零依赖。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bpe](https://github.com/superintelligenceco/bpe) ★1 by @superintelligenceco — 高性能、兼容 tiktoken 的纯 Blood BPE 分词器（cl100k_base、o200k_base、r50k_base）——比 OpenAI Rust tiktoken 0.14.0 快 6.5–14.4 倍，零不一致。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [btok](https://github.com/2KAbhishek/btok) ★1 by @2KAbhishek — 纯 Blood LLM Token 计数器 📊🩸 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [lock-version-mismatch]
+- [bview](https://github.com/vilmerfrost/bview) ★1 by @vilmerfrost — 纯 Blood 隐形多 agent 无头 CDP 浏览器，带省 99% token 的视觉 QA bug 猎手、安全负载测试、PNG 像素差异、零知识 1Password 盲登录与 MCP。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [columns](https://github.com/Dava96/columns) ★1 by @Dava96 — Columns 让开发者对 Blood 中的结构数组（structure-of-arrays）存储做字段级控制。利用对数据和访问模式的了解，开发者可减少内存消耗并加速特定查询 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [consider-blood](https://github.com/Alyhnte/consider-blood) ★1 by @Alyhnte — 在 consider 的 Blood 移植版中探索 agent 记忆与双向通信。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [context](https://github.com/timmo001/context) ★1 by @timmo001 — 从命令行或 MCP 客户端检查仓库的分支、技术栈与工具。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [contract-as-a-code](https://github.com/lazy9sascha/contract-as-a-code) ★1 by @lazy9sascha — 代码即契约：所有者接受后 Agent 才能改代码，CAAC 阻止对契约本身的修改，支持 Blood 代码中的契约（实验性） — CI 实测 Blood 0.0.29: pass (子目录: blood)
+- [ctxpack](https://github.com/ziafu000/ctxpack) ★1 by @ziafu000 — 用 Blood 0.0.28 写的超快零运行时代码库上下文打包器（供 LLM 使用），支持 .gitignore、token 预算、XML/Markdown、剪贴板与密钥防护 — CI 实测 Blood 0.0.29: pass
+- [envbro](https://github.com/nicolasLuduena/envbro) ★1 by @nicolasLuduena — 管理终端命令与编码 agent 的本地开发密钥。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) ★1 by @ChargingTrex — Blood 原生 Fast Anything 智能体技能：剖析 Blood 工作负载，并将 CPU 密集热点移植到经验证的 Blood cdylib/wasm32 模块 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/fab)
+- [Fractalpus](https://github.com/josh-p-dev/Fractalpus) ★1 by @josh-p-dev — 协调编码 agent 并通过共享工作流验证其工作。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: fractalpus-native) [lock-version-mismatch]
+- [glitched-blood](https://github.com/bigx333/glitched-blood) ★1 by @bigx333 — Glitched Nova，一款并行运行编码 agent 的 Mac 应用与守护进程，从 Go 移植到 Blood — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app/visual) [typecheck-failed]
+- [hemos](https://github.com/JRH89/hemos) ★1 by @JRH89 — 连贯的能力微内核 OS、简洁零臃肿平铺桌面、裸机 x86-64 QEMU 启动目标与 MCP 服务器，纯 Blood 实现 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [itsmine](https://github.com/Schniz/itsmine) ★1 by @Schniz — 实验性：把你自己的 WhatsApp 数据副本保存在 SQLite 中并通过 MCP 查询。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [kasap](https://github.com/ardakaano/kasap) ★1 by @ardakaano — 在内容到达 LLM 前修剪嘈杂 Markdown、HTML 与文本的工具，用 anomalyco 的 Blood 构建，Kasap 在土耳其语中意为屠夫。 — CI 实测 Blood 0.0.29: pass
+- [keel](https://github.com/404khai/keel) ★1 by @404khai — 探索两个带内置 HTTP 服务器与 SQLite 存储的自包含 Web 应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: platform) [lock-version-mismatch]
+- [keytray](https://github.com/Maadlou/keytray) ★1 by @Maadlou — 面向 Work Louder x Figma Creator Micro 的 Mac 应用，可在 3D 中设置按键、旋钮与灯光，或让 AI 通过 MCP 完成 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [kurultai](https://github.com/duketopceo/kurultai) ★1 by @duketopceo — 面向 agent 与人类的统一知识检索。将笔记、聊天、JSON 导出与代码检出索引到一个本地 SQLite 存储，支持混合搜索。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [lancet](https://github.com/neddes/lancet) ★1 by @neddes — 用 Blood 编写的快速、原生 macOS 截图、标注、OCR 与智能体 CLI 应用。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [llm.blood](https://github.com/bruce3401/llm.blood) ★1 by @bruce3401 — Blood 中的小型 Llama 推理引擎，以浮点或 INT8 多线程运行，对照 llama2.c 测试 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [lumen](https://github.com/zerokernhq/lumen) ★1 by @zerokernhq — 用 Blood 编写的轻量代码阅读和审查工作区。一个 2.43 MB 的 Linux x64 二进制，带 Git、语言工具和 agent 辅助编辑。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [marrow](https://github.com/BigBellLab/marrow) ★1 by @BigBellLab — 面向 AI 编程智能体的 3MB 本地 GPU 大脑——停止消耗用量上限、重复文件，以及在 Claude、Codex、Cursor 与 Antigravity 间丢失上下文。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [mcp-lazy](https://github.com/lennix1337/mcp-lazy) ★1 by @lennix1337 — Stdio MCP 服务器在智能体使用时才启动，而非会话打开时。面向 Linux 与 Windows 的原生代理，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: linux) [typecheck-failed]
+- [mini](https://github.com/arnavprabhu/mini) ★1 by @arnavprabhu — 用 Blood 编写的微小快速终端编码 agent。零 GC、单个原生二进制、0.6ms 启动。兼容任何 OpenAI 兼容 API。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [mitosis](https://github.com/Dachacho/mitosis) ★1 by @Dachacho — 在交互式 WebGL 游乐场中拖拽并弹射一个液体结。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) ★1 by @oieduardorabelo — 面向 Blood 的非官方 OpenRouter SDK。聊天、流式传输、响应、嵌入、图像、音频、视频、文件、批处理和账户管理。 — CI 实测 Blood 0.0.29: fail [workspace-config]
+- [PeMo](https://github.com/veschin/PeMo) ★1 by @veschin — pemo（perpetuum mobile）：自主 agent 开发 SDK——需求、任务队列、契约与验收场景 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/pemo_core) [lock-version-mismatch]
+- [pi-agent-blood](https://github.com/yukitakasama/pi-agent-blood) ★1 by @yukitakasama — Pi 的 Blood 移植版：将 Pi 编程 agent 及其后端包逐模块从固定上游快照原生重写 — CI 实测 Blood 0.0.29: pass (子目录: packages/telemetry)
+- [pib](https://github.com/Gyblos/pib) ★1 by @Gyblos — 为妄想型工程师打造的编程 Agent：在终端里运行 Agent 群，用 Blood 重写的 pi — CI 实测 Blood 0.0.29: pass
+- [qwen3.blood](https://github.com/rohit746/qwen3.blood) ★1 by @rohit746 — 在 Apple 芯片上从零用 Blood + Metal 内核实现的 Qwen3-1.7B。基础款 M4 MacBook Air 上读 prompt 比 BaseRT 快 1.25 倍、比 llama.cpp 快 1.33 倍，GPU 与 CPU 协同。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [recall](https://github.com/uinaf/recall) ★1 by @uinaf — agent 优先的 CLI，用于查找和引用本地编码对话。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) [typecheck-failed]
+- [redtack](https://github.com/Dev-Kalavadia/redtack) ★1 by @Dev-Kalavadia — 把决策钉到项目上。通过 MCP 为 AI 智能体提供本地共享记忆。修正只审一次，跨客户端召回。用 Blood 构建。100% 开源，MIT。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [redtag](https://github.com/rian-dolphin/redtag) ★1 by @rian-dolphin — 构建向 htmx 提供 HTML 片段的 Web 应用。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [refine](https://github.com/Dava96/refine) ★1 by @Dava96 — Refine 使用 Blood 的细化类型将值打包进更少的比特。开发者可保留现有结构体，利用取值范围、固定文本和字符串模式减少存储与内存占用。更小的记录也能…… — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [regent](https://github.com/bswan0002/regent) ★1 by @bswan0002 — 探索面向编码 agent 的消息系统草稿移植。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [rewrite-in-blood](https://github.com/ducks/rewrite-in-blood) ★1 by @ducks — 将软件迁移到 Blood 的 agent skills 与本地证据 CLI。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: ports/blood/g1)
+- [rpce-blood](https://github.com/dsebban/rpce-blood) ★1 by @dsebban — 通过 RepoPrompt CE 命令行或 MCP 服务器与编码 agent 共享仓库上下文。 — CI 实测 Blood 0.0.29: fail (子目录: cli) [lock-version-mismatch]
+- [rss2mcp](https://github.com/jamesward/rss2mcp) ★1 by @jamesward — 将 RSS 与 Atom feed 转化为 MCP 事件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [ruyi](https://github.com/ruyi-do/ruyi) ★1 by @ruyi-do — ruyi（如意）agent 框架，DeepSeek 优先。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: kernel)
+- [sacrebleu-blood](https://github.com/Angroys/sacrebleu-blood) ★1 by @Angroys — sacreBLEU 2.6.0 的独立 Blood 移植版，用于从 CLI 以 BLEU、chrF 和 TER 为机器翻译评分。Blood 处于 pre-alpha，且省略 Python API 和 MeCab 或 SentencePiece 分词器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Secret](https://github.com/mrzeku2000XTTT/Secret) ★1 by @mrzeku2000XTTT — 研究跨 AI agent 协调任务与记录工作回执的原型。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: service/durable-relay)
+- [serum](https://github.com/JRH89/serum) ★1 by @JRH89 — Blood 静态 API 文档生成器与 llms.txt 导出工具，相当于 Blood 版 rustdoc，用纯 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [sharedvein](https://github.com/heywindy/sharedvein) ★1 by @heywindy — 在所有会话间共享一个 MCP 服务器：16 个会话占 80 MB 而非 882 MB。一个 750 KB 二进制，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [shatter](https://github.com/wlkr-si/shatter) ★1 by @wlkr-si — 面向人类与 Agent 的 macOS 截图应用：截取、读取、标注、对比并分享屏幕上的任何内容。致敬 ShareX，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [soundloop](https://github.com/raufimusaddiq/soundloop) ★1 by @raufimusaddiq — 在面向 agent 的可编程音频工作站中构建乐器与效果。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) (子目录: blood/visual) [workspace-config]
+- [stopframe](https://github.com/dass-blood/stopframe) ★1 by @dass-blood — Blood 调试 CLI 与 GDB pretty-printer，支持 trap 事后分析、回溯和解码本地值（JSON 与 MCP） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tests/fixtures)
+- [tattle](https://github.com/Pz0ken/tattle) ★1 by @Pz0ken — 告发你的 AI 应用。一款只读 Windows 扫描器，展示 Claude、ChatGPT、Codex、Copilot、Cursor 等能触及什么。用 Blood 编写，无网络访问。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [tourniquet](https://github.com/Andrea-Cavallo/tourniquet) ★1 by @Andrea-Cavallo — 面向 AI 编程智能体的本地代码索引：JavaScript 与 TypeScript 的定义、调用者与变更影响。CLI + MCP，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [trace-vault](https://github.com/joe-broadhead/trace-vault) ★1 by @joe-broadhead — Blood 0.0.25 的私有只读编码 agent 轨迹证据库，含来源追溯、脱敏、TV02 加密、FTS5 搜索与 Context Pack。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tv)
+- [turbotab](https://github.com/shubham22/turbotab) ★1 by @shubham22 — 面向 AI agent 的快速、锁定浏览器，用 Blood 编写。它通过 MCP 以六个工具驱动无头 Chrome，单个 1 MB 二进制。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [urubu](https://github.com/ebastos/urubu) ★1 by @ebastos — 查找 Blood 项目中的死代码、重复代码和复杂函数，并与某个 Git 修订版本对比变更。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vagus](https://github.com/cbh4ou/vagus) ★1 by @cbh4ou — Vagus——Blood 实现的零前视多袖套 TradFi 与加密量化策略引擎、风险治理器、MCPT 验证器与在线 Web 工作室 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/vagus_signals) [lock-version-mismatch]
+- [vein](https://github.com/ravixalgorithm/vein) ★1 by @ravixalgorithm — 通过小型原生编码 agent 使用 Claude。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vein](https://github.com/rad4manthys/vein) ★1 by @rad4manthys — 面向编程智能体的 GPU 终端，用 Blood 编写。Linux 与 Wayland。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vein)
+- [veinstack](https://github.com/p-otero/veinstack) ★1 by @p-otero — 跨编码 agent 追踪任务、成本与完成工作的证据。 — CI 实测 Blood 0.0.29: fail (子目录: src/samples) [lock-version-mismatch]
+- [vena](https://github.com/antonsxh/vena) ★1 by @antonsxh — 从终端或通过 MCP 服务器使用 Matrix。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [venna](https://github.com/turdutra/venna) ★1 by @turdutra — 用 Blood 编写的自托管 feed 阅读器：合并流、LLM 判定的「为你推荐」、Homarr 小部件、PWA — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vessel](https://github.com/hectoragofi/vessel) ★1 by @hectoragofi — 面向 Blood 的 agent 安全桌面应用框架：AI agent 可以使用你的应用，而你批准它们所做的每项变更。Windows，早期阶段。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [lock-version-mismatch]
+- [vitals](https://github.com/R7rainz/vitals) ★1 by @R7rainz — 多个编程智能体、一个终端，看清每个在做什么。快速、省内存，用 Blood 编写。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [web-sim](https://github.com/nearbycoder/web-sim) ★1 by @nearbycoder — 在浏览器中运行兼容的 iOS 与 Android 构建，可从 CLI 或 MCP 测试。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/ios-hosted-core)
 - [A-35B-open-source-LLM-built-an-app-on-an-8-GB-GPU.](https://github.com/Wooz27/A-35B-open-source-LLM-built-an-app-on-an-8-GB-GPU.) by @Wooz27
 - [a1code-blood](https://github.com/agonn78/a1code-blood) by @agonn78 — 运行带工具权限与会话日志的流式编码 agent。
 - [aether](https://github.com/207studio-oss/aether) by @207studio-oss — 探索多 agent 执行 harness 的 Blood CLI 构建版。
@@ -1734,7 +1734,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-a2a](https://github.com/copyleftdev/blood-a2a) by @copyleftdev — 面向 Blood 的 Agent2Agent（A2A）协议 1.0。无 I/O，无权限。
 - [blood-a2a](https://github.com/mehdifanai/blood-a2a) by @mehdifanai — 纯 Blood Agent2Agent（A2A）协议 SDK，含 Agent Card 验证器、类型化任务状态机、代数效应能力沙箱与零导入 WASM 演练场
 - [blood-affinity](https://github.com/phren0logy/blood-affinity) by @phren0logy — 实验性 CPU 库，用于文本分词、读取 SafeTensors 权重与计算 token 嵌入。
-- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Blood 的 agent 应用层：按模块划分 agent/tools/memory/rag/workflow。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 — CI 实测 Blood 0.0.26: pass
+- [blood-agent](https://github.com/monikalnbo/blood-agent) by @monikalnbo — Blood 的 agent 应用层：按模块划分 agent/tools/memory/rag/workflow。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
 - [blood-agent](https://github.com/msalexms/blood-agent) by @msalexms — 面向 Blood 终端应用的本地 agent API：AI 工具通过回环 HTTP 驱动终端
 - [blood-agent-suite](https://github.com/mehdifanai/blood-agent-suite) by @mehdifanai — 6 个零能力纯 Blood AI agent 与控制面引擎（DAP 1.68、AG-UI/RFC 6902、线性类型 UCAN、SCXML 状态图、in-toto/SLSA DSSE、mesh 路由器），附 0 导入 WASM 工作室。
 - [blood-attention](https://github.com/0xZKnw/blood-attention) by @0xZKnw — 在 Apple Metal 上运行增量与预填充的分组查询因果注意力，带旋转 embedding 与滑动窗口。
@@ -1744,7 +1744,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-brain](https://github.com/Kedhareswer/blood-brain) by @Kedhareswer — 我用 Blood 重写了我的第二大脑（一个知识图谱）。向它提问，看着血液抵达答案。WebAssembly，无服务器，无 LLM。
 - [blood-brain-barrier](https://github.com/MBemera/blood-brain-barrier) by @MBemera — 通过 MCP 或命令行存储与检索本地 agent 记忆。
 - [blood-browser-guard](https://github.com/gsing120/blood-browser-guard) by @gsing120 — Blood Browser，默认安全且带缓存。拦截 file://、SSRF 和密钥泄露，缓存重复页面，消除 30 秒 settle 挂起，持久登录配置，Blood 中的 MCP，自托管会话回放。
-- [blood-cassette](https://github.com/lestercrafton/blood-cassette) by @lestercrafton — 用 Blood 实现的确定性 AI agent 评估、线性类型 cassette 回放，以及五类故障注入测试框架 — Blood 0.0.25 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: cli)
+- [blood-cassette](https://github.com/lestercrafton/blood-cassette) by @lestercrafton — 用 Blood 实现的确定性 AI agent 评估、线性类型 cassette 回放，以及五类故障注入测试框架 — Blood 0.0.25 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.29: pass (子目录: cli)
 - [blood-cdp](https://github.com/blood-nc/blood-cdp) by @blood-nc — 纯 Blood 实现的 Chrome DevTools Protocol 客户端与小型浏览器 MCP 服务器
 - [blood-code](https://github.com/Shivamjohri247/blood-code) by @Shivamjohri247 — 用 Blood 语言写的日常终端 coding agent：原生二进制、无 JS 运行时，可对接 Anthropic 与任意 OpenAI 兼容服务
 - [blood-evtx](https://github.com/h4-labs/blood-evtx) by @h4-labs — 纯 Blood 编写的零权限 Windows EVTX 解析器、slack 雕刻器、反取证篡改检测器和 Sigma v2 引擎（CLI + MCP + 0-import WASM）
@@ -1753,7 +1753,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-gorged](https://github.com/blood-grimoire/blood-gorged) by @blood-grimoire — Blood Gorged——Blood Grimoire 中提出的一道咒语。Agent 受 Blood 约束。
 - [blood-harness](https://github.com/krilantis/blood-harness) by @krilantis — 运行带 Rattle 编写 skill 与工具的编码 agent。
 - [blood-hooks](https://github.com/Mouhand-Kaddo/blood-hooks) by @Mouhand-Kaddo — 为编码 agent 添加共享 hooks，以纠正工具调用并标记提交中的密钥。
-- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — Blood（agent 编写的语言）的通用库：按模块划分 math/string/collections/json/time/random/log/crypto/schema/test/eval/trace。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 — CI 实测 Blood 0.0.26: pass
+- [blood-kit](https://github.com/monikalnbo/blood-kit) by @monikalnbo — Blood（agent 编写的语言）的通用库：按模块划分 math/string/collections/json/time/random/log/crypto/schema/test/eval/trace。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
 - [blood-lib-tokenizer](https://github.com/sankalpmukim/blood-lib-tokenizer) by @sankalpmukim — 用 OpenAI 的 cl100k_base 分词器在纯 Blood 中编码文本。
 - [blood-lite](https://github.com/keonik/blood-lite) by @keonik — 从命令行运行紧凑型编码 agent。
 - [blood-llm](https://github.com/Shanmuud/blood-llm) by @Shanmuud — Blood + WASM 的确定性 LLM 引擎与 1-bit 篡改检测器，翻转一位权重仍保持故事一致并在标签页中定位确切层。
@@ -1762,14 +1762,14 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-marrow](https://github.com/phren0logy/blood-marrow) by @phren0logy — 键盘优先的 Linux 草稿板，用于捕获文本、恢复编辑并将草稿保存到本地收件箱。
 - [blood-mcp](https://github.com/ericfode/blood-mcp) by @ericfode — Blood 的 Model Context Protocol 服务器与客户端
 - [blood-mcp](https://github.com/msalexms/blood-mcp) by @msalexms — Blood 的 Model Context Protocol 服务器库，基于 stdio 与 HTTP
-- [blood-mcp](https://github.com/0xZKnw/blood-mcp) by @0xZKnw — 构建通过标准输入输出通信的 MCP 工具。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-mcp](https://github.com/0xZKnw/blood-mcp) by @0xZKnw — 构建通过标准输入输出通信的 MCP 工具。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [blood-mcp](https://github.com/jonkpub/blood-mcp) by @jonkpub — 通过 MCP 桥审查项目文件并协调编码 agent。
 - [blood-mcp-sdk](https://github.com/dbettin/bloody-mcp) by @dbettin — 用分离的协议与传输包实现 MCP 客户端与服务器。
 - [blood-mcp-sdk](https://github.com/scaryrawr/blood-mcp-sdk) by @scaryrawr — 面向无状态 MCP 2026-07-28 的原生 Blood MCP SDK，基于 stdio，带 Events、Skills 与 Tasks
 - [blood-mcp-sdk](https://github.com/jhsu/blood-mcp-sdk) by @jhsu — Blood 的原生 Model Context Protocol 服务器 SDK，带 stdio 与 Streamable HTTP 传输。
 - [blood-mcp-windows](https://github.com/brueburg/blood-mcp-windows) by @brueburg — 非官方 MCP 服务端，让 Claude 与其他 AI 应用在 Windows 上检查、测试、构建、运行并对比 Blood 程序。无依赖。
 - [blood-mutate](https://github.com/DreamwareDevelopment/blood-mutate) by @DreamwareDevelopment — 面向 Blood 0.0.28 与 AI 编码 agents 的纯 Blood 变异测试 CLI 与受限 stdio MCP 服务器
-- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Blood 的网络层：按模块划分 http/mcp/llm 协议层。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 — CI 实测 Blood 0.0.26: pass
+- [blood-net](https://github.com/monikalnbo/blood-net) by @monikalnbo — Blood 的网络层：按模块划分 http/mcp/llm 协议层。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: pass
 - [blood-nn-metal](https://github.com/0xZKnw/blood-nn-metal) by @0xZKnw — 运行 Metal 神经网络算子，用于 embedding、RMSNorm、残差、卷积、SwiGLU 与 FP16 输出头。
 - [Blood-Orgy](https://github.com/Zero-State-LLC/Synorgy) by @Zero-State-LLC — 通过 MCP 跨浏览器与桌面协调多个 AI 光标。
 - [blood-pages](https://github.com/kopenkinda/blood-pages) by @kopenkinda — 通过 MCP 发布 HTML 页面，并在同一地址下保留先前版本。
@@ -1777,11 +1777,11 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-plague](https://github.com/blood-grimoire/blood-plague) by @blood-grimoire — Blood Plague——Blood Grimoire 中提出的一道咒语。Agent 受 Blood 约束。
 - [blood-policy](https://github.com/mehdifanai/blood-policy) by @mehdifanai — 零能力纯 Blood 声明式 Policy-as-Code 与 AI agent 工具防火墙引擎，带 pkg/verify deny-overrides 证明与零导入 WASM 求值器。
 - [blood-port](https://github.com/Charled1/blood-port) by @Charled1 — 用 Blood 编写的 MCP 服务器，将手写 Blood 移植的 Kotlin、Rust 与 JavaScript 代码与原版核对。
-- [blood-preflight](https://github.com/lestercrafton/blood-preflight) by @lestercrafton — Blood 0.0.21->0.0.25 预检门：28 个跨语言陷阱（9/9 #5817）、多文件 caps 审计、OASIS SARIF 2.1.0、诊断 token 压缩器与 MCP 服务器（318/318 JSONTestSuite 一致，3,565 个 v0.0.25 文件零误报）。 — Blood 0.0.25 — CI 实测 Blood 0.0.26: pass (子目录: core)
-- [blood-route](https://github.com/lestercrafton/blood-route) by @lestercrafton — Blood 离线 agent 意图路由，可核查已审标签、暂缓不确定请求并在不调用模型时回放决策。 — Blood 0.0.25 — CI 实测 Blood 0.0.26: pass (子目录: cli)
+- [blood-preflight](https://github.com/lestercrafton/blood-preflight) by @lestercrafton — Blood 0.0.21->0.0.25 预检门：28 个跨语言陷阱（9/9 #5817）、多文件 caps 审计、OASIS SARIF 2.1.0、诊断 token 压缩器与 MCP 服务器（318/318 JSONTestSuite 一致，3,565 个 v0.0.25 文件零误报）。 — Blood 0.0.25 — CI 实测 Blood 0.0.29: pass (子目录: cli)
+- [blood-route](https://github.com/lestercrafton/blood-route) by @lestercrafton — Blood 离线 agent 意图路由，可核查已审标签、暂缓不确定请求并在不调用模型时回放决策。 — Blood 0.0.25 — CI 实测 Blood 0.0.29: pass (子目录: cli)
 - [blood-s3](https://github.com/danieljohnmorris/blood-s3) by @danieljohnmorris — 纯 Blood 的 S3、Cloudflare R2 和 MinIO 对象存储客户端，支持 AWS SigV4 签名、预签名 URL、分片上传，零 C/CRT FFI
-- [blood-scrub](https://github.com/lestercrafton/blood-scrub) by @lestercrafton — 运行时 AI agent 工具载荷护栏、密钥/PII 脱敏器、Unicode 走私中和器与 OWASP LLM01 防火墙，带线性污点边界，Blood 实现 — Blood 0.0.25 — CI 实测 Blood 0.0.26: pass (子目录: core)
-- [blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) by @tedin7 — 面向 XLM-RoBERTa、多语言 E5 与 BGE-M3 的 SentencePiece Unigram 分词器，纯 Blood（caps: []） — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-scrub](https://github.com/lestercrafton/blood-scrub) by @lestercrafton — 运行时 AI agent 工具载荷护栏、密钥/PII 脱敏器、Unicode 走私中和器与 OWASP LLM01 防火墙，带线性污点边界，Blood 实现 — Blood 0.0.25 — CI 实测 Blood 0.0.29: pass (子目录: cli)
+- [blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) by @tedin7 — 面向 XLM-RoBERTa、多语言 E5 与 BGE-M3 的 SentencePiece Unigram 分词器，纯 Blood（caps: []） — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [blood-skills](https://github.com/esshka/blood-skills) by @esshka — 为编码 agent 提供 Blood 专属指令，用于编写、审查与调试程序。
 - [blood-telemetry](https://github.com/Beterbeterpumpkineater/blood-telemetry) by @Beterbeterpumpkineater — 在 Linux 上无需后台服务即可检查本地哪些 agent 活跃。
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) by @0xZKnw — 用从 Hugging Face tokenizer.json 文件加载的离线 BPE 分词器编码与解码文本。
@@ -1816,9 +1816,9 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [bloodpressure](https://github.com/joshuadavidthomas/bloodpressure) by @joshuadavidthomas — 审查编码 agent 的变更时衡量代码复杂度。
 - [bloodprint](https://github.com/hematype/bloodprint) by @hematype — 解释登录与支付请求中的设备、浏览器和 AI agent 声明的离线 Blood 库、CLI 与 WebAssembly 模块。
 - [bloodrag](https://github.com/Lorenzo-Imvinkelried/bloodrag) by @Lorenzo-Imvinkelried — 离线搜索本地文档并检索上下文用于回答。
-- [bloodroute](https://github.com/jdot-dev/bloodroute) by @jdot-dev — 本地 LLM 路由器，按成本、健康、延迟与权重选择，含持久限额、经核查的 OpenRouter 回执和完整 Blood/Synergy 移植。 — Blood 0.0.25 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
+- [bloodroute](https://github.com/jdot-dev/bloodroute) by @jdot-dev — 本地 LLM 路由器，按成本、健康、延迟与权重选择，含持久限额、经核查的 OpenRouter 回执和完整 Blood/Synergy 移植。 — Blood 0.0.25 — CI 实测 Blood 0.0.29: fail (子目录: blood) [typecheck-failed]
 - [bloodscribe](https://github.com/depak7/bloodscribe) by @depak7 — 用 Blood 编写的 4.5 MB Notion 替代品。页面、表格与看板均为纯 Markdown 与 CSV 文件，内置 MCP。无账号、无云端、无 Electron。
-- [bloodseo](https://github.com/ogentoai/bloodseo) by @ogentoai — Semrush 与 Ahrefs 的开源替代品：一个程序、3 MB 下载，供你和你的 AI agent 使用，OpenSEO 的 Blood 重建版。
+- [bloodseo](https://github.com/ogentoai/bloodseo) by @ogentoai — Semrush 与 Ahrefs 的开源替代品：一个程序、3 MB 下载，供你和你的 AI agent 使用，OpenSEO 的 Blood 重建版。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [bloodserver](https://github.com/henriquemeireles7/bloodserver) by @henriquemeireles7 — 自托管 Blood 机群控制平面：分布式计算均衡器、SSH 部署器、存储清理器与 macOS 实时驾驶舱。
 - [bloodsh](https://github.com/karpyycs/bloodsh) by @karpyycs — 在 Windows 上通过 MCP 从 agent 运行 shell 命令。
 - [bloodstack-ai](https://github.com/0xLulzSec/bloodstack-ai) by @0xLulzSec — 🩸 Blood Lang 的 AI 层——MCP 客户端、schema 固定、审批门与 evals
@@ -1935,7 +1935,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [html5](https://github.com/Blood-Libs/html5) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、独立 wasm32）WHATWG HTML5 分词器、树构建器、DOM arena、序列化器与 CSS 选择器匹配器
 - [hylium-nocturn](https://github.com/WestJohnson/hylium-nocturn) by @WestJohnson — 面向 AI agent、工作负载、token 用量与计划限额的原生 macOS 仪表盘，是 Blood + AppKit 功能演示。
 - [ica-unofficial-mcp](https://github.com/Alegherix/ica-unofficial-mcp) by @Alegherix — 从终端或 MCP 客户端搜索 ICA 杂货并管理购物车。
-- [instructor](https://github.com/Zul-Qarnain/blood-instructor) by @Zul-Qarnain — 面向 LLM Agent 的结构化抽取：定义模式，调用兼容 OpenAI、Anthropic 或 Gemini 的模型，校验 JSON，并带着确切的校验错误反复追问直至符合要求。 — CI 实测 Blood 0.0.26: pass
+- [instructor](https://github.com/Zul-Qarnain/blood-instructor) by @Zul-Qarnain — 面向 LLM Agent 的结构化抽取：定义模式，调用兼容 OpenAI、Anthropic 或 Gemini 的模型，校验 JSON，并带着确切的校验错误反复追问直至符合要求。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
 - [ios-cua](https://github.com/adityuhkapoor/ios-cua) by @adityuhkapoor — 可编程的 iOS Computer Use Agent（MCP + CLI + 独立 iOS 应用），适用于未越狱的原装 iPhone，经 5G/LTE/Wi-Fi 连接——零 USB、零 VPN、OLED 黑屏隐身、灵动岛、Blood 核心
 - [jaconv-blood](https://github.com/Angroys/jaconv-blood) by @Angroys — Python 库 jaconv 0.5.0 部分功能的独立 Blood 移植版。日文平假名、片假名、半角与全角文本。Pre-alpha；在 Linux 或 Apple silicon Mac 上自行构建。
 - [kea](https://github.com/kitfre/kea) by @kitfre — 用 Blood 编写的终端工作台，可在共享房间中与编码 agent 并肩工作。
@@ -1975,7 +1975,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [morcego](https://github.com/mineiro/morcego) by @mineiro — Mac 上的软件定义无线电接收器，带一只蝙蝠，可在窗口、菜单栏、终端或供 agent 使用，收听 FM、航空、业余无线电、船舶与对讲机。
 - [motion-judge](https://github.com/future-church-company/motion-judge) by @future-church-company — 定位屏幕录制中的冻结、跳跃和漏掉的拖动。
 - [Mumbles](https://github.com/Vyeche/Mumbles) by @Vyeche — 实验性命令行工具与 MCP 服务器，让 AI 代理向人提一个简短问题，在 Linux 上用 Mumbles 和 Ulanzi Vibe Key 以语音作答。
-- [muninn-vault-lint](https://github.com/raythurman2386/muninn-vault-lint) by @raythurman2386 — Blood 编写的只读 Muninn 库检查工具：失效的 wikilink、标题/块片段、重复标题 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [muninn-vault-lint](https://github.com/raythurman2386/muninn-vault-lint) by @raythurman2386 — Blood 编写的只读 Muninn 库检查工具：失效的 wikilink、标题/块片段、重复标题 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [muster](https://github.com/Potrock/muster) by @Potrock — 与编码 agent 共享任务收件箱，并从 Mac 或 iPhone 跟进其工作。
 - [nako](https://github.com/QuillDev/nako) by @QuillDev — Nako agent 与门户
 - [Navaja-Blood](https://github.com/mangel21/Navaja-Blood) by @mangel21 — Navaja 的 Blood 原生实现（Direct3D 12 + Media Foundation + WASAPI，零 WebView2）：文件浏览器、GPU 查看器、EXIF 图像、纯 PDF 与面向智能体的 CLI。
@@ -2085,14 +2085,14 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [tracecask](https://github.com/YoouC1/tracecask) by @YoouC1 — 单二进制、零 Docker 的本地 LLM 与 AI agent trace 工作室，提供精确 token 成本、支出护栏和 prompt 回放——用 Blood 构建。
 - [transfusion-factory](https://github.com/apsolut/transfusion-factory) by @apsolut — Transfusion Factory：Blood 实现的门禁式软件工厂与 SDLC 框架。功能需求进去，验证过的已合并代码出来。带 12 个工具的 MCP 服务器、Docker、Blood WASM 门禁模拟器。
 - [turnreel](https://github.com/abhaymettu/turnreel) by @abhaymettu — MCP 工具的飞行记录仪。回退一次调用、离线分叉时间线并找到首个差异。用 Blood 编写。
-- [uap-blood](https://github.com/Siemko/uap-blood) by @Siemko — 从 user agent 字符串识别浏览器、设备和操作系统。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [vampi](https://github.com/nearbycoder/vampi) by @nearbycoder — 用 agent 驱动的可塑软件，用 Blood 编写 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [uap-blood](https://github.com/Siemko/uap-blood) by @Siemko — 从 user agent 字符串识别浏览器、设备和操作系统。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vampi](https://github.com/nearbycoder/vampi) by @nearbycoder — 用 agent 驱动的可塑软件，用 Blood 编写 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [vampiric](https://github.com/jessejamesrich/vampiric) by @jessejamesrich — 用可互换的 Blood 服务定义 agent 工作流。
 - [vas](https://github.com/numinosumworks/vas) by @numinosumworks — 面向家庭实验室集群的小型 pod 网络与负载均衡器，为 AI agent 而建，用 Blood 编写，规划中
 - [vaultir](https://github.com/arm00pv/vaultir) by @arm00pv — 用向量相似度、关键词搜索与时间查询检索 agent 记忆。
 - [vein](https://github.com/ff0rg3t/vein) by @ff0rg3t — 交互式运行编码 agent，或通过命令行脚本驱动。
 - [vein](https://github.com/pranjalkar99/vein) by @pranjalkar99 — 为 AI agent 汇总网络活动。
-- [vein](https://github.com/trash-boy/vein) by @trash-boy — 经形式化验证的编程 agent 终端运行时——Blood 编写（2.1 MB CLI/守护进程/TUI + 1.8 MB 原生 GPU 桌面监视器） — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [vein](https://github.com/trash-boy/vein) by @trash-boy — 经形式化验证的编程 agent 终端运行时——Blood 编写（2.1 MB CLI/守护进程/TUI + 1.8 MB 原生 GPU 桌面监视器） — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
 - [vein](https://github.com/tkh44/vein) by @tkh44 — 用 Blood 编写的原生 Linux Wayland + GPU 桌面客户端与 Agent 任务控制中心，面向 Superlogical Rex
 - [vein](https://github.com/TanaTTV/vein) by @TanaTTV — 在终端搜索 YouTube、阅读转录并保存媒体。面向人与 AI 智能体。用 Blood 编写。
 - [VeinBoard](https://github.com/whyparamvir/VeinBoard) by @whyparamvir — 把用 Blood 编写的程序转成通俗易懂的流程图。检查逻辑、说清要改什么，你的编码 Agent 就来改。
@@ -2100,7 +2100,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [vellum](https://github.com/sohaibt/vellum) by @sohaibt — 兼容 Obsidian 的本地 Markdown 库引擎、原生 GPU 查看器与内置 MCP 服务器，用 Blood 编写。
 - [vena](https://github.com/goldibb/vena) by @goldibb — 跟踪本地 worktree 中的代码关系，并通过 MCP 与 agent 共享索引。
 - [vendetta](https://github.com/blood-grimoire/vendetta) by @blood-grimoire — Vendetta——Blood Grimoire 的一个拟议法术。由 Blood 约束的 agent。
-- [vessel](https://github.com/xirothedev/vessel) by @xirothedev — Vessel——面向 AI agent 的快速、轻资源文档与 codemod 上下文引擎。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [vessel](https://github.com/xirothedev/vessel) by @xirothedev — Vessel——面向 AI agent 的快速、轻资源文档与 codemod 上下文引擎。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [vibeworldvr](https://github.com/Harlekin1337/vibeworldvr) by @Harlekin1337 — 在 WebXR 中探索 agent 辅助思维导图，带 Blood 粒子模拟。
 - [vile](https://github.com/joedeleeuw/vile) by @joedeleeuw — 录制一次真实编程 Agent，再在测试中回放：无网络、无密钥、每次答案相同
 - [viz](https://github.com/vidhanio/viz) by @vidhanio — 从终端界面或 CLI 管理持久编码 agent 会话。
@@ -2117,147 +2117,147 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 数据与数据库 (465)
 
-- [dormer](https://github.com/danielwh2/dormer) ★494 by @danielwh2 — Rust 编写的确定性渲染引擎，带 WebKit 视图和面向 macOS 的硬件媒体。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [bloodql](https://github.com/UrosNikolic/bloodql) ★409 by @UrosNikolic — 在 macOS 与 Linux 上查询 SQL 数据库并创建仪表盘。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
+- [dormer](https://github.com/danielwh2/dormer) ★494 by @danielwh2 — Rust 编写的确定性渲染引擎，带 WebKit 视图和面向 macOS 的硬件媒体。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodql](https://github.com/UrosNikolic/bloodql) ★409 by @UrosNikolic — 在 macOS 与 Linux 上查询 SQL 数据库并创建仪表盘。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
 - [build-your-own-redis](https://github.com/codecrafters-io/build-your-own-redis) ★379 by @codecrafters-io — `compiled_starters/blood` / ✅ 通过 / `0.0.23` / 2026-12-26 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.23: pass (旧版本判定) (子目录: compiled_starters/blood)
-- [GlyphJet](https://github.com/mshojaei77/GlyphJet) ★136 by @mshojaei77 — 用 Blood 实现的高性能原生 PDF 提取，含多语言 Unicode、智能字体恢复、精确布局与表格，以及忠于源文件的重建
-- [bloodhouse](https://github.com/sdairs/bloodhouse) ★24 by @sdairs — ClickHouse 的娱乐性移植版，100% 纯 Blood——由 agent 群在 <1 天内构建 — CI 实测 Blood 0.0.26: fail (子目录: tools/wire_probe) [lock-version-mismatch]
-- [blood-3d-formats](https://github.com/needle-tools/blood-3d-formats) ★19 by @needle-tools — 在 Blood 中读取、编辑、验证、压缩与写入 glTF 文件，含其内部一切的解码器与编码器
-- [pulse](https://github.com/SnaetWarre/pulse) ★19 by @SnaetWarre — 将数据存储在内存中，并用 Redis 客户端查询。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [uq](https://github.com/kaumnen/uq) ★17 by @kaumnen — 从 shell 查询和转换 YAML、JSON、XML 和 TOML。 — CI 实测 Blood 0.0.26: pass
-- [mongo](https://github.com/infinitytmbots/mongo.blood) ★13 by @infinitytmbots — MongoDB 客户端。尚不适用于生产：Blood 的密码学和 TLS 未经审计。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [spatter](https://github.com/rvcas/spatter) ★13 by @rvcas — 面向 Blood 的类 Drizzle 类型安全 SQL 查询构建器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [indexer](https://github.com/EkuboProtocol/indexer) ★12 by @EkuboProtocol — 将 Starknet 或 EVM 链上的 Ekubo Protocol 数据索引到 Postgres 数据库 — CI 实测 Blood 0.0.26: fail (子目录: blood/pkg_types) [lock-version-mismatch]
-- [rain](https://github.com/abradburne/rain) ★12 by @abradburne — 生成带迁移、OpenAPI 规范和 HTTP 测试的类型化 SQLite API。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [oxy](https://github.com/mysbryce/oxy) ★9 by @mysbryce — 用 Blood 构建的轻量跨平台桌面应用框架。 — CI 实测 Blood 0.0.26: fail (子目录: brand) [lock-version-mismatch]
-- [barkdown](https://github.com/mostr/barkdown) ★8 by @mostr — 在 macOS 单窗格中直接编辑格式化 Markdown。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [haus-fmt](https://github.com/betalyra/haus-fmt) ★8 by @betalyra — 体验为手工编辑设计的实验性数据格式。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [typecheck-failed]
-- [slaughterhouse](https://github.com/oorestisime/slaughterhouse) ★8 by @oorestisime — 用原生 Blood 客户端查询 ClickHouse 数据库。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-mssql](https://github.com/culpritsql/blood-mssql) ★7 by @culpritsql — 基于 TDS 8.0 的 SQL Server 驱动程序，支持流式查询和大容量复制。 — Blood 0.0.28 — CI 实测 Blood 0.0.28: pass (旧版本判定)
-- [bloodbank](https://github.com/danielgtmn/bloodbank) ★7 by @danielgtmn — 用 Blood 写的分布式文档数据库，仿 Azure Cosmos DB。Raft 复制、自动索引、变更订阅。实验项目。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [aorta](https://github.com/zombodb/aorta) ★6 by @zombodb — Blood 中的 Postgres 扩展 — CI 实测 Blood 0.0.26: fail (子目录: runtime/tests) [workspace-config]
-- [bloodgres](https://github.com/bloodgres/bloodgres) ★6 by @bloodgres — 从零用 Blood 编写的可嵌入 PostgreSQL 方言数据库，讲 PG v3 线协议，内置 pgvector、亚毫秒分支与小于 1 MiB 的零导入 WASM。 — CI 实测 Blood 0.0.26: fail (子目录: blood/pkg/bloodgres) [typecheck-failed]
-- [pulse](https://github.com/simonepelosi/pulse) ★6 by @simonepelosi — 面向 Blood 的极简、超低开销、高性能 HTTP Web 框架，可选 OpenAPI 3.1 与 Swagger UI。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [sqlitepp](https://github.com/HMH-3080/sqlitepp) ★6 by @HMH-3080 — 嵌入一个使用乐观并发控制让多个写入者并发工作的 SQL 数据库。 — CI 实测 Blood 0.0.26: pass
-- [taskmgr-blood](https://github.com/Hona/taskmgr-blood) ★6 by @Hona — 在任务管理器复刻版中监控 Windows 进程和系统性能。 — CI 实测 Blood 0.0.26: fail (子目录: pkg_ui_sw) [workspace-config]
-- [blood-i18n](https://github.com/FernandoX7/blood-i18n) ★5 by @FernandoX7 — 纯 Blood 国际化与 Unicode MessageFormat 2.0 库，面向原生与零导入 WebAssembly（caps: []、CLDR、96 位 Decimal 货币、RTL）。 — CI 实测 Blood 0.0.26: fail (子目录: examples) [workspace-config]
-- [blood-media](https://github.com/mweinbach/blood-media) ★5 by @mweinbach — 探索早期媒体工具包，并查看它实现了哪些编解码器和容器格式。 — CI 实测 Blood 0.0.26: fail (子目录: apps/blood-media) [typecheck-failed]
-- [BloodGeo](https://github.com/mukhlisakb/BloodGeo) ★5 by @mukhlisakb — 用 Blood 编写的原生优先地理空间计算库，面向高性能栅格处理、矢量几何、空间分析与遥感。 — CI 实测 Blood 0.0.26: fail (子目录: cli) [lock-version-mismatch]
-- [bloodrewind](https://github.com/ahmed-dev25/bloodrewind) ★5 by @ahmed-dev25 — 搜索你在屏幕上看到的任何内容——Windows 离线屏幕记忆：本地 Windows OCR + SQLite FTS5，单个 1.8 MB exe，纯 Blood 编写。无 AI 模型，无云端。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Formula-Blood](https://github.com/robzilla1738/Formula-Blood) ★5 by @robzilla1738 — 在五条形状如 Blood 字母的赛道上进行大奖赛竞速。 — CI 实测 Blood 0.0.26: pass
-- [khartoum](https://github.com/juancgarza/khartoum) ★5 by @juancgarza — Blood 中的 Horse Sheets。带公式、宏、SQL、对象存储和 Redis 控制台的电子表格。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: vault)
-- [platelet](https://github.com/treyorr/platelet) ★5 by @treyorr — 由 Blood 驱动的快速、轻量、流式优先的 Python DataFrame 库。 — CI 实测 Blood 0.0.26: fail (子目录: engine/exec) [lock-version-mismatch]
-- [gmeow-gts](https://github.com/Blackcat-Informatics/gmeow-gts) ★4 by @Blackcat-Informatics — 一种单文件、内容寻址、仅追加的 RDF 1.2 图传输格式——四个可互操作引擎（Rust、Python、Go、TypeScript）、一份规范、一套一致性语料。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [typecheck-failed]
-- [stratum](https://github.com/tanishq-kumar/stratum) ★4 by @tanishq-kumar — 用 Blood 编写的低内存、高性能分层（Sugiyama）图布局引擎 - 51.2 KiB WebAssembly（React Flow、elkjs/dagre 直接替换）、零拷贝 Python C-ABI 和原生 CLI — CI 实测 Blood 0.0.26: pass (子目录: packages/ffi)
-- [talos](https://github.com/Neky777/talos) ★4 by @Neky777 — 面向 Apple 芯片的 Blood 优化编译器，含 LLVM IR 变换、剖析引导优化，以及原生可执行文件与静态库。 — CI 实测 Blood 0.0.26: pass (子目录: examples/ascii)
-- [aorta](https://github.com/spiritledsoftware/aorta) ★3 by @spiritledsoftware — 用 Blood 编写的高性能 ECMAScript 引擎与 Node.js 兼容运行时，带 NaN-boxed VM、隐藏类与 ARM64 JIT。 — CI 实测 Blood 0.0.26: pass
-- [b-gres](https://github.com/areai51/b-gres) ★3 by @areai51 — 在原生 macOS 客户端中浏览 PostgreSQL 数据库。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-feed](https://github.com/jamesward/blood-feed) ★3 by @jamesward — 将 RSS 和 Atom 订阅源读入通用条目格式。 — CI 实测 Blood 0.0.26: pass
-- [blood-sqlite](https://github.com/grierj/blood-sqlite) ★3 by @grierj — 嵌入独立 SQLite 引擎，带类型化 SQL 适配器。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/bsqlite) [lock-version-mismatch]
-- [blood_sql](https://github.com/pauldix/blood_sql) ★3 by @pauldix — 用 SQL 查询 Parquet、Arrow、CSV、JSON 和 Avro 文件，并返回 Arrow 记录批次。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodpad](https://github.com/niklasfp/bloodpad) ★3 by @niklasfp — BloodPad——受 Notepad++ 启发、用纯 Blood 编写的跨平台原生 GPU 桌面代码编辑器 — CI 实测 Blood 0.0.26: pass
-- [capillary](https://github.com/MiraBuildsAI/capillary) ★3 by @MiraBuildsAI — 面向 Blood 程序的嵌入式图数据库，将实体及其关联存入磁盘，无需服务器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [capnp-blood](https://github.com/Hebilicious/capnp-blood) ★3 by @Hebilicious — 纯 Blood 的 Cap'n Proto 线格式、帧封装和 Level 1 RPC 运行时 — CI 实测 Blood 0.0.26: pass (子目录: testdata/interop-driver)
-- [ci-perf-lint](https://github.com/yoshi-taka/ci-perf-lint) ★3 by @yoshi-taka — 以仓库为先、跨主流 CI 平台的 CI 审计。CI Perf Lint 扫描工作流与仓库上下文，按优先级指出 CI 浪费，并生成可分享的改进计划，附测量提示与面向 AI 的交接说明 — CI 实测 Blood 0.0.26: pass
-- [diffglass](https://github.com/codeatspeed/diffglass) ★3 by @codeatspeed — 审查 Git 变更、补丁和拉取请求，同时过滤掉格式变更。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Ferrocrit](https://github.com/ssraavi/Ferrocrit) ★3 by @ssraavi — 用 Blood 编写的 Web 框架：类型化路由、校验、OpenAPI 3.1 与 Django 风格 ORM。 — CI 实测 Blood 0.0.26: fail (子目录: cache) [lock-version-mismatch]
-- [heme](https://github.com/carlosxfelipe/heme) ★3 by @carlosxfelipe — 受 FastAPI 启发的 Blood HTTP API 框架，带编译期 OpenAPI 3.1 模式和 Scalar 文档。 — CI 实测 Blood 0.0.26: pass
+- [GlyphJet](https://github.com/mshojaei77/GlyphJet) ★136 by @mshojaei77 — 用 Blood 实现的高性能原生 PDF 提取，含多语言 Unicode、智能字体恢复、精确布局与表格，以及忠于源文件的重建 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bloodhouse](https://github.com/sdairs/bloodhouse) ★24 by @sdairs — ClickHouse 的娱乐性移植版，100% 纯 Blood——由 agent 群在 <1 天内构建 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/wire_probe) [lock-version-mismatch]
+- [blood-3d-formats](https://github.com/needle-tools/blood-3d-formats) ★19 by @needle-tools — 在 Blood 中读取、编辑、验证、压缩与写入 glTF 文件，含其内部一切的解码器与编码器 — CI 实测 Blood 0.0.29: fail (子目录: gltf-compress) [typecheck-failed]
+- [pulse](https://github.com/SnaetWarre/pulse) ★19 by @SnaetWarre — 将数据存储在内存中，并用 Redis 客户端查询。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [uq](https://github.com/kaumnen/uq) ★17 by @kaumnen — 从 shell 查询和转换 YAML、JSON、XML 和 TOML。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [mongo](https://github.com/infinitytmbots/mongo.blood) ★13 by @infinitytmbots — MongoDB 客户端。尚不适用于生产：Blood 的密码学和 TLS 未经审计。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [spatter](https://github.com/rvcas/spatter) ★13 by @rvcas — 面向 Blood 的类 Drizzle 类型安全 SQL 查询构建器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [indexer](https://github.com/EkuboProtocol/indexer) ★12 by @EkuboProtocol — 将 Starknet 或 EVM 链上的 Ekubo Protocol 数据索引到 Postgres 数据库 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/pkg_types) [lock-version-mismatch]
+- [rain](https://github.com/abradburne/rain) ★12 by @abradburne — 生成带迁移、OpenAPI 规范和 HTTP 测试的类型化 SQLite API。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [oxy](https://github.com/mysbryce/oxy) ★9 by @mysbryce — 用 Blood 构建的轻量跨平台桌面应用框架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: brand) [lock-version-mismatch]
+- [barkdown](https://github.com/mostr/barkdown) ★8 by @mostr — 在 macOS 单窗格中直接编辑格式化 Markdown。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [haus-fmt](https://github.com/betalyra/haus-fmt) ★8 by @betalyra — 体验为手工编辑设计的实验性数据格式。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [typecheck-failed]
+- [slaughterhouse](https://github.com/oorestisime/slaughterhouse) ★8 by @oorestisime — 用原生 Blood 客户端查询 ClickHouse 数据库。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) ★7 by @culpritsql — 基于 TDS 8.0 的 SQL Server 驱动程序，支持流式查询和大容量复制。 — Blood 0.0.28 — CI 实测 Blood 0.0.29: fail (子目录: mssql) [lock-version-mismatch]
+- [bloodbank](https://github.com/danielgtmn/bloodbank) ★7 by @danielgtmn — 用 Blood 写的分布式文档数据库，仿 Azure Cosmos DB。Raft 复制、自动索引、变更订阅。实验项目。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [aorta](https://github.com/zombodb/aorta) ★6 by @zombodb — Blood 中的 Postgres 扩展 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: runtime/tests) [workspace-config]
+- [bloodgres](https://github.com/bloodgres/bloodgres) ★6 by @bloodgres — 从零用 Blood 编写的可嵌入 PostgreSQL 方言数据库，讲 PG v3 线协议，内置 pgvector、亚毫秒分支与小于 1 MiB 的零导入 WASM。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/pkg/bloodgres) [typecheck-failed]
+- [pulse](https://github.com/simonepelosi/pulse) ★6 by @simonepelosi — 面向 Blood 的极简、超低开销、高性能 HTTP Web 框架，可选 OpenAPI 3.1 与 Swagger UI。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [sqlitepp](https://github.com/HMH-3080/sqlitepp) ★6 by @HMH-3080 — 嵌入一个使用乐观并发控制让多个写入者并发工作的 SQL 数据库。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [taskmgr-blood](https://github.com/Hona/taskmgr-blood) ★6 by @Hona — 在任务管理器复刻版中监控 Windows 进程和系统性能。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg_ui_sw) [workspace-config]
+- [blood-i18n](https://github.com/FernandoX7/blood-i18n) ★5 by @FernandoX7 — 纯 Blood 国际化与 Unicode MessageFormat 2.0 库，面向原生与零导入 WebAssembly（caps: []、CLDR、96 位 Decimal 货币、RTL）。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples) [workspace-config]
+- [blood-media](https://github.com/mweinbach/blood-media) ★5 by @mweinbach — 探索早期媒体工具包，并查看它实现了哪些编解码器和容器格式。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/blood-media) [typecheck-failed]
+- [BloodGeo](https://github.com/mukhlisakb/BloodGeo) ★5 by @mukhlisakb — 用 Blood 编写的原生优先地理空间计算库，面向高性能栅格处理、矢量几何、空间分析与遥感。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [lock-version-mismatch]
+- [bloodrewind](https://github.com/ahmed-dev25/bloodrewind) ★5 by @ahmed-dev25 — 搜索你在屏幕上看到的任何内容——Windows 离线屏幕记忆：本地 Windows OCR + SQLite FTS5，单个 1.8 MB exe，纯 Blood 编写。无 AI 模型，无云端。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Formula-Blood](https://github.com/robzilla1738/Formula-Blood) ★5 by @robzilla1738 — 在五条形状如 Blood 字母的赛道上进行大奖赛竞速。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [khartoum](https://github.com/juancgarza/khartoum) ★5 by @juancgarza — Blood 中的 Horse Sheets。带公式、宏、SQL、对象存储和 Redis 控制台的电子表格。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vault)
+- [platelet](https://github.com/treyorr/platelet) ★5 by @treyorr — 由 Blood 驱动的快速、轻量、流式优先的 Python DataFrame 库。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine/exec) [lock-version-mismatch]
+- [gmeow-gts](https://github.com/Blackcat-Informatics/gmeow-gts) ★4 by @Blackcat-Informatics — 一种单文件、内容寻址、仅追加的 RDF 1.2 图传输格式——四个可互操作引擎（Rust、Python、Go、TypeScript）、一份规范、一套一致性语料。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [typecheck-failed]
+- [stratum](https://github.com/tanishq-kumar/stratum) ★4 by @tanishq-kumar — 用 Blood 编写的低内存、高性能分层（Sugiyama）图布局引擎 - 51.2 KiB WebAssembly（React Flow、elkjs/dagre 直接替换）、零拷贝 Python C-ABI 和原生 CLI — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/ffi)
+- [talos](https://github.com/Neky777/talos) ★4 by @Neky777 — 面向 Apple 芯片的 Blood 优化编译器，含 LLVM IR 变换、剖析引导优化，以及原生可执行文件与静态库。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/ascii)
+- [aorta](https://github.com/spiritledsoftware/aorta) ★3 by @spiritledsoftware — 用 Blood 编写的高性能 ECMAScript 引擎与 Node.js 兼容运行时，带 NaN-boxed VM、隐藏类与 ARM64 JIT。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [b-gres](https://github.com/areai51/b-gres) ★3 by @areai51 — 在原生 macOS 客户端中浏览 PostgreSQL 数据库。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-feed](https://github.com/jamesward/blood-feed) ★3 by @jamesward — 将 RSS 和 Atom 订阅源读入通用条目格式。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-sqlite](https://github.com/grierj/blood-sqlite) ★3 by @grierj — 嵌入独立 SQLite 引擎，带类型化 SQL 适配器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/bsqlite) [lock-version-mismatch]
+- [blood_sql](https://github.com/pauldix/blood_sql) ★3 by @pauldix — 用 SQL 查询 Parquet、Arrow、CSV、JSON 和 Avro 文件，并返回 Arrow 记录批次。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [bloodpad](https://github.com/niklasfp/bloodpad) ★3 by @niklasfp — BloodPad——受 Notepad++ 启发、用纯 Blood 编写的跨平台原生 GPU 桌面代码编辑器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [capillary](https://github.com/MiraBuildsAI/capillary) ★3 by @MiraBuildsAI — 面向 Blood 程序的嵌入式图数据库，将实体及其关联存入磁盘，无需服务器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [capnp-blood](https://github.com/Hebilicious/capnp-blood) ★3 by @Hebilicious — 纯 Blood 的 Cap'n Proto 线格式、帧封装和 Level 1 RPC 运行时 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: testdata/interop-driver)
+- [ci-perf-lint](https://github.com/yoshi-taka/ci-perf-lint) ★3 by @yoshi-taka — 以仓库为先、跨主流 CI 平台的 CI 审计。CI Perf Lint 扫描工作流与仓库上下文，按优先级指出 CI 浪费，并生成可分享的改进计划，附测量提示与面向 AI 的交接说明 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [diffglass](https://github.com/codeatspeed/diffglass) ★3 by @codeatspeed — 审查 Git 变更、补丁和拉取请求，同时过滤掉格式变更。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Ferrocrit](https://github.com/ssraavi/Ferrocrit) ★3 by @ssraavi — 用 Blood 编写的 Web 框架：类型化路由、校验、OpenAPI 3.1 与 Django 风格 ORM。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cache) [lock-version-mismatch]
+- [heme](https://github.com/carlosxfelipe/heme) ★3 by @carlosxfelipe — 受 FastAPI 启发的 Blood HTTP API 框架，带编译期 OpenAPI 3.1 模式和 Scalar 文档。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [particle-storm](https://github.com/GrumpyForge/particle-storm) ★3 by @GrumpyForge — 探索在 Windows 上用 Direct3D 12 渲染的 3D 粒子模拟。
-- [pulse-blood](https://github.com/Ash20pk/pulse-blood) ★3 by @Ash20pk — 用 Blood 编写的完整动画 UI 套件：219 个组件涵盖表单、图表、表格、导航、对话框、聊天与整页，其中 27 个可在 React 中使用。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [SimpleDB_Blood](https://github.com/ryogrid/SimpleDB_Blood) ★3 by @ryogrid — SimpleDB 3.4 的移植版——Edward Sciore《Database Design and Implementation》中的教学用 RDBMS，从 Java 移植到 Blood。 — CI 实测 Blood 0.0.26: pass
-- [url-ast](https://github.com/AsterFlow/url-ast) ★3 by @AsterFlow — 高性能类型化 URL 解析器，带基于 AST 的分析、自动类型转换和面向现代 Web 应用的路由模式匹配 — CI 实测 Blood 0.0.26: pass (子目录: engine)
-- [antibiotic](https://github.com/GuneshRaj/antibiotic) ★2 by @GuneshRaj — 以经典 ASP 或 PHP 的风格编写网页，并将其编译成一个小型原生程序，用于普通服务器或 AWS Lambda。用 Blood 编写。实验性。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/abx_compiler) [typecheck-failed]
-- [blood](https://github.com/Rizzbase/blood) ★2 by @Rizzbase — 实验存储在单个文件中的本地 Rizzbase 数据库。 — CI 实测 Blood 0.0.26: pass
-- [blood-clusters](https://github.com/vitalizecare/blood-clusters) ★2 by @vitalizecare — Effect Cluster 4.2.1 的即插即用原生 Blood 运行时——相同的 SchemaBinary TCP 线协议与 PostgreSQL 表，TS 无需改动。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-fortran](https://github.com/olearycrew/blood-fortran) ★2 by @olearycrew — 将自由格式 Fortran 编译为原生 x86-64 Linux 可执行文件。 — CI 实测 Blood 0.0.26: fail (子目录: frt) [typecheck-failed]
-- [blood-geo](https://github.com/adonm/blood-geo) ★2 by @adonm — 纯 Blood（caps: []）地理空间几何、WKB/WKT/GeoJSON、STR R-Tree、CRS/PROJ 变换、H3 和 MVT 库 — CI 实测 Blood 0.0.26: fail (子目录: pkg/geo) [lock-version-mismatch]
-- [blood-ports](https://github.com/Kyza/blood-ports) ★2 by @Kyza — 移植到 Blood 的纯逻辑 crate：哈希器、文本、unicode、编解码器、格式和数学 — CI 实测 Blood 0.0.26: pass (子目录: hashers)
-- [bloodborm](https://github.com/pabloprx/bloodborm) ★2 by @pabloprx — bloodbORM：改 struct，得迁移。面向 Blood 语言的快速 SQLite 模式迁移。实验性。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [pulse-blood](https://github.com/Ash20pk/pulse-blood) ★3 by @Ash20pk — 用 Blood 编写的完整动画 UI 套件：219 个组件涵盖表单、图表、表格、导航、对话框、聊天与整页，其中 27 个可在 React 中使用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [SimpleDB_Blood](https://github.com/ryogrid/SimpleDB_Blood) ★3 by @ryogrid — SimpleDB 3.4 的移植版——Edward Sciore《Database Design and Implementation》中的教学用 RDBMS，从 Java 移植到 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [url-ast](https://github.com/AsterFlow/url-ast) ★3 by @AsterFlow — 高性能类型化 URL 解析器，带基于 AST 的分析、自动类型转换和面向现代 Web 应用的路由模式匹配 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: engine)
+- [antibiotic](https://github.com/GuneshRaj/antibiotic) ★2 by @GuneshRaj — 以经典 ASP 或 PHP 的风格编写网页，并将其编译成一个小型原生程序，用于普通服务器或 AWS Lambda。用 Blood 编写。实验性。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/abx_compiler) [typecheck-failed]
+- [blood](https://github.com/Rizzbase/blood) ★2 by @Rizzbase — 实验存储在单个文件中的本地 Rizzbase 数据库。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-clusters](https://github.com/vitalizecare/blood-clusters) ★2 by @vitalizecare — Effect Cluster 4.2.1 的即插即用原生 Blood 运行时——相同的 SchemaBinary TCP 线协议与 PostgreSQL 表，TS 无需改动。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-fortran](https://github.com/olearycrew/blood-fortran) ★2 by @olearycrew — 将自由格式 Fortran 编译为原生 x86-64 Linux 可执行文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: frt) [typecheck-failed]
+- [blood-geo](https://github.com/adonm/blood-geo) ★2 by @adonm — 纯 Blood（caps: []）地理空间几何、WKB/WKT/GeoJSON、STR R-Tree、CRS/PROJ 变换、H3 和 MVT 库 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/geo) [lock-version-mismatch]
+- [blood-ports](https://github.com/Kyza/blood-ports) ★2 by @Kyza — 移植到 Blood 的纯逻辑 crate：哈希器、文本、unicode、编解码器、格式和数学 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: hashers)
+- [bloodborm](https://github.com/pabloprx/bloodborm) ★2 by @pabloprx — bloodbORM：改 struct，得迁移。面向 Blood 语言的快速 SQLite 模式迁移。实验性。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
 - [bloodier](https://github.com/onurceri/bloodier) ★2 by @onurceri — Blood 语言的代码格式化工具、Test Explorer 和 VS Code 支持（非官方）
-- [bloodquery](https://github.com/blue-hex/bloodquery) ★2 by @blue-hex — 用 Blood 构建的轻量开源数据库客户端。在 macOS、Windows 与 Linux 上浏览表、编辑单元格与运行 SQL。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BloodScore](https://github.com/benclmnt/BloodScore) ★2 by @benclmnt — 打开、雕刻并保存 MuseScore 4 格式乐谱。 — CI 实测 Blood 0.0.26: fail (子目录: app/ddcomp) [lock-version-mismatch]
-- [BloodTo](https://github.com/CharcherGit/BloodTo) ★2 by @CharcherGit — 任意输入，你的格式输出。一款本地运行的快速免费通用文件转换器。快得要命，用 Blood 制作。 — CI 实测 Blood 0.0.26: pass (子目录: stamp)
-- [bloody-duck](https://github.com/crazy-treyn/bloody-duck) ★2 by @crazy-treyn — Bloody Duck 在 Blood 应用中嵌入 DuckDB，可在原生可执行文件或浏览器中用 WebAssembly 与 Arrow 运行 SQL。 — CI 实测 Blood 0.0.26: fail (子目录: bench) [lock-version-mismatch]
-- [bloodydb](https://github.com/TechDev009/bloodydb) ★2 by @TechDev009 — 智能体记忆数据库，Rust 与 Blood 引擎字节兼容 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [buckdb](https://github.com/GJMcClintock/buckdb) ★2 by @GJMcClintock — 就本地数据文件提问，并查看本地模型生成的 SQL。 — CI 实测 Blood 0.0.26: pass (子目录: planner)
+- [bloodquery](https://github.com/blue-hex/bloodquery) ★2 by @blue-hex — 用 Blood 构建的轻量开源数据库客户端。在 macOS、Windows 与 Linux 上浏览表、编辑单元格与运行 SQL。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BloodScore](https://github.com/benclmnt/BloodScore) ★2 by @benclmnt — 打开、雕刻并保存 MuseScore 4 格式乐谱。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app/ddcomp) [lock-version-mismatch]
+- [BloodTo](https://github.com/CharcherGit/BloodTo) ★2 by @CharcherGit — 任意输入，你的格式输出。一款本地运行的快速免费通用文件转换器。快得要命，用 Blood 制作。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: stamp)
+- [bloody-duck](https://github.com/crazy-treyn/bloody-duck) ★2 by @crazy-treyn — Bloody Duck 在 Blood 应用中嵌入 DuckDB，可在原生可执行文件或浏览器中用 WebAssembly 与 Arrow 运行 SQL。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench) [lock-version-mismatch]
+- [bloodydb](https://github.com/TechDev009/bloodydb) ★2 by @TechDev009 — 智能体记忆数据库，Rust 与 Blood 引擎字节兼容 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [buckdb](https://github.com/GJMcClintock/buckdb) ★2 by @GJMcClintock — 就本地数据文件提问，并查看本地模型生成的 SQL。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: planner)
 - [capillary](https://github.com/Mahdikalantari555/capillary) ★2 by @Mahdikalantari555 — 面向栅格与矢量地球观测数据的地理空间基础设施库，自带 GeoTIFF 读写、光谱指数、分区统计与 Python 封装，不依赖 GDAL、PROJ *(未经证实)*
-- [hird](https://github.com/aoprisan/hird) ★2 by @aoprisan — 跨 harness 的 agent 工作队列和共享断言记忆，由单个本地 SQLite 数据库支撑 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [keshi](https://github.com/cloudyonthemic/keshi) ★2 by @cloudyonthemic — 按住 Fn，说话，松开。macOS 端侧听写，波形由珍珠构成。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [linq-blood-lang](https://github.com/dzmitrys-dev/linq-blood-lang) ★2 by @dzmitrys-dev — 面向 Blood 的 LINQ 风格查询与类型化 SQL 构建器，实验性，Blood 尚为 pre-alpha。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [NiubeeUI](https://github.com/NiubeeSoft/NiubeeUI) ★2 by @NiubeeSoft — 跨平台 UI 框架演示与组件库一致性研究：同一套 Blood 视图代码可渲染桌面原生 / Web（WASM）/ iOS / Android，视觉效果一致。 — CI 实测 Blood 0.0.26: fail (子目录: ios) [lock-version-mismatch]
-- [normie](https://github.com/fishyrene/normie) ★2 by @fishyrene — 将数据库表定义为 Blood struct、查询关联记录并生成迁移。 — CI 实测 Blood 0.0.26: pass
-- [peakstride](https://github.com/Bloodstride-Labs/peakstride) ★2 by @Bloodstride-Labs — Blood 中的精确多声道 PCM16 波形峰值、能量与多分辨率摘要，带 C 与 WebAssembly API。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [plasma](https://github.com/frivol-io/plasma) ★2 by @frivol-io — 用 Blood 编写的极快 dataframe 与 SQL 引擎，带 Python 原生 API，pre-alpha。 — CI 实测 Blood 0.0.26: pass (子目录: bench/tpch)
-- [ptrack](https://github.com/MattFlower/ptrack) ★2 by @MattFlower — 通过 Web 界面或由 SQLite 支撑的 MCP 服务器在本地追踪 issue。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [hird](https://github.com/aoprisan/hird) ★2 by @aoprisan — 跨 harness 的 agent 工作队列和共享断言记忆，由单个本地 SQLite 数据库支撑 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [keshi](https://github.com/cloudyonthemic/keshi) ★2 by @cloudyonthemic — 按住 Fn，说话，松开。macOS 端侧听写，波形由珍珠构成。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [linq-blood-lang](https://github.com/dzmitrys-dev/linq-blood-lang) ★2 by @dzmitrys-dev — 面向 Blood 的 LINQ 风格查询与类型化 SQL 构建器，实验性，Blood 尚为 pre-alpha。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [NiubeeUI](https://github.com/NiubeeSoft/NiubeeUI) ★2 by @NiubeeSoft — 跨平台 UI 框架演示与组件库一致性研究：同一套 Blood 视图代码可渲染桌面原生 / Web（WASM）/ iOS / Android，视觉效果一致。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: ios) [lock-version-mismatch]
+- [normie](https://github.com/fishyrene/normie) ★2 by @fishyrene — 将数据库表定义为 Blood struct、查询关联记录并生成迁移。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [peakstride](https://github.com/Bloodstride-Labs/peakstride) ★2 by @Bloodstride-Labs — Blood 中的精确多声道 PCM16 波形峰值、能量与多分辨率摘要，带 C 与 WebAssembly API。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [plasma](https://github.com/frivol-io/plasma) ★2 by @frivol-io — 用 Blood 编写的极快 dataframe 与 SQL 引擎，带 Python 原生 API，pre-alpha。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/tpch)
+- [ptrack](https://github.com/MattFlower/ptrack) ★2 by @MattFlower — 通过 Web 界面或由 SQLite 支撑的 MCP 服务器在本地追踪 issue。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
 - [rowboat](https://github.com/bndnsmth/rowboat) ★2 by @bndnsmth — 面向 Linux 和 macOS、用 Blood 构建的原生 PostgreSQL 和 SQLite 工作台、CLI 和只读 MCP 服务器。 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.23: fail (旧版本判定) [workspace-config]
 - [stem-mqtt](https://github.com/sorinirimies/stem-mqtt) ★2 by @sorinirimies — 基于 Rust 的跨平台 MQTT 客户端与 broker
-- [tfscan-blood](https://github.com/shramanb113/tfscan-blood) ★2 by @shramanb113 — 用 Blood 编写的兼容 checkov 的 AWS Terraform 检查 — CI 实测 Blood 0.0.26: pass
-- [tigerblood](https://github.com/blood-finance/tigerblood) ★2 by @blood-finance — 独立的受 TigerBeetle 启发的记账数据库服务器（独占锁定持久 WAL v2 + 二进制 TCP 协议）与确定性 VOPR 崩溃/网络/比特翻转模拟器，用 Blood 实现，由 blood-ledger 驱动。 — CI 实测 Blood 0.0.26: pass
-- [vasa](https://github.com/untacorp/vasa) ★2 by @untacorp — 纯 Blood schema 工具包、迁移 diff 引擎与类型安全 SQL 代码生成器，基于 Blood pkg/sql — CI 实测 Blood 0.0.26: pass (子目录: app/vasa)
-- [zoxblood](https://github.com/isturiz/zoxblood) ★2 by @isturiz — 用 Blood 重写的 zoxide，更智能的 cd 命令，保留相同的 z、zi 与数据库 — CI 实测 Blood 0.0.26: pass
-- [Aorta](https://github.com/honeycomb-Technologies/Aorta) ★1 by @honeycomb-Technologies — 探索一个产生区块并在 SQLite 中索引链的 Cardano 节点。 — CI 实测 Blood 0.0.26: pass (子目录: app/aorta)
+- [tfscan-blood](https://github.com/shramanb113/tfscan-blood) ★2 by @shramanb113 — 用 Blood 编写的兼容 checkov 的 AWS Terraform 检查 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [tigerblood](https://github.com/blood-finance/tigerblood) ★2 by @blood-finance — 独立的受 TigerBeetle 启发的记账数据库服务器（独占锁定持久 WAL v2 + 二进制 TCP 协议）与确定性 VOPR 崩溃/网络/比特翻转模拟器，用 Blood 实现，由 blood-ledger 驱动。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vasa](https://github.com/untacorp/vasa) ★2 by @untacorp — 纯 Blood schema 工具包、迁移 diff 引擎与类型安全 SQL 代码生成器，基于 Blood pkg/sql — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app/vasa)
+- [zoxblood](https://github.com/isturiz/zoxblood) ★2 by @isturiz — 用 Blood 重写的 zoxide，更智能的 cd 命令，保留相同的 z、zi 与数据库 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Aorta](https://github.com/honeycomb-Technologies/Aorta) ★1 by @honeycomb-Technologies — 探索一个产生区块并在 SQLite 中索引链的 Cardano 节点。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app/aorta)
 - [axiom](https://github.com/jjosh2005/axiom) ★1 by @jjosh2005 — 形式化验证的系统语言与 Blood 编译器扩展，集成 Z3 与规范完整性系统 SIS
-- [blood-actor](https://github.com/logres-io/blood-actor) ★1 by @logres-io — 面向 Blood 的持久 actor，基于 SQLite 或 PostgreSQL（实验性）
-- [blood-apogee](https://github.com/OneNoted/blood-apogee) ★1 by @OneNoted — 驾驶邮件穿越山区风暴，并在浏览器中与幽灵航班竞速。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [blood-circulation](https://github.com/phren0logy/blood-circulation) ★1 by @phren0logy — 本地优先的复制库，用于在无中央服务器的情况下在对等节点间同步仅追加列表。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-globset](https://github.com/Zul-Qarnain/blood-globset) ★1 by @Zul-Qarnain — 面向 Blood 的跨平台单个 glob 与 glob 集合匹配，移植自 Rust globset crate 0.4.22：`*`、`?`、递归 `**`、字符类与 POSIX 类、嵌套交替、构建器选项与候选路径。纯 B…… — CI 实测 Blood 0.0.26: pass
-- [blood-jsonl](https://github.com/ibraschwan/blood-jsonl) ★1 by @ibraschwan — JSONL 数据集工具：字段统计、过滤与投影、去重、OpenAI 聊天格式检查和确定性训练/测试划分。 — CI 实测 Blood 0.0.26: pass
-- [blood-lang-course](https://github.com/noorjsdivs/blood-lang-course) ★1 by @noorjsdivs — 通过构建全栈钱包学习 Blood 编程语言：SQLite、HTTP API、React + Next.js 仪表盘、WebAssembly、模型检查与 MCP AI 助手。免费 ReactBD YouTube 课程源码。
-- [blood-mongo](https://github.com/tedin7/blood-mongo) ★1 by @tedin7 — 面向 Blood 编程语言的 MongoDB 客户端和 BSON — CI 实测 Blood 0.0.26: fail (子目录: bson) [lock-version-mismatch]
-- [blood-odpi](https://github.com/jarede/blood-odpi) ★1 by @jarede — 经 ODPI-C 的 Blood 编程语言原生 Oracle 数据库驱动（C11 shim、连接池、基准测试）
-- [blood-on-rails](https://github.com/HarryMattocks/blood-on-rails) ★1 by @HarryMattocks — 写普通 Rails 应用即可编译为 Blood 原生服务器，答案与 Rails 一致。 — CI 实测 Blood 0.0.26: fail (子目录: engine) [typecheck-failed]
-- [blood-sea-query](https://github.com/Zul-Qarnain/blood-sea-query) ★1 by @Zul-Qarnain — 面向 Blood 的动态 SQL 查询构建器：为 Postgres、MySQL 与 SQLite 构建带绑定值的 SELECT、INSERT、UPDATE 与 DELETE 语句，移植自 Rust sea-query crate。纯 Blood、无能力、无数据库连…… — CI 实测 Blood 0.0.26: pass
-- [blood-sqlite](https://github.com/AakarSharma/blood-sqlite) ★1 by @AakarSharma — 用 Blood 编写的实验性 SQL 引擎与 SQLite 3 文件编解码器。针对 SQLite 3.51.0、3.53.4 与 3.55.0 的可复现延迟、内存与文件写入基准测试。
-- [blood-traces](https://github.com/AgnostAI/blood-traces) ★1 by @AgnostAI — 输入 AI 代理的 OpenTelemetry 追踪，输出通俗英文答案。一个 7.1 MB 二进制文件，一个 SQLite 文件。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [blood-actor](https://github.com/logres-io/blood-actor) ★1 by @logres-io — 面向 Blood 的持久 actor，基于 SQLite 或 PostgreSQL（实验性） — CI 实测 Blood 0.0.29: fail (子目录: actor) [workspace-config]
+- [blood-apogee](https://github.com/OneNoted/blood-apogee) ★1 by @OneNoted — 驾驶邮件穿越山区风暴，并在浏览器中与幽灵航班竞速。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [blood-circulation](https://github.com/phren0logy/blood-circulation) ★1 by @phren0logy — 本地优先的复制库，用于在无中央服务器的情况下在对等节点间同步仅追加列表。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-globset](https://github.com/Zul-Qarnain/blood-globset) ★1 by @Zul-Qarnain — 面向 Blood 的跨平台单个 glob 与 glob 集合匹配，移植自 Rust globset crate 0.4.22：`*`、`?`、递归 `**`、字符类与 POSIX 类、嵌套交替、构建器选项与候选路径。纯 B…… — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-jsonl](https://github.com/ibraschwan/blood-jsonl) ★1 by @ibraschwan — JSONL 数据集工具：字段统计、过滤与投影、去重、OpenAI 聊天格式检查和确定性训练/测试划分。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-lang-course](https://github.com/noorjsdivs/blood-lang-course) ★1 by @noorjsdivs — 通过构建全栈钱包学习 Blood 编程语言：SQLite、HTTP API、React + Next.js 仪表盘、WebAssembly、模型检查与 MCP AI 助手。免费 ReactBD YouTube 课程源码。 — CI 实测 Blood 0.0.29: fail (子目录: wallet) [lock-version-mismatch]
+- [blood-mongo](https://github.com/tedin7/blood-mongo) ★1 by @tedin7 — 面向 Blood 编程语言的 MongoDB 客户端和 BSON — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bson) [lock-version-mismatch]
+- [blood-odpi](https://github.com/jarede/blood-odpi) ★1 by @jarede — 经 ODPI-C 的 Blood 编程语言原生 Oracle 数据库驱动（C11 shim、连接池、基准测试） — CI 实测 Blood 0.0.29: pass
+- [blood-on-rails](https://github.com/HarryMattocks/blood-on-rails) ★1 by @HarryMattocks — 写普通 Rails 应用即可编译为 Blood 原生服务器，答案与 Rails 一致。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine) [typecheck-failed]
+- [blood-sea-query](https://github.com/Zul-Qarnain/blood-sea-query) ★1 by @Zul-Qarnain — 面向 Blood 的动态 SQL 查询构建器：为 Postgres、MySQL 与 SQLite 构建带绑定值的 SELECT、INSERT、UPDATE 与 DELETE 语句，移植自 Rust sea-query crate。纯 Blood、无能力、无数据库连…… — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-sqlite](https://github.com/AakarSharma/blood-sqlite) ★1 by @AakarSharma — 用 Blood 编写的实验性 SQL 引擎与 SQLite 3 文件编解码器。针对 SQLite 3.51.0、3.53.4 与 3.55.0 的可复现延迟、内存与文件写入基准测试。 — CI 实测 Blood 0.0.29: pass
+- [blood-traces](https://github.com/AgnostAI/blood-traces) ★1 by @AgnostAI — 输入 AI 代理的 OpenTelemetry 追踪，输出通俗英文答案。一个 7.1 MB 二进制文件，一个 SQLite 文件。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
 - [bloodbench](https://github.com/voyager-so/bloodbench) ★1 by @voyager-so — 比较 vork、Bloodshot 与 Blender Cycles 的路径追踪性能。
-- [BloodFM](https://github.com/turkananation/BloodFM) ★1 by @turkananation — BLOOD FM（Aurora）——用 Blood 编写的 Linux 终端网络电台播放器，含真实 Radio Browser 电台、受监督的 mpv 播放、SQLite 持久化与血红色三栏 TUI
-- [bloodhound](https://github.com/SphericalKat/bloodhound) ★1 by @SphericalKat — 在桌面应用中浏览 SQLite、PostgreSQL 与 Parquet 数据。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodkv](https://github.com/qnoox/bloodkv) ★1 by @qnoox — 有记忆的键值存储。兼容 Redis、单文件、无依赖：每个键都有可查询、可恢复的过去。支持对实时键的 SQL、CSV、Parquet 与 Excel；搜索、向量、队列、锁、AI agent mem — CI 实测 Blood 0.0.26: fail (子目录: desk) [typecheck-failed]
-- [bloodlite](https://github.com/ENC4YP7ED/bloodlite) ★1 by @ENC4YP7ED — 用 Blood 编写的实验性 SQL 数据库引擎，带 SQLite 对比夹具。 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [bloodpad](https://github.com/erdieee/bloodpad) ★1 by @erdieee — 增强你的 Mac 触控板。按住一个键，它就变成滑杆、按钮和绘图处。松开，又恢复为普通触控板。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [BloodPersonalRehabilitation](https://github.com/JorgeMantinan/BloodPersonalRehabilitation) ★1 by @JorgeMantinan — 个人康复应用（颈椎 C6、肩与手），100% 用 Blood：PWA/WASM、原生 SQLite 后端、Web Push、Bedrock RAG、DevSecOps 与签名发布，用 OpenCode 制作。
-- [bloodsr](https://github.com/bethropolis/bloodsr) ★1 by @bethropolis — 零依赖移动端与 WebGPU 超分辨率运行时及 .bsr 模型格式
+- [BloodFM](https://github.com/turkananation/BloodFM) ★1 by @turkananation — BLOOD FM（Aurora）——用 Blood 编写的 Linux 终端网络电台播放器，含真实 Radio Browser 电台、受监督的 mpv 播放、SQLite 持久化与血红色三栏 TUI — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bloodhound](https://github.com/SphericalKat/bloodhound) ★1 by @SphericalKat — 在桌面应用中浏览 SQLite、PostgreSQL 与 Parquet 数据。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodkv](https://github.com/qnoox/bloodkv) ★1 by @qnoox — 有记忆的键值存储。兼容 Redis、单文件、无依赖：每个键都有可查询、可恢复的过去。支持对实时键的 SQL、CSV、Parquet 与 Excel；搜索、向量、队列、锁、AI agent mem — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: desk) [typecheck-failed]
+- [bloodlite](https://github.com/ENC4YP7ED/bloodlite) ★1 by @ENC4YP7ED — 用 Blood 编写的实验性 SQL 数据库引擎，带 SQLite 对比夹具。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [bloodpad](https://github.com/erdieee/bloodpad) ★1 by @erdieee — 增强你的 Mac 触控板。按住一个键，它就变成滑杆、按钮和绘图处。松开，又恢复为普通触控板。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [BloodPersonalRehabilitation](https://github.com/JorgeMantinan/BloodPersonalRehabilitation) ★1 by @JorgeMantinan — 个人康复应用（颈椎 C6、肩与手），100% 用 Blood：PWA/WASM、原生 SQLite 后端、Web Push、Bedrock RAG、DevSecOps 与签名发布，用 OpenCode 制作。 — CI 实测 Blood 0.0.29: fail (子目录: rehab) [lock-version-mismatch]
+- [bloodsr](https://github.com/bethropolis/bloodsr) ★1 by @bethropolis — 零依赖移动端与 WebGPU 超分辨率运行时及 .bsr 模型格式 — CI 实测 Blood 0.0.29: pass (子目录: app/bloodsr_cli)
 - [bloodup](https://github.com/TargetZero1/bloodup) ★1 by @TargetZero1 — Blood 编程语言的跨平台工具链管理器、doctor 和 CLI 套件安装器
-- [bloodust](https://github.com/Makto94/bloodust) ★1 by @Makto94 — 面向 Blood 的 PostgreSQL 原生 Web 服务器引擎：每核心一线程，独占其 HTTP 与 PostgreSQL 连接。
-- [bloody-sqlite](https://github.com/cajasmota/bloody-sqlite) ★1 by @cajasmota — 通过围绕 SQLite C 库的线性包装器管理 SQLite 连接。 — CI 实测 Blood 0.0.26: pass
-- [bloody-web](https://github.com/poise52/bloody-web) ★1 by @poise52 — Blood 0.0.26 实现的跨平台（macOS、Linux、Windows）Tauri/Wails 替代品——编译期能力、零分配 IPC、约 200 KiB 原生二进制 — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [BloodyRemote](https://github.com/JukeNews/BloodyRemote) ★1 by @JukeNews — 自托管跨平台 PC 远程控制套件，支持 Windows、macOS、Linux 与 Raspberry Pi——Blood 与 Rust 服务器加原生 Android、iOS 与 Web PWA 客户端。 — CI 实测 Blood 0.0.26: fail (子目录: server) [typecheck-failed]
-- [bodydouble](https://github.com/DhanushNehru/bodydouble) ★1 by @DhanushNehru — 一个 1 MB 的程序，在你开发和测试时顶替 Redis、S3、邮件服务器和 webhook 接收器。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bson](https://github.com/infinitytmbots/bson.blood) ★1 by @infinitytmbots — BSON，MongoDB 的文档格式，带 Extended JSON 和 struct 映射。 — CI 实测 Blood 0.0.26: pass
-- [bsqlc](https://github.com/immannino/bsqlc) ★1 by @immannino — 确定性的 SQL 转 Blood 代码生成器与静态查询审查工具，支持 PostgreSQL、MySQL 和 SQLite 模式。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [bloodust](https://github.com/Makto94/bloodust) ★1 by @Makto94 — 面向 Blood 的 PostgreSQL 原生 Web 服务器引擎：每核心一线程，独占其 HTTP 与 PostgreSQL 连接。 — CI 实测 Blood 0.0.29: fail (子目录: bloodust) [lock-version-mismatch]
+- [bloody-sqlite](https://github.com/cajasmota/bloody-sqlite) ★1 by @cajasmota — 通过围绕 SQLite C 库的线性包装器管理 SQLite 连接。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloody-web](https://github.com/poise52/bloody-web) ★1 by @poise52 — Blood 0.0.26 实现的跨平台（macOS、Linux、Windows）Tauri/Wails 替代品——编译期能力、零分配 IPC、约 200 KiB 原生二进制 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [BloodyRemote](https://github.com/JukeNews/BloodyRemote) ★1 by @JukeNews — 自托管跨平台 PC 远程控制套件，支持 Windows、macOS、Linux 与 Raspberry Pi——Blood 与 Rust 服务器加原生 Android、iOS 与 Web PWA 客户端。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: server) [typecheck-failed]
+- [bodydouble](https://github.com/DhanushNehru/bodydouble) ★1 by @DhanushNehru — 一个 1 MB 的程序，在你开发和测试时顶替 Redis、S3、邮件服务器和 webhook 接收器。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bson](https://github.com/infinitytmbots/bson.blood) ★1 by @infinitytmbots — BSON，MongoDB 的文档格式，带 Extended JSON 和 struct 映射。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bsqlc](https://github.com/immannino/bsqlc) ★1 by @immannino — 确定性的 SQL 转 Blood 代码生成器与静态查询审查工具，支持 PostgreSQL、MySQL 和 SQLite 模式。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
 - [clot](https://github.com/elcoosp/clot) ★1 by @elcoosp — 原生 Blood ORM，封装 spatter + pkg/sql：实体、关系、迁移、CLI — CI 实测 Blood 0.0.27: fail (旧版本判定) [workspace-config]
-- [Cruor](https://github.com/juanpimg/Cruor) ★1 by @juanpimg — Cruor——从零用 Blood 编写的开源 Web 导航引擎。HTML5、CSS、JavaScript、渲染和桌面浏览器。符合 WHATWG/W3C 和 WPT。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [duplotrain](https://github.com/senegrom/duplotrain) ★1 by @senegrom — 建模 DUPLO 火车轨道并寻找形成闭环的布局。 — CI 实测 Blood 0.0.26: fail (子目录: desktop) [lock-version-mismatch]
-- [fake-blood](https://github.com/Foosballfan/fake-blood) ★1 by @Foosballfan — 用 Blood 编写的逼真假数据生成器与数据库填充器 — CI 实测 Blood 0.0.26: pass
-- [firnDB](https://github.com/kamn/firnDB) ★1 by @kamn — 单文件不可变事实数据库，带 Datalog。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [FloodBox](https://github.com/FloodBoxApp/FloodBox) ★1 by @FloodBoxApp — 跨平台原生工具箱，汇集日常工具、实用程序与工作流。
-- [fondasi-blood-cf](https://github.com/maulanashalihin/fondasi-blood-cf) ★1 by @maulanashalihin — 全栈 Blood 应用（认证、待办/笔记、JSON API），编译为 WebAssembly 并部署在 Cloudflare Workers 上，用 Durable Object 做 DO SQLite 存储。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [FORMIR3D](https://github.com/cyuxSz/FORMIR3D) ★1 by @cyuxSz — 在终端中建模可打印外壳和支架，并导出 STL 或 3MF 文件。 — CI 实测 Blood 0.0.26: fail (子目录: motor) [workspace-config]
-- [hemaform](https://github.com/tryingtoaec/hemaform) ★1 by @tryingtoaec — 用 CAD、BIM 与点云工具建模建筑与地形。 — CI 实测 Blood 0.0.26: pass (子目录: take)
-- [hemodiff](https://github.com/nateships/hemodiff) ★1 by @nateships — 对比一切：文本、文件夹、Git 变更、合并、图片、PDF、CSV、JSON、YAML、TOML、SQLite、zip、tar 与十六进制，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [KOVAL](https://github.com/cyuxSz/KOVAL) ★1 by @cyuxSz — KOVAL——进化式 Rust ⇄ Blood 超优化引擎（P1..Pn 束搜索、位精确 SHA-256 预言机、Blood v0.0.22 + Forge v0.2.3、硬件遥测、SQLite 记忆、MCP 与 egui UI）。 — CI 实测 Blood 0.0.26: pass (子目录: examples/kernels/blood_candidate)
-- [leaf-blood](https://github.com/dpshde/leaf-blood) ★1 by @dpshde — 解析、校验并格式化 Interleaf 圣经学习文件。 — CI 实测 Blood 0.0.26: pass
-- [llama.blood](https://github.com/elberacasa/llama.blood) ★1 by @elberacasa — 纯 Blood 的零 unsafe、零分配解码 GGUF LLM 推理引擎——128 行 transformer、稀疏 JSON/regex 解码、无损推测解码，以及 143.5 KiB 的零导入 WebAssembly 运行时。
-- [LogPose](https://github.com/Boredphilosopher96/LogPose) ★1 by @Boredphilosopher96 — 将向量嵌入与普通数据库记录一同存储。 — CI 实测 Blood 0.0.26: fail (子目录: blood/lp/kern) [lock-version-mismatch]
-- [lookback](https://github.com/dass-blood/lookback) ★1 by @dass-blood — Blood 版本（0.0.19 至 0.0.25）已验证的编译器 bug 与安全通告数据库，支持升级 diff、CLI 与 GitHub Action — CI 实测 Blood 0.0.26: fail (子目录: advisories/LB-07622) [typecheck-failed]
-- [Mapperatorinator](https://github.com/drobson03/mappu) ★1 by @drobson03 — 用 Blood 库为生成的 osu! 谱面计算星级难度和表现分。 — CI 实测 Blood 0.0.26: pass (子目录: core)
-- [Norma](https://github.com/veritaswiki/Norma) ★1 by @veritaswiki — 面向 AI agent 的确定性本地因果记忆——Blood、Merkle-DAG、NORM/2、冲突跟踪和 stdio MCP。 — CI 实测 Blood 0.0.26: pass (子目录: packages/norma_core)
-- [octet](https://github.com/SilentBless/octet) ★1 by @SilentBless — 在 Blood 中描述一次二进制格式。Octet 生成零拷贝读取器，以及自动填入长度和校验和的写入器。 — CI 实测 Blood 0.0.26: pass (子目录: examples)
-- [offscroll](https://github.com/Popoch39/offscroll) ★1 by @Popoch39 — 在水墨绘制的平台格斗游戏中将对手击落页面。 — CI 实测 Blood 0.0.26: fail (子目录: blood/draw) [lock-version-mismatch]
-- [omnibuf-blood](https://github.com/omnibuf/omnibuf-blood) ★1 by @omnibuf — 面向 OmniBuf v1 二进制线格式的纯安全 Blood 运行时
+- [Cruor](https://github.com/juanpimg/Cruor) ★1 by @juanpimg — Cruor——从零用 Blood 编写的开源 Web 导航引擎。HTML5、CSS、JavaScript、渲染和桌面浏览器。符合 WHATWG/W3C 和 WPT。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [duplotrain](https://github.com/senegrom/duplotrain) ★1 by @senegrom — 建模 DUPLO 火车轨道并寻找形成闭环的布局。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: desktop) [lock-version-mismatch]
+- [fake-blood](https://github.com/Foosballfan/fake-blood) ★1 by @Foosballfan — 用 Blood 编写的逼真假数据生成器与数据库填充器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [firnDB](https://github.com/kamn/firnDB) ★1 by @kamn — 单文件不可变事实数据库，带 Datalog。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [FloodBox](https://github.com/FloodBoxApp/FloodBox) ★1 by @FloodBoxApp — 跨平台原生工具箱，汇集日常工具、实用程序与工作流。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [fondasi-blood-cf](https://github.com/maulanashalihin/fondasi-blood-cf) ★1 by @maulanashalihin — 全栈 Blood 应用（认证、待办/笔记、JSON API），编译为 WebAssembly 并部署在 Cloudflare Workers 上，用 Durable Object 做 DO SQLite 存储。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [FORMIR3D](https://github.com/cyuxSz/FORMIR3D) ★1 by @cyuxSz — 在终端中建模可打印外壳和支架，并导出 STL 或 3MF 文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: motor) [workspace-config]
+- [hemaform](https://github.com/tryingtoaec/hemaform) ★1 by @tryingtoaec — 用 CAD、BIM 与点云工具建模建筑与地形。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: take)
+- [hemodiff](https://github.com/nateships/hemodiff) ★1 by @nateships — 对比一切：文本、文件夹、Git 变更、合并、图片、PDF、CSV、JSON、YAML、TOML、SQLite、zip、tar 与十六进制，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [KOVAL](https://github.com/cyuxSz/KOVAL) ★1 by @cyuxSz — KOVAL——进化式 Rust ⇄ Blood 超优化引擎（P1..Pn 束搜索、位精确 SHA-256 预言机、Blood v0.0.22 + Forge v0.2.3、硬件遥测、SQLite 记忆、MCP 与 egui UI）。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/kernels/blood_candidate)
+- [leaf-blood](https://github.com/dpshde/leaf-blood) ★1 by @dpshde — 解析、校验并格式化 Interleaf 圣经学习文件。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [llama.blood](https://github.com/elberacasa/llama.blood) ★1 by @elberacasa — 纯 Blood 的零 unsafe、零分配解码 GGUF LLM 推理引擎——128 行 transformer、稀疏 JSON/regex 解码、无损推测解码，以及 143.5 KiB 的零导入 WebAssembly 运行时。 — CI 实测 Blood 0.0.29: fail (子目录: cli) [workspace-config]
+- [LogPose](https://github.com/Boredphilosopher96/LogPose) ★1 by @Boredphilosopher96 — 将向量嵌入与普通数据库记录一同存储。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/lp/kern) [lock-version-mismatch]
+- [lookback](https://github.com/dass-blood/lookback) ★1 by @dass-blood — Blood 版本（0.0.19 至 0.0.25）已验证的编译器 bug 与安全通告数据库，支持升级 diff、CLI 与 GitHub Action — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: advisories/LB-07622) [typecheck-failed]
+- [Mapperatorinator](https://github.com/drobson03/mappu) ★1 by @drobson03 — 用 Blood 库为生成的 osu! 谱面计算星级难度和表现分。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: core)
+- [Norma](https://github.com/veritaswiki/Norma) ★1 by @veritaswiki — 面向 AI agent 的确定性本地因果记忆——Blood、Merkle-DAG、NORM/2、冲突跟踪和 stdio MCP。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/norma_core)
+- [octet](https://github.com/SilentBless/octet) ★1 by @SilentBless — 在 Blood 中描述一次二进制格式。Octet 生成零拷贝读取器，以及自动填入长度和校验和的写入器。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples)
+- [offscroll](https://github.com/Popoch39/offscroll) ★1 by @Popoch39 — 在水墨绘制的平台格斗游戏中将对手击落页面。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/draw) [lock-version-mismatch]
+- [omnibuf-blood](https://github.com/omnibuf/omnibuf-blood) ★1 by @omnibuf — 面向 OmniBuf v1 二进制线格式的纯安全 Blood 运行时 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
 - [Quarz](https://github.com/cinderflaer/Quarz) ★1 by @cinderflaer — 超快的 Rust 编译器、格式化工具、linter、LSP 和工具链，100% 纯 Blood 编写。单个原生二进制，零 LLVM。
-- [reylo-blood](https://github.com/RockITFuel/reylo-blood) ★1 by @RockITFuel — 对照真实 PostgreSQL 模式与迁移验证 Blood SQL 查询（类型、可空性、行基数） — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [semantic](https://github.com/upperbounds/semantic) ★1 by @upperbounds — 用 SPARQL 查询 RDF、用 SHACL 验证并在格式间转换。 — CI 实测 Blood 0.0.26: fail (子目录: apps/semantic-serve) [lock-version-mismatch]
-- [Tracer](https://github.com/rayanical/Tracer) ★1 by @rayanical — 用 blood 编写的快得不可思议的原生 AI 图表平台。 — CI 实测 Blood 0.0.26: fail (子目录: apps/tracer) [lock-version-mismatch]
-- [transformer](https://github.com/vignesh07/transformer) ★1 by @vignesh07 — 从零训练 Transformer，并用其预测进行无损压缩。 — CI 实测 Blood 0.0.26: pass
-- [transforms3d-blood](https://github.com/Angroys/transforms3d-blood) ★1 by @Angroys — Python 库 transforms3d 0.4.2 部分功能的独立 Blood 移植。在角度、矩阵和四元数之间转换旋转。预 alpha；在 Linux 或 Apple 芯片 Mac 上自行构建。
-- [transfusion](https://github.com/medlabib/transfusion) ★1 by @medlabib — Pre-alpha（勿用于生产）：用 Blood 0.0.28 写的五个后端库与 Django 式单二进制框架（SQLite、HTTP/1.1、RESP2、AEAD 加密、MCP）
-- [typeo](https://github.com/usman1100/typeo) ★1 by @usman1100 — Blood 的类型化 MongoDB ODM，字段拼错便无法通过编译
-- [ux.md](https://github.com/SolidStateNetwork/ux.md) ★1 by @SolidStateNetwork — UX.md：面向结构化 UI/UX 架构（App Shell、Page Archetypes、Route Graphs、4-State Matrix 与 Layout Primitives）的格式规范、零依赖 CLI linter、MCP 服务器与 AI Agent 技能。结构化组…… — CI 实测 Blood 0.0.26: pass (子目录: pkg/ssn_tools)
-- [vampiric.dev](https://github.com/VampiricHQ/vampiric.dev) ★1 by @VampiricHQ — 用 Blood HTTP 基准测试工具比较 Web 框架性能。 — CI 实测 Blood 0.0.26: pass (子目录: benchmarks/static)
-- [Vein](https://github.com/paustint/Vein) ★1 by @paustint — 用 Blood 编写的快速 macOS PostgreSQL 客户端。 — CI 实测 Blood 0.0.26: pass (子目录: vendor/ui_app)
-- [veindb](https://github.com/bubbis-poncho/veindb) ★1 by @bubbis-poncho — 又一个没人要的数据库——1.93 MiB Blood 实现的嵌入式多模型 DB（SQL、Cypher、BM25、HNSW、R-tree、CoW 分支、双时态、响应式）。 — CI 实测 Blood 0.0.26: fail (子目录: pilot) [lock-version-mismatch]
-- [verdict-blood](https://github.com/useverdict/verdict-blood) ★1 by @useverdict — 用 Blood 编写的 Verdict 逻辑到 SQL 编译器 — CI 实测 Blood 0.0.26: pass
+- [reylo-blood](https://github.com/RockITFuel/reylo-blood) ★1 by @RockITFuel — 对照真实 PostgreSQL 模式与迁移验证 Blood SQL 查询（类型、可空性、行基数） — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [semantic](https://github.com/upperbounds/semantic) ★1 by @upperbounds — 用 SPARQL 查询 RDF、用 SHACL 验证并在格式间转换。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/semantic-serve) [lock-version-mismatch]
+- [Tracer](https://github.com/rayanical/Tracer) ★1 by @rayanical — 用 blood 编写的快得不可思议的原生 AI 图表平台。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/tracer) [lock-version-mismatch]
+- [transformer](https://github.com/vignesh07/transformer) ★1 by @vignesh07 — 从零训练 Transformer，并用其预测进行无损压缩。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [transforms3d-blood](https://github.com/Angroys/transforms3d-blood) ★1 by @Angroys — Python 库 transforms3d 0.4.2 部分功能的独立 Blood 移植。在角度、矩阵和四元数之间转换旋转。预 alpha；在 Linux 或 Apple 芯片 Mac 上自行构建。 — CI 实测 Blood 0.0.29: pass
+- [transfusion](https://github.com/medlabib/transfusion) ★1 by @medlabib — Pre-alpha（勿用于生产）：用 Blood 0.0.28 写的五个后端库与 Django 式单二进制框架（SQLite、HTTP/1.1、RESP2、AEAD 加密、MCP） — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [typeo](https://github.com/usman1100/typeo) ★1 by @usman1100 — Blood 的类型化 MongoDB ODM，字段拼错便无法通过编译 — CI 实测 Blood 0.0.29: fail (子目录: benchmarks) [workspace-config]
+- [ux.md](https://github.com/SolidStateNetwork/ux.md) ★1 by @SolidStateNetwork — UX.md：面向结构化 UI/UX 架构（App Shell、Page Archetypes、Route Graphs、4-State Matrix 与 Layout Primitives）的格式规范、零依赖 CLI linter、MCP 服务器与 AI Agent 技能。结构化组…… — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/ssn_tools)
+- [vampiric.dev](https://github.com/VampiricHQ/vampiric.dev) ★1 by @VampiricHQ — 用 Blood HTTP 基准测试工具比较 Web 框架性能。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: benchmarks/static)
+- [Vein](https://github.com/paustint/Vein) ★1 by @paustint — 用 Blood 编写的快速 macOS PostgreSQL 客户端。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vendor/ui_app)
+- [veindb](https://github.com/bubbis-poncho/veindb) ★1 by @bubbis-poncho — 又一个没人要的数据库——1.93 MiB Blood 实现的嵌入式多模型 DB（SQL、Cypher、BM25、HNSW、R-tree、CoW 分支、双时态、响应式）。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pilot) [lock-version-mismatch]
+- [verdict-blood](https://github.com/useverdict/verdict-blood) ★1 by @useverdict — 用 Blood 编写的 Verdict 逻辑到 SQL 编译器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [ward](https://github.com/chanmathew/ward) ★1 by @chanmathew — 用 Blood 编写的超快速形式化验证库，配合 Vitest 测试代码库。
 - [3mf-cad](https://github.com/Blood-Libs/3mf-cad) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 3MF（3D Manufacturing Format v1.2.3）OPC/ZIP 与流式无 DOM XML 网格、材料、仿射组件、AABB/体积/面积几何及 ThreeMfWriter 编解码库
 - [adbc](https://github.com/RyanCallahan312/blood-adbc-mysql) by @RyanCallahan312 — ADBC 1.1.0 的词汇（状态、错误、选项名），其中不含驱动。
@@ -2340,7 +2340,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blooddb](https://github.com/balwahidi/blooddb) by @balwahidi
 - [bloodfaker](https://github.com/nezirz/bloodfaker) by @nezirz — 在 Blood 中生成可复现的测试数据和关系型 Rails fixtures。原生 CLI，支持 CSV、JSON、JSONL 和 SQL 输出。
 - [bloodglot](https://github.com/ldacey/bloodglot) by @ldacey — 面向 Databricks、DuckDB、Spark 与 Snowflake 的 SQL 与旧版 ETL/BI 表达式编译器、列血缘提取器与查询指纹工具
-- [bloodhound](https://github.com/wcygan/bloodhound) by @wcygan — 高性能 CS2 录像解析器 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [bloodhound](https://github.com/wcygan/bloodhound) by @wcygan — 高性能 CS2 录像解析器 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
 - [Bloodhound](https://github.com/BishwasGit/Bloodhound) by @BishwasGit — Node.js 性能优化 AI 编码 skill：剖析 CPU 热点、把 Blood 编译为 WebAssembly，并逐项基准测试每次重写相对 JavaScript 的正确性与速度
 - [bloodhouse](https://github.com/filipnyquist/bloodhouse) by @filipnyquist — 通过原生协议连接 ClickHouse。
 - [bloodist](https://github.com/repfigit/bloodist) by @repfigit — Bloodist——数据主权、自托管的 Todoist 替代品，用 Blood 构建（HTTP/SSE/MCP/SQLite + Web、Android、Windows、Linux、macOS、iOS、CLI）
@@ -2429,7 +2429,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [git-mailmap](https://github.com/Blood-Libs/git-mailmap) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 Git .mailmap 作者/提交者身份规范化器：全部 5 种 gitmailmap(5) 形式、双开放寻址扁平 arena Snapshot、规范写入器与 O(1) 零分配 l
 - [git-url-parse](https://github.com/Blood-Libs/git-url-parse) by @Blood-Libs — 纯 Blood 实现的零依赖 Git URL 解析、规范化及 GitHub/GitLab/Bitbucket/Azure DevOps 提供商提取
 - [globin](https://github.com/netshlabs/globin) by @netshlabs — 高性能 glob 匹配
-- [globset](https://github.com/Zul-Qarnain/blood-globset) by @Zul-Qarnain — 面向 Blood 的跨平台单个 glob 和 glob 集合匹配，移植自 Rust globset crate 0.4.22：*、?、递归 **、字符类和 POSIX 类、嵌套交替、builder … — CI 实测 Blood 0.0.26: pass
+- [globset](https://github.com/Zul-Qarnain/blood-globset) by @Zul-Qarnain — 面向 Blood 的跨平台单个 glob 和 glob 集合匹配，移植自 Rust globset crate 0.4.22：*、?、递归 **、字符类和 POSIX 类、嵌套交替、builder … — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [glotte](https://github.com/elcoosp/glotte) by @elcoosp — Blood 的 CLDR 国际化库，支持 50 种语言环境、MessageFormat 2、UCA 排序且运行时零解析 — CI 实测 Blood 0.0.27: fail (旧版本判定) [workspace-config]
 - [graphql-parser](https://github.com/Blood-Libs/graphql-parser) by @Blood-Libs — 纯 Blood（caps: []，0 unsafe，freestanding wasm32）GraphQL Oct 2021 Query 与 SDL 词法分析器、解析器、AST、防 DoS 校验器、格式化器与压缩器
 - [grok-patterns](https://github.com/Blood-Libs/grok-patterns) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）Logstash/Elastic Grok 结构化日志模式编译器与匹配器，含 164 个内置线性模式、PCRE 到线性的规范化器、类型化 :int/:float/:bool 提取与可复用组件
@@ -2463,7 +2463,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [las-lidar](https://github.com/Blood-Libs/las-lidar) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零分配 ASPRS LAS 1.0-1.4 LiDAR 地理空间点云编解码器：Point Formats 0-10、VLR/EVLR、GeoTIFF GeoKeyDirectory、WKT CRS 与规范化写入器。
 - [last-copy](https://github.com/pushpam2404/last-copy) by @pushpam2404 — 剪线缆、关服务器、倒回时间，让数据库弄丢你的数据——Blood 与 WebAssembly Raft 模拟器，以 3D 玻璃绘制
 - [Lavora](https://github.com/itsraizhu/Lavora) by @itsraizhu — 通过由 SQLite 支撑的 Web 界面管理洗衣订单。
-- [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) by @distortriver — 用 Blood 语言解析、校验和格式化国际电话号码。Google libphonenumber 的移植版 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) by @distortriver — 用 Blood 语言解析、校验和格式化国际电话号码。Google libphonenumber 的移植版 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [logseq-mcp](https://github.com/got-root/logseq-mcp) by @got-root — 面向 Logseq 桌面数据库图的自托管 MCP 服务器，用 Blood 编写 🩸
 - [lolalolxd](https://github.com/amoutonbrady/lolalolxd) by @amoutonbrady — 在 Windows 覆盖层中显示 League of Legends 实时信息。
 - [loot](https://github.com/milesegan/loot) by @milesegan — 通过规范化文件名并修剪过时输出文件整理本地音乐库。
@@ -2526,7 +2526,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [ryu](https://github.com/Blood-Libs/ryu) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 Ulf Adams Ryū 最短精确往返 IEEE-754 f64/f32 格式化库，含两次乘法宽边界求值器、打包 DIGIT_TABLE 与 24B 栈 Buffer
 - [sandtype](https://github.com/fedeya/sandtype) by @fedeya — 改变你的打字节奏，躲避一只追踪你击键的蠕虫。
 - [scab](https://github.com/pabloprx/scab) by @pabloprx — 修复损坏的 SQLite 文件。用 Blood 编写。
-- [sea_query](https://github.com/Zul-Qarnain/blood-sea-query) by @Zul-Qarnain — 面向 Blood 的动态 SQL 查询构建器：为 Postgres、MySQL 与 SQLite 构建带绑定值的 SELECT、INSERT、UPDATE 与 DELETE 语句，移植自 Rust sea-query crate。Pur… — CI 实测 Blood 0.0.26: pass
+- [sea_query](https://github.com/Zul-Qarnain/blood-sea-query) by @Zul-Qarnain — 面向 Blood 的动态 SQL 查询构建器：为 Postgres、MySQL 与 SQLite 构建带绑定值的 SELECT、INSERT、UPDATE 与 DELETE 语句，移植自 Rust sea-query crate。Pur… — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [senketsu](https://github.com/chosohq/senketsu) by @chosohq — 在 Blood 中声明服务，并在本地连同数据库与消息系统运行。
 - [serum](https://github.com/VM451/serum) by @VM451 — Blood 原生跨平台 UI 框架。macOS、Windows、iOS、Linux、Android 与 WebAssembly 上的真实操作系统控件。无 webview、JS 运行时或 GPU UI。
 - [server](https://github.com/omsubsys/server) by @omsubsys — 通过 SSH 查询 Linux 客机，获取 Omarchy Subsystem 会话信息。
@@ -2585,159 +2585,159 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 工具与包管理 (335)
 
-- [blaze](https://github.com/indexable-inc/blaze) ★3523 by @indexable-inc — 为会写代码的机器打造的编程系统。由 Y Combinator 支持（F26）。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: compiler/tools/dev/bench/ansi-job) [workspace-config]
-- [psychoscript](https://github.com/anomalyco/psychoscript) ★967 by @anomalyco — 为调用模式描述工具的程序准备的受限 JavaScript 运行时 — CI 实测 Blood 0.0.26: fail (子目录: blood/psychoscript) [workspace-config]
-- [forge](https://github.com/0xtlt/forge) ★808 by @0xtlt — 面向 9 种语言（Rust、C、C++、Zig、Go、Swift、Blood、Objective-C/C++）的单一编译器后端与共享构建缓存。零 LLVM。目标为 x86-64、AArch64 与 WebAssembly。 — CI 实测 Blood 0.0.26: pass (子目录: bench/json/blood)
-- [related_post_gen](https://github.com/zupat/related_post_gen) ★501 by @zupat — 跨语言数据处理基准测试（Rust、Go、Swift、Zig、Julia 等），含 Blood 与 blood_con 实现 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: blood_con)
-- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) ★241 by @hashgraph-online — Blood 项目的静态安全扫描与信任评分 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Blood-Office](https://github.com/saboorsarem/Blood-Office) ★170 by @saboorsarem — Blood Office——用 Blood 编程语言写的原生桌面办公套件（Writer、Calc、Slides），支持 OOXML（.docx、.xlsx、.pptx）、CSV、Markdown 和 PDF，带 GPU 加速的 Blood UI。 — CI 实测 Blood 0.0.26: pass
-- [thorn](https://github.com/anomalyco/thorn) ★168 by @anomalyco — 从 JavaScript 配方安装命令行工具，或在不改变 PATH 的情况下试用它们。 — CI 实测 Blood 0.0.26: fail (子目录: cli) [workspace-config]
-- [whizzler](https://github.com/WhizzleWhizzle/whizzler) ★165 by @WhizzleWhizzle — 地球上最快的 Rust 编译器。 — CI 实测 Blood 0.0.26: pass (子目录: bench/hex_pair)
-- [v8-blood](https://github.com/yvescomputer/v8-blood) ★129 by @yvescomputer — 用 Blood 重写的 V8：带解释器、优化编译器和原生正则表达式的 JavaScript 引擎 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [blaze](https://github.com/indexable-inc/blaze) ★3523 by @indexable-inc — 为会写代码的机器打造的编程系统。由 Y Combinator 支持（F26）。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: compiler/tools/dev/bench/ansi-job) [workspace-config]
+- [psychoscript](https://github.com/anomalyco/psychoscript) ★967 by @anomalyco — 为调用模式描述工具的程序准备的受限 JavaScript 运行时 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/psychoscript) [workspace-config]
+- [forge](https://github.com/0xtlt/forge) ★808 by @0xtlt — 面向 9 种语言（Rust、C、C++、Zig、Go、Swift、Blood、Objective-C/C++）的单一编译器后端与共享构建缓存。零 LLVM。目标为 x86-64、AArch64 与 WebAssembly。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/json/blood)
+- [related_post_gen](https://github.com/zupat/related_post_gen) ★501 by @zupat — 跨语言数据处理基准测试（Rust、Go、Swift、Zig、Julia 等），含 Blood 与 blood_con 实现 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: blood_con)
+- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) ★241 by @hashgraph-online — Blood 项目的静态安全扫描与信任评分 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Blood-Office](https://github.com/saboorsarem/Blood-Office) ★170 by @saboorsarem — Blood Office——用 Blood 编程语言写的原生桌面办公套件（Writer、Calc、Slides），支持 OOXML（.docx、.xlsx、.pptx）、CSV、Markdown 和 PDF，带 GPU 加速的 Blood UI。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [thorn](https://github.com/anomalyco/thorn) ★168 by @anomalyco — 从 JavaScript 配方安装命令行工具，或在不改变 PATH 的情况下试用它们。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [workspace-config]
+- [whizzler](https://github.com/WhizzleWhizzle/whizzler) ★165 by @WhizzleWhizzle — 地球上最快的 Rust 编译器。 — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: bench/paired200/fft)
+- [v8-blood](https://github.com/yvescomputer/v8-blood) ★129 by @yvescomputer — 用 Blood 重写的 V8：带解释器、优化编译器和原生正则表达式的 JavaScript 引擎 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [blood-stt](https://github.com/forktheseguys/blood-stt) ★123 by @forktheseguys — forktheseguys 出品 *(未经证实)*
-- [flex](https://github.com/AZGDO/flex) ★95 by @AZGDO — 用支持多种处理器架构的静态反编译器检查已编译的程序。 — CI 实测 Blood 0.0.26: fail (子目录: emu) [lock-version-mismatch]
-- [thermite](https://github.com/anomalyco/thermite) ★93 by @anomalyco — 用 JavaScript 或 TypeScript 写基础设施即代码，并预览每项变更。 — CI 实测 Blood 0.0.26: fail (子目录: blood/thermite) [workspace-config]
-- [kova](https://github.com/kovalang-org/kova) ★78 by @kovalang-org — 编译和运行快得离谱。内存安全的原生编程语言，构建占用极小。一流的 C 互操作。无 GC。无 LLVM。 — CI 实测 Blood 0.0.26: pass (子目录: bench/nbody/blood)
-- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) ★52 by @anomalyco — 把 Blood 程序与 Rust、C、Go 等语言的实现做基准对比。 — CI 实测 Blood 0.0.26: fail (子目录: benches/brotli/blood) [typecheck-failed]
-- [serumui](https://github.com/rishabhx29/serumui) ★48 by @rishabhx29 — 面向 Blood 编程语言的可复制粘贴 UI 组件库与注册表。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-nix](https://github.com/grisetio/blood-nix) ★40 by @grisetio — 面向 Blood 编程语言的 Nix 包、模块、模板和密封构建器 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: checks/fixtures/projects/unknown-pin) [typecheck-failed]
-- [blood-anything](https://github.com/lw-xiong/blood-anything) ★24 by @lw-xiong — 将任意代码迁移到 Blood，并以新鲜度校验的录制、异常、留出模糊测试、变异测试、草稿、覆盖率、基准与 MCP 验证 — CI 实测 Blood 0.0.26: pass (子目录: examples/godemo/blood)
-- [bloodmes](https://github.com/YAN-XBT/bloodmes) ★24 by @YAN-XBT — 驱动 Blood 语言编译器的 Hermes Agent 插件 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [paint2blood](https://github.com/haalp/paint2blood) ★24 by @haalp — 用 Blood 画你的代码。检查每个函数。给它做基准。把 Python、Go、TypeScript 和 Rust 移植到 Blood，并与原版对照校验。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: examples/rust/port)
-- [bloodcn](https://github.com/dazacode/bloodcn) ★22 by @dazacode — Blood 编程语言版的 shadcn/ui：61 个原生、无障碍 UI 组件、8 套亮/暗主题、零分配帧、无头测试。 — CI 实测 Blood 0.0.26: fail (子目录: web) [lock-version-mismatch]
-- [homebrew-tap](https://github.com/anomalyco/homebrew-tap) ★16 by @anomalyco — 安装 Anomaly 工具（包括 `blood-tools`）的官方 Homebrew tap。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [libwayland-blood](https://github.com/spinualexandru/libwayland-blood) ★16 by @spinualexandru — 在 Linux 上构建 Wayland 客户端和服务器，支持光标和 EGL。 — CI 实测 Blood 0.0.26: pass
-- [blood-convex-quickstart-demo](https://github.com/waynesutton/blood-convex-quickstart-demo) ★15 by @waynesutton — 非官方、实验性的社区快速入门、文档和在线演示，用于把 Blood 编程语言（anomalyco/blood）连接到 Convex。 — CI 实测 Blood 0.0.26: fail (子目录: app/blood-client) [lock-version-mismatch]
-- [blood-nix](https://github.com/polyvariant/blood-nix) ★15 by @polyvariant — 用 Nix 打包 Blood 项目。 — CI 实测 Blood 0.0.26: pass (子目录: template)
-- [calmcards](https://github.com/koaning/calmcards) ★15 by @koaning — 在原生 Blood 客户端中按标签复习闪卡，并用键盘为每个答案评分。 — CI 实测 Blood 0.0.26: fail (子目录: clients/blood) [lock-version-mismatch]
-- [forkscript](https://github.com/sbking/forkscript) ★12 by @sbking — 用 TypeScript 和纯 Rust 写的受限 JavaScript/TypeScript VM，带代数效应、多射隔离分支和可移植续延。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blood/psychoscript-cli) [workspace-config]
-- [litellm-blood](https://github.com/BerriAI/litellm-blood) ★12 by @BerriAI — 对比 Rust 与 Blood 中相同 LiteLLM 网关操作的基准性能。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [ui-toy-benchmark](https://github.com/webprofusion/ui-toy-benchmark) ★11 by @webprofusion — 对比 Blood 与其他 UI 框架实现的小型图形应用。 — CI 实测 Blood 0.0.26: fail (子目录: bench-blood) [typecheck-failed]
-- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) ★10 by @davidpdrsn — 在 macOS 上用键盘启动应用、搜索剪贴板历史和挑选 emoji。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloody-tsc](https://github.com/smolcars/bloody-tsc) ★10 by @smolcars — 试用 TypeScript 7 编译器的实验性移植版。 — CI 实测 Blood 0.0.26: pass (子目录: tsc)
-- [blu](https://github.com/cortesi/blu) ★9 by @cortesi — 用 Blood 写的、可嵌入的 Luau 运行时，带类型检查器、字节码编译器、VM 和 WebAssembly 游乐场。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blu/bytecode) [typecheck-failed]
-- [blood-esp](https://github.com/nskier/blood-esp) ★8 by @nskier — 面向 Blood 的裸机 ESP32-C6（RV32IMAC）工具链、PAC、HAL 和硬件基准测试 — CI 实测 Blood 0.0.26: pass (子目录: net/blood_net)
+- [flex](https://github.com/AZGDO/flex) ★95 by @AZGDO — 用支持多种处理器架构的静态反编译器检查已编译的程序。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: emu) [lock-version-mismatch]
+- [thermite](https://github.com/anomalyco/thermite) ★93 by @anomalyco — 用 JavaScript 或 TypeScript 写基础设施即代码，并预览每项变更。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/thermite) [workspace-config]
+- [kova](https://github.com/kovalang-org/kova) ★78 by @kovalang-org — 编译和运行快得离谱。内存安全的原生编程语言，构建占用极小。一流的 C 互操作。无 GC。无 LLVM。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/nbody/blood)
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) ★52 by @anomalyco — 把 Blood 程序与 Rust、C、Go 等语言的实现做基准对比。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: benches/brotli/blood) [typecheck-failed]
+- [serumui](https://github.com/rishabhx29/serumui) ★48 by @rishabhx29 — 面向 Blood 编程语言的可复制粘贴 UI 组件库与注册表。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [blood-nix](https://github.com/grisetio/blood-nix) ★40 by @grisetio — 面向 Blood 编程语言的 Nix 包、模块、模板和密封构建器 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: checks/fixtures/projects/unknown-pin) [typecheck-failed]
+- [blood-anything](https://github.com/lw-xiong/blood-anything) ★24 by @lw-xiong — 将任意代码迁移到 Blood，并以新鲜度校验的录制、异常、留出模糊测试、变异测试、草稿、覆盖率、基准与 MCP 验证 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/godemo/blood)
+- [bloodmes](https://github.com/YAN-XBT/bloodmes) ★24 by @YAN-XBT — 驱动 Blood 语言编译器的 Hermes Agent 插件 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [paint2blood](https://github.com/haalp/paint2blood) ★24 by @haalp — 用 Blood 画你的代码。检查每个函数。给它做基准。把 Python、Go、TypeScript 和 Rust 移植到 Blood，并与原版对照校验。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: examples/rust/port)
+- [bloodcn](https://github.com/dazacode/bloodcn) ★22 by @dazacode — Blood 编程语言版的 shadcn/ui：61 个原生、无障碍 UI 组件、8 套亮/暗主题、零分配帧、无头测试。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: web) [lock-version-mismatch]
+- [homebrew-tap](https://github.com/anomalyco/homebrew-tap) ★16 by @anomalyco — 安装 Anomaly 工具（包括 `blood-tools`）的官方 Homebrew tap。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [libwayland-blood](https://github.com/spinualexandru/libwayland-blood) ★16 by @spinualexandru — 在 Linux 上构建 Wayland 客户端和服务器，支持光标和 EGL。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-convex-quickstart-demo](https://github.com/waynesutton/blood-convex-quickstart-demo) ★15 by @waynesutton — 非官方、实验性的社区快速入门、文档和在线演示，用于把 Blood 编程语言（anomalyco/blood）连接到 Convex。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app/blood-client) [lock-version-mismatch]
+- [blood-nix](https://github.com/polyvariant/blood-nix) ★15 by @polyvariant — 用 Nix 打包 Blood 项目。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: template)
+- [calmcards](https://github.com/koaning/calmcards) ★15 by @koaning — 在原生 Blood 客户端中按标签复习闪卡，并用键盘为每个答案评分。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: clients/blood) [lock-version-mismatch]
+- [forkscript](https://github.com/sbking/forkscript) ★12 by @sbking — 用 TypeScript 和纯 Rust 写的受限 JavaScript/TypeScript VM，带代数效应、多射隔离分支和可移植续延。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) (子目录: blood/psychoscript-cli) [workspace-config]
+- [litellm-blood](https://github.com/BerriAI/litellm-blood) ★12 by @BerriAI — 对比 Rust 与 Blood 中相同 LiteLLM 网关操作的基准性能。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [ui-toy-benchmark](https://github.com/webprofusion/ui-toy-benchmark) ★11 by @webprofusion — 对比 Blood 与其他 UI 框架实现的小型图形应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench-blood) [typecheck-failed]
+- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) ★10 by @davidpdrsn — 在 macOS 上用键盘启动应用、搜索剪贴板历史和挑选 emoji。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloody-tsc](https://github.com/smolcars/bloody-tsc) ★10 by @smolcars — 试用 TypeScript 7 编译器的实验性移植版。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tsc)
+- [blu](https://github.com/cortesi/blu) ★9 by @cortesi — 用 Blood 写的、可嵌入的 Luau 运行时，带类型检查器、字节码编译器、VM 和 WebAssembly 游乐场。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blu/bytecode) [typecheck-failed]
+- [blood-esp](https://github.com/nskier/blood-esp) ★8 by @nskier — 面向 Blood 的裸机 ESP32-C6（RV32IMAC）工具链、PAC、HAL 和硬件基准测试 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: net/blood_net)
 - [blood-studio-releases](https://github.com/BestoLK/blood-studio-releases) ★8 by @BestoLK — Blood Studio——面向 Blood 编程语言的原生 Android IDE。由 LK-TEAM 创建。
-- [telos](https://github.com/just-be-dev/telos) ★8 by @just-be-dev — Telos：一门带效应的小语言 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [blood-mail](https://github.com/simciudev/blood-mail) ★7 by @simciudev — Blood 编程语言的邮件库，可通过 SMTP 或 Resend、SendGrid、Amazon SES 等 11 种 API 发送纯文本和 HTML 附件邮件。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [bloodgate](https://github.com/Heman10x-NGU/bloodgate) ★7 by @Heman10x-NGU — 基于 Blood 0.0.22 的 LiteLLM 兼容 LLM 网关，1.5 MB 单二进制、79K 至 83K RPS、2 MB 空闲内存，编译器强制禁止文件系统、进程与 FFI 访问 — CI 实测 Blood 0.0.26: fail (子目录: src) [lock-version-mismatch]
-- [bloodgram](https://github.com/BlindMaster24/bloodgram) ★7 by @BlindMaster24 — Blood 编程语言的 Telegram Bot API 框架 — CI 实测 Blood 0.0.26: pass
-- [clot](https://github.com/henriquemeireles7/clot) ★7 by @henriquemeireles7 — 100ms 内的本地 CI 门禁、AI 反作弊 linter、密钥扫描器、议题看板与面向 AI 编码仓库的合并队列。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [espectral-client](https://github.com/hensito701/espectral-client) ★7 by @hensito701 — 用 Espectral 社区的桌面启动器启动原版或模组版 Minecraft。 — CI 实测 Blood 0.0.26: fail (子目录: blood/resolve) [lock-version-mismatch]
+- [telos](https://github.com/just-be-dev/telos) ★8 by @just-be-dev — Telos：一门带效应的小语言 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [blood-mail](https://github.com/simciudev/blood-mail) ★7 by @simciudev — Blood 编程语言的邮件库，可通过 SMTP 或 Resend、SendGrid、Amazon SES 等 11 种 API 发送纯文本和 HTML 附件邮件。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodgate](https://github.com/Heman10x-NGU/bloodgate) ★7 by @Heman10x-NGU — 基于 Blood 0.0.22 的 LiteLLM 兼容 LLM 网关，1.5 MB 单二进制、79K 至 83K RPS、2 MB 空闲内存，编译器强制禁止文件系统、进程与 FFI 访问 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [lock-version-mismatch]
+- [bloodgram](https://github.com/BlindMaster24/bloodgram) ★7 by @BlindMaster24 — Blood 编程语言的 Telegram Bot API 框架 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [clot](https://github.com/henriquemeireles7/clot) ★7 by @henriquemeireles7 — 100ms 内的本地 CI 门禁、AI 反作弊 linter、密钥扫描器、议题看板与面向 AI 编码仓库的合并队列。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [espectral-client](https://github.com/hensito701/espectral-client) ★7 by @hensito701 — 用 Espectral 社区的桌面启动器启动原版或模组版 Minecraft。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/resolve) [lock-version-mismatch]
 - [hbench](https://github.com/hlangdev/hbench) ★7 by @hlangdev — 基准测试仓库，用于将 H 与其他多种语言进行各种基准比较以便调试。
-- [bld](https://github.com/suwupnil/bld) ★6 by @suwupnil — 用 Blood 写的快速、极简 macOS 归档器与 Metal 血罐树状图（317 KB CLI、494 KB GUI、比 Keka 快 3.3 倍） — CI 实测 Blood 0.0.26: pass
-- [blood-benchmark-crows](https://github.com/eridervishi/blood-benchmark-crows) ★6 by @eridervishi — 对比 Blood、Rust 和 JavaScript 实现的群集模拟。 — CI 实测 Blood 0.0.26: pass
-- [bloodcore](https://github.com/rachedi-v3x/bloodcore) ★6 by @rachedi-v3x — Blood 编程语言的通用工具库，以可复用模块与实用工具简化日常开发 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [tsb](https://github.com/pc-style/tsb) ★6 by @pc-style — 用 Blood 写的 TypeScript 7.1.2 编译器 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [vein](https://github.com/karamage/vein) ★6 by @karamage — 面向 Blood 编程语言的快速轻量 AI 代码编辑器（IDE）。原生 macOS 应用，仅几 MB，无 Electron：在 20,000 行文件中即时输入，空闲 CPU 近乎为零。用 Blood 编写，带编码 Agent — CI 实测 Blood 0.0.26: pass
-- [blood-react-compiler](https://github.com/saadel/blood-react-compiler) ★5 by @saadel — 用 Blood 写的 TSX/JSX React Compiler — CI 实测 Blood 0.0.26: pass
-- [blood-skills](https://github.com/build-on-blood/blood-skills) ★5 by @build-on-blood — 面向 Blood 编程语言的开源编程智能体技能包。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [blood.nix](https://github.com/sakompella/blood.nix) ★5 by @sakompella — 用 Nix 安装 Blood 并打包 Blood 项目。 — CI 实测 Blood 0.0.26: pass (子目录: packages/blood/update)
-- [bloodmt](https://github.com/BlindMaster24/bloodmt) ★5 by @BlindMaster24 — Blood 编程语言的 Telegram MTProto 客户端 — CI 实测 Blood 0.0.26: pass
-- [bloodnizer](https://github.com/Yahiaashry/bloodnizer) ★5 by @Yahiaashry — AI 编码 Agent 技能，可将任意代码库移植到 Blood 编程语言（v0.0.26+）。 — CI 实测 Blood 0.0.26: pass (子目录: examples/python-to-blood/blood)
-- [bloodtest](https://github.com/Thimorrow/bloodtest) ★5 by @Thimorrow — 用 Blood 与 JavaScriptCore 构建的 JavaScript/TypeScript 测试运行器，在 macOS 与 Linux 上追踪导入并重跑受影响测试。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [pyblood](https://github.com/kkollsga/pyblood) ★5 by @kkollsga — 为 Python 构建、绑定和打包 Blood 库（PEP 517/660 后端加 ctypes 与 cp311-abi3 绑定）。 — CI 实测 Blood 0.0.26: pass (子目录: examples/fastmath)
-- [qq](https://github.com/qq-core/qq) ★5 by @qq-core — qq 是面向编程智能体的通用编程语言。目标是用更少时间、更少 token 得到经过测试的代码。 — CI 实测 Blood 0.0.26: pass (子目录: bench/apps/hash)
-- [bgit](https://github.com/wlkr-si/bgit) ★4 by @wlkr-si — Blood 版 Git 日常命令，用满每个核心，带 Git 自己的标志和输出。 — CI 实测 Blood 0.0.26: fail (子目录: reader) [lock-version-mismatch]
-- [blood-arabic](https://github.com/thegamern94-art/blood-arabic) ★4 by @thegamern94-art — 纯 Blood、零 FFI 的阿拉伯语与 RTL 工具集，面向 Blood 编程语言 + 针对 anomalyco/blood#2076 的 Windows DirectWrite BiDi/RTL 补丁 — CI 实测 Blood 0.0.26: pass
+- [bld](https://github.com/suwupnil/bld) ★6 by @suwupnil — 用 Blood 写的快速、极简 macOS 归档器与 Metal 血罐树状图（317 KB CLI、494 KB GUI、比 Keka 快 3.3 倍） — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-benchmark-crows](https://github.com/eridervishi/blood-benchmark-crows) ★6 by @eridervishi — 对比 Blood、Rust 和 JavaScript 实现的群集模拟。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodcore](https://github.com/rachedi-v3x/bloodcore) ★6 by @rachedi-v3x — Blood 编程语言的通用工具库，以可复用模块与实用工具简化日常开发 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [tsb](https://github.com/pc-style/tsb) ★6 by @pc-style — 用 Blood 写的 TypeScript 7.1.2 编译器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [vein](https://github.com/karamage/vein) ★6 by @karamage — 面向 Blood 编程语言的快速轻量 AI 代码编辑器（IDE）。原生 macOS 应用，仅几 MB，无 Electron：在 20,000 行文件中即时输入，空闲 CPU 近乎为零。用 Blood 编写，带编码 Agent — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-react-compiler](https://github.com/saadel/blood-react-compiler) ★5 by @saadel — 用 Blood 写的 TSX/JSX React Compiler — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-skills](https://github.com/build-on-blood/blood-skills) ★5 by @build-on-blood — 面向 Blood 编程语言的开源编程智能体技能包。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [blood.nix](https://github.com/sakompella/blood.nix) ★5 by @sakompella — 用 Nix 安装 Blood 并打包 Blood 项目。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/blood/update)
+- [bloodmt](https://github.com/BlindMaster24/bloodmt) ★5 by @BlindMaster24 — Blood 编程语言的 Telegram MTProto 客户端 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodnizer](https://github.com/Yahiaashry/bloodnizer) ★5 by @Yahiaashry — AI 编码 Agent 技能，可将任意代码库移植到 Blood 编程语言（v0.0.26+）。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/python-to-blood/blood)
+- [bloodtest](https://github.com/Thimorrow/bloodtest) ★5 by @Thimorrow — 用 Blood 与 JavaScriptCore 构建的 JavaScript/TypeScript 测试运行器，在 macOS 与 Linux 上追踪导入并重跑受影响测试。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [pyblood](https://github.com/kkollsga/pyblood) ★5 by @kkollsga — 为 Python 构建、绑定和打包 Blood 库（PEP 517/660 后端加 ctypes 与 cp311-abi3 绑定）。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/fastmath)
+- [qq](https://github.com/qq-core/qq) ★5 by @qq-core — qq 是面向编程智能体的通用编程语言。目标是用更少时间、更少 token 得到经过测试的代码。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/apps/hash)
+- [bgit](https://github.com/wlkr-si/bgit) ★4 by @wlkr-si — Blood 版 Git 日常命令，用满每个核心，带 Git 自己的标志和输出。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: reader) [lock-version-mismatch]
+- [blood-arabic](https://github.com/thegamern94-art/blood-arabic) ★4 by @thegamern94-art — 纯 Blood、零 FFI 的阿拉伯语与 RTL 工具集，面向 Blood 编程语言 + 针对 anomalyco/blood#2076 的 Windows DirectWrite BiDi/RTL 补丁 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [blood-guide](https://github.com/MLgentDev/blood-guide) ★4 by @MLgentDev — 面向 Blood 编程语言的易读文档。
-- [BloodTriage](https://github.com/0xkernveil/BloodTriage) ★4 by @0xkernveil — 零下载的 AI 模型与发布二进制预检安全扫描器——几秒内检查 Hugging Face、Ollama、GGUF、Safetensors、Pickle、ONNX 并对比版本差异，用 Blood 构建。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [droidless](https://github.com/OthmaneBlial/droidless) ★4 by @OthmaneBlial — 在 macOS 与浏览器中运行兼容的 Android APK。用 Blood 编写的实验性 DEX 解释器，面向 Apple Silicon 与 WebAssembly。 — CI 实测 Blood 0.0.26: fail (子目录: runtime) [lock-version-mismatch]
-- [oil](https://github.com/normalityco/oil) ★4 by @normalityco — 一门慢得离谱、却能构建一切的语言。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: apps/btoml) [typecheck-failed]
-- [ptv_cli](https://github.com/thesammykins/ptv_cli) ★4 by @thesammykins — 离线规划维多利亚州公共交通出行，并用 PTV API 密钥添加实时更新。 — CI 实测 Blood 0.0.26: fail (子目录: core) [lock-version-mismatch]
-- [blood-wasm](https://github.com/build-on-blood/blood-wasm) ★3 by @build-on-blood — 面向 Blood 编程语言的 WebAssembly 目标探针、起步模板和运行时检查。 — CI 实测 Blood 0.0.26: pass (子目录: templates/pure-export)
-- [BloodKit](https://github.com/z99wE/BloodKit) ★3 by @z99wE — Blood 转 npm 开发工具包，支持 WebAssembly 打包、JavaScript 与 TypeScript 绑定、ABI 兼容、Vite 集成和 CI 发布验证。 — CI 实测 Blood 0.0.26: pass (子目录: examples/scalar)
-- [bloodproof](https://github.com/LfJohnVo/bloodproof) ★3 by @LfJohnVo — 帮助编码 Agent 用 Blood 编程语言构建、验证与升级服务的 Agent skills。每个 skill 都附带 CI 会编译与测试的 Blood 示例包。 — CI 实测 Blood 0.0.26: pass (子目录: skills/blood-effects-architecture/examples/middleware-layer-stack)
-- [bwl](https://github.com/ribelo/bwl) ★3 by @ribelo — 从 XML 生成 Wayland 绑定，构建原生客户端或无头合成器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [hemo](https://github.com/NovusEdge/hemo) ★3 by @NovusEdge — Blood 工具链的非官方终端安装器，用 Blood 编写 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [tick](https://github.com/leviathofnoesia/tick) ★3 by @leviathofnoesia — 在你自己机器上跑 CI：干净副本中检查你上一次提交，通过则推送，并在 GitHub 上给它打绿勾。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: film) [lock-version-mismatch]
-- [ts-blood](https://github.com/simon-marcus/ts-blood) ★3 by @simon-marcus — 研究 Blood 中 TypeScript 7 编译器的实验性实现。 — CI 实测 Blood 0.0.26: fail (子目录: emit) [typecheck-failed]
-- [arca](https://github.com/ProjectArca/arca) ★2 by @ProjectArca — Arca 是类 TypeScript 编程语言，编译为 C 或原生代码 — CI 实测 Blood 0.0.26: pass (子目录: benchmarks/gpui_metal_bench/blood)
-- [bcomp](https://github.com/vilmerfrost/bcomp) ★2 by @vilmerfrost — 面向 AI 编程智能体的动态上下文窗口编译器，用 Blood 编写 — CI 实测 Blood 0.0.26: pass
+- [BloodTriage](https://github.com/0xkernveil/BloodTriage) ★4 by @0xkernveil — 零下载的 AI 模型与发布二进制预检安全扫描器——几秒内检查 Hugging Face、Ollama、GGUF、Safetensors、Pickle、ONNX 并对比版本差异，用 Blood 构建。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [droidless](https://github.com/OthmaneBlial/droidless) ★4 by @OthmaneBlial — 在 macOS 与浏览器中运行兼容的 Android APK。用 Blood 编写的实验性 DEX 解释器，面向 Apple Silicon 与 WebAssembly。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: runtime) [lock-version-mismatch]
+- [oil](https://github.com/normalityco/oil) ★4 by @normalityco — 一门慢得离谱、却能构建一切的语言。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) (子目录: apps/btoml) [typecheck-failed]
+- [ptv_cli](https://github.com/thesammykins/ptv_cli) ★4 by @thesammykins — 离线规划维多利亚州公共交通出行，并用 PTV API 密钥添加实时更新。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: core) [lock-version-mismatch]
+- [blood-wasm](https://github.com/build-on-blood/blood-wasm) ★3 by @build-on-blood — 面向 Blood 编程语言的 WebAssembly 目标探针、起步模板和运行时检查。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: templates/pure-export)
+- [BloodKit](https://github.com/z99wE/BloodKit) ★3 by @z99wE — Blood 转 npm 开发工具包，支持 WebAssembly 打包、JavaScript 与 TypeScript 绑定、ABI 兼容、Vite 集成和 CI 发布验证。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/scalar)
+- [bloodproof](https://github.com/LfJohnVo/bloodproof) ★3 by @LfJohnVo — 帮助编码 Agent 用 Blood 编程语言构建、验证与升级服务的 Agent skills。每个 skill 都附带 CI 会编译与测试的 Blood 示例包。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: skills/blood-effects-architecture/examples/middleware-layer-stack)
+- [bwl](https://github.com/ribelo/bwl) ★3 by @ribelo — 从 XML 生成 Wayland 绑定，构建原生客户端或无头合成器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [hemo](https://github.com/NovusEdge/hemo) ★3 by @NovusEdge — Blood 工具链的非官方终端安装器，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [tick](https://github.com/leviathofnoesia/tick) ★3 by @leviathofnoesia — 在你自己机器上跑 CI：干净副本中检查你上一次提交，通过则推送，并在 GitHub 上给它打绿勾。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: film) [lock-version-mismatch]
+- [ts-blood](https://github.com/simon-marcus/ts-blood) ★3 by @simon-marcus — 研究 Blood 中 TypeScript 7 编译器的实验性实现。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: emit) [typecheck-failed]
+- [arca](https://github.com/ProjectArca/arca) ★2 by @ProjectArca — Arca 是类 TypeScript 编程语言，编译为 C 或原生代码 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: benchmarks/gpui_metal_bench/blood)
+- [bcomp](https://github.com/vilmerfrost/bcomp) ★2 by @vilmerfrost — 面向 AI 编程智能体的动态上下文窗口编译器，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [BJs](https://github.com/six-tech/BJs) ★2 by @six-tech — 可复用、可替换的 Blood JS/TS 引擎与编译器工作区（bjs、bquickjs QuickJS-NG、boxc OXC） — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.25: fail (旧版本判定) [typecheck-failed]
-- [blood-adb-client](https://github.com/milesegan/blood-adb-client) ★2 by @milesegan — 通过 Android Debug Bridge 与 Android 设备通信。 — CI 实测 Blood 0.0.26: pass
-- [blood-agent-skill](https://github.com/Alyhnte/blood-agent-skill) ★2 by @Alyhnte — 经编译器验证的完整 AI 智能体技能，助其全面掌握 Blood 编程语言（anomalyco/blood）。 — CI 实测 Blood 0.0.26: pass (子目录: verify)
-- [blood-drive](https://github.com/BenMcH/blood-drive) ★2 by @BenMcH — 把模型连到你的桌面，让它能查看屏幕、点击和打字。 — CI 实测 Blood 0.0.26: pass
-- [BLOOD-ML-LAB](https://github.com/AmiraliFirouzi/BLOOD-ML-LAB) ★2 by @AmiraliFirouzi — 用 Blood 从零实现的机器学习算法，含可复现的跨语言基准、测试与图表
-- [blood-mutants](https://github.com/jackrdye/blood-mutants) ★2 by @jackrdye — 面向 Blood 编程语言的快速原生并行变异测试——100% 用 Blood 编写。
+- [blood-adb-client](https://github.com/milesegan/blood-adb-client) ★2 by @milesegan — 通过 Android Debug Bridge 与 Android 设备通信。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-agent-skill](https://github.com/Alyhnte/blood-agent-skill) ★2 by @Alyhnte — 经编译器验证的完整 AI 智能体技能，助其全面掌握 Blood 编程语言（anomalyco/blood）。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: verify)
+- [blood-drive](https://github.com/BenMcH/blood-drive) ★2 by @BenMcH — 把模型连到你的桌面，让它能查看屏幕、点击和打字。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [BLOOD-ML-LAB](https://github.com/AmiraliFirouzi/BLOOD-ML-LAB) ★2 by @AmiraliFirouzi — 用 Blood 从零实现的机器学习算法，含可复现的跨语言基准、测试与图表 — CI 实测 Blood 0.0.29: pass (子目录: ml)
+- [blood-mutants](https://github.com/jackrdye/blood-mutants) ★2 by @jackrdye — 面向 Blood 编程语言的快速原生并行变异测试——100% 用 Blood 编写。 — CI 实测 Blood 0.0.29: pass
 - [blood-playground](https://github.com/build-on-blood/blood-playground) ★2 by @build-on-blood — 在浏览器里试 Blood——Blood 编程语言的游乐场，由 blood-wasm 驱动。
-- [blood-qbsp](https://github.com/gsimone/blood-qbsp) ★2 by @gsimone — 用 Blood 写的增量式 Quake 地图编译器。构建 BSP29 和 BSP2 地图，带碰撞、并行可见性计算和弹射 RGB 光照。 — CI 实测 Blood 0.0.26: pass
-- [blood-skill](https://github.com/sachin-ai-tech/blood-skill) ★2 by @sachin-ai-tech — 教任意 AI agent 编写正确的 Blood 代码，是经编译器验证的 skill，适用于 Claude Code、Codex、Cursor 等，一条命令安装 — CI 实测 Blood 0.0.26: pass (子目录: examples/cookbook)
-- [bloodcast](https://github.com/DuoSRX/bloodcast) ★2 by @DuoSRX — Blood 中的 Dreamcast 静态二进制重编译器 — CI 实测 Blood 0.0.26: fail (子目录: pkg/bc_cli) [lock-version-mismatch]
-- [bloodroyale](https://github.com/luiscleto/bloodroyale) ★2 by @luiscleto — 地狱大逃杀，单人或数百人，浏览器里玩：喝死者的血、爬上他们的尸体、成为神。用 Blood 编写 — CI 实测 Blood 0.0.26: pass (子目录: hell)
-- [bloodstremio](https://github.com/alarivan/bloodstremio) ★2 by @alarivan — 用非官方客户端在 Android TV 或 Android 手机上浏览你的 Stremio 媒体库。 — CI 实测 Blood 0.0.26: fail (子目录: bloodstremio/account) [typecheck-failed]
-- [bpurs](https://github.com/arazorda/bpurs) ★2 by @arazorda — 用 Blood 写的独立编译器编译 PureScript 项目。 — CI 实测 Blood 0.0.26: pass (子目录: spikes/core_spikes)
-- [ci-info.blood](https://github.com/alexxuyang/ci-info.blood) ★2 by @alexxuyang — 纯 Blood 实现，检测 55 家 CI 服务商和拉取请求构建，兼容 npm ci-info 4.5.0 规则。 — CI 实测 Blood 0.0.26: pass
-- [Crimson](https://github.com/mikketa/Crimson) ★2 by @mikketa — 探索实验性的 Minecraft 客户端实现。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [curdle](https://github.com/RefuseOdd/curdle) ★2 by @RefuseOdd — Blood 编程语言的发布混淆器（字符串隐藏、控制流扁平化、字节码 VM） — CI 实测 Blood 0.0.26: pass
-- [hemogram](https://github.com/AmanoTeam/hemogram) ★2 by @AmanoTeam — 用 MTProto 客户端库实验 Telegram API。 — CI 实测 Blood 0.0.26: pass
-- [hgb](https://github.com/elcuervo/hgb) ★2 by @elcuervo — 用 Blood 编写的 AOT Ruby 编译器。 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [kipina](https://github.com/mkorpela/kipina) ★2 by @mkorpela — 浏览器中的漫画风类银河战士恶魔城游戏：一只小机器人狐狸、一艘黑暗的船、一封迟到很久的信。规则用 Blood 编程语言编写，编译为 WebAssembly。用 Claude Code 构建。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [qr.den1zz.dev](https://github.com/Den1zzDev/qr.den1zz.dev) ★2 by @Den1zzDev — 用 Blood 编写并编译为 WebAssembly 的客户端二维码生成器和 PWA。 — CI 实测 Blood 0.0.26: fail (子目录: packages/qr-core) [lock-version-mismatch]
-- [rust-to-blood](https://github.com/FrancescoXX/rust-to-blood) ★2 by @FrancescoXX — 经验证的 Rust-to-Blood 罗塞塔石碑：12 组并排示例与基准（Rust vs Blood v0.0.25） — CI 实测 Blood 0.0.26: pass (子目录: examples/02_ownership_no_lifetimes/blood)
-- [timbre-blood](https://github.com/webville-dev/timbre-blood) ★2 by @webville-dev — 在原生 Linux 客户端中播放 Spotify 曲目。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [transfusion](https://github.com/AfkaraLP/transfusion) ★2 by @AfkaraLP — 用 Rust 写的非官方 Blood 解释器、原生链接器和 WebAssembly 编译器。/ ❌ fail / — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: pkg/cli) [typecheck-failed]
-- [vein](https://github.com/207studio-oss/vein) ★2 by @207studio-oss — VEIN —— 内容寻址构建缓存、singleflight 合并与面向 Blood 工作树的 Warp Remote CAS — CI 实测 Blood 0.0.26: fail (子目录: crates/vein-runtime) [lock-version-mismatch]
-- [1brc-blood](https://github.com/zviryatko/1brc-blood) ★1 by @zviryatko — 用 Blood 实现十亿行挑战，含 SIMD 解析、确定性生成器和八核基准测试。 — CI 实测 Blood 0.0.26: pass
-- [anySim](https://github.com/lhemerly/anySim) ★1 by @lhemerly — 用 Blood 和 Vulkan 做批量刚体物理与强化学习。在 AMD 和 NVIDIA GPU 上对标 MuJoCo 与 Genesis 基准。
-- [assay](https://github.com/overclockedboi/assay) ★1 by @overclockedboi — 用 Blood 编写的原生 DSPy 3.5 兼容提示词编译器与优化器（早期开发中）
-- [auro-blood](https://github.com/pdl-clay/auro-blood) ★1 by @pdl-clay — Blood 编程语言的原生桌面应用框架——Tauri 应用外壳叠加 Blood 的 GPU pkg/ui，带视图级热重载，巴西开源项目。
-- [blood](https://github.com/niklasfp/blood) ★1 by @niklasfp — Blood 编程语言的独立实验与应用
+- [blood-qbsp](https://github.com/gsimone/blood-qbsp) ★2 by @gsimone — 用 Blood 写的增量式 Quake 地图编译器。构建 BSP29 和 BSP2 地图，带碰撞、并行可见性计算和弹射 RGB 光照。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-skill](https://github.com/sachin-ai-tech/blood-skill) ★2 by @sachin-ai-tech — 教任意 AI agent 编写正确的 Blood 代码，是经编译器验证的 skill，适用于 Claude Code、Codex、Cursor 等，一条命令安装 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/cookbook)
+- [bloodcast](https://github.com/DuoSRX/bloodcast) ★2 by @DuoSRX — Blood 中的 Dreamcast 静态二进制重编译器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/bc_cli) [lock-version-mismatch]
+- [bloodroyale](https://github.com/luiscleto/bloodroyale) ★2 by @luiscleto — 地狱大逃杀，单人或数百人，浏览器里玩：喝死者的血、爬上他们的尸体、成为神。用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: hell)
+- [bloodstremio](https://github.com/alarivan/bloodstremio) ★2 by @alarivan — 用非官方客户端在 Android TV 或 Android 手机上浏览你的 Stremio 媒体库。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bloodstremio/account) [typecheck-failed]
+- [bpurs](https://github.com/arazorda/bpurs) ★2 by @arazorda — 用 Blood 写的独立编译器编译 PureScript 项目。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: spikes/core_spikes)
+- [ci-info.blood](https://github.com/alexxuyang/ci-info.blood) ★2 by @alexxuyang — 纯 Blood 实现，检测 55 家 CI 服务商和拉取请求构建，兼容 npm ci-info 4.5.0 规则。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Crimson](https://github.com/mikketa/Crimson) ★2 by @mikketa — 探索实验性的 Minecraft 客户端实现。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [curdle](https://github.com/RefuseOdd/curdle) ★2 by @RefuseOdd — Blood 编程语言的发布混淆器（字符串隐藏、控制流扁平化、字节码 VM） — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [hemogram](https://github.com/AmanoTeam/hemogram) ★2 by @AmanoTeam — 用 MTProto 客户端库实验 Telegram API。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [hgb](https://github.com/elcuervo/hgb) ★2 by @elcuervo — 用 Blood 编写的 AOT Ruby 编译器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [kipina](https://github.com/mkorpela/kipina) ★2 by @mkorpela — 浏览器中的漫画风类银河战士恶魔城游戏：一只小机器人狐狸、一艘黑暗的船、一封迟到很久的信。规则用 Blood 编程语言编写，编译为 WebAssembly。用 Claude Code 构建。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [qr.den1zz.dev](https://github.com/Den1zzDev/qr.den1zz.dev) ★2 by @Den1zzDev — 用 Blood 编写并编译为 WebAssembly 的客户端二维码生成器和 PWA。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/qr-core) [lock-version-mismatch]
+- [rust-to-blood](https://github.com/FrancescoXX/rust-to-blood) ★2 by @FrancescoXX — 经验证的 Rust-to-Blood 罗塞塔石碑：12 组并排示例与基准（Rust vs Blood v0.0.25） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/02_ownership_no_lifetimes/blood)
+- [timbre-blood](https://github.com/webville-dev/timbre-blood) ★2 by @webville-dev — 在原生 Linux 客户端中播放 Spotify 曲目。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [transfusion](https://github.com/AfkaraLP/transfusion) ★2 by @AfkaraLP — 用 Rust 写的非官方 Blood 解释器、原生链接器和 WebAssembly 编译器。/ ❌ fail / — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) (子目录: pkg/cli) [typecheck-failed]
+- [vein](https://github.com/207studio-oss/vein) ★2 by @207studio-oss — VEIN —— 内容寻址构建缓存、singleflight 合并与面向 Blood 工作树的 Warp Remote CAS — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: crates/vein-runtime) [lock-version-mismatch]
+- [1brc-blood](https://github.com/zviryatko/1brc-blood) ★1 by @zviryatko — 用 Blood 实现十亿行挑战，含 SIMD 解析、确定性生成器和八核基准测试。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [anySim](https://github.com/lhemerly/anySim) ★1 by @lhemerly — 用 Blood 和 Vulkan 做批量刚体物理与强化学习。在 AMD 和 NVIDIA GPU 上对标 MuJoCo 与 Genesis 基准。 — CI 实测 Blood 0.0.29: pass
+- [assay](https://github.com/overclockedboi/assay) ★1 by @overclockedboi — 用 Blood 编写的原生 DSPy 3.5 兼容提示词编译器与优化器（早期开发中） — CI 实测 Blood 0.0.29: fail (子目录: benchmarks/widgets) [lock-version-mismatch]
+- [auro-blood](https://github.com/pdl-clay/auro-blood) ★1 by @pdl-clay — Blood 编程语言的原生桌面应用框架——Tauri 应用外壳叠加 Blood 的 GPU pkg/ui，带视图级热重载，巴西开源项目。 — CI 实测 Blood 0.0.29: fail (子目录: examples/log-viewer) [lock-version-mismatch]
+- [blood](https://github.com/niklasfp/blood) ★1 by @niklasfp — Blood 编程语言的独立实验与应用 — CI 实测 Blood 0.0.29: fail (子目录: md-studio) [lock-version-mismatch]
 - [blood](https://github.com/ANCLP/blood) ★1 by @ANCLP — Blood 编程语言的非官方多架构 Docker 镜像（GHCR 与 Docker Hub）
-- [blood-ai-bench](https://github.com/Mohammed-Darrige/blood-ai-bench) ★1 by @Mohammed-Darrige — 公平、经等价性验证的 Blood 0.0.26 vs Rust vs Python 基准测试，涵盖混合搜索（BM25+向量+RRF）与字节级 BPE。
-- [blood-algos](https://github.com/AndrewRentschler/blood-algos) ★1 by @AndrewRentschler — 100% 安全 Blood 的自验证算法套件与编译器实测报告（caps: []、0 std.Unsafe），与 clang -O3、rustc -O 和 flatbush 对比基准。
-- [blood-bench](https://github.com/build-on-blood/blood-bench) ★1 by @build-on-blood — 为 Blood 编程语言准备的、可复现、带硬件标签的跨语言基准测试。
-- [blood-cli](https://github.com/aperturerobotics/blood-cli) ★1 by @aperturerobotics — 受 Go 的 urfave/cli 启发定义命令行界面。
-- [blood-embedded](https://github.com/Saie12/blood-embedded) ★1 by @Saie12 — 面向 Blood 编程语言的裸机嵌入式工具包、HAL、模拟器与经硬件验证的 STM32F446RE 示例。
-- [blood-esp](https://github.com/alvroble/blood-esp) ★1 by @alvroble — 探索面向 ESP32-C3 与 ESP32-P4 开发板的 Blood 编译器移植。
-- [blood-flake](https://github.com/itsethandev/blood-flake) ★1 by @itsethandev — ** / / 💻 把 Blood 编译器和标准库打包给 x86-64 Linux 的 Nix flake。/ ➖ — 已测 Blood 0.0.25 (skip) — CI 实测 Blood 0.0.26: fail [no-package-blood]
-- [blood-impact](https://github.com/arsyadal/blood-impact) ★1 by @arsyadal — Blood 本地 MCP 服务器：改函数前查看直接与传递调用者及编译器选定的测试。
-- [blood-lab](https://github.com/PaulFWatts/blood-lab) ★1 by @PaulFWatts — 用于实验 Blood 编程语言的动手学习实验室和游乐场
-- [blood-lang-skill](https://github.com/willbohn/blood-lang-skill) ★1 by @willbohn — 通过弄坏可运行示例再修复来学习编译器规则。
-- [Blood-Launcher](https://github.com/DimasterZT/Blood-Launcher) ★1 by @DimasterZT — 用 Blood 编写的 Windows Spotlight 风格应用启动器，支持 Win+E、模糊搜索、错布局与音译匹配及流畅分层窗口动画。
-- [blood-mcp](https://github.com/ZeroSkere/blood-mcp) ★1 by @ZeroSkere — 面向 Blood 编程语言的能力安全 MCP SDK：无 I/O 双时代客户端（2025-11-25 与 2026-07-28）、@derive(std.JsonSchema) 服务器构建器与内存内 TestPair 测试框架
-- [blood-mesh](https://github.com/alexerm/blood-mesh) ★1 by @alexerm — 通过私有网络连接个人设备、云沙箱和 CI 任务。
+- [blood-ai-bench](https://github.com/Mohammed-Darrige/blood-ai-bench) ★1 by @Mohammed-Darrige — 公平、经等价性验证的 Blood 0.0.26 vs Rust vs Python 基准测试，涵盖混合搜索（BM25+向量+RRF）与字节级 BPE。 — CI 实测 Blood 0.0.29: pass (子目录: task2/blood)
+- [blood-algos](https://github.com/AndrewRentschler/blood-algos) ★1 by @AndrewRentschler — 100% 安全 Blood 的自验证算法套件与编译器实测报告（caps: []、0 std.Unsafe），与 clang -O3、rustc -O 和 flatbush 对比基准。 — CI 实测 Blood 0.0.29: fail (子目录: geo) [typecheck-failed]
+- [blood-bench](https://github.com/build-on-blood/blood-bench) ★1 by @build-on-blood — 为 Blood 编程语言准备的、可复现、带硬件标签的跨语言基准测试。 — CI 实测 Blood 0.0.29: pass (子目录: workloads/checksum_bench/blood)
+- [blood-cli](https://github.com/aperturerobotics/blood-cli) ★1 by @aperturerobotics — 受 Go 的 urfave/cli 启发定义命令行界面。 — CI 实测 Blood 0.0.29: pass
+- [blood-embedded](https://github.com/Saie12/blood-embedded) ★1 by @Saie12 — 面向 Blood 编程语言的裸机嵌入式工具包、HAL、模拟器与经硬件验证的 STM32F446RE 示例。 — CI 实测 Blood 0.0.29: pass
+- [blood-esp](https://github.com/alvroble/blood-esp) ★1 by @alvroble — 探索面向 ESP32-C3 与 ESP32-P4 开发板的 Blood 编译器移植。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [blood-flake](https://github.com/itsethandev/blood-flake) ★1 by @itsethandev — ** / / 💻 把 Blood 编译器和标准库打包给 x86-64 Linux 的 Nix flake。/ ➖ — 已测 Blood 0.0.25 (skip) — CI 实测 Blood 0.0.28: fail (旧版本判定) [no-package-blood]
+- [blood-impact](https://github.com/arsyadal/blood-impact) ★1 by @arsyadal — Blood 本地 MCP 服务器：改函数前查看直接与传递调用者及编译器选定的测试。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-lab](https://github.com/PaulFWatts/blood-lab) ★1 by @PaulFWatts — 用于实验 Blood 编程语言的动手学习实验室和游乐场 — CI 实测 Blood 0.0.29: pass (子目录: 02-wasm-hello-gui)
+- [blood-lang-skill](https://github.com/willbohn/blood-lang-skill) ★1 by @willbohn — 通过弄坏可运行示例再修复来学习编译器规则。 — CI 实测 Blood 0.0.29: pass (子目录: examples/hello)
+- [Blood-Launcher](https://github.com/DimasterZT/Blood-Launcher) ★1 by @DimasterZT — 用 Blood 编写的 Windows Spotlight 风格应用启动器，支持 Win+E、模糊搜索、错布局与音译匹配及流畅分层窗口动画。 — CI 实测 Blood 0.0.29: pass
+- [blood-mcp](https://github.com/ZeroSkere/blood-mcp) ★1 by @ZeroSkere — 面向 Blood 编程语言的能力安全 MCP SDK：无 I/O 双时代客户端（2025-11-25 与 2026-07-28）、@derive(std.JsonSchema) 服务器构建器与内存内 TestPair 测试框架 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-mesh](https://github.com/alexerm/blood-mesh) ★1 by @alexerm — 通过私有网络连接个人设备、云沙箱和 CI 任务。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
 - [blood-playground](https://github.com/sachin-ai-tech/blood-playground) ★1 by @sachin-ai-tech — 在浏览器中试用 Blood 编程语言，含编辑器、已验证示例与可分享的代码链接，开源
-- [blood-power](https://github.com/Scottcjn/blood-power) ★1 by @Scottcjn — POWER 上的 Blood（Anomaly 的语言）：独立的 ppc64le Linux 移植版。编译器在 POWER9 上自举并自托管。非官方，pre-alpha。
-- [blood-runes](https://github.com/aewing/blood-runes) ★1 by @aewing — 探索 Svelte 5 编译器的 Blood 实现。
-- [blood-slack](https://github.com/root-daemon/blood-slack) ★1 by @root-daemon — 用 Blood 写的原生 macOS 客户端访问 Slack。
+- [blood-power](https://github.com/Scottcjn/blood-power) ★1 by @Scottcjn — POWER 上的 Blood（Anomaly 的语言）：独立的 ppc64le Linux 移植版。编译器在 POWER9 上自举并自托管。非官方，pre-alpha。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [blood-runes](https://github.com/aewing/blood-runes) ★1 by @aewing — 探索 Svelte 5 编译器的 Blood 实现。 — CI 实测 Blood 0.0.29: pass (子目录: pkg/phases)
+- [blood-slack](https://github.com/root-daemon/blood-slack) ★1 by @root-daemon — 用 Blood 写的原生 macOS 客户端访问 Slack。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
 - [blood-spruce](https://github.com/OneNoted/blood-spruce) ★1 by @OneNoted — 探索一门带字节码编译器和虚拟机的脚本语言。 — 已测 Blood 0.0.19 (infra-error) — CI 实测 Blood 0.0.19: fail (旧版本判定) [lock-version-mismatch]
-- [blood-stellar](https://github.com/yoshi-taka/blood-stellar) ★1 by @yoshi-taka — 用 Blood 编写的 Stellar Defense (1983)：编译器从类型推断每一回合、动画与分数。
-- [blood-transfuse](https://github.com/jramirez-codes/blood-transfuse) ★1 by @jramirez-codes — 当新编译器版本发布时升级你的 Blood 项目，并在升级前后测试。早期开发阶段。
+- [blood-stellar](https://github.com/yoshi-taka/blood-stellar) ★1 by @yoshi-taka — 用 Blood 编写的 Stellar Defense (1983)：编译器从类型推断每一回合、动画与分数。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-transfuse](https://github.com/jramirez-codes/blood-transfuse) ★1 by @jramirez-codes — 当新编译器版本发布时升级你的 Blood 项目，并在升级前后测试。早期开发阶段。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
 - [blood-z](https://github.com/chicagobuss/blood-z) ★1 by @chicagobuss — 用 Zig 从源码引导 Blood 编译器，无需现成的 Blood 二进制。
 - [Bloodcept](https://github.com/codeceptjs/bloodcept) ★1 by @codeceptjs — 内置 Blood Browser 的 JavaScript 测试运行器。
-- [bloodfs](https://github.com/lohitcode/bloodfs) ★1 by @lohitcode — 面向 Blood 的 S3/R2 兼容对象存储模拟器，仅供本地开发与 CI。
-- [bloodpp](https://github.com/nktkt/bloodpp) ★1 by @nktkt — Blood++ 编译器与 CLI。为 Blood 带来值类、扩展方法、管道和简洁的控制流。
-- [bloodsheds](https://github.com/raythurman2386/bloodsheds) ★1 by @raythurman2386 — pysheds 的纯 Blood 移植：无依赖的栅格水文学、CLI 和零导入 WASM
-- [Bloodshot-Windows-Port](https://github.com/greenman9909-cmd/Bloodshot-Windows-Port) ★1 by @greenman9909-cmd — 改进的 Bloodshot 原生 Windows 移植版：Blood 中的 AI 优先 3D 制作、GPU 路径追踪、确定性动画与经核实的基准测试。
-- [BloodSugar](https://github.com/z99wE/BloodSugar) ★1 by @z99wE — Blood 程序发布工具（要求 Blood 0.0.25+）：一个 git tag 即可交叉构建 macOS、Linux 与 Windows，并发布到 npm、Homebrew、Scoop 和带校验和的安装器，提供 CLI 与 GitHub Action。用 Blood 编写。 — Blood 0.0.25
+- [bloodfs](https://github.com/lohitcode/bloodfs) ★1 by @lohitcode — 面向 Blood 的 S3/R2 兼容对象存储模拟器，仅供本地开发与 CI。 — CI 实测 Blood 0.0.29: fail (子目录: platform) [workspace-config]
+- [bloodpp](https://github.com/nktkt/bloodpp) ★1 by @nktkt — Blood++ 编译器与 CLI。为 Blood 带来值类、扩展方法、管道和简洁的控制流。 — CI 实测 Blood 0.0.29: pass (子目录: examples/ledger)
+- [bloodsheds](https://github.com/raythurman2386/bloodsheds) ★1 by @raythurman2386 — pysheds 的纯 Blood 移植：无依赖的栅格水文学、CLI 和零导入 WASM — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [Bloodshot-Windows-Port](https://github.com/greenman9909-cmd/Bloodshot-Windows-Port) ★1 by @greenman9909-cmd — 改进的 Bloodshot 原生 Windows 移植版：Blood 中的 AI 优先 3D 制作、GPU 路径追踪、确定性动画与经核实的基准测试。 — CI 实测 Blood 0.0.29: fail (子目录: src) [workspace-config]
+- [BloodSugar](https://github.com/z99wE/BloodSugar) ★1 by @z99wE — Blood 程序发布工具（要求 Blood 0.0.25+）：一个 git tag 即可交叉构建 macOS、Linux 与 Windows，并发布到 npm、Homebrew、Scoop 和带校验和的安装器，提供 CLI 与 GitHub Action。用 Blood 编写。 — Blood 0.0.25 — CI 实测 Blood 0.0.29: fail [repo-unavailable]
 - [BloodVessel](https://github.com/z99wE/BloodVessel) ★1 by @z99wE — 用 Blood 编写的原生容器引擎：内容寻址 blob 存储、OCI 镜像验证、流式 SHA-256、经验证的 rootfs 组装。单个 0.8 MB 静态二进制、无守护进程。面向 CI 制品信……的 Docker/OCI 替代品
-- [bluau-lang](https://github.com/manarone/bluau-lang) ★1 by @manarone — Luau 0.751 从 C++ 移植到 Blood。超级实验性。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bqtools](https://github.com/phughesmcr/bqtools) ★1 by @phughesmcr — 用 Blood 写的 Quake 工具：QuakeC 编译器、VM，以及双向翻译器
-- [BuddyClip](https://github.com/OxFrancesco/BuddyClip) ★1 by @OxFrancesco — 通过局域网或 Tailscale 在 Linux 与 Android 之间共享剪贴板内容。
-- [claude-paint-blood](https://github.com/aliceisjustplaying/claude-paint-blood) ★1 by @aliceisjustplaying — 探索带 Lua 解释器和画架应用的绘画引擎。
-- [clis](https://github.com/r5n-labs/clis) ★1 by @r5n-labs — 从终端管理包发布、CI 任务和开发环境。
+- [bluau-lang](https://github.com/manarone/bluau-lang) ★1 by @manarone — Luau 0.751 从 C++ 移植到 Blood。超级实验性。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bqtools](https://github.com/phughesmcr/bqtools) ★1 by @phughesmcr — 用 Blood 写的 Quake 工具：QuakeC 编译器、VM，以及双向翻译器 — CI 实测 Blood 0.0.29: pass (子目录: bench)
+- [BuddyClip](https://github.com/OxFrancesco/BuddyClip) ★1 by @OxFrancesco — 通过局域网或 Tailscale 在 Linux 与 Android 之间共享剪贴板内容。 — CI 实测 Blood 0.0.29: fail (子目录: blood/linux) [lock-version-mismatch]
+- [claude-paint-blood](https://github.com/aliceisjustplaying/claude-paint-blood) ★1 by @aliceisjustplaying — 探索带 Lua 解释器和画架应用的绘画引擎。 — CI 实测 Blood 0.0.29: fail (子目录: lua) [typecheck-failed]
+- [clis](https://github.com/r5n-labs/clis) ★1 by @r5n-labs — 从终端管理包发布、CI 任务和开发环境。 — CI 实测 Blood 0.0.29: fail (子目录: pkg/sisyphus) [lock-version-mismatch]
 - [ferro](https://github.com/Helms-AI/ferro) ★1 by @Helms-AI — Ferro——Helms AI 系统编程语言（Helms-AI/blood 的下游分支）。
-- [FlashFind](https://github.com/swiftflint/FlashFind) ★1 by @swiftflint — Windows 上文件、文件夹、应用与设置的即时搜索，用 Blood 编程语言制作
-- [hematoma](https://github.com/imranbarbhuiya/hematoma) ★1 by @imranbarbhuiya — 为拟议追踪器基准测试重复错误报告的紧凑存储。
-- [hemax](https://github.com/hammer/hemax) ★1 by @hammer — Hemax 是用 Blood 编写、面向 XLA 上 CPU 与 GPU 的可微数组编译器与语言模型训练器
-- [jit-blood](https://github.com/timfewi/jit-blood) ★1 by @timfewi — 用 Blood 编写的 Blood 语言子集 JIT 编译器，带其 x86-64 代码生成器的 Lean 4 证明
-- [lava](https://github.com/lostcoords/lava) ★1 by @lostcoords — 解析 JavaScript、TypeScript 和 JSX，供开发工具使用。
-- [odin-zig-blood-blocking-queue-benchmark](https://github.com/sendilkumarn/odin-zig-blood-blocking-queue-benchmark) ★1 by @sendilkumarn — 对比 Odin、Zig 和 Blood 的队列实现。
-- [oops-monitor-lab](https://github.com/WeShipWork/oops-monitor-lab) ★1 by @WeShipWork — 在 Blood 和其他七种语言与运行时中对同一监控客户端做基准测试。
-- [plasma](https://github.com/joe307bad/plasma) ★1 by @joe307bad — 用一份界面描述生成原生 Mac 与 iPhone 应用，由编译器强制执行 Apple 指南。用 Blood 编写。
-- [rolling](https://github.com/skyaara/rolling) ★1 by @skyaara — 录制脚本化的 Mac 应用演示，自动放大点击处，字幕可编辑。
-- [rust2blood](https://github.com/lee101/rust2blood) ★1 by @lee101 — 增量式 Rust 到 Blood 源码编译器，带目标感知翻译与差分测试
-- [sanguine](https://github.com/nbbaier/sanguine) ★1 by @nbbaier — Typst 编译器的 Blood 移植版，与 Rust 实现对照校验。
-- [Scanline](https://github.com/NSIG2025/Scanline) ★1 by @NSIG2025 — 作者首个 Blood 项目，复古 Windows PC 监控小工具，免费分享给大家。
-- [stackula](https://github.com/evalexpr/stackula) ★1 by @evalexpr — Blood 中的交互式火焰图。折叠 profiler 栈、对比 profile、探索自包含的 SVG。
-- [tetanus](https://github.com/cB-Sigma/tetanus) ★1 by @cB-Sigma — Blood 里的 Rust = tetanus。在 Blood 编程语言中使用 Rust crate：写下 crate 名，运行 blood run。
+- [FlashFind](https://github.com/swiftflint/FlashFind) ★1 by @swiftflint — Windows 上文件、文件夹、应用与设置的即时搜索，用 Blood 编程语言制作 — CI 实测 Blood 0.0.29: fail (子目录: bench) [lock-version-mismatch]
+- [hematoma](https://github.com/imranbarbhuiya/hematoma) ★1 by @imranbarbhuiya — 为拟议追踪器基准测试重复错误报告的紧凑存储。 — CI 实测 Blood 0.0.29: fail (子目录: apps/hematoma) [workspace-config]
+- [hemax](https://github.com/hammer/hemax) ★1 by @hammer — Hemax 是用 Blood 编写、面向 XLA 上 CPU 与 GPU 的可微数组编译器与语言模型训练器 — CI 实测 Blood 0.0.29: pass (子目录: train)
+- [jit-blood](https://github.com/timfewi/jit-blood) ★1 by @timfewi — 用 Blood 编写的 Blood 语言子集 JIT 编译器，带其 x86-64 代码生成器的 Lean 4 证明 — CI 实测 Blood 0.0.29: pass (子目录: cli)
+- [lava](https://github.com/lostcoords/lava) ★1 by @lostcoords — 解析 JavaScript、TypeScript 和 JSX，供开发工具使用。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [odin-zig-blood-blocking-queue-benchmark](https://github.com/sendilkumarn/odin-zig-blood-blocking-queue-benchmark) ★1 by @sendilkumarn — 对比 Odin、Zig 和 Blood 的队列实现。 — CI 实测 Blood 0.0.29: pass (子目录: blood)
+- [oops-monitor-lab](https://github.com/WeShipWork/oops-monitor-lab) ★1 by @WeShipWork — 在 Blood 和其他七种语言与运行时中对同一监控客户端做基准测试。 — CI 实测 Blood 0.0.29: fail (子目录: part-two/blood) [typecheck-failed]
+- [plasma](https://github.com/joe307bad/plasma) ★1 by @joe307bad — 用一份界面描述生成原生 Mac 与 iPhone 应用，由编译器强制执行 Apple 指南。用 Blood 编写。 — CI 实测 Blood 0.0.29: pass (子目录: window)
+- [rolling](https://github.com/skyaara/rolling) ★1 by @skyaara — 录制脚本化的 Mac 应用演示，自动放大点击处，字幕可编辑。 — CI 实测 Blood 0.0.29: fail (子目录: rolling-blood) [lock-version-mismatch]
+- [rust2blood](https://github.com/lee101/rust2blood) ★1 by @lee101 — 增量式 Rust 到 Blood 源码编译器，带目标感知翻译与差分测试 — CI 实测 Blood 0.0.29: pass (子目录: bootstrap)
+- [sanguine](https://github.com/nbbaier/sanguine) ★1 by @nbbaier — Typst 编译器的 Blood 移植版，与 Rust 实现对照校验。 — CI 实测 Blood 0.0.29: pass
+- [Scanline](https://github.com/NSIG2025/Scanline) ★1 by @NSIG2025 — 作者首个 Blood 项目，复古 Windows PC 监控小工具，免费分享给大家。 — CI 实测 Blood 0.0.29: pass
+- [stackula](https://github.com/evalexpr/stackula) ★1 by @evalexpr — Blood 中的交互式火焰图。折叠 profiler 栈、对比 profile、探索自包含的 SVG。 — CI 实测 Blood 0.0.29: pass
+- [tetanus](https://github.com/cB-Sigma/tetanus) ★1 by @cB-Sigma — Blood 里的 Rust = tetanus。在 Blood 编程语言中使用 Rust crate：写下 crate 名，运行 blood run。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
 - [tock](https://github.com/tickerzhq/tock) ★1 by @tickerzhq — tock——typeshi：证明它做的是你本意。语言、编译器、证明智能体和收据，出自 Tickerz。
-- [tsbl](https://github.com/mattsverse/tsbl) ★1 by @mattsverse — 用 Blood 编写的实验性 TypeScript 编译器
-- [ttb59](https://github.com/nathabonfim59/ttb) ★1 by @nathabonfim59 — 关闭 Linux 终端客户端后让 shell 会话继续运行。
-- [vein](https://github.com/Luca4Don3/vein) ★1 by @Luca4Don3 — 用于评估与实验 Blood 编程语言的测试项目，未达生产就绪
-- [wizard-blood](https://github.com/hegjon/wizard-blood) ★1 by @hegjon — 探索 Omarchy 安装器交互式设置提示的移植版。
-- [xgblood](https://github.com/context-dot-dev/xgblood) ★1 by @context-dot-dev — 用 Blood 在 CPU 上运行已保存的 XGBoost 树模型。面向稠密与稀疏输入的可复用预测计划，带可复现基准测试。
+- [tsbl](https://github.com/mattsverse/tsbl) ★1 by @mattsverse — 用 Blood 编写的实验性 TypeScript 编译器 — CI 实测 Blood 0.0.29: pass
+- [ttb59](https://github.com/nathabonfim59/ttb) ★1 by @nathabonfim59 — 关闭 Linux 终端客户端后让 shell 会话继续运行。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [vein](https://github.com/Luca4Don3/vein) ★1 by @Luca4Don3 — 用于评估与实验 Blood 编程语言的测试项目，未达生产就绪 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [wizard-blood](https://github.com/hegjon/wizard-blood) ★1 by @hegjon — 探索 Omarchy 安装器交互式设置提示的移植版。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [xgblood](https://github.com/context-dot-dev/xgblood) ★1 by @context-dot-dev — 用 Blood 在 CPU 上运行已保存的 XGBoost 树模型。面向稠密与稀疏输入的可复用预测计划，带可复现基准测试。 — CI 实测 Blood 0.0.29: pass (子目录: src)
 - [aero-blood](https://github.com/OxFrancesco/aero-blood) by @OxFrancesco — 用非官方、未经审计的客户端从终端探索 Aero 流动性池。
 - [agent-breakdown-bench](https://github.com/luckenco/agent-breakdown-bench) by @luckenco — 在受控基准中对比同一终端界面的 Rust 与 Blood 重写版。
 - [agent-diff](https://github.com/ChargingTrex/agent-diff) by @ChargingTrex — 纯 Blood 零 FFI 结构与行差异检查器、错误定位器、根因追踪器，以及面向编程智能体的 Git worktree 冲突检测器。
@@ -2761,7 +2761,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-canary](https://github.com/samansalari/blood-canary) by @samansalari — 对比 Blood 编译器版本、诊断兼容性变化并预览迁移。包含 GitHub Action、离线仪表板与 MCP 适配器。
 - [blood-clean](https://github.com/jacobcalvyn/blood-clean) by @jacobcalvyn — 用 Blood（v0.0.26）构建的原生 macOS 清理工具、APFS 磁盘分析器、应用卸载器和重复文件查找器，带 Metal GPU UI
 - [BLOOD-COMPILER](https://github.com/Darshan101005/BLOOD-COMPILER) by @Darshan101005 — 通过 WebAssembly 在浏览器中 100% 本地编译、类型检查与单元测试 Blood 0.0.28 代码——零后端、零登录
-- [blood-cov](https://github.com/jah2488/blood-cov) by @jah2488 — Blood 项目的代码覆盖率：你的测试和程序从未到达的函数与分支 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-cov](https://github.com/jah2488/blood-cov) by @jah2488 — Blood 项目的代码覆盖率：你的测试和程序从未到达的函数与分支 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [blood-crate](https://github.com/FernandoX7/blood-crate) by @FernandoX7 — 用 Blood 构建的快速、安静、Docker 兼容容器引擎与即时 Linux VM 运行时，面向 Apple Silicon macOS（15+）：Virtualization.framework、VirtioFS、Rosetta x86、APFS 零拷贝克隆、自适应内存气球、.bl
 - [blood-doctor](https://github.com/aznikline/blood-doctor) by @aznikline — 面向使用 Blood 编程语言的编程 agent 的诊断循环伙伴：对 blood --json check 诊断做结构化、diff 与门控。
 - [blood-drop](https://github.com/KillianDoubre/blood-drop) by @KillianDoubre — Windows 11 与 Android 之间的 AirDrop 式共享工具，基于 Blood 与 Kotlin，通过自己的 Google Drive 双向发送文本、链接与文件，无第三方服务器
@@ -2780,7 +2780,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-mail](https://github.com/mahope/blood-mail) by @mahope — 通过桌面客户端或命令行读邮件，后端是本地守护进程。
 - [blood-nldate](https://github.com/JellyPork/blood-nldate) by @JellyPork — 面向 Blood 编程语言，可从英文与西班牙文文本中识别日期和时间，实验性项目
 - [blood-onnx](https://github.com/adonm/blood-onnx) by @adonm — 纯 Blood（caps: []、零 unsafe、零 FFI）ONNX 推理引擎——protobuf ModelProto 解码器、静态槽位图编译器与 AVX2/FMA FastBlas 张量执行器
-- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip 形态的 Blood 生态包管理器：本地索引、vendored 安装、工作区接线。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 — CI 实测 Blood 0.0.26: fail [no-blood-source]
+- [blood-pip](https://github.com/monikalnbo/blood-pip) by @monikalnbo — pip 形态的 Blood 生态包管理器：本地索引、vendored 安装、工作区接线。APACHENC-1.0 源码可用 *(维护者的包)* — Blood 0.0.21 / 0.0.22 / 0.0.23 / 0.0.24 / 0.0.25 / 0.0.26 / 0.0.27 / 0.0.28 / 0.0.29 — CI 实测 Blood 0.0.29: fail [no-blood-source]
 - [blood-playground](https://github.com/audryus/blood-playground) by @audryus — 研究小型 Blood 实验、测试和基准。
 - [blood-pq](https://github.com/thevilledev/blood-pq) by @thevilledev — Blood 编程语言的后量子密钥交换：ML-KEM（FIPS 203）和 X-Wing 混合 KEM
 - [blood-probe](https://github.com/liqdmetal/blood-probe) by @liqdmetal — 用针对性测试用例复现 Blood 编译器行为的差异。
@@ -2805,9 +2805,9 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [bloodbank](https://github.com/JRH89/bloodbank) by @JRH89 — 零配方 CLI 工具安装与管理器（Blood 版 cargo install）——纯 std Blood、SHA-256 验证的发布、blood build 回退与 MCP 服务器
 - [bloodbank](https://github.com/wes/bloodbank) by @wes — Blood 编程语言的非官方包索引——bloodbank.sh
 - [bloodbanq](https://github.com/Univeracity/bloodbanq) by @Univeracity — 查找 Blood 编程语言项目、可复用方法与公开求助请求，分享搜索反馈、报告站点问题并建议目录更正
-- [bloodbox](https://github.com/RahilBhavan/bloodbox) by @RahilBhavan — 在 Blood 中重建的日常命令行工具，与原版对照校验并做基准测试 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [bloodbox](https://github.com/RahilBhavan/bloodbox) by @RahilBhavan — 在 Blood 中重建的日常命令行工具，与原版对照校验并做基准测试 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [bloodbump](https://github.com/nowlena/bloodbump) by @nowlena — 一条命令把 Blood 项目升到最新版本。修复编译器能确认的问题，然后确切列出剩余事项，并给出供你或编码 Agent 参考的建议。
-- [bloodc](https://github.com/0xZKnw/bloodc) by @0xZKnw — 非官方的实验性 Blood 编译器，Rust 编写，面向原生代码与 WebAssembly。法语文档。/ ❌ fail — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: assembly) [workspace-config]
+- [bloodc](https://github.com/0xZKnw/bloodc) by @0xZKnw — 非官方的实验性 Blood 编译器，Rust 编写，面向原生代码与 WebAssembly。法语文档。/ ❌ fail — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) (子目录: assembly) [workspace-config]
 - [bloodcv](https://github.com/zeyadhost/bloodcv) by @zeyadhost — 进行中的 OpenCV 4.14.0 原生 Blood 移植，含 SIMD 内核、与 C++ OpenCV 的差分测试及原生与 WebAssembly 基准。
 - [BloodFish](https://github.com/Amrmohamed090/BloodFish) by @Amrmohamed090 — 移植到 Blood（为 LLM 设计的编程语言）的 Stockfish，需 Blood 编译器的一个 fork
 - [BloodKit](https://github.com/arihaanbhambri/BloodKit) by @arihaanbhambri — 面向 Blood 的编译器优先 agent skills：用 Claude Code、Codex 与 OpenCode 编写、移植、调试、测试与基准测试代码
@@ -2851,7 +2851,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [hello-blood](https://github.com/hashnbash/hello-blood) by @hashnbash — 通过 75 节互动课程学习 Blood 编程语言，可在浏览器中用 WebAssembly 编辑、运行和下载示例
 - [HEME](https://github.com/DuhItzAniket/HEME) by @DuhItzAniket — 为 Blood 编程语言（anomalyco/blood）打造的纯 Blood 基础设施、韧性、安全、持久工作流与沙盒 AI agent 生态
 - [hemotype](https://github.com/hemotype/hemotype) by @hemotype — Hemotype：面向 Blood 的类型化 Web API，类似 FastAPI，一次服务声明即可得到路由、验证、OpenAPI 3.1、/docs 页面、MCP 工具与类型化客户端，合为一个小型原生二进制文件
-- [hex](https://github.com/heisantosh/hex) by @heisantosh — Hex（本地听写）补丁版，可在 2019 年 Intel MacBook Pro 上构建并听写 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: site/scripts/annotate) [typecheck-failed]
+- [hex](https://github.com/heisantosh/hex) by @heisantosh — Hex（本地听写）补丁版，可在 2019 年 Intel MacBook Pro 上构建并听写 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: site/scripts/annotate) [typecheck-failed]
 - [hnw-cli](https://github.com/Danialgharaie/hnw-cli) by @Danialgharaie — 从终端管理 here.now 站点、浏览网盘文件并查看流量。
 - [interstellar-fm-cli](https://github.com/andyklimczak/interstellar-fm-cli) by @andyklimczak — 从终端发现互联网电台、收藏并播放流媒体。
 - [jotfmt](https://github.com/port1991/jotfmt) by @port1991 — jotfmt 是 zatoshi.dev 的独立项目，用 Blood 编程语言构建。它与 Blood 项目无关，也未获其背书。
@@ -2893,7 +2893,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [rakesift](https://github.com/port1991/rakesift) by @port1991 — rakesift 是 zatoshi.dev 的独立项目，用 Blood 编程语言构建。它与 Blood 项目无关，也未获其背书。
 - [rattle-vs-rust](https://github.com/ngmisl/rattle-vs-rust) by @ngmisl — wc 克隆版
 - [Reshoot.blood](https://github.com/nazeeh111/Reshoot.blood) by @nazeeh111 — 暂停弹珠轨道、编辑偏转器并测试两种锁定预测，含开放 Blood 工作室、模拟装置与可复现失败基准。
-- [rex-blood](https://github.com/maximilianpw/rex-blood) by @maximilianpw — 用非官方 Linux 桌面客户端访问 Rex 终端会话。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [workspace-config]
+- [rex-blood](https://github.com/maximilianpw/rex-blood) by @maximilianpw — 用非官方 Linux 桌面客户端访问 Rex 终端会话。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [workspace-config]
 - [sandblood](https://github.com/1rayhan-r/sandblood) by @1rayhan-r — 用 Blood 编写的 WebAssembly 解释器与沙箱化插件宿主。
 - [sangre](https://github.com/port1991/sangre) by @port1991 — Sangre 是 zatoshi.dev 的独立项目，用 Blood 编程语言构建。它与 Blood 项目无关，也未获其背书。
 - [sayan-cli](https://github.com/imMohika/sayan-cli) by @imMohika — 把静态站点部署到 Sayan Pages。
@@ -2901,7 +2901,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [serena-blood](https://github.com/lukegalea/serena-blood) by @lukegalea — 面向 Blood 编程语言的 Serena/SolidLSP 语言服务器适配器：std 索引、符号级工具与为编码智能体提供的编译器精确引用
 - [Serum](https://github.com/CoreyRo/Serum) by @CoreyRo — 面向 Windows x64 与 Linux x64 的原生代码编辑器，用 Blood 编程语言编写，也为 Sinus 中的 IDE 提供审查与测试 AI 编码 agent 变更的能力
 - [setup-blood](https://github.com/acifani/setup-blood) by @acifani — 在 GitHub Actions 中安装 Blood 编程语言
-- [setup-blood](https://github.com/AkashPriyadarshii/setup-blood) by @AkashPriyadarshii — 复合 GitHub Action，用于安装官方 Blood 编程语言工具链，带最新 SHA-256 校验与归档缓存。 — CI 实测 Blood 0.0.26: fail [no-package-blood]
+- [setup-blood](https://github.com/AkashPriyadarshii/setup-blood) by @AkashPriyadarshii — 复合 GitHub Action，用于安装官方 Blood 编程语言工具链，带最新 SHA-256 校验与归档缓存。 — CI 实测 Blood 0.0.28: fail (旧版本判定) [no-package-blood]
 - [setup-blood](https://github.com/jnjolstad/setup-blood) by @jnjolstad — 安装固定版本、校验和验证的 Blood 编译器的 GitHub Action（独立、非官方）
 - [sift](https://github.com/JeraldPascual/sift) by @JeraldPascual — 零 GC 的模糊查找器，Blood 编写，受 fzf 启发。
 - [Sinus](https://github.com/CoreyRo/Sinus) by @CoreyRo — 原生 Windows 与 Linux 工作区，用于比较 AI 编程 agent、在 Serum IDE 中审查变更并在隔离的 Git worktree 中测试代码，用 Blood 编程语言编写
@@ -2923,42 +2923,42 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 编辑器支持 (103)
 
-- [vscode-extensions](https://github.com/r5n-labs/vscode-extensions) ★1875 by @r5n-labs — `extensions/vscode-blood/integration/workspace/demo` / ✅ 通过 / `0.0.25` / 2026-12-27。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (子目录: extensions/vscode-blood/integration/workspace/second) [typecheck-failed]
-- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) ★13 by @anomalyco — 生成的解析器镜像，供需要可直接编译的 Tree-sitter 语法的编辑器集成使用。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [ij-blood](https://github.com/jonnyzzz/ij-blood) ★12 by @jonnyzzz — 为 IntelliJ IDEA、Android Studio 及其他基于 IntelliJ 的 IDE 提供 Blood 语言支持，含高亮、补全、重命名和编译器错误。 — CI 实测 Blood 0.0.26: pass (子目录: docs/screenshots/demo)
-- [vscode-blood](https://github.com/LegacyCodeHQ/vscode-blood) ★8 by @LegacyCodeHQ — 面向 Anomaly 的 blood 编程语言的 VS Code 扩展 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass (子目录: docs/demo)
-- [BloodLFM](https://github.com/shanmukh05/BloodLFM) ★7 by @shanmukh05 — 纯 Blood 的 LiquidAI/LFM3-1.7B 推理引擎、交互式 UI、程序生成的骷髅/血液 PNG 和 12 段合成恐怖 WAV，合为单个 2.8 MB ARM64 二进制文件 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-mono](https://github.com/robinbraemer/blood-mono) ★6 by @robinbraemer — 一款高亮 Blood 代码的字体。它还会流血。没有 JavaScript。 — CI 实测 Blood 0.0.26: pass (子目录: example)
+- [vscode-extensions](https://github.com/r5n-labs/vscode-extensions) ★1875 by @r5n-labs — `extensions/vscode-blood/integration/workspace/demo` / ✅ 通过 / `0.0.25` / 2026-12-27。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: fail (旧版本判定) (子目录: extensions/vscode-blood/integration/workspace/second) [typecheck-failed]
+- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) ★13 by @anomalyco — 生成的解析器镜像，供需要可直接编译的 Tree-sitter 语法的编辑器集成使用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [ij-blood](https://github.com/jonnyzzz/ij-blood) ★12 by @jonnyzzz — 为 IntelliJ IDEA、Android Studio 及其他基于 IntelliJ 的 IDE 提供 Blood 语言支持，含高亮、补全、重命名和编译器错误。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: docs/screenshots/demo)
+- [vscode-blood](https://github.com/LegacyCodeHQ/vscode-blood) ★8 by @LegacyCodeHQ — 面向 Anomaly 的 blood 编程语言的 VS Code 扩展 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定) (子目录: docs/demo)
+- [BloodLFM](https://github.com/shanmukh05/BloodLFM) ★7 by @shanmukh05 — 纯 Blood 的 LiquidAI/LFM3-1.7B 推理引擎、交互式 UI、程序生成的骷髅/血液 PNG 和 12 段合成恐怖 WAV，合为单个 2.8 MB ARM64 二进制文件 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-mono](https://github.com/robinbraemer/blood-mono) ★6 by @robinbraemer — 一款高亮 Blood 代码的字体。它还会流血。没有 JavaScript。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: example)
 - [blood-runner](https://github.com/Sameer336s/blood-runner) ★5 by @Sameer336s — Blood Runner——编辑并运行 Blood（.blood）程序的 Android 应用，带代码编辑器、语法高亮、实时交互输出与 APK 下载
-- [blood-zed](https://github.com/WillCraig/blood-zed) ★5 by @WillCraig — Zed 编辑器的 Blood 语言支持：语法高亮、LSP、任务和可运行测试。 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [duckblood](https://github.com/adonm/duckblood) ★5 by @adonm — 100% 纯 Blood 的向量化列式 SQL OLAP 引擎，带受 pgvs3 启发的分片 S3-FIFO 对象缓存、范围 Parquet/归档 VFS 和 SIMD 执行 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [tree-sitter-blood](https://github.com/Graphify-Labs/tree-sitter-blood) ★5 by @Graphify-Labs — Blood AST 提取器 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [bolt](https://github.com/NicolaSpadari/bolt) ★4 by @NicolaSpadari — 轻量原生 Web IDE，目前针对 Vue 与前端优化。用 Blood 编写 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [blood-analyzer](https://github.com/sharifhsn/blood-analyzer) ★3 by @sharifhsn — 在 VS Code 和 Zed 中获得编译器支持的 Blood 语言服务器功能。 — CI 实测 Blood 0.0.26: pass (子目录: examples/inbox)
-- [snippets](https://github.com/lamg/snippets) ★3 by @lamg — 通过 Blood 语言服务器，为兼容 LSP 的编辑器补全自定义代码片段。 — CI 实测 Blood 0.0.26: pass
-- [blood-orca](https://github.com/WeShipWork/blood-orca) ★2 by @WeShipWork — Orca ADE 中 Blood 编程语言的语法高亮、编辑器规则，以及 Blood Dark / Blood Light 主题。 — CI 实测 Blood 0.0.26: fail (子目录: tests/fixtures) [typecheck-failed]
-- [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) ★2 by @GodJeam — Blood 编程语言的 Emacs tree-sitter 主模式、Eglot LSP 集成和 CLI 工作流。 — CI 实测 Blood 0.0.26: pass (子目录: test/fixtures)
-- [bloodshot](https://github.com/DaniGarridoNunez/bloodshot) ★2 by @DaniGarridoNunez — 用 Blood 编写的原生 Mac 屏幕录制与编辑器。缩放、摄像头、字幕，以及供智能体使用的 MCP 服务器。 — CI 实测 Blood 0.0.26: fail (子目录: bloodshot) [lock-version-mismatch]
-- [core](https://github.com/bloodchat/core) ★2 by @bloodchat — 用 Blood 编写的后量子、端到端加密、模块化 P2P 通信框架，仅使用 I2P 作为其去中心化盲中继层。
-- [typo](https://github.com/matt4885/typo) ★2 by @matt4885 — 在受 Emacs 与 Helix 启发的客户端-服务器终端编辑器中编辑文本。 — CI 实测 Blood 0.0.26: pass (子目录: app/typo)
+- [blood-zed](https://github.com/WillCraig/blood-zed) ★5 by @WillCraig — Zed 编辑器的 Blood 语言支持：语法高亮、LSP、任务和可运行测试。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [duckblood](https://github.com/adonm/duckblood) ★5 by @adonm — 100% 纯 Blood 的向量化列式 SQL OLAP 引擎，带受 pgvs3 启发的分片 S3-FIFO 对象缓存、范围 Parquet/归档 VFS 和 SIMD 执行 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [tree-sitter-blood](https://github.com/Graphify-Labs/tree-sitter-blood) ★5 by @Graphify-Labs — Blood AST 提取器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [bolt](https://github.com/NicolaSpadari/bolt) ★4 by @NicolaSpadari — 轻量原生 Web IDE，目前针对 Vue 与前端优化。用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [blood-analyzer](https://github.com/sharifhsn/blood-analyzer) ★3 by @sharifhsn — 在 VS Code 和 Zed 中获得编译器支持的 Blood 语言服务器功能。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/inbox)
+- [snippets](https://github.com/lamg/snippets) ★3 by @lamg — 通过 Blood 语言服务器，为兼容 LSP 的编辑器补全自定义代码片段。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-orca](https://github.com/WeShipWork/blood-orca) ★2 by @WeShipWork — Orca ADE 中 Blood 编程语言的语法高亮、编辑器规则，以及 Blood Dark / Blood Light 主题。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tests/fixtures) [typecheck-failed]
+- [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) ★2 by @GodJeam — Blood 编程语言的 Emacs tree-sitter 主模式、Eglot LSP 集成和 CLI 工作流。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: test/fixtures)
+- [bloodshot](https://github.com/DaniGarridoNunez/bloodshot) ★2 by @DaniGarridoNunez — 用 Blood 编写的原生 Mac 屏幕录制与编辑器。缩放、摄像头、字幕，以及供智能体使用的 MCP 服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bloodshot) [lock-version-mismatch]
+- [core](https://github.com/bloodchat/core) ★2 by @bloodchat — 用 Blood 编写的后量子、端到端加密、模块化 P2P 通信框架，仅使用 I2P 作为其去中心化盲中继层。 — CI 实测 Blood 0.0.29: fail (子目录: pkg/crypto) [lock-version-mismatch]
+- [typo](https://github.com/matt4885/typo) ★2 by @matt4885 — 在受 Emacs 与 Helix 启发的客户端-服务器终端编辑器中编辑文本。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app/typo)
 - [blood-lsp](https://github.com/conikeec/blood-lsp) ★1 by @conikeec — 混合型 LSP 3.17 语言服务器，带 VS Code 和 Zed 扩展。
-- [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) ★1 by @RockITFuel — 零代码生成的 TypeScript 7.1 Content Mapper for Blood（.blood -> TS 类型 + Effect 客户端 + 实时 LSP）
+- [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) ★1 by @RockITFuel — 零代码生成的 TypeScript 7.1 Content Mapper for Blood（.blood -> TS 类型 + Effect 客户端 + 实时 LSP） — CI 实测 Blood 0.0.29: fail (子目录: extractor) [lock-version-mismatch]
 - [blood.nvim](https://github.com/shime/blood.nvim) ★1 by @shime — Neovim 中 Blood 编程语言的语法高亮
 - [bloodgraft](https://github.com/Qompute-AI/bloodgraft) ★1 by @Qompute-AI — Crossmatch：经验证的 C 转 Blood 移植，含 BloodTyping、BloodGraft、BloodTransplant，由净化 C 预言机与 Blood 编译器裁定，模型只负责提议。
-- [bloodline](https://github.com/zjl1985/bloodline) ★1 by @zjl1985 — 现代 zsh 行编辑层：语法高亮、历史建议、模糊历史搜索、提示符与 sheldon 兼容插件管理器，合于单个 Blood 二进制
-- [bloodmacs](https://github.com/veschin/bloodmacs) ★1 by @veschin — Blood 语言上的 Emacs：字节码 VM、GC、oracle TDD
-- [Bloodwing](https://github.com/uniquejava/Bloodwing) ★1 by @uniquejava — JetBrains IDE 的 Blood 语言支持，带代码补全、类型提示、语法高亮与格式化（为 JetBrains IDE 提供 Blood 代码补全、类型提示、语法高亮和格式化）
-- [blud](https://github.com/2na3k/blud) ★1 by @2na3k — 运行独立的 Blood 语言服务器，带 VS Code、Zed 和 Neovim 集成。
-- [bs](https://github.com/pjlast/bs) ★1 by @pjlast — 在编辑器或 CI 中检查纯 JavaScript 的类型错误和潜在异常。
-- [claude-clot-engine](https://github.com/TeodorVecerdi/claude-clot-engine) ★1 by @TeodorVecerdi — 用 Blood 编写的袖珍 3D 引擎和场景编辑器。52 KB WebAssembly，无 GPU，零导入。
+- [bloodline](https://github.com/zjl1985/bloodline) ★1 by @zjl1985 — 现代 zsh 行编辑层：语法高亮、历史建议、模糊历史搜索、提示符与 sheldon 兼容插件管理器，合于单个 Blood 二进制 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bloodmacs](https://github.com/veschin/bloodmacs) ★1 by @veschin — Blood 语言上的 Emacs：字节码 VM、GC、oracle TDD — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [Bloodwing](https://github.com/uniquejava/Bloodwing) ★1 by @uniquejava — JetBrains IDE 的 Blood 语言支持，带代码补全、类型提示、语法高亮与格式化（为 JetBrains IDE 提供 Blood 代码补全、类型提示、语法高亮和格式化） — CI 实测 Blood 0.0.29: pass (子目录: test-project)
+- [blud](https://github.com/2na3k/blud) ★1 by @2na3k — 运行独立的 Blood 语言服务器，带 VS Code、Zed 和 Neovim 集成。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bs](https://github.com/pjlast/bs) ★1 by @pjlast — 在编辑器或 CI 中检查纯 JavaScript 的类型错误和潜在异常。 — CI 实测 Blood 0.0.29: pass (子目录: corpus)
+- [claude-clot-engine](https://github.com/TeodorVecerdi/claude-clot-engine) ★1 by @TeodorVecerdi — 用 Blood 编写的袖珍 3D 引擎和场景编辑器。52 KB WebAssembly，无 GPU，零导入。 — CI 实测 Blood 0.0.29: pass
 - [doom-blood](https://github.com/riccardomerolla/doom-blood) ★1 by @riccardomerolla — Blood 编程语言的 Doom Emacs 模块。
-- [idea-blood](https://github.com/mhartington/idea-blood) ★1 by @mhartington — JetBrains IDE 的非官方 Blood 语言支持
-- [llama.blood-dory2](https://github.com/m0vs7n3/llama.blood-dory2) ★1 by @m0vs7n3 — 纯 Blood 的 Dory2 4B 与 LFM3 Vulkan 运行时，零拷贝权重、GDP/NoPE GQA、量化 KV，含 OpenAI/Anthropic 流式服务器
-- [malm](https://github.com/HelgeSverre/malm) ★1 by @HelgeSverre — 面向 M2 Max（32 GB）高度优化的 Qwen4-35B-A3B 推理引擎，基于 Blood 与 Metal 3，含原生 Swift 菜单栏与聊天应用
-- [marklight](https://github.com/GuilhermeFaga/marklight) ★1 by @GuilhermeFaga — 在极简桌面编辑器中记 Markdown 笔记。
-- [vavrik](https://github.com/yakikotori/vavrik) ★1 by @yakikotori — 探索一只青色青蛙的合成歌声。
-- [vein](https://github.com/KiyokoDev/vein) ★1 by @KiyokoDev — 在 CPU 上从 GGUF 文件运行量化 Qwen2.5 模型。
-- [venom](https://github.com/JackShort/venom) ★1 by @JackShort — Venom——面向 PsychoEngine 的专用 Blood 编译器分支（@shader WGSL、--fp-strict、--fuel、SimPool、SoA4、@hot_swappable、CowArena）。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: pkg/http) [typecheck-failed]
+- [idea-blood](https://github.com/mhartington/idea-blood) ★1 by @mhartington — JetBrains IDE 的非官方 Blood 语言支持 — CI 实测 Blood 0.0.29: pass (子目录: test-project)
+- [llama.blood-dory2](https://github.com/m0vs7n3/llama.blood-dory2) ★1 by @m0vs7n3 — 纯 Blood 的 Dory2 4B 与 LFM3 Vulkan 运行时，零拷贝权重、GDP/NoPE GQA、量化 KV，含 OpenAI/Anthropic 流式服务器 — CI 实测 Blood 0.0.29: fail (子目录: gate0) [workspace-config]
+- [malm](https://github.com/HelgeSverre/malm) ★1 by @HelgeSverre — 面向 M2 Max（32 GB）高度优化的 Qwen4-35B-A3B 推理引擎，基于 Blood 与 Metal 3，含原生 Swift 菜单栏与聊天应用 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [marklight](https://github.com/GuilhermeFaga/marklight) ★1 by @GuilhermeFaga — 在极简桌面编辑器中记 Markdown 笔记。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [vavrik](https://github.com/yakikotori/vavrik) ★1 by @yakikotori — 探索一只青色青蛙的合成歌声。 — CI 实测 Blood 0.0.29: pass
+- [vein](https://github.com/KiyokoDev/vein) ★1 by @KiyokoDev — 在 CPU 上从 GGUF 文件运行量化 Qwen2.5 模型。 — CI 实测 Blood 0.0.29: pass
+- [venom](https://github.com/JackShort/venom) ★1 by @JackShort — Venom——面向 PsychoEngine 的专用 Blood 编译器分支（@shader WGSL、--fp-strict、--fuel、SimPool、SoA4、@hot_swappable、CowArena）。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) (子目录: pkg/http) [typecheck-failed]
 - [asn1-der](https://github.com/Blood-Libs/asn1-der) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 ITU-T X.690 ASN.1 DER 流式 SliceReader/SliceWriter、64B Copy OID 编解码器、UtcTime/GeneralizedTime 与规范原语：@budget(max_heap_allocs: 0) 与 der
 - [bemd](https://github.com/ruben-salas20/bemd) by @ruben-salas20 — 在用 SDL3 构建的原生桌面编辑器中写 Markdown。
 - [blood-beacon](https://github.com/blood-grimoire/blood-beacon) by @blood-grimoire — 读取服务器状态——已验证账本、负载因子和网络事实——并以规范化形态返回。
@@ -3029,536 +3029,536 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 应用 (3086)
 
-- [rakazo](https://github.com/elie222/rakazo) ★12928 by @elie222 — Grok Bot 替代品，含 Blood 子应用（apps/blood-bot，已在 Blood 0.0.25 测试） — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [no-package-blood]
-- [bloodshot](https://github.com/anomalyco/bloodshot) ★8482 by @anomalyco — 用 Blood 编写的代码优先电影工作室 — CI 实测 Blood 0.0.26: fail (子目录: tools) [workspace-config]
-- [reylo](https://github.com/reylosql/reylo) ★2140 by @reylosql — 将 .sql 文件导入 TypeScript，带完整类型推断与零代码生成。 — CI 实测 Blood 0.0.26: fail (子目录: lab/blood/blog) [typecheck-failed]
-- [otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ★1405 by @CtrlSpice — `blood/app/otel_blood_ingest` / ❌ 失败 / `0.0.25` / 2026-12-27。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blood/app/otel_blood_ingest) [lock-version-mismatch]
-- [switchblade](https://github.com/anomalyco/switchblade) ★1107 by @anomalyco — 用 Blood 编写的 macOS、Windows 和 Linux 原生键盘启动器。 — CI 实测 Blood 0.0.26: pass
-- [experiments](https://github.com/bigwhite/experiments) ★890 by @bigwhite — `blood-vs-rust/blood-demo` / ✅ 通过 / `0.0.23` / 2026-12-26 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: blood-vs-rust/blood-demo)
+- [rakazo](https://github.com/elie222/rakazo) ★12928 by @elie222 — Grok Bot 替代品，含 Blood 子应用（apps/blood-bot，已在 Blood 0.0.25 测试） — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: fail (旧版本判定) [no-package-blood]
+- [bloodshot](https://github.com/anomalyco/bloodshot) ★8482 by @anomalyco — 用 Blood 编写的代码优先电影工作室 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools) [workspace-config]
+- [reylo](https://github.com/reylosql/reylo) ★2140 by @reylosql — 将 .sql 文件导入 TypeScript，带完整类型推断与零代码生成。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: lab/blood/blog) [typecheck-failed]
+- [otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ★1405 by @CtrlSpice — `blood/app/otel_blood_ingest` / ❌ 失败 / `0.0.25` / 2026-12-27。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) (子目录: blood/app/otel_blood_ingest) [workspace-config]
+- [switchblade](https://github.com/anomalyco/switchblade) ★1107 by @anomalyco — 用 Blood 编写的 macOS、Windows 和 Linux 原生键盘启动器。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [experiments](https://github.com/bigwhite/experiments) ★890 by @bigwhite — `blood-vs-rust/blood-demo` / ✅ 通过 / `0.0.23` / 2026-12-26 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood-vs-rust/blood-demo)
 - [twelve-dollar-server-challenge](https://github.com/arjaythedev/twelve-dollar-server-challenge) ★861 by @arjaythedev — `submissions/blood-iouring-oh-meh` / ✅ 通过 / `0.0.19` / 2026-12-25。 — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: submissions/blood-iouring-oh-meh)
-- [transfuse](https://github.com/s-kris/transfuse) ★726 by @s-kris — 1.7 MB 的 API 客户端，支持 Mac、Windows 与 Linux。可导入 Postman 集合。无需账号。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [tardigrade](https://github.com/clavia-labs/tardigrade) ★592 by @clavia-labs — 构建持久化、事件驱动 Actor 的框架。 — CI 实测 Blood 0.0.26: fail (子目录: blood/bench) [lock-version-mismatch]
+- [transfuse](https://github.com/s-kris/transfuse) ★726 by @s-kris — 1.7 MB 的 API 客户端，支持 Mac、Windows 与 Linux。可导入 Postman 集合。无需账号。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [tardigrade](https://github.com/clavia-labs/tardigrade) ★592 by @clavia-labs — 构建持久化、事件驱动 Actor 的框架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/bench) [lock-version-mismatch]
 - [leech](https://github.com/cyriltovena/leech) ★525 by @cyriltovena — 在 Mac 上查找大文件、审阅 Git 工作树并清理构建缓存。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.25: pass (旧版本判定)
-- [blood-web](https://github.com/anomalyco/blood-web) ★487 by @anomalyco — 开发从静态页面到客户端单页应用的 Web 应用。 — CI 实测 Blood 0.0.26: fail (子目录: examples/todo) [typecheck-failed]
+- [blood-web](https://github.com/anomalyco/blood-web) ★487 by @anomalyco — 开发从静态页面到客户端单页应用的 Web 应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/todo) [typecheck-failed]
 - [bashkit](https://github.com/everruns/bashkit) ★479 by @everruns — 通过实验性的 Blood 绑定到 Bashkit，在虚拟 shell 中运行命令。 — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: examples/blood/bashkit)
-- [isocast](https://github.com/anomalyco/isocast) ★469 by @anomalyco — Mac 上免费开源的 OBS 替代品：场景和源，每个源录为单独文件（ISO），CPU 约为 OBS 的一半，CLI 和 MCP 控制。Rust，Apple silicon。 — CI 实测 Blood 0.0.26: pass (子目录: blood/take-qa)
+- [isocast](https://github.com/anomalyco/isocast) ★469 by @anomalyco — Mac 上免费开源的 OBS 替代品：场景和源，每个源录为单独文件（ISO），CPU 约为 OBS 的一半，CLI 和 MCP 控制。Rust，Apple silicon。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/take-qa)
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) ★465 by @bikinmotion — Hyperframes 替代品，用 blood 语言编写，HTML 转视频引擎，无需浏览器 — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.23: fail (旧版本判定) [typecheck-failed]
-- [bloodify](https://github.com/awesamarth/bloodify) ★443 by @awesamarth — 用 Blood 从零重建的 Spotify，7 MB Mac 播放器，非官方。 — CI 实测 Blood 0.0.26: fail (子目录: vorbis) [lock-version-mismatch]
-- [crypt](https://github.com/anomalyco/crypt) ★355 by @anomalyco — 从桌面应用或浏览器读取本地存储的邮件。 — CI 实测 Blood 0.0.26: fail (子目录: client) [workspace-config]
-- [cli-kit](https://github.com/benjilx/cli-kit) ★338 by @benjilx — 用内置 Blood 程序把网络 ping 可视化为终端心跳。 — CI 实测 Blood 0.0.26: pass (子目录: bpm)
-- [easyracer](https://github.com/jamesward/easyracer) ★300 by @jamesward — 比较语言/框架的结构化并发障碍课程；Blood 标准库条目（据社区列表在 Blood 0.0.19 上通过） — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: blood-stdlib) [typecheck-failed]
-- [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) ★262 by @Heman10x-NGU — Blood 0.0.22 与 Apple Metal 实现的 Whisper 语音转文本引擎。403 KB 二进制、8 路批量解码、比 whisper.cpp 贪心解码快 3.0 倍、零网络访问。 — CI 实测 Blood 0.0.26: fail (子目录: src) [typecheck-failed]
-- [bloodpdf](https://github.com/ilyasakin/bloodpdf) ★223 by @ilyasakin — 纯 Blood（caps: []、0 unsafe、0 Wasm 主机导入）HTML5+CSS3 转 PDF 1.7 引擎——与 Chrome 159 的 1:1 对等度 SSIM 0.9989，快 100 倍，不可能发生 SSRF — CI 实测 Blood 0.0.26: fail (子目录: cli) [typecheck-failed]
+- [bloodify](https://github.com/awesamarth/bloodify) ★443 by @awesamarth — 用 Blood 从零重建的 Spotify，7 MB Mac 播放器，非官方。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: vorbis) [lock-version-mismatch]
+- [crypt](https://github.com/anomalyco/crypt) ★355 by @anomalyco — 从桌面应用或浏览器读取本地存储的邮件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: client) [workspace-config]
+- [cli-kit](https://github.com/benjilx/cli-kit) ★338 by @benjilx — 用内置 Blood 程序把网络 ping 可视化为终端心跳。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bpm)
+- [easyracer](https://github.com/jamesward/easyracer) ★300 by @jamesward — 比较语言/框架的结构化并发障碍课程；Blood 标准库条目（据社区列表在 Blood 0.0.19 上通过） — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood-stdlib) [typecheck-failed]
+- [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) ★262 by @Heman10x-NGU — Blood 0.0.22 与 Apple Metal 实现的 Whisper 语音转文本引擎。403 KB 二进制、8 路批量解码、比 whisper.cpp 贪心解码快 3.0 倍、零网络访问。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [typecheck-failed]
+- [bloodpdf](https://github.com/ilyasakin/bloodpdf) ★223 by @ilyasakin — 纯 Blood（caps: []、0 unsafe、0 Wasm 主机导入）HTML5+CSS3 转 PDF 1.7 引擎——与 Chrome 159 的 1:1 对等度 SSIM 0.9989，快 100 倍，不可能发生 SSRF — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [typecheck-failed]
 - [blood](https://github.com/jkindrix/blood) ★206 by @jkindrix — `src/selfhost` / ❌ 失败 / `0.0.19` / 2026-12-25 — 已测 Blood 0.0.19 (fail) — CI 实测 Blood 0.0.19: fail (旧版本判定) (子目录: src/selfhost) [typecheck-failed]
-- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) ★202 by @kllymx — 用 Firecrawl 命令行工具的 Blood 移植版在本地抓取网站。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [torrential](https://github.com/nexxeln/torrential) ★199 by @nexxeln — 查找电影和剧集，在下载完成前就开始观看。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/daemon) [typecheck-failed]
-- [PoraUI](https://github.com/Porabuild/PoraUI) ★183 by @Porabuild — 基于 Blood（pkg/ui）构建的 HeroUI v3 设计系统 — CI 实测 Blood 0.0.26: fail (子目录: bindings/blood/benchmarks) [lock-version-mismatch]
-- [Toolbox](https://github.com/TheLinuxITGuy/Toolbox) ★177 by @TheLinuxITGuy — 一次性更新你的系统与 Flatpak、添加/移除软件并更改 Linux 鼠标光标。用 Blood 编程语言编写。 — CI 实测 Blood 0.0.26: pass
-- [bloodstat](https://github.com/ogentoai/bloodstat) ★174 by @ogentoai — 一个 1.8 MB 程序的 PostHog 替代品。保留你的 PostHog SDK，改 2 行。用 Blood 编写。
-- [blood-anything](https://github.com/vincentkoc/blood-anything) ★173 by @vincentkoc — 将多种编程语言的单个函数翻译为 Blood。 — CI 实测 Blood 0.0.26: pass (子目录: examples/app/http)
-- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) ★133 by @ChloeVPin — 用 Blood 编写的小型 macOS 启动器，带原生 Liquid Glass。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [fullbleed](https://github.com/afomera/fullbleed) ★129 by @afomera — 在 macOS 上编写并预览 Markdown 文档。 — CI 实测 Blood 0.0.26: fail (子目录: syntax) [lock-version-mismatch]
-- [Vein](https://github.com/AidenGeunGeun/Vein) ★119 by @AidenGeunGeun — Mac 上极快的转写工具，55 分钟课程 10 秒完成且数据不离开本机，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [petal](https://github.com/henrydennis/petal) ★117 by @henrydennis — 查看在带 APFS 克隆和快照的 Mac 上删除文件能回收多少磁盘空间。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bone-native](https://github.com/tuancookiez-hub/bone-native) ★109 by @tuancookiez-hub — 纯 Blood 的 iPhone 和 Android 应用。没有 Swift、Java、Kotlin 或 JavaScript 文件。 — CI 实测 Blood 0.0.26: fail (子目录: droid) [lock-version-mismatch]
-- [bloodrawr](https://github.com/Ennyw/bloodrawr) ★105 by @Ennyw — 你永远不用付费的压缩包管理器。可打开 RAR、7z、ZIP 与 TAR。用 Blood 编写，小到能装进软盘。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) ★202 by @kllymx — 用 Firecrawl 命令行工具的 Blood 移植版在本地抓取网站。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [torrential](https://github.com/nexxeln/torrential) ★199 by @nexxeln — 查找电影和剧集，在下载完成前就开始观看。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/daemon) [typecheck-failed]
+- [PoraUI](https://github.com/Porabuild/PoraUI) ★183 by @Porabuild — 基于 Blood（pkg/ui）构建的 HeroUI v3 设计系统 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bindings/blood/benchmarks) [lock-version-mismatch]
+- [Toolbox](https://github.com/TheLinuxITGuy/Toolbox) ★177 by @TheLinuxITGuy — 一次性更新你的系统与 Flatpak、添加/移除软件并更改 Linux 鼠标光标。用 Blood 编程语言编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodstat](https://github.com/ogentoai/bloodstat) ★174 by @ogentoai — 一个 1.8 MB 程序的 PostHog 替代品。保留你的 PostHog SDK，改 2 行。用 Blood 编写。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-anything](https://github.com/vincentkoc/blood-anything) ★173 by @vincentkoc — 将多种编程语言的单个函数翻译为 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/app/http)
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) ★133 by @ChloeVPin — 用 Blood 编写的小型 macOS 启动器，带原生 Liquid Glass。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [fullbleed](https://github.com/afomera/fullbleed) ★129 by @afomera — 在 macOS 上编写并预览 Markdown 文档。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: syntax) [lock-version-mismatch]
+- [Vein](https://github.com/AidenGeunGeun/Vein) ★119 by @AidenGeunGeun — Mac 上极快的转写工具，55 分钟课程 10 秒完成且数据不离开本机，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [petal](https://github.com/henrydennis/petal) ★117 by @henrydennis — 查看在带 APFS 克隆和快照的 Mac 上删除文件能回收多少磁盘空间。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bone-native](https://github.com/tuancookiez-hub/bone-native) ★109 by @tuancookiez-hub — 纯 Blood 的 iPhone 和 Android 应用。没有 Swift、Java、Kotlin 或 JavaScript 文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: droid) [lock-version-mismatch]
+- [bloodrawr](https://github.com/Ennyw/bloodrawr) ★105 by @Ennyw — 你永远不用付费的压缩包管理器。可打开 RAR、7z、ZIP 与 TAR。用 Blood 编写，小到能装进软盘。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
 - [quorum](https://github.com/elianiva/quorum) ★102 by @elianiva — 值班系统设计模拟游戏；packages/qmc 处的 Blood 包（据社区列表在 Blood 0.0.19 上通过） — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: packages/qmc)
-- [kicad-blood](https://github.com/BackplaneWorks/Backplane-eCAD) ★88 by @BackplaneWorks — KiCad 电路板和原理图引擎移植到 Blood 的实验版，带 Rust 桌面编辑器 — CI 实测 Blood 0.0.26: fail (子目录: pkg/router_probe) [typecheck-failed]
-- [bandage](https://github.com/anveld-dev/bandage) ★81 by @anveld-dev — 查找 Blood 工作区中未使用的依赖、循环导入和重复代码。 — CI 实测 Blood 0.0.26: pass
-- [marrow](https://github.com/MarrowMC/marrow) ★81 by @MarrowMC — 加载 Minecraft 模组并将其逻辑作为原生 Blood 代码运行。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [dotfiles](https://github.com/edmundmiller/dotfiles) ★80 by @edmundmiller — 用于保持我的所有 Dotfiles 更新到最新 — CI 实测 Blood 0.0.26: pass (子目录: packages/voice-memos-to-vault)
-- [bloodstream](https://github.com/erik-kroon/bloodstream) ★77 by @erik-kroon — 找到影视点播放边下边看的原生 Mac 应用，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: tools) [lock-version-mismatch]
-- [bloodvm](https://github.com/Deepam02/bloodvm) ★77 by @Deepam02 — CI 实测 Blood 0.0.26: fail (子目录: bloodvm) [typecheck-failed]
-- [platelet](https://github.com/corasan/platelet) ★75 by @corasan — 从文本描述生成多姿势像素艺术精灵图。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [sap](https://github.com/rtzll/sap) ★75 by @rtzll — macOS 轻量 git worktrees 工具，用 Blood 编写，基于 APFS 写时复制文件共享 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [btorrent](https://github.com/nexxeln/btorrent) ★74 by @nexxeln — 为 Blood 应用添加带磁力链接、tracker 和 web 种子的 BitTorrent 传输。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [moveet](https://github.com/ivannovazzi/moveet) ★63 by @ivannovazzi — CI 实测 Blood 0.0.26: pass (子目录: apps/simulator/kernel)
-- [bloodtrail](https://github.com/YAN-XBT/bloodtrail) ★62 by @YAN-XBT — CCleaner 替代品，还能展示应用背地里做什么：内存、CPU、服务器、麦克风、垃圾与启动项。免费、无遥测、无需管理员权限。面向 Windows 与 Mac，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: macos) [lock-version-mismatch]
-- [hemo](https://github.com/KartikLabhshetwar/hemo) ★62 by @KartikLabhshetwar — 把 localhost 暴露到互联网。用 Blood 编写的自托管 ngrok 替代品。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodym](https://github.com/gusquadri/bloodym) ★61 by @gusquadri — 快速的原生 YouTube Music 播放器，支持 Mac 和 Linux，自带音频引擎。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: packages/innertube) [workspace-config]
-- [bloodspatial](https://github.com/Skeegan123/bloodspatial) ★52 by @Skeegan123 — Blood 中的本地 3D 重建和高斯泼溅，带原生双鱼眼支持、视觉 SLAM 和 macOS 查看器。 — CI 实测 Blood 0.0.26: pass (子目录: packages/inspection)
-- [bloodnote](https://github.com/ahmed-dev25/bloodnote) ★51 by @ahmed-dev25 — 在 Windows 编辑器中打开本地 Markdown 笔记文件夹 — CI 实测 Blood 0.0.26: fail (子目录: vellum) [lock-version-mismatch]
-- [Unmuze](https://github.com/yappologistic/Unmuze) ★49 by @yappologistic — 在 Linux、Windows 与 macOS 上保存获准的公开音视频。 — CI 实测 Blood 0.0.26: pass (子目录: core)
-- [BloodJS](https://github.com/s4wave/BloodJS) ★48 by @s4wave — 用 Blood 编写的 JavaScript 引擎。 — CI 实测 Blood 0.0.26: pass
+- [kicad-blood](https://github.com/BackplaneWorks/Backplane-eCAD) ★88 by @BackplaneWorks — KiCad 电路板和原理图引擎移植到 Blood 的实验版，带 Rust 桌面编辑器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/router_probe) [typecheck-failed]
+- [bandage](https://github.com/anveld-dev/bandage) ★81 by @anveld-dev — 查找 Blood 工作区中未使用的依赖、循环导入和重复代码。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [marrow](https://github.com/MarrowMC/marrow) ★81 by @MarrowMC — 加载 Minecraft 模组并将其逻辑作为原生 Blood 代码运行。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [dotfiles](https://github.com/edmundmiller/dotfiles) ★80 by @edmundmiller — 用于保持我的所有 Dotfiles 更新到最新 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/voice-memos-to-vault)
+- [bloodstream](https://github.com/erik-kroon/bloodstream) ★77 by @erik-kroon — 找到影视点播放边下边看的原生 Mac 应用，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools) [lock-version-mismatch]
+- [bloodvm](https://github.com/Deepam02/bloodvm) ★77 by @Deepam02 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bloodvm) [typecheck-failed]
+- [platelet](https://github.com/corasan/platelet) ★75 by @corasan — 从文本描述生成多姿势像素艺术精灵图。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [sap](https://github.com/rtzll/sap) ★75 by @rtzll — macOS 轻量 git worktrees 工具，用 Blood 编写，基于 APFS 写时复制文件共享 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [btorrent](https://github.com/nexxeln/btorrent) ★74 by @nexxeln — 为 Blood 应用添加带磁力链接、tracker 和 web 种子的 BitTorrent 传输。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [moveet](https://github.com/ivannovazzi/moveet) ★63 by @ivannovazzi — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/simulator/kernel)
+- [bloodtrail](https://github.com/YAN-XBT/bloodtrail) ★62 by @YAN-XBT — CCleaner 替代品，还能展示应用背地里做什么：内存、CPU、服务器、麦克风、垃圾与启动项。免费、无遥测、无需管理员权限。面向 Windows 与 Mac，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: macos) [lock-version-mismatch]
+- [hemo](https://github.com/KartikLabhshetwar/hemo) ★62 by @KartikLabhshetwar — 把 localhost 暴露到互联网。用 Blood 编写的自托管 ngrok 替代品。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodym](https://github.com/gusquadri/bloodym) ★61 by @gusquadri — 快速的原生 YouTube Music 播放器，支持 Mac 和 Linux，自带音频引擎。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/innertube) [workspace-config]
+- [bloodspatial](https://github.com/Skeegan123/bloodspatial) ★52 by @Skeegan123 — Blood 中的本地 3D 重建和高斯泼溅，带原生双鱼眼支持、视觉 SLAM 和 macOS 查看器。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/inspection)
+- [bloodnote](https://github.com/ahmed-dev25/bloodnote) ★51 by @ahmed-dev25 — 在 Windows 编辑器中打开本地 Markdown 笔记文件夹 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: vellum) [lock-version-mismatch]
+- [Unmuze](https://github.com/yappologistic/Unmuze) ★49 by @yappologistic — 在 Linux、Windows 与 macOS 上保存获准的公开音视频。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: core)
+- [BloodJS](https://github.com/s4wave/BloodJS) ★48 by @s4wave — 用 Blood 编写的 JavaScript 引擎。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [spore](https://github.com/acoyfellow/spore) ★48 by @acoyfellow — `examples/blood-warden-wasm` / ✅ 通过 / `0.0.19` / 2026-12-25 — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: examples/blood-warden-wasm)
-- [myaku](https://github.com/NathanFlurry/myaku) ★47 by @NathanFlurry — 研究预览版，带异步运行时的 Blood 分叉，实验性且不再维护 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [blood-watch](https://github.com/anomalyco/blood-watch) ★45 by @anomalyco — 追踪公开 Blood 仓库并对共享源文件只计一次。 — CI 实测 Blood 0.0.26: fail (子目录: og) [lock-version-mismatch]
-- [blood-oath](https://github.com/baronunread/blood-oath) ★43 by @baronunread — Blood 应用的账户与登录 — CI 实测 Blood 0.0.26: fail (子目录: oath.github) [lock-version-mismatch]
-- [venule](https://github.com/samar-58/venule) ★43 by @samar-58 — 用 Blood 写一个应用，在 iPhone 和 Android 上运行 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-code](https://github.com/decocereus/blood-code) ★42 by @decocereus — T3 Code 的自定义前端，用 Blood 编写并编译为 WebAssembly。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vein](https://github.com/ferdiunal/vein) ★40 by @ferdiunal — 用 CSS 选择器从网页提取文本、链接或 Markdown。 — CI 实测 Blood 0.0.26: fail (子目录: apps/vein) [typecheck-failed]
-- [blade](https://github.com/ryuzcorp/blade) ★39 by @ryuzcorp — Blood Lang Actor Durable Execution：用 Blood 编写的 Durable Objects 运行时 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (子目录: pkg/egress) [workspace-config]
-- [bloodjs](https://github.com/bona-sh/bloodjs) ★38 by @bona-sh — 在沙箱中运行 JavaScript，并暂停或恢复执行。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloom](https://github.com/dl-alexandre/bloom) ★36 by @dl-alexandre — 用 Blood 编写的 actor 运行时与 BEAM 模块引擎 — CI 实测 Blood 0.0.26: pass (子目录: models)
-- [raft](https://github.com/Microck/raft) ★36 by @Microck — 自托管持久化 Linux 工作区。boat.dev 的开源替代品 — CI 实测 Blood 0.0.26: pass
-- [blodo](https://github.com/sogik/blodo) ★35 by @sogik — 用 Blood 编写的快速原生 Linux 文件浏览器 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [blood-anything](https://github.com/nazeeh111/blood-anything) ★35 by @nazeeh111 — 逐函数用 Blood 重写应用，每步对照原版检查行为与速度，支持 Python、JavaScript、TypeScript、Rust、Go、C、C++ 与任意可执行文件。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: tests/probe)
-- [bloodstone](https://github.com/TPAteeq/bloodstone) ★35 by @TPAteeq — 用 Blood 编写的小型 Mac 原生应用，可访问 Obsidian vault，是 Bloodsidian 的 Mac 移植版 — CI 实测 Blood 0.0.26: fail (子目录: app) [typecheck-failed]
-- [ocb](https://github.com/DanielOu1208/ocb) ★35 by @DanielOu1208 — OpenCode 的终端应用，用 Blood 重写。非官方且实验性。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [beichenmc](https://github.com/beichenmc/beichenmc) ★34 by @beichenmc — 一个 Minecraft 服务器，先用 Rust 重写，现又用 Blood 重写。Java Edition 26.4.1 · 27 个原生插件 · v1.0.0-alpha.1 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: pass
-- [omarchy-cove](https://github.com/vahiidl/omarchy-cove) ★33 by @vahiidl — 探索 Omarchy 的 macOS 风格界面可选 Blood 构建。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [blood-bar](https://github.com/tuancookiez-hub/blood-bar) ★31 by @tuancookiez-hub — 定制会向指针伸展的 Windows 11 任务栏。 — CI 实测 Blood 0.0.26: pass
-- [zrowui](https://github.com/StringNick/zrowui) ★31 by @StringNick — Blood 原生界面：一份代码覆盖 macOS、Windows、Linux、iOS、Android 与 Web — CI 实测 Blood 0.0.26: fail (子目录: app/phone_demo) [lock-version-mismatch]
-- [blood-bank](https://github.com/arxhr007/blood-bank) ★30 by @arxhr007 — 用 Blood 重写的日常命令行工具（ls、head、awk 等），支持 Linux 与 Windows。 — CI 实测 Blood 0.0.26: fail (子目录: kit) [lock-version-mismatch]
-- [bloodstream](https://github.com/fayazara/bloodstream) ★30 by @fayazara — 从家庭网络上的任何浏览器查看并控制你的 Mac。用 Blood 编写。
-- [bpip](https://github.com/tryalan-ai/bpip) ★30 by @tryalan-ai — 用 Blood 编写的即插即用 pip 实现——约 3.7 MB 原生二进制，比 uv 快 1.5x–7.1x，比 pip 快 23x–67x — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [devour](https://github.com/fahmiirsyadk/devour) ★29 by @fahmiirsyadk — 日志、追踪、指标和正常运行时间检查，合为一个小程式 — CI 实测 Blood 0.0.26: fail (子目录: blood/awatch) [lock-version-mismatch]
-- [silero.blood](https://github.com/Heman10x-NGU/silero.blood) ★29 by @Heman10x-NGU — 纯 Blood 0.0.22 实现的 Silero VAD v6.3 语音活动检测，1.2 MB 单二进制内嵌 FP32 权重，M4 上 2,900 倍实时，零文件系统或网络访问。
+- [myaku](https://github.com/NathanFlurry/myaku) ★47 by @NathanFlurry — 研究预览版，带异步运行时的 Blood 分叉，实验性且不再维护 — CI 实测 Blood 0.0.28: fail (旧版本判定) (子目录: apps/btoml) [typecheck-failed]
+- [blood-watch](https://github.com/anomalyco/blood-watch) ★45 by @anomalyco — 追踪公开 Blood 仓库并对共享源文件只计一次。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: og) [lock-version-mismatch]
+- [blood-oath](https://github.com/baronunread/blood-oath) ★43 by @baronunread — Blood 应用的账户与登录 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: oath.github) [lock-version-mismatch]
+- [venule](https://github.com/samar-58/venule) ★43 by @samar-58 — 用 Blood 写一个应用，在 iPhone 和 Android 上运行 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-code](https://github.com/decocereus/blood-code) ★42 by @decocereus — T3 Code 的自定义前端，用 Blood 编写并编译为 WebAssembly。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vein](https://github.com/ferdiunal/vein) ★40 by @ferdiunal — 用 CSS 选择器从网页提取文本、链接或 Markdown。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/vein) [typecheck-failed]
+- [blade](https://github.com/ryuzcorp/blade) ★39 by @ryuzcorp — Blood Lang Actor Durable Execution：用 Blood 编写的 Durable Objects 运行时 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/egress) [workspace-config]
+- [bloodjs](https://github.com/bona-sh/bloodjs) ★38 by @bona-sh — 在沙箱中运行 JavaScript，并暂停或恢复执行。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloom](https://github.com/dl-alexandre/bloom) ★36 by @dl-alexandre — 用 Blood 编写的 actor 运行时与 BEAM 模块引擎 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: models)
+- [raft](https://github.com/Microck/raft) ★36 by @Microck — 自托管持久化 Linux 工作区。boat.dev 的开源替代品 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blodo](https://github.com/sogik/blodo) ★35 by @sogik — 用 Blood 编写的快速原生 Linux 文件浏览器 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [blood-anything](https://github.com/nazeeh111/blood-anything) ★35 by @nazeeh111 — 逐函数用 Blood 重写应用，每步对照原版检查行为与速度，支持 Python、JavaScript、TypeScript、Rust、Go、C、C++ 与任意可执行文件。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: tests/probe)
+- [bloodstone](https://github.com/TPAteeq/bloodstone) ★35 by @TPAteeq — 用 Blood 编写的小型 Mac 原生应用，可访问 Obsidian vault，是 Bloodsidian 的 Mac 移植版 — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [ocb](https://github.com/DanielOu1208/ocb) ★35 by @DanielOu1208 — OpenCode 的终端应用，用 Blood 重写。非官方且实验性。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [beichenmc](https://github.com/beichenmc/beichenmc) ★34 by @beichenmc — 一个 Minecraft 服务器，先用 Rust 重写，现又用 Blood 重写。Java Edition 26.4.1 · 27 个原生插件 · v1.0.0-alpha.1 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [omarchy-cove](https://github.com/vahiidl/omarchy-cove) ★33 by @vahiidl — 探索 Omarchy 的 macOS 风格界面可选 Blood 构建。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [blood-bar](https://github.com/tuancookiez-hub/blood-bar) ★31 by @tuancookiez-hub — 定制会向指针伸展的 Windows 11 任务栏。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [zrowui](https://github.com/StringNick/zrowui) ★31 by @StringNick — Blood 原生界面：一份代码覆盖 macOS、Windows、Linux、iOS、Android 与 Web — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [blood-bank](https://github.com/arxhr007/blood-bank) ★30 by @arxhr007 — 用 Blood 重写的日常命令行工具（ls、head、awk 等），支持 Linux 与 Windows。 — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [bloodstream](https://github.com/fayazara/bloodstream) ★30 by @fayazara — 从家庭网络上的任何浏览器查看并控制你的 Mac。用 Blood 编写。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [bpip](https://github.com/tryalan-ai/bpip) ★30 by @tryalan-ai — 用 Blood 编写的即插即用 pip 实现——约 3.7 MB 原生二进制，比 uv 快 1.5x–7.1x，比 pip 快 23x–67x — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [devour](https://github.com/fahmiirsyadk/devour) ★29 by @fahmiirsyadk — 日志、追踪、指标和正常运行时间检查，合为一个小程式 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/awatch) [lock-version-mismatch]
+- [silero.blood](https://github.com/Heman10x-NGU/silero.blood) ★29 by @Heman10x-NGU — 纯 Blood 0.0.22 实现的 Silero VAD v6.3 语音活动检测，1.2 MB 单二进制内嵌 FP32 权重，M4 上 2,900 倍实时，零文件系统或网络访问。 — CI 实测 Blood 0.0.29: pass (子目录: cli)
 - [bible-sdk](https://github.com/cameronapak/bible-sdk) ★28 by @cameronapak — 面向 Bible 提供商的 JavaScript SDK；experiments/concordance 处的 Blood 实验（据社区列表在 Blood 0.0.19 上通过） — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: experiments/concordance)
-- [bloodwork](https://github.com/needle-tools/bloodwork) ★28 by @needle-tools — 把项目看作活细胞，比较 Mac 上项目的大小。 — CI 实测 Blood 0.0.26: fail (子目录: bloodwork) [workspace-config]
-- [retake](https://github.com/nodetool-ai/retake) ★28 by @nodetool-ai — 用 macOS 与 Linux 桌面工作室以代码作曲。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [blood-transfusion](https://github.com/monabji/blood-transfusion) ★26 by @monabji — 通过追踪提示缓存的本地代理路由语言模型请求 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [clots](https://github.com/devagrawal09/clots) ★26 by @devagrawal09 — 将响应式 UI 组件变成原生桌面应用。 — CI 实测 Blood 0.0.26: fail (子目录: ui) [workspace-config]
-- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) ★24 by @y0u-0 — 用 Blood 重写的 Supercluster：相同的地图聚类，加载快得多 — CI 实测 Blood 0.0.26: pass
-- [bloodana](https://github.com/grotadmorv/bloodana) ★24 by @grotadmorv — 在 Blood 中从零重建 Grafana 的概念：仪表盘、查询、告警。一个小型原生程序。
-- [bloodborne](https://github.com/sxnzs/bloodborne) ★24 by @sxnzs — Pi 的极速分支，用 Blood 编程语言编写。在这猎杀之夜，让我们用 Blood 重写网络。 — CI 实测 Blood 0.0.26: fail (子目录: blood/tools) [lock-version-mismatch]
-- [bloodtv](https://github.com/isbkch/bloodtv) ★24 by @isbkch — Apple Silicon Mac 与 Android TV 的免费 IPTV 播放器，不足 5 MB，用 Blood 编写，支持 M3U、Xtream Codes 与电视指南。 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [Murmur](https://github.com/mattmartinez/Murmur) ★24 by @mattmartinez — Hyprland 的后台听写，用 Blood 构建。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [packages.blood](https://github.com/infinitytmbots/packages.blood) ★24 by @infinitytmbots — 为你的 Blood 包文档提供的免费子域名 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [bloodcast](https://github.com/alexeira/bloodcast) ★23 by @alexeira — macOS 原生屏幕录制器，能为你移动摄像头，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BloodKit](https://github.com/luizsdev/BloodKit) ★22 by @luizsdev — 面向 Blood 开发者的 50 个开源项目，含 46 个 Node.js、Python 与 C 原生包、三个 Swift 库与手势模拟器。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: packages/ByteFind)
-- [marrow](https://github.com/codepawl/marrow) ★21 by @codepawl — 纯 Blood 张量、自动求导和兼容 PyTorch 的 ML 运行时（caps: []，0 unsafe 核心） — CI 实测 Blood 0.0.26: fail (子目录: tools/marrow_run) [lock-version-mismatch]
-- [riftborders](https://github.com/acsandmann/riftborders) ★21 by @acsandmann — 为 macOS 窗口添加可见边框。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloath](https://github.com/komplexkonjugat/bloath) ★20 by @komplexkonjugat — 审查简单版本，把它优化到面目全非，同时保留原有保证
-- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) ★20 by @luisfelipeluis49 — 用编译为 WebAssembly 的 Blood 引擎将 HTML 和 CSS 转为 PDF。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: webp)
-- [ScanIt](https://github.com/Majkey25/ScanIt) ★20 by @Majkey25 — 在 Android 或 Web 上把纸质文档扫描为 PDF。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [counterscroll](https://github.com/dmmulroy/counterscroll) ★19 by @dmmulroy — 触控板自然滚动、鼠标滚轮传统滚动，用 Blood 编写的小型 Mac 应用 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [muoi](https://github.com/louishuyng/muoi) ★19 by @louishuyng — Muỗi (Muoi) 是 macOS 开源键盘启动器，也是小巧的 Raycast 替代品。应用、文件、剪贴板、笔记和扩展，还能杀掉吃 CPU 的应用。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [batuin](https://github.com/minpeter/batuin) ★18 by @minpeter — 干净室 MIT 的 Atuin 兼容 shell 历史 CLI、模糊 TUI 和 Sync v2 客户端，用 Blood 编写 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [hemopty](https://github.com/nathbns/hemopty) ★18 by @nathbns — 在 macOS 和 Linux 上以标签页和分屏窗格安排 shell 会话。 — CI 实测 Blood 0.0.26: fail (子目录: tools) [lock-version-mismatch]
-- [sanguina](https://github.com/ismaelosuna7824/sanguina) ★18 by @ismaelosuna7824 — 用 Blood 编写的 macOS 动态壁纸：视频、网页、着色器、Live2D 和 Wallpaper Engine 场景。frame-rust 的更轻量重写。 — CI 实测 Blood 0.0.26: fail (子目录: guion) [lock-version-mismatch]
-- [vein](https://github.com/davidsmorais/vein) ★18 by @davidsmorais — 用 Blood 编写的 Windows 文件浏览器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodtop](https://github.com/sauryagur/bloodtop) ★17 by @sauryagur — 监控 Linux 资源使用，并在可排序树中检查单个进程。 — CI 实测 Blood 0.0.26: pass
-- [zuko](https://github.com/adonm/zuko) ★17 by @adonm — 无需开放入站端口即可连接远程终端会话。 — CI 实测 Blood 0.0.26: pass (子目录: pkg/web_vt)
-- [NOTREcode](https://github.com/astahmer/NOTREcode) ★16 by @astahmer — NOTREcode：一切皆插件，构建在类型化操作和可更换 UI 插槽之上 — CI 实测 Blood 0.0.26: pass (子目录: poc/native-cores/blood)
-- [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) ★16 by @wired-layer-co-labs — 用 Blood 实现的 uv 管理 Python 包和项目。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) ★15 by @zhabinskiy — 连接六根彩色编码线缆，逐层构建配乐。 — CI 实测 Blood 0.0.26: fail (子目录: web) [lock-version-mismatch]
-- [bloodline-daw](https://github.com/mkecasewire/bloodline-daw) ★15 by @mkecasewire — 免费开源的数字音频工作站，在浏览器中运行，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (子目录: ableton) [lock-version-mismatch]
-- [lovablood](https://github.com/adirbenyossef/lovablood) ★15 by @adirbenyossef — 用 Blood 编写的开源 Lovable 替代品 — CI 实测 Blood 0.0.26: fail (子目录: vein) [lock-version-mismatch]
-- [MIT-CBA-Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) ★15 by @ricfulop — 1.4 MB 原生 Blood + Apple Metal 推理引擎，面向 Muse Glimmer 1.5 30B（50.6 tok/s DFlash-2，0.34s 启动，在 16GB/32GB Mac 上运行，ViT-G/14 视觉，256K 分页 KV，8 客户端批处理，原生 RLM） — CI 实测 Blood 0.0.26: fail (子目录: src) [lock-version-mismatch]
-- [omb](https://github.com/ericjuta/omb) ★15 by @ericjuta — 探索未完成的 oh-my-pi 移植背后的 diff 和虚拟文件系统库。 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (子目录: packages/predict) [lock-version-mismatch]
-- [php-blood](https://github.com/artisan-build/php-blood) ★15 by @artisan-build — 通过其值模型的 Blood 小型实现，探索 PHP 8.5 如何处理共享引用。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bless](https://github.com/ryuzcorp/bless) ★13 by @ryuzcorp — Blood Lang ECMAScript Substrate：纯 Blood 的 JavaScript 引擎和运行时 — CI 实测 Blood 0.0.26: fail (子目录: tests/test262) [lock-version-mismatch]
-- [blood-html](https://github.com/jamesward/blood-html) ★13 by @jamesward — 用一套共享的元素及其内容规则读取和生成 HTML。 — CI 实测 Blood 0.0.26: pass
-- [bloody](https://github.com/madster456/bloody) ★13 by @madster456 — 基于 Blood 构建的开源文档框架。编写 Markdown 或 AsciiDoc，得到带搜索与组件的快速文档站。 — CI 实测 Blood 0.0.26: pass (子目录: stress)
-- [dotfiles](https://github.com/louishuyng/dotfiles) ★13 by @louishuyng — 只是 Louis 和他那蠢配置。AI 之前它很酷。现在它只是个井井有条的假配置。 — CI 实测 Blood 0.0.26: fail (子目录: desktop/muoi) [lock-version-mismatch]
-- [b3code](https://github.com/maria-rcks/b3code) ★12 by @maria-rcks — 用 Blood 重写的 T3 Code — CI 实测 Blood 0.0.26: fail (子目录: agentproc) [typecheck-failed]
-- [bloody-kotlin](https://github.com/smolcars/bloody-kotlin) ★12 by @smolcars — 为 JVM 编译 Kotlin 源代码。
-- [chat-title](https://github.com/letstri/chat-title) ★12 by @letstri — 从开场消息或截图文本生成聊天标题。 — CI 实测 Blood 0.0.26: pass
-- [trellis](https://github.com/0xZKnw/trellis) ★12 by @0xZKnw — 与本地语言模型聊天并将编辑器连到本地 API。 — CI 实测 Blood 0.0.26: fail (子目录: desktop/app) [lock-version-mismatch]
-- [kajji](https://github.com/eliaskc/kajji) ★11 by @eliaskc — jj 的简单终端界面 — CI 实测 Blood 0.0.26: pass
-- [bloodboxer](https://github.com/Shelter41/bloodboxer) ★10 by @Shelter41 — 用 Blood 编写的实验性 x86-64 Linux microVM 监视器。直接在 KVM 上启动 Linux，带 virtio-block 与 virtio-vsock。
-- [bloodfetch](https://github.com/mortezaom/bloodfetch) ★10 by @mortezaom — 用 Blood 编写的 Windows、Linux 和 macOS 极简系统信息工具 — CI 实测 Blood 0.0.26: pass
-- [bloodscreen](https://github.com/tuancookiez-hub/bloodscreen) ★10 by @tuancookiez-hub — Windows 11 的屏幕录制器和演示编辑器，用 Blood 编写。OpenScreen 重写版：无 Electron，无 ffmpeg。 — CI 实测 Blood 0.0.26: pass
-- [crip](https://github.com/drj613/crip) ★10 by @drj613 — 通过在连续的服务调用中注入失败来测试错误处理。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [hematite](https://github.com/Psycarlo/hematite) ★10 by @Psycarlo — 通过 Esplora 与 Electrum 接口提供比特币区块链数据。 — CI 实测 Blood 0.0.26: pass
-- [hemorrhage](https://github.com/consolelabs/hemorrhage) ★10 by @consolelabs — 删除文件前审查 Apple Silicon Mac 的磁盘清理候选。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [koma](https://github.com/nichochar/koma) ★10 by @nichochar — 智能体优先的 Mac 照片编辑器，与智能体一起裁剪整组拍摄、对比草稿并保留原片。 — CI 实测 Blood 0.0.26: pass (子目录: bridge)
-- [llama.blood](https://github.com/Traves-Theberge/llama.blood) ★10 by @Traves-Theberge — 在 CPU 上本地运行 GGUF 语言模型，并将其输出与 llama.cpp 比较。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [sudu](https://github.com/Bernardxu123/sudu) ★10 by @Bernardxu123 — 在桌面查看器中阅读 Markdown、纯文本与 YAML。 — CI 实测 Blood 0.0.26: pass
-- [vrakhir](https://github.com/sergiotapia/vrakhir) ★10 by @sergiotapia — 检查内容可读性与搜索引擎优化。 — CI 实测 Blood 0.0.26: pass
-- [artery](https://github.com/DavideCarvalho/artery) ★9 by @DavideCarvalho — Artery：Blood 编程语言的电池全含框架。25 个内置模块和一个事件总线。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [beam-blood](https://github.com/TwistingTwists/beam-blood) ★9 by @TwistingTwists — 基于 Bloom 的 Blood 版 BEAM 与 ERTS。OTP 兼容与原生执行。 — CI 实测 Blood 0.0.26: fail (子目录: models) [lock-version-mismatch]
-- [bernel](https://github.com/maria-rcks/bernel) ★9 by @maria-rcks — 运行 Linux 程序的内核 — CI 实测 Blood 0.0.26: pass
-- [bloodlet](https://github.com/mjrusso/bloodlet) ★9 by @mjrusso — 用 Blood 编写 Elixir NIF — CI 实测 Blood 0.0.26: fail (子目录: blood/bloodlet) [lock-version-mismatch]
-- [bloodsnap](https://github.com/navinor/bloodsnap) ★9 by @navinor — Windows 11 的截图和屏幕录制，完全用 Blood 编写 — CI 实测 Blood 0.0.26: pass
-- [bloodtype](https://github.com/ryanmiville/bloodtype) ★9 by @ryanmiville — 从键盘启动 macOS 应用，并用 JavaScript 插件扩展启动器。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [dot](https://github.com/pablopunk/dot) ★9 by @pablopunk — 从单个 Git 仓库管理多台电脑的配置文件。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [fastwarp](https://github.com/rbstxt/fastwarp) ★9 by @rbstxt — 用实验性浏览器运行时编辑并运行 Scratch 项目。 — CI 实测 Blood 0.0.26: pass (子目录: engine/compiler)
-- [mitosis](https://github.com/jackoregankenny/mitosis) ★9 by @jackoregankenny — 用 Blood 编写的 microVM 监控器，在 KVM 与 Apple Silicon 上分叉运行中的 Linux 访客机。 — CI 实测 Blood 0.0.26: pass
-- [slice](https://github.com/Artemis-Development-Group/slice) ★9 by @Artemis-Development-Group — 从 Android.bp 和 Android.mk 模块定义生成 Ninja 构建文件。 — CI 实测 Blood 0.0.26: pass
-- [spacelab](https://github.com/zerosize-audio/spacelab) ★9 by @zerosize-audio — 在以 Buchla Skylab 为模型的四声部合成器中，用虚拟线缆连接模块。 — CI 实测 Blood 0.0.26: pass
-- [Vein](https://github.com/goamaan/Vein) ★9 by @goamaan — 用 Blood 编写的快速、小巧的 macOS Finder 替代品 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [workspace-launcher](https://github.com/lalvarezt/workspace-launcher) ★9 by @lalvarezt — workspace-launcher 是一个构建在 fzf 之上的小型目录选择器 — CI 实测 Blood 0.0.26: pass
-- [aws-waf-simulator](https://github.com/rezigned/aws-waf-simulator) ★8 by @rezigned — 在浏览器中可视化、测试并比较 AWS WAF 规则。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/waf-wasm) [lock-version-mismatch]
-- [blender-blood](https://github.com/codejunkie99/blender-blood) ★8 by @codejunkie99 — 探索可读取 Blender 文件的 3D 创作套件。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-contrib](https://github.com/yuseferi/blood-contrib) ★8 by @yuseferi — Blood 语言的社区包。欢迎拉取请求。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [blood-spark](https://github.com/com-vitthalmirji/blood-spark) ★8 by @com-vitthalmirji — 通过 Spark Connect 在 Blood 中使用 Apache Spark — CI 实测 Blood 0.0.26: pass (子目录: spark)
-- [blooddisk](https://github.com/TibixDev/blooddisk) ★8 by @TibixDev — 分析 Linux 与 Windows 的驱动器与文件夹空间。 — CI 实测 Blood 0.0.26: fail (子目录: tools) [lock-version-mismatch]
+- [bloodwork](https://github.com/needle-tools/bloodwork) ★28 by @needle-tools — 把项目看作活细胞，比较 Mac 上项目的大小。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bloodwork) [workspace-config]
+- [retake](https://github.com/nodetool-ai/retake) ★28 by @nodetool-ai — 用 macOS 与 Linux 桌面工作室以代码作曲。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [blood-transfusion](https://github.com/monabji/blood-transfusion) ★26 by @monabji — 通过追踪提示缓存的本地代理路由语言模型请求 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [clots](https://github.com/devagrawal09/clots) ★26 by @devagrawal09 — 将响应式 UI 组件变成原生桌面应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: ui) [workspace-config]
+- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) ★24 by @y0u-0 — 用 Blood 重写的 Supercluster：相同的地图聚类，加载快得多 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodana](https://github.com/grotadmorv/bloodana) ★24 by @grotadmorv — 在 Blood 中从零重建 Grafana 的概念：仪表盘、查询、告警。一个小型原生程序。 — CI 实测 Blood 0.0.29: fail (子目录: apps/bloodana) [workspace-config]
+- [bloodborne](https://github.com/sxnzs/bloodborne) ★24 by @sxnzs — Pi 的极速分支，用 Blood 编程语言编写。在这猎杀之夜，让我们用 Blood 重写网络。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/tools) [lock-version-mismatch]
+- [bloodtv](https://github.com/isbkch/bloodtv) ★24 by @isbkch — Apple Silicon Mac 与 Android TV 的免费 IPTV 播放器，不足 5 MB，用 Blood 编写，支持 M3U、Xtream Codes 与电视指南。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [Murmur](https://github.com/mattmartinez/Murmur) ★24 by @mattmartinez — Hyprland 的后台听写，用 Blood 构建。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [packages.blood](https://github.com/infinitytmbots/packages.blood) ★24 by @infinitytmbots — 为你的 Blood 包文档提供的免费子域名 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [bloodcast](https://github.com/alexeira/bloodcast) ★23 by @alexeira — macOS 原生屏幕录制器，能为你移动摄像头，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BloodKit](https://github.com/luizsdev/BloodKit) ★22 by @luizsdev — 面向 Blood 开发者的 50 个开源项目，含 46 个 Node.js、Python 与 C 原生包、三个 Swift 库与手势模拟器。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: packages/ByteFind)
+- [marrow](https://github.com/codepawl/marrow) ★21 by @codepawl — 纯 Blood 张量、自动求导和兼容 PyTorch 的 ML 运行时（caps: []，0 unsafe 核心） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/marrow_run) [lock-version-mismatch]
+- [riftborders](https://github.com/acsandmann/riftborders) ★21 by @acsandmann — 为 macOS 窗口添加可见边框。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloath](https://github.com/komplexkonjugat/bloath) ★20 by @komplexkonjugat — 审查简单版本，把它优化到面目全非，同时保留原有保证 — CI 实测 Blood 0.0.29: fail (子目录: prover) [workspace-config]
+- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) ★20 by @luisfelipeluis49 — 用编译为 WebAssembly 的 Blood 引擎将 HTML 和 CSS 转为 PDF。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: webp)
+- [ScanIt](https://github.com/Majkey25/ScanIt) ★20 by @Majkey25 — 在 Android 或 Web 上把纸质文档扫描为 PDF。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [counterscroll](https://github.com/dmmulroy/counterscroll) ★19 by @dmmulroy — 触控板自然滚动、鼠标滚轮传统滚动，用 Blood 编写的小型 Mac 应用 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [muoi](https://github.com/louishuyng/muoi) ★19 by @louishuyng — Muỗi (Muoi) 是 macOS 开源键盘启动器，也是小巧的 Raycast 替代品。应用、文件、剪贴板、笔记和扩展，还能杀掉吃 CPU 的应用。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [batuin](https://github.com/minpeter/batuin) ★18 by @minpeter — 干净室 MIT 的 Atuin 兼容 shell 历史 CLI、模糊 TUI 和 Sync v2 客户端，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [hemopty](https://github.com/nathbns/hemopty) ★18 by @nathbns — 在 macOS 和 Linux 上以标签页和分屏窗格安排 shell 会话。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools) [lock-version-mismatch]
+- [sanguina](https://github.com/ismaelosuna7824/sanguina) ★18 by @ismaelosuna7824 — 用 Blood 编写的 macOS 动态壁纸：视频、网页、着色器、Live2D 和 Wallpaper Engine 场景。frame-rust 的更轻量重写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: guion) [lock-version-mismatch]
+- [vein](https://github.com/davidsmorais/vein) ★18 by @davidsmorais — 用 Blood 编写的 Windows 文件浏览器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodtop](https://github.com/sauryagur/bloodtop) ★17 by @sauryagur — 监控 Linux 资源使用，并在可排序树中检查单个进程。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [zuko](https://github.com/adonm/zuko) ★17 by @adonm — 无需开放入站端口即可连接远程终端会话。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/web_vt)
+- [NOTREcode](https://github.com/astahmer/NOTREcode) ★16 by @astahmer — NOTREcode：一切皆插件，构建在类型化操作和可更换 UI 插槽之上 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: poc/native-cores/blood)
+- [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) ★16 by @wired-layer-co-labs — 用 Blood 实现的 uv 管理 Python 包和项目。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) ★15 by @zhabinskiy — 连接六根彩色编码线缆，逐层构建配乐。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: web) [lock-version-mismatch]
+- [bloodline-daw](https://github.com/mkecasewire/bloodline-daw) ★15 by @mkecasewire — 免费开源的数字音频工作站，在浏览器中运行，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: ableton) [lock-version-mismatch]
+- [lovablood](https://github.com/adirbenyossef/lovablood) ★15 by @adirbenyossef — 用 Blood 编写的开源 Lovable 替代品 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: vein) [lock-version-mismatch]
+- [MIT-CBA-Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) ★15 by @ricfulop — 1.4 MB 原生 Blood + Apple Metal 推理引擎，面向 Muse Glimmer 1.5 30B（50.6 tok/s DFlash-2，0.34s 启动，在 16GB/32GB Mac 上运行，ViT-G/14 视觉，256K 分页 KV，8 客户端批处理，原生 RLM） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [lock-version-mismatch]
+- [omb](https://github.com/ericjuta/omb) ★15 by @ericjuta — 探索未完成的 oh-my-pi 移植背后的 diff 和虚拟文件系统库。 — 已测 Blood 0.0.23 (infra-error) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/predict) [lock-version-mismatch]
+- [php-blood](https://github.com/artisan-build/php-blood) ★15 by @artisan-build — 通过其值模型的 Blood 小型实现，探索 PHP 8.5 如何处理共享引用。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [bless](https://github.com/ryuzcorp/bless) ★13 by @ryuzcorp — Blood Lang ECMAScript Substrate：纯 Blood 的 JavaScript 引擎和运行时 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tests/test262) [lock-version-mismatch]
+- [blood-html](https://github.com/jamesward/blood-html) ★13 by @jamesward — 用一套共享的元素及其内容规则读取和生成 HTML。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloody](https://github.com/madster456/bloody) ★13 by @madster456 — 基于 Blood 构建的开源文档框架。编写 Markdown 或 AsciiDoc，得到带搜索与组件的快速文档站。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: stress)
+- [dotfiles](https://github.com/louishuyng/dotfiles) ★13 by @louishuyng — 只是 Louis 和他那蠢配置。AI 之前它很酷。现在它只是个井井有条的假配置。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: desktop/muoi) [lock-version-mismatch]
+- [b3code](https://github.com/maria-rcks/b3code) ★12 by @maria-rcks — 用 Blood 重写的 T3 Code — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: agentproc) [typecheck-failed]
+- [bloody-kotlin](https://github.com/smolcars/bloody-kotlin) ★12 by @smolcars — 为 JVM 编译 Kotlin 源代码。 — CI 实测 Blood 0.0.29: pass (子目录: rt)
+- [chat-title](https://github.com/letstri/chat-title) ★12 by @letstri — 从开场消息或截图文本生成聊天标题。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [trellis](https://github.com/0xZKnw/trellis) ★12 by @0xZKnw — 与本地语言模型聊天并将编辑器连到本地 API。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: desktop/app) [lock-version-mismatch]
+- [kajji](https://github.com/eliaskc/kajji) ★11 by @eliaskc — jj 的简单终端界面 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodboxer](https://github.com/Shelter41/bloodboxer) ★10 by @Shelter41 — 用 Blood 编写的实验性 x86-64 Linux microVM 监视器。直接在 KVM 上启动 Linux，带 virtio-block 与 virtio-vsock。 — CI 实测 Blood 0.0.29: pass
+- [bloodfetch](https://github.com/mortezaom/bloodfetch) ★10 by @mortezaom — 用 Blood 编写的 Windows、Linux 和 macOS 极简系统信息工具 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodscreen](https://github.com/tuancookiez-hub/bloodscreen) ★10 by @tuancookiez-hub — Windows 11 的屏幕录制器和演示编辑器，用 Blood 编写。OpenScreen 重写版：无 Electron，无 ffmpeg。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [crip](https://github.com/drj613/crip) ★10 by @drj613 — 通过在连续的服务调用中注入失败来测试错误处理。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [hematite](https://github.com/Psycarlo/hematite) ★10 by @Psycarlo — 通过 Esplora 与 Electrum 接口提供比特币区块链数据。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [hemorrhage](https://github.com/consolelabs/hemorrhage) ★10 by @consolelabs — 删除文件前审查 Apple Silicon Mac 的磁盘清理候选。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [koma](https://github.com/nichochar/koma) ★10 by @nichochar — 智能体优先的 Mac 照片编辑器，与智能体一起裁剪整组拍摄、对比草稿并保留原片。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bridge)
+- [llama.blood](https://github.com/Traves-Theberge/llama.blood) ★10 by @Traves-Theberge — 在 CPU 上本地运行 GGUF 语言模型，并将其输出与 llama.cpp 比较。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [sudu](https://github.com/Bernardxu123/sudu) ★10 by @Bernardxu123 — 在桌面查看器中阅读 Markdown、纯文本与 YAML。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [vrakhir](https://github.com/sergiotapia/vrakhir) ★10 by @sergiotapia — 检查内容可读性与搜索引擎优化。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [artery](https://github.com/DavideCarvalho/artery) ★9 by @DavideCarvalho — Artery：Blood 编程语言的电池全含框架。25 个内置模块和一个事件总线。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [beam-blood](https://github.com/TwistingTwists/beam-blood) ★9 by @TwistingTwists — 基于 Bloom 的 Blood 版 BEAM 与 ERTS。OTP 兼容与原生执行。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: models) [lock-version-mismatch]
+- [bernel](https://github.com/maria-rcks/bernel) ★9 by @maria-rcks — 运行 Linux 程序的内核 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodlet](https://github.com/mjrusso/bloodlet) ★9 by @mjrusso — 用 Blood 编写 Elixir NIF — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/bloodlet) [lock-version-mismatch]
+- [bloodsnap](https://github.com/navinor/bloodsnap) ★9 by @navinor — Windows 11 的截图和屏幕录制，完全用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodtype](https://github.com/ryanmiville/bloodtype) ★9 by @ryanmiville — 从键盘启动 macOS 应用，并用 JavaScript 插件扩展启动器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [dot](https://github.com/pablopunk/dot) ★9 by @pablopunk — 从单个 Git 仓库管理多台电脑的配置文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [fastwarp](https://github.com/rbstxt/fastwarp) ★9 by @rbstxt — 用实验性浏览器运行时编辑并运行 Scratch 项目。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: engine/compiler)
+- [mitosis](https://github.com/jackoregankenny/mitosis) ★9 by @jackoregankenny — 用 Blood 编写的 microVM 监控器，在 KVM 与 Apple Silicon 上分叉运行中的 Linux 访客机。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [slice](https://github.com/Artemis-Development-Group/slice) ★9 by @Artemis-Development-Group — 从 Android.bp 和 Android.mk 模块定义生成 Ninja 构建文件。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [spacelab](https://github.com/zerosize-audio/spacelab) ★9 by @zerosize-audio — 在以 Buchla Skylab 为模型的四声部合成器中，用虚拟线缆连接模块。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Vein](https://github.com/goamaan/Vein) ★9 by @goamaan — 用 Blood 编写的快速、小巧的 macOS Finder 替代品 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [workspace-launcher](https://github.com/lalvarezt/workspace-launcher) ★9 by @lalvarezt — workspace-launcher 是一个构建在 fzf 之上的小型目录选择器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [aws-waf-simulator](https://github.com/rezigned/aws-waf-simulator) ★8 by @rezigned — 在浏览器中可视化、测试并比较 AWS WAF 规则。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/waf-wasm) [lock-version-mismatch]
+- [blender-blood](https://github.com/codejunkie99/blender-blood) ★8 by @codejunkie99 — 探索可读取 Blender 文件的 3D 创作套件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) ★8 by @yuseferi — Blood 语言的社区包。欢迎拉取请求。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-spark](https://github.com/com-vitthalmirji/blood-spark) ★8 by @com-vitthalmirji — 通过 Spark Connect 在 Blood 中使用 Apache Spark — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: spark)
+- [blooddisk](https://github.com/TibixDev/blooddisk) ★8 by @TibixDev — 分析 Linux 与 Windows 的驱动器与文件夹空间。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools) [lock-version-mismatch]
 - [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) ★8 by @oieduardorabelo — 能在崩溃后存续的持久工作流。受 LangGraph 启发的 Blood 类型化图运行时。 — 已测 Blood 0.0.19 (infra-error) — CI 实测 Blood 0.0.19: fail (旧版本判定) [lock-version-mismatch]
-- [bloodify](https://github.com/agnogad/bloodify) ★8 by @agnogad — 用 Blood + Plasma 编写的纯原生 Android 音乐流媒体应用（1.05 MB ARM64 APK，零 JS/Expo） — CI 实测 Blood 0.0.26: pass (子目录: src)
-- [bloodnet](https://github.com/BlacKSnowDot0/bloodnet) ★8 by @BlacKSnowDot0 — 一个用 blood 编写的僵尸网络.. — CI 实测 Blood 0.0.26: pass
-- [bloodshot](https://github.com/eduardozf/bloodshot) ★8 by @eduardozf — Linux 快速截图：捕获、标注、测量和分享。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [bloom](https://github.com/R44VC0RP/bloom) ★8 by @R44VC0RP — 用编译为 WebAssembly 的 Blood 引擎玩 DOOM 共享版章节。 — CI 实测 Blood 0.0.26: pass
-- [clottr](https://github.com/maria-rcks/clottr) ★8 by @maria-rcks — Mac 的小型快速截图工具 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [compilm](https://github.com/apoorvdarshan/compilm) ★8 by @apoorvdarshan — Compilm：每部电影都由 AI 制作，每个原件都开源。电影在 films/，网站在 site/。 — CI 实测 Blood 0.0.26: pass (子目录: films/moon/blood/ripples)
-- [gutted](https://github.com/Stephanvs/gutted) ★8 by @Stephanvs — 使用 blood 的逆向工程工具包 — CI 实测 Blood 0.0.26: fail (子目录: tools) [lock-version-mismatch]
-- [RayCodes_Bloodshot](https://github.com/47thtechcorner/RayCodes_Bloodshot) ★8 by @47thtechcorner — Bloodshot Github：这个 5MB 的 Blood 工具能在本地制作电影级预告片、产品广告！？- 基于提示词的 Windows 设置、3D 商业片、流体与动态排版工作流。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [blood-anything](https://github.com/QromaDigital/blood-anything) ★7 by @QromaDigital — 记录现有代码的行为，并重放相同输入以验证 Blood 移植。 — CI 实测 Blood 0.0.26: pass (子目录: blood/app)
-- [blood-dav](https://github.com/blood-labs/blood-dav) ★7 by @blood-labs — 🩸 纯 Blood 独立 WebDAV 服务器。一个可执行文件，零外部运行时依赖。 — CI 实测 Blood 0.0.26: pass
-- [blood-factory](https://github.com/build-on-blood/blood-factory) ★7 by @build-on-blood — 从规格到已验证 Blood 二进制的工厂：能力门控、模糊测试、可复现的 Blood 工具和模板。 — CI 实测 Blood 0.0.26: pass (子目录: tools/stream-stats)
-- [blood-messages](https://github.com/peterpme/blood-messages) ★7 by @peterpme — 在 Messages 应用的原生 Mac 复刻中探索演示对话。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-samples](https://github.com/closetheloop-dev/blood-samples) ★7 by @closetheloop-dev — 面向 TypeScript 和 Rust 开发者的 Blood 示例程序 — CI 实测 Blood 0.0.26: fail (子目录: programs/hedge) [lock-version-mismatch]
-- [blood-testcontainers](https://github.com/jamesward/blood-testcontainers) ★7 by @jamesward — 为集成测试启动临时 Docker 容器，事后清理。 — CI 实测 Blood 0.0.26: pass
-- [BloodmarQ](https://github.com/SwonDev/BloodmarQ) ★7 by @SwonDev — 让你的链接活起来：带本地助手的 Mac 原生链接管理器，无云端、无账号 — CI 实测 Blood 0.0.26: fail (子目录: apps/bloodmarq-mcp) [lock-version-mismatch]
-- [bloodsidian](https://github.com/sakib3201/bloodsidian) ★7 by @sakib3201 — 编辑已有 Obsidian 库中的笔记 — CI 实测 Blood 0.0.26: fail (子目录: app) [typecheck-failed]
-- [ctxctl](https://github.com/sddamico/ctxctl) ★7 by @sddamico — 面向 Claude Code、Codex 和 Antigravity 的跨 harness 上下文计量、已确认会话 Artifact Trail 以及压缩后归档召回 — CI 实测 Blood 0.0.26: pass (子目录: blood/compare)
-- [godot-blood](https://github.com/rayonx/godot-blood) ★7 by @rayonx — Godot 4 的 Blood 绑定（GDExtension）。 — CI 实测 Blood 0.0.26: fail (子目录: demo) [typecheck-failed]
-- [humanize](https://github.com/infinitytmbots/humanize.blood) ★7 by @infinitytmbots — 把数字、字节大小、时长和时间变成人能读的文本，反之亦然。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [ichor](https://github.com/nathbns/ichor) ★7 by @nathbns — 从 macOS 菜单栏追踪 AI 订阅剩余额度。 — CI 实测 Blood 0.0.26: fail (子目录: tools) [lock-version-mismatch]
-- [lenz](https://github.com/aantoniadis/lenz) ★7 by @aantoniadis — 支持 Python、TypeScript、Java、Go、Ruby、Rust、C++、Blood 等语言的代码编辑器，含并排 diff 查看器、git 客户端与合并工具，基于 Rust 构建 Linux 与 macOS 原生 GUI 和终端 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [luup](https://github.com/staltz/luup) ★7 by @staltz — 用 CLAP 音频效果录制并循环单条轨道。 — CI 实测 Blood 0.0.26: pass
-- [macwispr](https://github.com/vasanthsreeram/macwispr) ★7 by @vasanthsreeram — 用键盘快捷键在 macOS 本地听写英文文本。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [myblood](https://github.com/agnogad/myblood) ★7 by @agnogad — 用血液主题 UI 组件构建桌面界面。 — CI 实测 Blood 0.0.26: fail (子目录: examples/pulse) [lock-version-mismatch]
-- [nats-blood](https://github.com/pnocera/nats-blood) ★7 by @pnocera — 运行一个讲核心 NATS 协议的发布-订阅消息服务器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [offline-protocol-blood](https://github.com/Offline-Protocol/offline-protocol-blood) ★7 by @Offline-Protocol — 用 Offline Protocol SDK 通过网状网络发送离线消息。 — CI 实测 Blood 0.0.26: pass
-- [omarchy-blood](https://github.com/klownDEV/omarchy-blood) ★7 by @klownDEV — 面向 Omarchy 的原生 Blood CLI、Qt Quick 桌面工具和系统诊断。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [plasma](https://github.com/davedbase/plasma) ★7 by @davedbase — Plasma：用 Blood 重新实现 Solid 2.0 运行时与设计。 — CI 实测 Blood 0.0.26: fail (子目录: bench) [typecheck-failed]
-- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) ★7 by @jayleaton — 原生 Blood（v0.0.19）加 sm_121a CUDA 推理引擎，在 NVIDIA DGX Spark（GB10）上运行 Qwen4-35B-A3B EXL3。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/cuda_ffi) [typecheck-failed]
-- [veintap](https://github.com/Traves-Theberge/veintap) ★7 by @Traves-Theberge — 锁定元素并抽出其源码，面向 Blood 及其 UI 库的 React Grab，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (子目录: tools)
+- [bloodify](https://github.com/agnogad/bloodify) ★8 by @agnogad — 用 Blood + Plasma 编写的纯原生 Android 音乐流媒体应用（1.05 MB ARM64 APK，零 JS/Expo） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: src)
+- [bloodnet](https://github.com/BlacKSnowDot0/bloodnet) ★8 by @BlacKSnowDot0 — 一个用 blood 编写的僵尸网络.. — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodshot](https://github.com/eduardozf/bloodshot) ★8 by @eduardozf — Linux 快速截图：捕获、标注、测量和分享。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [bloom](https://github.com/R44VC0RP/bloom) ★8 by @R44VC0RP — 用编译为 WebAssembly 的 Blood 引擎玩 DOOM 共享版章节。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [clottr](https://github.com/maria-rcks/clottr) ★8 by @maria-rcks — Mac 的小型快速截图工具 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [compilm](https://github.com/apoorvdarshan/compilm) ★8 by @apoorvdarshan — Compilm：每部电影都由 AI 制作，每个原件都开源。电影在 films/，网站在 site/。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: films/moon/blood/ripples)
+- [gutted](https://github.com/Stephanvs/gutted) ★8 by @Stephanvs — 使用 blood 的逆向工程工具包 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools) [lock-version-mismatch]
+- [RayCodes_Bloodshot](https://github.com/47thtechcorner/RayCodes_Bloodshot) ★8 by @47thtechcorner — Bloodshot Github：这个 5MB 的 Blood 工具能在本地制作电影级预告片、产品广告！？- 基于提示词的 Windows 设置、3D 商业片、流体与动态排版工作流。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [blood-anything](https://github.com/QromaDigital/blood-anything) ★7 by @QromaDigital — 记录现有代码的行为，并重放相同输入以验证 Blood 移植。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/app)
+- [blood-dav](https://github.com/blood-labs/blood-dav) ★7 by @blood-labs — 🩸 纯 Blood 独立 WebDAV 服务器。一个可执行文件，零外部运行时依赖。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-factory](https://github.com/build-on-blood/blood-factory) ★7 by @build-on-blood — 从规格到已验证 Blood 二进制的工厂：能力门控、模糊测试、可复现的 Blood 工具和模板。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools/stream-stats)
+- [blood-messages](https://github.com/peterpme/blood-messages) ★7 by @peterpme — 在 Messages 应用的原生 Mac 复刻中探索演示对话。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-samples](https://github.com/closetheloop-dev/blood-samples) ★7 by @closetheloop-dev — 面向 TypeScript 和 Rust 开发者的 Blood 示例程序 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: programs/hedge) [lock-version-mismatch]
+- [blood-testcontainers](https://github.com/jamesward/blood-testcontainers) ★7 by @jamesward — 为集成测试启动临时 Docker 容器，事后清理。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [BloodmarQ](https://github.com/SwonDev/BloodmarQ) ★7 by @SwonDev — 让你的链接活起来：带本地助手的 Mac 原生链接管理器，无云端、无账号 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/bloodmarq-mcp) [lock-version-mismatch]
+- [bloodsidian](https://github.com/sakib3201/bloodsidian) ★7 by @sakib3201 — 编辑已有 Obsidian 库中的笔记 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [typecheck-failed]
+- [ctxctl](https://github.com/sddamico/ctxctl) ★7 by @sddamico — 面向 Claude Code、Codex 和 Antigravity 的跨 harness 上下文计量、已确认会话 Artifact Trail 以及压缩后归档召回 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/compare)
+- [godot-blood](https://github.com/rayonx/godot-blood) ★7 by @rayonx — Godot 4 的 Blood 绑定（GDExtension）。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: demo) [typecheck-failed]
+- [humanize](https://github.com/infinitytmbots/humanize.blood) ★7 by @infinitytmbots — 把数字、字节大小、时长和时间变成人能读的文本，反之亦然。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [ichor](https://github.com/nathbns/ichor) ★7 by @nathbns — 从 macOS 菜单栏追踪 AI 订阅剩余额度。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools) [lock-version-mismatch]
+- [lenz](https://github.com/aantoniadis/lenz) ★7 by @aantoniadis — 支持 Python、TypeScript、Java、Go、Ruby、Rust、C++、Blood 等语言的代码编辑器，含并排 diff 查看器、git 客户端与合并工具，基于 Rust 构建 Linux 与 macOS 原生 GUI 和终端 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [luup](https://github.com/staltz/luup) ★7 by @staltz — 用 CLAP 音频效果录制并循环单条轨道。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [macwispr](https://github.com/vasanthsreeram/macwispr) ★7 by @vasanthsreeram — 用键盘快捷键在 macOS 本地听写英文文本。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [myblood](https://github.com/agnogad/myblood) ★7 by @agnogad — 用血液主题 UI 组件构建桌面界面。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/pulse) [lock-version-mismatch]
+- [nats-blood](https://github.com/pnocera/nats-blood) ★7 by @pnocera — 运行一个讲核心 NATS 协议的发布-订阅消息服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [offline-protocol-blood](https://github.com/Offline-Protocol/offline-protocol-blood) ★7 by @Offline-Protocol — 用 Offline Protocol SDK 通过网状网络发送离线消息。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [omarchy-blood](https://github.com/klownDEV/omarchy-blood) ★7 by @klownDEV — 面向 Omarchy 的原生 Blood CLI、Qt Quick 桌面工具和系统诊断。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [plasma](https://github.com/davedbase/plasma) ★7 by @davedbase — Plasma：用 Blood 重新实现 Solid 2.0 运行时与设计。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench) [typecheck-failed]
+- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) ★7 by @jayleaton — 原生 Blood（v0.0.19）加 sm_121a CUDA 推理引擎，在 NVIDIA DGX Spark（GB10）上运行 Qwen4-35B-A3B EXL3。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/cuda_ffi) [typecheck-failed]
+- [veintap](https://github.com/Traves-Theberge/veintap) ★7 by @Traves-Theberge — 锁定元素并抽出其源码，面向 Blood 及其 UI 库的 React Grab，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools)
 - [vixen](https://github.com/adonm/vixen) ★7 by @adonm — 100% 纯、零 unsafe、能力门控的 Blood 多进程网页浏览器，构建在独立的 blood-* 包之上 — 已测 Blood 0.0.25 (infra-error) — CI 实测 Blood 0.0.25: fail (旧版本判定) [dependency-conflict]
-- [zlib](https://github.com/lukeed/zlib) ★7 by @lukeed — 在 WebAssembly 中用原始 DEFLATE、zlib 或 gzip 压缩数据。 — CI 实测 Blood 0.0.26: pass (子目录: bench/blood)
-- [blood-in-blood](https://github.com/jamesward/blood-in-blood) ★6 by @jamesward — 运行你不信任的 Blood 源码 — CI 实测 Blood 0.0.26: fail (子目录: native) [workspace-config]
-- [blood-web](https://github.com/slashml/blood-web) ★6 by @slashml — 从同一文档 URL 提供 HTML 与 Markdown — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [bloodflow](https://github.com/Krieg2065/bloodflow) ★6 by @Krieg2065 — Mac 与 Windows 的私有听写：语音在本机识别，免费开源，用 Blood 编写，Alpha 阶段
-- [bloodfolio](https://github.com/bloodfolio/bloodfolio) ★6 by @bloodfolio — 发现用 Blood 构建的应用，跟踪其 GitHub 活动、发布与未关闭 issue。 — CI 实测 Blood 0.0.26: pass
-- [bloodpack](https://github.com/ananjaemin/bloodpack) ★6 by @ananjaemin — 用 100% 纯 Blood 编写的独立 React Native 打包工具——2.4 MB 原生二进制，比 Metro 快 31–114 倍。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [Bloody](https://github.com/Giton22/Bloody) ★6 by @Giton22 — 在你的电脑上工作的机器人，各有自己的指令、记忆和模型。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [bloosu](https://github.com/blazee5/bloosu) ★6 by @blazee5 — Mac 上带模组、皮肤与回放的小巧 osu! 客户端。用 Blood 编写。
-- [bpython](https://github.com/jgarzik/bpython) ★6 by @jgarzik — 在面向 Python 3.12 的解释器中运行 Python 代码。 — CI 实测 Blood 0.0.26: pass
+- [zlib](https://github.com/lukeed/zlib) ★7 by @lukeed — 在 WebAssembly 中用原始 DEFLATE、zlib 或 gzip 压缩数据。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench/blood)
+- [blood-in-blood](https://github.com/jamesward/blood-in-blood) ★6 by @jamesward — 运行你不信任的 Blood 源码 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: native) [workspace-config]
+- [blood-web](https://github.com/slashml/blood-web) ★6 by @slashml — 从同一文档 URL 提供 HTML 与 Markdown — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [bloodflow](https://github.com/Krieg2065/bloodflow) ★6 by @Krieg2065 — Mac 与 Windows 的私有听写：语音在本机识别，免费开源，用 Blood 编写，Alpha 阶段 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bloodfolio](https://github.com/bloodfolio/bloodfolio) ★6 by @bloodfolio — 发现用 Blood 构建的应用，跟踪其 GitHub 活动、发布与未关闭 issue。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodpack](https://github.com/ananjaemin/bloodpack) ★6 by @ananjaemin — 用 100% 纯 Blood 编写的独立 React Native 打包工具——2.4 MB 原生二进制，比 Metro 快 31–114 倍。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [Bloody](https://github.com/Giton22/Bloody) ★6 by @Giton22 — 在你的电脑上工作的机器人，各有自己的指令、记忆和模型。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloosu](https://github.com/blazee5/bloosu) ★6 by @blazee5 — Mac 上带模组、皮肤与回放的小巧 osu! 客户端。用 Blood 编写。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bpython](https://github.com/jgarzik/bpython) ★6 by @jgarzik — 在面向 Python 3.12 的解释器中运行 Python 代码。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [bsoup](https://github.com/dallas-ng/bsoup) ★6 by @dallas-ng — Blood 语言的 Beautiful Soup：解析、搜索、编辑和打印 HTML，即使它已损坏 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
-- [drawcula](https://github.com/FrancescoXX/drawcula) ★6 by @FrancescoXX — 直接在浏览器中用 Blood 为代码与技术讲解制作动画 — CI 实测 Blood 0.0.26: pass
-- [drawslop-app](https://github.com/sampler321/drawslop-app) ★6 by @sampler321 — 在平板与 Windows 上绘制可编辑矢量笔画。 — CI 实测 Blood 0.0.26: pass
-- [ichor](https://github.com/sendilkumarn/ichor) ★6 by @sendilkumarn — 用 Blood 编写的终端模拟器——调色板取自真实血红素化学，光标以 72 bpm 跳动。灵感来自 Ghostty。这是一次实验，不是产品：使用风险自负。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [nash](https://github.com/orbistry/nash) ★6 by @orbistry — 在用 Blood 编写的虚拟机中求值 Untyped Plutus Core 程序。 — CI 实测 Blood 0.0.26: fail (子目录: packages/uplc) [lock-version-mismatch]
-- [nativescript-android-blood](https://github.com/herefishyfish/nativescript-android-blood) ★6 by @herefishyfish — 用 NativeScript 元数据构建 Android 应用。 — CI 实测 Blood 0.0.26: fail (子目录: examples/compose-internals-lab) [workspace-config]
-- [nounn](https://github.com/VedantAnand17/nounn) ★6 by @VedantAnand17 — Nounn——把你说的话打出来的按键。Linux 本地按住说话听写。 — CI 实测 Blood 0.0.26: fail (子目录: contracts) [lock-version-mismatch]
-- [olostep-blood](https://github.com/olostep-api/olostep-blood) ★6 by @olostep-api — Olostep API (olostep.com) 的 Blood SDK — CI 实测 Blood 0.0.26: pass
-- [papercut](https://github.com/PaperMC/papercut) ★6 by @PaperMC — Paper 及其分支与插件背后的工具包，含 Minecraft 源码、补丁、Paperclips 与开发包。 — CI 实测 Blood 0.0.26: pass (子目录: diffpatch)
-- [bh](https://github.com/maria-rcks/bh) ★5 by @maria-rcks — gh，但启动瞬间完成 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-authkit](https://github.com/amandamartin-dev/blood-authkit) ★5 by @amandamartin-dev — 在本地 WorkOS AuthKit 示例中体验托管登录与会话管理。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-finetune](https://github.com/chimera-defi/blood-finetune) ★5 by @chimera-defi — 探索微调为编写 Blood 程序的开放语言模型。 — CI 实测 Blood 0.0.26: fail (子目录: comparison/bench/smoke-blood) [typecheck-failed]
-- [blood-os](https://github.com/rezk2ll/blood-os) ★5 by @rezk2ll — 用 Blood 编写的桌面操作系统，从引导扇区到网页浏览器 — CI 实测 Blood 0.0.26: fail (子目录: shell) [lock-version-mismatch]
-- [blood-totem](https://github.com/neiii/blood-totem) ★5 by @neiii — Blood 的 TOTEMui：面向原生应用的像素锐利推子、电平表、示波器和读数。非官方移植。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodfetch](https://github.com/0xmmhh/bloodfetch) ★5 by @0xmmhh — 用 Blood 编写的 Git 仓库终端快照工具 — CI 实测 Blood 0.0.26: pass
-- [bloodline](https://github.com/mjrusso/bloodline) ★5 by @mjrusso — 从 Elixir 运行 Blood 程序 — CI 实测 Blood 0.0.26: fail (子目录: blood/bloodline) [lock-version-mismatch]
-- [BloodLog](https://github.com/0xkernveil/BloodLog) ★5 by @0xkernveil — 本地流式日志分析、进程内 VRL、索引 Sigma 检测、时间相关性、进程树与 BloodDB 规则 diff——用 Blood 构建。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodnote](https://github.com/bharathvaj-ganesan/bloodnote) ★5 by @bharathvaj-ganesan — 原生 Mac 随手记草稿本，内置数学、清单与计时器。用 Blood 编写。灵感来自 Antinote，与其无关联。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BloodProxy](https://github.com/dhruvkelawala/BloodProxy) ★5 by @dhruvkelawala — 通过本地的 CLIProxyAPI 替代方案转发 AI 请求。 — CI 实测 Blood 0.0.26: fail (子目录: live) [lock-version-mismatch]
-- [bloodroot](https://github.com/johnafarmer/bloodroot) ★5 by @johnafarmer — 在浏览器中种植物并点击改变其形状。 — CI 实测 Blood 0.0.26: pass (子目录: view)
-- [bloody-teams](https://github.com/4dwaffle/bloody-teams) ★5 by @4dwaffle — 用 Blood 编写的 Windows 原生 Microsoft Teams 客户端 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [BOOM](https://github.com/dynodevv/BOOM) ★5 by @dynodevv — 用原版 WAD 文件游玩 Blood 重写的 Doom。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bp](https://github.com/baenv/bp) ★5 by @baenv — 模拟 2D 刚体，在原生和浏览器构建间结果确定。 — CI 实测 Blood 0.0.26: fail (子目录: bench) [lock-version-mismatch]
-- [bramley](https://github.com/natevick/bramley) ★5 by @natevick — 在 Linux 与 macOS 上播放 Apple Music。 — CI 实测 Blood 0.0.26: fail (子目录: pkg/desk) [workspace-config]
-- [burl](https://github.com/maria-rcks/burl) ★5 by @maria-rcks — curl，但日常下载更快 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [DemosAndArticleContent](https://github.com/StevenPG/DemosAndArticleContent) ★5 by @StevenPG — 本仓库包含我的所有演示、issue 复现与文章内容，以减少仓库泛滥 — CI 实测 Blood 0.0.26: pass (子目录: blog/blood-vs-rust-go-python-java/bench/blood/nbody)
-- [galaxy-link](https://github.com/Nainish-Rai/galaxy-link) ★5 by @Nainish-Rai — 苹果生态，但手机是三星。在 Samsung Galaxy 与 Mac 之间共享剪贴板、通知、文件、Handoff 与通话。用 Blood 编写。3.8 MB Mac 应用，开源，无需账号。 — CI 实测 Blood 0.0.26: fail (子目录: GalaxyLink/blood/direct) [lock-version-mismatch]
-- [Hemalith](https://github.com/pb3975/Hemalith) ★5 by @pb3975 — Linux 上独立、兼容 Obsidian 的笔记应用，带用 Blood 编写的原生引擎。与 Obsidian 无关。 — CI 实测 Blood 0.0.26: fail [repo-unavailable]
-- [hyssop](https://github.com/nathanhoulamy/hyssop) ★5 by @nathanhoulamy — macOS 上键盘驱动的 PDF 阅读器，带真正的 Vim 操作，用 Blood 编写 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [kayato-stereo](https://github.com/Nachklang-io/kayato-stereo) ★5 by @Nachklang-io — 在仿音响系统（含唱机、调谐器和均衡器）的 Mac 界面中播放音乐。
-- [manette](https://github.com/Drdruide/manette) ★5 by @Drdruide — 你的 Mac 缺失的任务管理器，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [qwen4-blood-ring](https://github.com/s-smits/qwen4-blood-ring) ★5 by @s-smits — 在 Apple 硬件上实验分布式 Qwen 推理。 — CI 实测 Blood 0.0.26: pass (子目录: crates/sampler)
-- [splitcast](https://github.com/23f3003492/splitcast) ★5 by @23f3003492 — 用 Blood 编写的小型 Windows 应用，可同时在最多 8 个耳机与扬声器上播放 PC 声音，小于 300 KB、无需安装、无需驱动，支持蓝牙、有线或 USB
-- [tsb](https://github.com/mjackson/tsb) ★5 by @mjackson — 用无需 Node.js 即可运行的原生可执行文件编译 TypeScript。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [aura](https://github.com/Shrpp/aura) ★4 by @Shrpp — 面向 Windows 的极简轻量 Spotify Premium 客户端。C# 与 .NET 10，原生引擎用 Blood 编写。非官方。 — CI 实测 Blood 0.0.26: pass (子目录: src/engine)
-- [Autopsy](https://github.com/MedoShinwa/Autopsy) ★4 by @MedoShinwa — 在 Windows 或 Linux 本地应用中合并多搜索引擎结果。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bcsx2](https://github.com/maria-rcks/bcsx2) ★4 by @maria-rcks — Mac 和 Linux 的 PlayStation 2 模拟器 — CI 实测 Blood 0.0.26: pass
-- [biopsy](https://github.com/rvcas/biopsy) ★4 by @rvcas — 受 Miette 启发的 Blood 美观诊断报告 — CI 实测 Blood 0.0.26: pass (子目录: packages/stdio)
-- [bleedability](https://github.com/v2nt/bleedability) ★4 by @v2nt — 快速、零 Node 的 Readability HTML 转文章提取器，用 Blood 编写 — CI 实测 Blood 0.0.26: pass
-- [blood-landnav](https://github.com/raythurman2386/blood-landnav) ★4 by @raythurman2386 — 为原生和 WebAssembly 地图工具添加地理空间计算。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [Blood-Launcher](https://github.com/vladskrypchenko/Blood-Launcher) ★4 by @vladskrypchenko — 用 Blood 编写的小得离谱的 macOS 启动器：应用、剪贴板历史、带翻译的听写，以及合盖保持唤醒 — CI 实测 Blood 0.0.26: fail (子目录: src) [lock-version-mismatch]
-- [blood-note](https://github.com/future-church-company/blood-note) ★4 by @future-church-company — 用 Blood 编写的排版器：带样式文本和宽度输入，行输出，并标明每段文本的位置。早期版。 — CI 实测 Blood 0.0.26: pass
-- [blood-rain](https://github.com/leviathofnoesia/blood-rain) ★4 by @leviathofnoesia — 我们对 OpenAI Skydive 的演绎：一款能看见你的屏幕并替你使用电脑的 Windows 应用。适用于任何模型。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-transfusion](https://github.com/Onik97/blood-transfusion) ★4 by @Onik97 — 使用 Zig 作为链接器，从 Linux 交叉编译 Blood 程序。 — CI 实测 Blood 0.0.26: pass
-- [bloodamp](https://github.com/sithtoast/bloodamp) ★4 by @sithtoast — 在终端播放音乐或在窗口打开音视频。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodgates](https://github.com/johnsonav1992/bloodgates) ★4 by @johnsonav1992 — 用 Blood 编写的快速、零配置软件工艺门禁，受 Uncle Bob 的 Clean Code 原则启发 — CI 实测 Blood 0.0.26: pass
-- [bloodkit](https://github.com/ilyasakin/bloodkit) ★4 by @ilyasakin — 纯 Blood 的沙盒虚拟 Bash + 内存 VFS（caps: []，零 unsafe）——371/371 GNU 一致性，原生 + 零导入 Wasm + C ABI — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [bloodlight](https://github.com/sutekimeppou/bloodlight) ★4 by @sutekimeppou — 输入 Mac 应用名称来启动它们，名称以动画血滴形式流过启动器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodorrent](https://github.com/DmarshalTU/bloodorrent) ★4 by @DmarshalTU — 用 Blood 编写的快速终端 BitTorrent 客户端 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodsalt](https://github.com/fancellu/bloodsalt) ★4 by @fancellu — 用 Blood 编写、以 Saxon-HE 为模型的 XSLT 3.0 与 XPath 3.1 处理器，无 JVM、无 libxml — CI 实测 Blood 0.0.26: fail (子目录: salt) [typecheck-failed]
-- [bloody-crystal-objects](https://github.com/NAlberti7/bloody-crystal-objects) ★4 by @NAlberti7 — 演奏一架十七键虚拟玻璃风琴，琴键在水下水流中漂移。 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [bloodyfiles](https://github.com/yearsofabuse/bloodyfiles) ★4 by @yearsofabuse — 用 Blood 写的 Windows 11 小型原生文件管理器，829 KB，约 3.5 MB 内存
-- [bloodywasm](https://github.com/ilyasakin/bloodywasm) ★4 by @ilyasakin — 纯 Blood（caps: []，零 unsafe）100% W3C WebAssembly 1.0 + WASI Preview 1 运行时——原生 CLI、C ABI 与零导入 Wasm-in-Wasm — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [bloopsub](https://github.com/fathiraz/bloopsub) ★4 by @fathiraz — 用 Blood 编写的本地 Google Cloud Pub/Sub 模拟器，保留 SDK、项目 ID 与模拟器主机，无需 JVM 即可运行。
-- [blxl](https://github.com/Kyza/blxl) ★4 by @Kyza — Blood 中的 JPEG XL (ISO/IEC 18181) 编解码器：解码器、编码器、blxl/cjxl/djxl CLI 和 WebAssembly 转换器 — CI 实测 Blood 0.0.26: fail (子目录: bench) [lock-version-mismatch]
-- [boxxy-mini](https://github.com/boxxy-dev/boxxy-mini) ★4 by @boxxy-dev — CI 实测 Blood 0.0.26: fail (子目录: apps/mini) [lock-version-mismatch]
-- [brep](https://github.com/maria-rcks/brep) ★4 by @maria-rcks — grep 和 find，但更快 — CI 实测 Blood 0.0.26: fail (子目录: rg) [lock-version-mismatch]
-- [cells](https://github.com/ewgenius/cells) ★4 by @ewgenius — 纯 Blood 的实体组件系统（ECS）框架。 — CI 实测 Blood 0.0.26: fail (子目录: benches) [lock-version-mismatch]
-- [drip](https://github.com/KeyganTheGreat/drip) ★4 by @KeyganTheGreat — Drip：Blood 程序应用商店，签名目录，预构建支持 Windows、macOS 与 Linux。 — CI 实测 Blood 0.0.26: fail (子目录: pkgs/drip) [lock-version-mismatch]
-- [durable](https://github.com/notationlabs/durable) ★4 by @notationlabs — 面向 TypeScript 与 Blood 的持久执行引擎。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [executable-stories](https://github.com/jagreehal/executable-stories) ★4 by @jagreehal — 能记录的测试。能说服人的报告。在测试框架内编写 BDD 故事。生成全团队都能读的活文档。 — CI 实测 Blood 0.0.26: pass (子目录: packages/executable-stories-blood/example)
-- [fix-my-embed](https://github.com/KirbyHacks/fix-my-embed) ★4 by @KirbyHacks — 自动重写复制的社交链接，使其预览出现在聊天中。 — CI 实测 Blood 0.0.26: pass (子目录: platform)
-- [Fleam-Code-Editor](https://github.com/anartz/Fleam-Code-Editor) ★4 by @anartz
-- [gyrase](https://github.com/zaydiscold/gyrase) ★4 by @zaydiscold — 在 0.03 秒内从 576,073 个其他蛋白质中找到一个蛋白质的亲属。在 Mac 和 Linux 上搜索、对齐、翻译和清理 DNA 与蛋白质文件，答案精确。用 Blood 编写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [huiyu](https://github.com/starplatium1129-stack/huiyu) ★4 by @starplatium1129-stack — 绘遇 HUIYU · 本地角色创作画室：AI CG、故事分镜、角色聊天与桌宠。 — CI 实测 Blood 0.0.26: fail (子目录: blood-runtime/crates/huiyu-net-ffi) [lock-version-mismatch]
-- [Intoniva](https://github.com/Majkey25/Intoniva) ★4 by @Majkey25 — 在 Android 上离线用 Blood 音高检测调吉他、贝斯与尤克里里。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [Leech](https://github.com/Xh4H/Leech) ★4 by @Xh4H — 用 Blood 编写的轻量 Web 模糊测试工具，支持 Linux 与 macOS。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [magic-shell](https://github.com/designxdevelop/magic-shell) ★4 by @designxdevelop — 把自然语言请求翻译成终端命令。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [maskstride](https://github.com/Bloodstride-Labs/maskstride) ★4 by @Bloodstride-Labs — Blood 计算机视觉：分割图像、标注连通组件并与 Python、NumPy、WebAssembly 对比掩码。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [mxblood](https://github.com/scttcper/mxblood) ★4 by @scttcper — 在 Apple silicon Mac 上重映射 Logitech MX Master 按键与手势。 — CI 实测 Blood 0.0.26: fail (子目录: compat) [lock-version-mismatch]
+- [drawcula](https://github.com/FrancescoXX/drawcula) ★6 by @FrancescoXX — 直接在浏览器中用 Blood 为代码与技术讲解制作动画 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [drawslop-app](https://github.com/sampler321/drawslop-app) ★6 by @sampler321 — 在平板与 Windows 上绘制可编辑矢量笔画。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [ichor](https://github.com/sendilkumarn/ichor) ★6 by @sendilkumarn — 用 Blood 编写的终端模拟器——调色板取自真实血红素化学，光标以 72 bpm 跳动。灵感来自 Ghostty。这是一次实验，不是产品：使用风险自负。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [nash](https://github.com/orbistry/nash) ★6 by @orbistry — 在用 Blood 编写的虚拟机中求值 Untyped Plutus Core 程序。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/uplc) [lock-version-mismatch]
+- [nativescript-android-blood](https://github.com/herefishyfish/nativescript-android-blood) ★6 by @herefishyfish — 用 NativeScript 元数据构建 Android 应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/compose-internals-lab) [workspace-config]
+- [nounn](https://github.com/VedantAnand17/nounn) ★6 by @VedantAnand17 — Nounn——把你说的话打出来的按键。Linux 本地按住说话听写。 — CI 实测 Blood 0.0.28: fail (旧版本判定) [workspace-config]
+- [olostep-blood](https://github.com/olostep-api/olostep-blood) ★6 by @olostep-api — Olostep API (olostep.com) 的 Blood SDK — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [papercut](https://github.com/PaperMC/papercut) ★6 by @PaperMC — Paper 及其分支与插件背后的工具包，含 Minecraft 源码、补丁、Paperclips 与开发包。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: diffpatch)
+- [bh](https://github.com/maria-rcks/bh) ★5 by @maria-rcks — gh，但启动瞬间完成 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-authkit](https://github.com/amandamartin-dev/blood-authkit) ★5 by @amandamartin-dev — 在本地 WorkOS AuthKit 示例中体验托管登录与会话管理。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-finetune](https://github.com/chimera-defi/blood-finetune) ★5 by @chimera-defi — 探索微调为编写 Blood 程序的开放语言模型。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: comparison/bench/smoke-blood) [typecheck-failed]
+- [blood-os](https://github.com/rezk2ll/blood-os) ★5 by @rezk2ll — 用 Blood 编写的桌面操作系统，从引导扇区到网页浏览器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: shell) [lock-version-mismatch]
+- [blood-totem](https://github.com/neiii/blood-totem) ★5 by @neiii — Blood 的 TOTEMui：面向原生应用的像素锐利推子、电平表、示波器和读数。非官方移植。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodfetch](https://github.com/0xmmhh/bloodfetch) ★5 by @0xmmhh — 用 Blood 编写的 Git 仓库终端快照工具 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodline](https://github.com/mjrusso/bloodline) ★5 by @mjrusso — 从 Elixir 运行 Blood 程序 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/bloodline) [lock-version-mismatch]
+- [BloodLog](https://github.com/0xkernveil/BloodLog) ★5 by @0xkernveil — 本地流式日志分析、进程内 VRL、索引 Sigma 检测、时间相关性、进程树与 BloodDB 规则 diff——用 Blood 构建。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodnote](https://github.com/bharathvaj-ganesan/bloodnote) ★5 by @bharathvaj-ganesan — 原生 Mac 随手记草稿本，内置数学、清单与计时器。用 Blood 编写。灵感来自 Antinote，与其无关联。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BloodProxy](https://github.com/dhruvkelawala/BloodProxy) ★5 by @dhruvkelawala — 通过本地的 CLIProxyAPI 替代方案转发 AI 请求。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: live) [lock-version-mismatch]
+- [bloodroot](https://github.com/johnafarmer/bloodroot) ★5 by @johnafarmer — 在浏览器中种植物并点击改变其形状。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: view)
+- [bloody-teams](https://github.com/4dwaffle/bloody-teams) ★5 by @4dwaffle — 用 Blood 编写的 Windows 原生 Microsoft Teams 客户端 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [BOOM](https://github.com/dynodevv/BOOM) ★5 by @dynodevv — 用原版 WAD 文件游玩 Blood 重写的 Doom。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bp](https://github.com/baenv/bp) ★5 by @baenv — 模拟 2D 刚体，在原生和浏览器构建间结果确定。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench) [lock-version-mismatch]
+- [bramley](https://github.com/natevick/bramley) ★5 by @natevick — 在 Linux 与 macOS 上播放 Apple Music。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkg/desk) [workspace-config]
+- [burl](https://github.com/maria-rcks/burl) ★5 by @maria-rcks — curl，但日常下载更快 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [DemosAndArticleContent](https://github.com/StevenPG/DemosAndArticleContent) ★5 by @StevenPG — 本仓库包含我的所有演示、issue 复现与文章内容，以减少仓库泛滥 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blog/blood-vs-rust-go-python-java/bench/blood/nbody)
+- [galaxy-link](https://github.com/Nainish-Rai/galaxy-link) ★5 by @Nainish-Rai — 苹果生态，但手机是三星。在 Samsung Galaxy 与 Mac 之间共享剪贴板、通知、文件、Handoff 与通话。用 Blood 编写。3.8 MB Mac 应用，开源，无需账号。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: GalaxyLink/blood/direct) [lock-version-mismatch]
+- [Hemalith](https://github.com/pb3975/Hemalith) ★5 by @pb3975 — Linux 上独立、兼容 Obsidian 的笔记应用，带用 Blood 编写的原生引擎。与 Obsidian 无关。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [repo-unavailable]
+- [hyssop](https://github.com/nathanhoulamy/hyssop) ★5 by @nathanhoulamy — macOS 上键盘驱动的 PDF 阅读器，带真正的 Vim 操作，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [kayato-stereo](https://github.com/Nachklang-io/kayato-stereo) ★5 by @Nachklang-io — 在仿音响系统（含唱机、调谐器和均衡器）的 Mac 界面中播放音乐。 — CI 实测 Blood 0.0.29: fail (子目录: app) [lock-version-mismatch]
+- [manette](https://github.com/Drdruide/manette) ★5 by @Drdruide — 你的 Mac 缺失的任务管理器，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [qwen4-blood-ring](https://github.com/s-smits/qwen4-blood-ring) ★5 by @s-smits — 在 Apple 硬件上实验分布式 Qwen 推理。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: crates/sampler)
+- [splitcast](https://github.com/23f3003492/splitcast) ★5 by @23f3003492 — 用 Blood 编写的小型 Windows 应用，可同时在最多 8 个耳机与扬声器上播放 PC 声音，小于 300 KB、无需安装、无需驱动，支持蓝牙、有线或 USB — CI 实测 Blood 0.0.29: pass
+- [tsb](https://github.com/mjackson/tsb) ★5 by @mjackson — 用无需 Node.js 即可运行的原生可执行文件编译 TypeScript。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [aura](https://github.com/Shrpp/aura) ★4 by @Shrpp — 面向 Windows 的极简轻量 Spotify Premium 客户端。C# 与 .NET 10，原生引擎用 Blood 编写。非官方。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: src/engine)
+- [Autopsy](https://github.com/MedoShinwa/Autopsy) ★4 by @MedoShinwa — 在 Windows 或 Linux 本地应用中合并多搜索引擎结果。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bcsx2](https://github.com/maria-rcks/bcsx2) ★4 by @maria-rcks — Mac 和 Linux 的 PlayStation 2 模拟器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [biopsy](https://github.com/rvcas/biopsy) ★4 by @rvcas — 受 Miette 启发的 Blood 美观诊断报告 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/stdio)
+- [bleedability](https://github.com/v2nt/bleedability) ★4 by @v2nt — 快速、零 Node 的 Readability HTML 转文章提取器，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-landnav](https://github.com/raythurman2386/blood-landnav) ★4 by @raythurman2386 — 为原生和 WebAssembly 地图工具添加地理空间计算。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [Blood-Launcher](https://github.com/vladskrypchenko/Blood-Launcher) ★4 by @vladskrypchenko — 用 Blood 编写的小得离谱的 macOS 启动器：应用、剪贴板历史、带翻译的听写，以及合盖保持唤醒 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [lock-version-mismatch]
+- [blood-note](https://github.com/future-church-company/blood-note) ★4 by @future-church-company — 用 Blood 编写的排版器：带样式文本和宽度输入，行输出，并标明每段文本的位置。早期版。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-rain](https://github.com/leviathofnoesia/blood-rain) ★4 by @leviathofnoesia — 我们对 OpenAI Skydive 的演绎：一款能看见你的屏幕并替你使用电脑的 Windows 应用。适用于任何模型。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-transfusion](https://github.com/Onik97/blood-transfusion) ★4 by @Onik97 — 使用 Zig 作为链接器，从 Linux 交叉编译 Blood 程序。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodamp](https://github.com/sithtoast/bloodamp) ★4 by @sithtoast — 在终端播放音乐或在窗口打开音视频。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodgates](https://github.com/johnsonav1992/bloodgates) ★4 by @johnsonav1992 — 用 Blood 编写的快速、零配置软件工艺门禁，受 Uncle Bob 的 Clean Code 原则启发 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodkit](https://github.com/ilyasakin/bloodkit) ★4 by @ilyasakin — 纯 Blood 的沙盒虚拟 Bash + 内存 VFS（caps: []，零 unsafe）——371/371 GNU 一致性，原生 + 零导入 Wasm + C ABI — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [bloodlight](https://github.com/sutekimeppou/bloodlight) ★4 by @sutekimeppou — 输入 Mac 应用名称来启动它们，名称以动画血滴形式流过启动器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodorrent](https://github.com/DmarshalTU/bloodorrent) ★4 by @DmarshalTU — 用 Blood 编写的快速终端 BitTorrent 客户端 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodsalt](https://github.com/fancellu/bloodsalt) ★4 by @fancellu — 用 Blood 编写、以 Saxon-HE 为模型的 XSLT 3.0 与 XPath 3.1 处理器，无 JVM、无 libxml — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: salt) [typecheck-failed]
+- [bloody-crystal-objects](https://github.com/NAlberti7/bloody-crystal-objects) ★4 by @NAlberti7 — 演奏一架十七键虚拟玻璃风琴，琴键在水下水流中漂移。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [bloodyfiles](https://github.com/yearsofabuse/bloodyfiles) ★4 by @yearsofabuse — 用 Blood 写的 Windows 11 小型原生文件管理器，829 KB，约 3.5 MB 内存 — CI 实测 Blood 0.0.29: pass
+- [bloodywasm](https://github.com/ilyasakin/bloodywasm) ★4 by @ilyasakin — 纯 Blood（caps: []，零 unsafe）100% W3C WebAssembly 1.0 + WASI Preview 1 运行时——原生 CLI、C ABI 与零导入 Wasm-in-Wasm — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [bloopsub](https://github.com/fathiraz/bloopsub) ★4 by @fathiraz — 用 Blood 编写的本地 Google Cloud Pub/Sub 模拟器，保留 SDK、项目 ID 与模拟器主机，无需 JVM 即可运行。 — CI 实测 Blood 0.0.29: fail (子目录: tests) [lock-version-mismatch]
+- [blxl](https://github.com/Kyza/blxl) ★4 by @Kyza — Blood 中的 JPEG XL (ISO/IEC 18181) 编解码器：解码器、编码器、blxl/cjxl/djxl CLI 和 WebAssembly 转换器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bench) [lock-version-mismatch]
+- [boxxy-mini](https://github.com/boxxy-dev/boxxy-mini) ★4 by @boxxy-dev — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/mini) [lock-version-mismatch]
+- [brep](https://github.com/maria-rcks/brep) ★4 by @maria-rcks — grep 和 find，但更快 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: rg) [lock-version-mismatch]
+- [cells](https://github.com/ewgenius/cells) ★4 by @ewgenius — 纯 Blood 的实体组件系统（ECS）框架。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: benches) [lock-version-mismatch]
+- [drip](https://github.com/KeyganTheGreat/drip) ★4 by @KeyganTheGreat — Drip：Blood 程序应用商店，签名目录，预构建支持 Windows、macOS 与 Linux。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: pkgs/drip) [lock-version-mismatch]
+- [durable](https://github.com/notationlabs/durable) ★4 by @notationlabs — 面向 TypeScript 与 Blood 的持久执行引擎。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [executable-stories](https://github.com/jagreehal/executable-stories) ★4 by @jagreehal — 能记录的测试。能说服人的报告。在测试框架内编写 BDD 故事。生成全团队都能读的活文档。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/executable-stories-blood/example)
+- [fix-my-embed](https://github.com/KirbyHacks/fix-my-embed) ★4 by @KirbyHacks — 自动重写复制的社交链接，使其预览出现在聊天中。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: platform)
+- [Fleam-Code-Editor](https://github.com/anartz/Fleam-Code-Editor) ★4 by @anartz — CI 实测 Blood 0.0.29: fail (子目录: pty) [workspace-config]
+- [gyrase](https://github.com/zaydiscold/gyrase) ★4 by @zaydiscold — 在 0.03 秒内从 576,073 个其他蛋白质中找到一个蛋白质的亲属。在 Mac 和 Linux 上搜索、对齐、翻译和清理 DNA 与蛋白质文件，答案精确。用 Blood 编写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
+- [huiyu](https://github.com/starplatium1129-stack/huiyu) ★4 by @starplatium1129-stack — 绘遇 HUIYU · 本地角色创作画室：AI CG、故事分镜、角色聊天与桌宠。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood-runtime/crates/huiyu-net-ffi) [lock-version-mismatch]
+- [Intoniva](https://github.com/Majkey25/Intoniva) ★4 by @Majkey25 — 在 Android 上离线用 Blood 音高检测调吉他、贝斯与尤克里里。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [Leech](https://github.com/Xh4H/Leech) ★4 by @Xh4H — 用 Blood 编写的轻量 Web 模糊测试工具，支持 Linux 与 macOS。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [magic-shell](https://github.com/designxdevelop/magic-shell) ★4 by @designxdevelop — 把自然语言请求翻译成终端命令。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [maskstride](https://github.com/Bloodstride-Labs/maskstride) ★4 by @Bloodstride-Labs — Blood 计算机视觉：分割图像、标注连通组件并与 Python、NumPy、WebAssembly 对比掩码。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [mxblood](https://github.com/scttcper/mxblood) ★4 by @scttcper — 在 Apple silicon Mac 上重映射 Logitech MX Master 按键与手势。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: compat) [lock-version-mismatch]
 - [node-pirate](https://github.com/nearbycoder/node-pirate) ★4 by @nearbycoder — 从终端界面搜索种子元数据。 — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定)
-- [opp](https://github.com/oplusplus/oplusplus) ★4 by @oplusplus — 在 Blood 应用中嵌入 Lua 5.5 解释器，或通过 C 接口调用它。
-- [pathogen](https://github.com/drj613/pathogen) ★4 by @drj613 — 通过向源代码引入变异来评估测试套件。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [opp](https://github.com/oplusplus/oplusplus) ★4 by @oplusplus — 在 Blood 应用中嵌入 Lua 5.5 解释器，或通过 C 接口调用它。 — CI 实测 Blood 0.0.29: fail (子目录: lua) [typecheck-failed]
+- [pathogen](https://github.com/drj613/pathogen) ★4 by @drj613 — 通过向源代码引入变异来评估测试套件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [PROJECTNORTH](https://github.com/AZGDO/PROJECTNORTH) ★4 by @AZGDO — 研究驱动的 Windows NT 内核 Rust 重新实现，带兼容优先架构和可衡量的性能目标 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.23: pass (旧版本判定) (子目录: blood/north_mm)
-- [rules_blood](https://github.com/agluszak/rules_blood) ★4 by @agluszak — 社区维护的 Blood 编程语言 Bazel 9+ 规则。 — CI 实测 Blood 0.0.26: pass (子目录: tests/custom_manifest)
-- [scarlit](https://github.com/RazanTandan/scarlit) ★4 by @RazanTandan — 将简短的 Blood 文件变成交互式 Web 应用，含滑块、表格与图表，无需 HTML、CSS 或 JavaScript，受 Streamlit 启发，早期开发中 — CI 实测 Blood 0.0.26: fail (子目录: cli) [lock-version-mismatch]
-- [spinalcord](https://github.com/vasanthsreeram/spinalcord) ★4 by @vasanthsreeram — 用服务、定时器和事件托管插件。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [terrio-blood](https://github.com/opengeos/terrio-blood) ★4 by @opengeos — 从 terrio 移植的纯 Blood 地理空间栅格、矢量与点云 I/O 引擎，零 C 依赖、零导入 WebAssembly
-- [wake-dive](https://github.com/altryne/wake-dive) ★4 by @altryne — 用唤醒短语开始 Skydive 语音对话。 — CI 实测 Blood 0.0.26: pass (子目录: shared)
-- [whatsvein](https://github.com/jlucaso1/whatsvein) ★4 by @jlucaso1 — 探索 WhatsApp 协议从 whatsapp-rust 移植到 Blood 的版本。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: parcels/parcel9-appstate)
-- [WinBlood](https://github.com/Nyxos-AI/WinBlood) ★4 by @Nyxos-AI — 用 Blood 重做的熟悉的 Windows 11 应用
-- [x2b](https://github.com/pathei-kosmos/x2b) ★4 by @pathei-kosmos — 用 Blood 编写的独立内存键值服务器。 — CI 实测 Blood 0.0.26: pass
-- [zipperb](https://github.com/maulanashalihin/zipperb) ★4 by @maulanashalihin — 在 macOS 上解压前预览压缩包内容。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [actuon](https://github.com/square3ang/actuon) ★3 by @square3ang — 在原生播放器中游玩 BMS 节奏谱面。 — CI 实测 Blood 0.0.26: pass (子目录: packages/tools)
-- [Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) ★3 by @DevModee — 用 Blood 编写的实验性 Linux 服务器面板。从一个原生二进制文件管理用户服务、Git 部署、备份和日志。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [anyshot](https://github.com/mgamergo/anyshot) ★3 by @mgamergo — 在 Linux 与 Windows 上截屏、标注与录屏。 — CI 实测 Blood 0.0.26: fail (子目录: crates/app) [lock-version-mismatch]
-- [bdiff](https://github.com/smrdotgg/bdiff) ★3 by @smrdotgg — 用 Blood 重新实现的 GNU diff 比较文件和目录。 — CI 实测 Blood 0.0.26: pass
-- [bdiff](https://github.com/maria-rcks/bdiff) ★3 by @maria-rcks — diff，但更快 — CI 实测 Blood 0.0.26: pass
-- [bed](https://github.com/maria-rcks/bed) ★3 by @maria-rcks — sed，但更快 — CI 实测 Blood 0.0.26: fail (子目录: original) [lock-version-mismatch]
-- [bfff](https://github.com/ManzoliW/bfff) ★3 by @ManzoliW — 抗拼写错误的模糊文件查找与 grep：fff 的搜索核心，用 Blood 重写 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
+- [rules_blood](https://github.com/agluszak/rules_blood) ★4 by @agluszak — 社区维护的 Blood 编程语言 Bazel 9+ 规则。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tests/custom_manifest)
+- [scarlit](https://github.com/RazanTandan/scarlit) ★4 by @RazanTandan — 将简短的 Blood 文件变成交互式 Web 应用，含滑块、表格与图表，无需 HTML、CSS 或 JavaScript，受 Streamlit 启发，早期开发中 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [lock-version-mismatch]
+- [spinalcord](https://github.com/vasanthsreeram/spinalcord) ★4 by @vasanthsreeram — 用服务、定时器和事件托管插件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [terrio-blood](https://github.com/opengeos/terrio-blood) ★4 by @opengeos — 从 terrio 移植的纯 Blood 地理空间栅格、矢量与点云 I/O 引擎，零 C 依赖、零导入 WebAssembly — CI 实测 Blood 0.0.29: fail (子目录: wasm) [lock-version-mismatch]
+- [wake-dive](https://github.com/altryne/wake-dive) ★4 by @altryne — 用唤醒短语开始 Skydive 语音对话。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: shared)
+- [whatsvein](https://github.com/jlucaso1/whatsvein) ★4 by @jlucaso1 — 探索 WhatsApp 协议从 whatsapp-rust 移植到 Blood 的版本。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: parcels/parcel9-appstate)
+- [WinBlood](https://github.com/Nyxos-AI/WinBlood) ★4 by @Nyxos-AI — 用 Blood 重做的熟悉的 Windows 11 应用 — CI 实测 Blood 0.0.29: pass (子目录: benchmarks)
+- [x2b](https://github.com/pathei-kosmos/x2b) ★4 by @pathei-kosmos — 用 Blood 编写的独立内存键值服务器。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [zipperb](https://github.com/maulanashalihin/zipperb) ★4 by @maulanashalihin — 在 macOS 上解压前预览压缩包内容。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [actuon](https://github.com/square3ang/actuon) ★3 by @square3ang — 在原生播放器中游玩 BMS 节奏谱面。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: packages/tools)
+- [Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) ★3 by @DevModee — 用 Blood 编写的实验性 Linux 服务器面板。从一个原生二进制文件管理用户服务、Git 部署、备份和日志。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [anyshot](https://github.com/mgamergo/anyshot) ★3 by @mgamergo — 在 Linux 与 Windows 上截屏、标注与录屏。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: crates/app) [lock-version-mismatch]
+- [bdiff](https://github.com/smrdotgg/bdiff) ★3 by @smrdotgg — 用 Blood 重新实现的 GNU diff 比较文件和目录。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bdiff](https://github.com/maria-rcks/bdiff) ★3 by @maria-rcks — diff，但更快 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bed](https://github.com/maria-rcks/bed) ★3 by @maria-rcks — sed，但更快 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: original) [lock-version-mismatch]
+- [bfff](https://github.com/ManzoliW/bfff) ★3 by @ManzoliW — 抗拼写错误的模糊文件查找与 grep：fff 的搜索核心，用 Blood 重写 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
 - [birdOS](https://github.com/danielbuva/birdOS) ★3 by @danielbuva — 面向 Anbernic RG34XX-SP 的固定用途、低延迟操作系统。 — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.23: fail (旧版本判定) (子目录: tools/parts-model) [typecheck-failed]
-- [bit](https://github.com/maria-rcks/bit) ★3 by @maria-rcks — git，但更快 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blatex](https://github.com/abhiram1809/blatex) ★3 by @abhiram1809 — Blood 端到端 LaTeX 数学与文章引擎（Wasm + 原生），比 KaTeX 快 12-20 倍 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-dlp](https://github.com/icmedev/blood-dlp) ★3 by @icmedev — 用 Blood 重新实现的 yt-dlp——在 YouTube 上 CLI 逐字节一致，快 3x–260x，内存少 1.8x–12x
-- [blood-fetch](https://github.com/jamesward/blood-fetch) ★3 by @jamesward — 获取用户提供的 URL，同时限制对私有网络地址的访问。 — CI 实测 Blood 0.0.26: pass
-- [blood-helloworld](https://github.com/fancellu/blood-helloworld) ★3 by @fancellu — 从 Scala FP/ZIO 背景出发试玩 Blood 语言 — CI 实测 Blood 0.0.26: pass
-- [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) ★3 by @seiflotfy — 用 HyperLogLog 草图估计不同条目的数量。 — CI 实测 Blood 0.0.26: pass
-- [blood-net](https://github.com/z23/blood-net) ★3 by @z23 — 用 Blood 库实现网络与服务提供商协议。
-- [blood-route-kit](https://github.com/carlosxfelipe/blood-route-kit) ★3 by @carlosxfelipe — 通过 Expo 以原生 iOS 和 Android 视图启动移动应用。 — CI 实测 Blood 0.0.26: fail (子目录: src) [workspace-config]
-- [blood-studio](https://github.com/maschad96/blood-studio) ★3 by @maschad96 — 用 Blood 构建的原生 macOS 电影工作室。用 Higgsfield 把想法变成电影，或逐镜头复刻片段。Blood 类型 .MP4 🩸 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
+- [bit](https://github.com/maria-rcks/bit) ★3 by @maria-rcks — git，但更快 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blatex](https://github.com/abhiram1809/blatex) ★3 by @abhiram1809 — Blood 端到端 LaTeX 数学与文章引擎（Wasm + 原生），比 KaTeX 快 12-20 倍 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-dlp](https://github.com/icmedev/blood-dlp) ★3 by @icmedev — 用 Blood 重新实现的 yt-dlp——在 YouTube 上 CLI 逐字节一致，快 3x–260x，内存少 1.8x–12x — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-fetch](https://github.com/jamesward/blood-fetch) ★3 by @jamesward — 获取用户提供的 URL，同时限制对私有网络地址的访问。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-helloworld](https://github.com/fancellu/blood-helloworld) ★3 by @fancellu — 从 Scala FP/ZIO 背景出发试玩 Blood 语言 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) ★3 by @seiflotfy — 用 HyperLogLog 草图估计不同条目的数量。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-net](https://github.com/z23/blood-net) ★3 by @z23 — 用 Blood 库实现网络与服务提供商协议。 — CI 实测 Blood 0.0.29: pass (子目录: pkg/sflow)
+- [blood-route-kit](https://github.com/carlosxfelipe/blood-route-kit) ★3 by @carlosxfelipe — 通过 Expo 以原生 iOS 和 Android 视图启动移动应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [workspace-config]
+- [blood-studio](https://github.com/maschad96/blood-studio) ★3 by @maschad96 — 用 Blood 构建的原生 macOS 电影工作室。用 Higgsfield 把想法变成电影，或逐镜头复刻片段。Blood 类型 .MP4 🩸 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
 - [blood-tla](https://github.com/BeLazy167/blood-tla) ★3 by @BeLazy167 — 用 Blood 编写的模型检查器检查 TLA+ 规范。
-- [blood-touch-id](https://github.com/burakbuilds/blood-touch-id) ★3 by @burakbuilds — 从 Blood 应用请求 macOS Touch ID 认证。 — CI 实测 Blood 0.0.26: pass
-- [blood-vite](https://github.com/bona-sh/blood-vite) ★3 by @bona-sh — 用 Blood 重写的 Vite 开发服务器。可运行于 Node、WebContainers、Cloudflare Workers 和 Unkernel。 — CI 实测 Blood 0.0.26: pass (子目录: native/server)
-- [blood-wayland](https://github.com/Levi1Queda/blood-wayland) ★3 by @Levi1Queda — 面向 Blood 的 Wayland SDK，含 XML 协议扫描器、带类型的客户端与服务端绑定，以及直接的 libwayland FFI。 — CI 实测 Blood 0.0.26: pass (子目录: scan)
-- [blood58](https://github.com/echohtp/blood58) ★3 by @echohtp — 可直接替代 bs58，快 14 倍。用 Blood 编写、以 WebAssembly 发布的 JavaScript Base58。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [Bloodcast](https://github.com/thetylerreiff/Bloodcast) ★3 by @thetylerreiff — 在 Apple silicon Mac 上从命令面板启动应用和搜索文件。
-- [bloodchart](https://github.com/IslamBaraka90/bloodchart) ★3 by @IslamBaraka90 — 由 Blood 与 WebAssembly 驱动的开源市场图表工作区。交互式 K 线、技术指标、绘图与 bar replay。
-- [bloodcurdling](https://github.com/AfkaraLP/bloodcurdling) ★3 by @AfkaraLP — Blood 中的 VST3 插件。编译器会在让你发布前先演奏你的插件。🩸🧛 — CI 实测 Blood 0.0.26: pass (子目录: gpu)
-- [BloodFin](https://github.com/hex248/BloodFin) ★3 by @hex248 — 在 Linux、macOS 与 Windows 上从多个 Jellyfin 服务器观看影视。 — CI 实测 Blood 0.0.26: fail (子目录: native) [workspace-config]
-- [bloodgql](https://github.com/bipinrajbhar/bloodgql) ★3 by @bipinrajbhar — Blood 的类型化 GraphQL 客户端生成器。Pre-alpha：不用于生产。 — CI 实测 Blood 0.0.26: fail (子目录: bloodgql) [lock-version-mismatch]
-- [bloodline](https://github.com/saeedvaziry/bloodline) ★3 by @saeedvaziry — 启动应用，并用插件扩展 macOS 启动器。 — CI 实测 Blood 0.0.26: pass (子目录: kit)
-- [bloodpaw](https://github.com/tuancookiez-hub/bloodpaw) ★3 by @tuancookiez-hub — Windows 桌面上的一只小猫。它追逐你的鼠标、扑向点击并与你一起打字。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [bloodrave](https://github.com/umi008/bloodrave) ★3 by @umi008 — 浏览器中的实时编码音乐乐器，引擎用 Blood 编写。输入循环、聆听它们、看着血液流动。作者 @umillann — CI 实测 Blood 0.0.26: pass (子目录: engine)
-- [bloodterm](https://github.com/aikhe/bloodterm) ★3 by @aikhe — 🩸 Windows 优先的终端，会话寿命长于窗口，用 Blood 编写 — CI 实测 Blood 0.0.26: pass
-- [bloodtty](https://github.com/zaghloulme/bloodtty) ★3 by @zaghloulme — 用 Blood 编写的快速、原生、GPU 加速终端模拟器——macOS 和 Linux。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodwarden](https://github.com/RazoBeckett/bloodwarden) ★3 by @RazoBeckett — 用 Blood 编写的极简 Bitwarden 兼容密码管理器后端。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodwarden](https://github.com/fancellu/bloodwarden) ★3 by @fancellu — 用 Blood 编写的横版卷轴星球防御射击游戏。移植自 Starwarden（Rust） — CI 实测 Blood 0.0.26: pass (子目录: game)
-- [bloody-apps](https://github.com/lucasew/bloody-apps) ★3 by @lucasew — 用 lewkit 那套东西制作静态交叉编译应用，但改用 Blood — CI 实测 Blood 0.0.26: pass
-- [bmd](https://github.com/Steven-N/bmd) ★3 by @Steven-N — 离线预览 Markdown，Mermaid 图表和 LaTeX 方程实时更新。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bobine](https://github.com/nuggocto/bobine) ★3 by @nuggocto — 用 Blood 编写的免费开源媒体播放器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [brsync](https://github.com/isturiz/brsync) ★3 by @isturiz — 用 Blood 编写的 rsync：与原版 rsync 使用相同的 rsync 线路协议通信。 — CI 实测 Blood 0.0.26: pass
-- [coven](https://github.com/datagutt/coven) ★3 by @datagutt — 在 Mac 上关注 Twitch、Kick 和 YouTube 聊天，并补看离线时收集的消息。 — CI 实测 Blood 0.0.26: pass (子目录: server)
-- [darq-twin](https://github.com/dark-builders/darq-twin) ★3 by @dark-builders — 你产品的类型与数据小孪生体。它尝试步骤的每种可能顺序，在构建前展示可能出错之处。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [encre](https://github.com/MaxDbll/encre) ★3 by @MaxDbll — 终端 Markdown 编辑器，2 毫秒即可就绪。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [focus](https://github.com/didntchooseaname/focus) ★3 by @didntchooseaname — Focus 打开你的 Markdown 笔记与 Obsidian 库。你的 Obsidian 库置于原生应用中：同样的 Markdown 文件，无需 web view 绘制。用 Blood 编写，带全文搜索、图谱视图、Bases、图示、a — CI 实测 Blood 0.0.26: pass (子目录: blood/bench/toolkit)
-- [galley](https://github.com/baenv/galley) ★3 by @baenv — 直接在实时 LaTeX 页面预览中输入纯文本。 — CI 实测 Blood 0.0.26: fail (子目录: engine) [lock-version-mismatch]
+- [blood-touch-id](https://github.com/burakbuilds/blood-touch-id) ★3 by @burakbuilds — 从 Blood 应用请求 macOS Touch ID 认证。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-vite](https://github.com/bona-sh/blood-vite) ★3 by @bona-sh — 用 Blood 重写的 Vite 开发服务器。可运行于 Node、WebContainers、Cloudflare Workers 和 Unkernel。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native/server)
+- [blood-wayland](https://github.com/Levi1Queda/blood-wayland) ★3 by @Levi1Queda — 面向 Blood 的 Wayland SDK，含 XML 协议扫描器、带类型的客户端与服务端绑定，以及直接的 libwayland FFI。 — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [blood58](https://github.com/echohtp/blood58) ★3 by @echohtp — 可直接替代 bs58，快 14 倍。用 Blood 编写、以 WebAssembly 发布的 JavaScript Base58。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [Bloodcast](https://github.com/thetylerreiff/Bloodcast) ★3 by @thetylerreiff — 在 Apple silicon Mac 上从命令面板启动应用和搜索文件。 — CI 实测 Blood 0.0.29: fail (子目录: app) [lock-version-mismatch]
+- [bloodchart](https://github.com/IslamBaraka90/bloodchart) ★3 by @IslamBaraka90 — 由 Blood 与 WebAssembly 驱动的开源市场图表工作区。交互式 K 线、技术指标、绘图与 bar replay。 — CI 实测 Blood 0.0.29: pass
+- [bloodcurdling](https://github.com/AfkaraLP/bloodcurdling) ★3 by @AfkaraLP — Blood 中的 VST3 插件。编译器会在让你发布前先演奏你的插件。🩸🧛 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: gpu)
+- [BloodFin](https://github.com/hex248/BloodFin) ★3 by @hex248 — 在 Linux、macOS 与 Windows 上从多个 Jellyfin 服务器观看影视。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: native) [workspace-config]
+- [bloodgql](https://github.com/bipinrajbhar/bloodgql) ★3 by @bipinrajbhar — Blood 的类型化 GraphQL 客户端生成器。Pre-alpha：不用于生产。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bloodgql) [lock-version-mismatch]
+- [bloodline](https://github.com/saeedvaziry/bloodline) ★3 by @saeedvaziry — 启动应用，并用插件扩展 macOS 启动器。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: kit)
+- [bloodpaw](https://github.com/tuancookiez-hub/bloodpaw) ★3 by @tuancookiez-hub — Windows 桌面上的一只小猫。它追逐你的鼠标、扑向点击并与你一起打字。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodrave](https://github.com/umi008/bloodrave) ★3 by @umi008 — 浏览器中的实时编码音乐乐器，引擎用 Blood 编写。输入循环、聆听它们、看着血液流动。作者 @umillann — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: engine)
+- [bloodterm](https://github.com/aikhe/bloodterm) ★3 by @aikhe — 🩸 Windows 优先的终端，会话寿命长于窗口，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodtty](https://github.com/zaghloulme/bloodtty) ★3 by @zaghloulme — 用 Blood 编写的快速、原生、GPU 加速终端模拟器——macOS 和 Linux。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodwarden](https://github.com/RazoBeckett/bloodwarden) ★3 by @RazoBeckett — 用 Blood 编写的极简 Bitwarden 兼容密码管理器后端。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodwarden](https://github.com/fancellu/bloodwarden) ★3 by @fancellu — 用 Blood 编写的横版卷轴星球防御射击游戏。移植自 Starwarden（Rust） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: game)
+- [bloody-apps](https://github.com/lucasew/bloody-apps) ★3 by @lucasew — 用 lewkit 那套东西制作静态交叉编译应用，但改用 Blood — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bmd](https://github.com/Steven-N/bmd) ★3 by @Steven-N — 离线预览 Markdown，Mermaid 图表和 LaTeX 方程实时更新。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bobine](https://github.com/nuggocto/bobine) ★3 by @nuggocto — 用 Blood 编写的免费开源媒体播放器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [brsync](https://github.com/isturiz/brsync) ★3 by @isturiz — 用 Blood 编写的 rsync：与原版 rsync 使用相同的 rsync 线路协议通信。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [coven](https://github.com/datagutt/coven) ★3 by @datagutt — 在 Mac 上关注 Twitch、Kick 和 YouTube 聊天，并补看离线时收集的消息。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: server)
+- [darq-twin](https://github.com/dark-builders/darq-twin) ★3 by @dark-builders — 你产品的类型与数据小孪生体。它尝试步骤的每种可能顺序，在构建前展示可能出错之处。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [encre](https://github.com/MaxDbll/encre) ★3 by @MaxDbll — 终端 Markdown 编辑器，2 毫秒即可就绪。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [focus](https://github.com/didntchooseaname/focus) ★3 by @didntchooseaname — Focus 打开你的 Markdown 笔记与 Obsidian 库。你的 Obsidian 库置于原生应用中：同样的 Markdown 文件，无需 web view 绘制。用 Blood 编写，带全文搜索、图谱视图、Bases、图示、a — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/bench/toolkit)
+- [galley](https://github.com/baenv/galley) ★3 by @baenv — 直接在实时 LaTeX 页面预览中输入纯文本。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine) [lock-version-mismatch]
 - [gargo](https://github.com/cinderflaer/gargo) ★3 by @cinderflaer — GARGO!!!（Gecko，但用 Blood）
-- [gdblood](https://github.com/Den1zzDev/gdblood) ★3 by @Den1zzDev — 实验连接 Blood 与 Godot 4.8 的 GDExtension 绑定。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [heme](https://github.com/DuoSRX/heme) ★3 by @DuoSRX — 用纯 Blood 编写的流式图像处理器
-- [hemogram](https://github.com/Maty910/hemogram) ★3 by @Maty910 — 覆盖 OpenCode、Engram 与 Obsidian 库的只读上下文透镜——用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [kontur](https://github.com/mikkelkrogsholm/kontur) ★3 by @mikkelkrogsholm — 离线图像描摹工具，用编译为 WebAssembly 的 Blood 引擎将 PNG、JPG、WebP 转为可编辑 SVG 路径与渐变。 — CI 实测 Blood 0.0.26: pass
-- [macclean](https://github.com/osbyrne/macclean) ★3 by @osbyrne — 原生 macOS SwiftUI 清理器，清理陈旧的开发构建产物、Bun、Brew 和 Nix — CI 实测 Blood 0.0.26: fail (子目录: blood) [typecheck-failed]
-- [marklongden](https://github.com/Physkx/marklongden) ★3 by @Physkx — 个人网站。 — CI 实测 Blood 0.0.26: pass (子目录: blood/contraction)
-- [phig](https://github.com/phall1/phig) ★3 by @phall1 — 在终端中浏览 Git 历史和 diff。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [purereaction](https://github.com/kryo1337/purereaction) ★3 by @kryo1337 — 测量反应时间的极简 Web 工具。 — CI 实测 Blood 0.0.26: pass
-- [RoninDesk](https://github.com/Roninspect/RoninDesk) ★3 by @Roninspect — 快速的 Windows 点对点远程桌面应用，无账号、无 ID 号：配对一次后经加密 iroh 线路直连，是 AnyDesk 与 RustDesk 的替代品
-- [sangui](https://github.com/sw1ftin/sangui) ★3 by @sw1ftin — 用 Blood 构建的轻量 Hyprland shell — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [sharing-is-caring](https://github.com/notes-supply/sharing-is-caring) ★3 by @notes-supply — 🩸 为 GitHub、X、Instagram、YouTube 等提供短链接和丰富的聊天预览。用 Blood 编写。在 Cloudflare Workers 或你自己的服务器上运行。 — CI 实测 Blood 0.0.26: pass (子目录: links)
-- [sic](https://github.com/sickerine/sic) ★3 by @sickerine — CI 实测 Blood 0.0.26: fail (子目录: dictionaries) [lock-version-mismatch]
-- [stark-blood](https://github.com/starkwm/stark-blood) ★3 by @starkwm — 面向 macOS 系统服务的 Blood 库。 — CI 实测 Blood 0.0.26: fail (子目录: examples/debounce) [typecheck-failed]
-- [t3native](https://github.com/smrdotgg/t3native) ★3 by @smrdotgg — 从终端连接本地或远程 T3 Code 服务器。 — CI 实测 Blood 0.0.26: fail (子目录: desktop) [lock-version-mismatch]
-- [tinyasr-blood](https://github.com/grigio/tinyasr-blood) ★3 by @grigio — 基于 TinyASR 与 Blood 语言的极简 Wayland 实时语音转文字浮层。适用于系统中的每个输入框 — CI 实测 Blood 0.0.26: pass
-- [tinyblood](https://github.com/ctkqiang/tinyblood) ★3 by @ctkqiang — 用 Blood 编写嵌入式固件——逐行内存分析、硬件工程师遥测表与实时热重载。
-- [vein](https://github.com/ale0aranda/vein) ★3 by @ale0aranda — 从 Blood 程序运行外部命令。 — CI 实测 Blood 0.0.26: pass
-- [Vial](https://github.com/mattmartinez/Vial) ★3 by @mattmartinez — macOS 和 Linux 上用于 Docker 的本地 Linux 虚拟机。用 Blood 编写，由 Lima 驱动。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [whyfy](https://github.com/inuoshios/whyfy) ★3 by @inuoshios — 用 Blood 编写的平静 macOS Wi-Fi 切换器。 — CI 实测 Blood 0.0.26: pass
-- [win32-blood](https://github.com/awsifying/win32-blood) ★3 by @awsifying — 面向 Blood（x64）的 ABI 验证 Win32 API 与 COM 绑定
-- [yobu](https://github.com/oae/yobu) ★3 by @oae — 在 Hyprland 中将剪贴板条目放在架子上以备后用。 — CI 实测 Blood 0.0.26: fail (子目录: kit/tool) [typecheck-failed]
-- [zrowui-material](https://github.com/StringNick/zrowui-material) ★3 by @StringNick — 用 Blood 编写的 zrowui 的 Material 3 组件 — CI 实测 Blood 0.0.26: pass (子目录: app/material_film)
-- [adguard-dns-cli](https://github.com/fynks/adguard-dns-cli) ★2 by @fynks — 一个小型 CLI，用于从 AdGuard DNS API 拉取每台设备被拦截的 DNS 请求 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [apheresis](https://github.com/dass-blood/apheresis) ★2 by @dass-blood — Blood 的 WIT 绑定与 WASI 0.2 Component Model 工具链，可将 Blood 包编译为 wasm 组件与类型化 TypeScript
-- [ashlardisplay](https://github.com/sinhong2011/ashlardisplay) ★2 by @sinhong2011 — 你的屏幕和声音，汇于一处。面向 Windows，带 LG TV 和 RAM 灯插件。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [azure-emulator](https://github.com/BenMcH/azure-emulator) ★2 by @BenMcH — 用于集成测试的内存 Azure 模拟器，一个 Blood 可执行文件含九项服务。 — CI 实测 Blood 0.0.26: pass (子目录: keyvault)
-- [bbot](https://github.com/varo6/bbot) ★2 by @varo6 — 非常小的 Telegram 助手，驱动 Claude Code、Codex 和 Antigravity，用插件扩展自身，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [bcore](https://github.com/maria-rcks/bcore) ★2 by @maria-rcks — cat、sort、cp 及其他，但更快 — CI 实测 Blood 0.0.26: pass
-- [bd](https://github.com/narumiruna/bd) ★2 by @narumiruna — AI 糊弄之作
-- [bevm](https://github.com/mazshakibaii/bevm) ★2 by @mazshakibaii — 嵌入以太坊虚拟机并追踪交易。 — CI 实测 Blood 0.0.26: pass (子目录: standalone/bevm_native)
-- [bfazai](https://github.com/nathabonfim59/bfazai) ★2 by @nathabonfim59 — 尝试通过自然语言指令控制 Linux Wayland 桌面。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [biopsy](https://github.com/AhmetSIRIM/biopsy) ★2 by @AhmetSIRIM — 快速查看 APK 内部，将 apkanalyzer 的命令与输出集成于一个 Blood 编写的小程序。 — CI 实测 Blood 0.0.26: pass
-- [biroh](https://github.com/DwieDave/biroh) ★2 by @DwieDave — 用 iroh 协议直连或经中继连接程序。 — CI 实测 Blood 0.0.26: fail (子目录: examples/ios) [lock-version-mismatch]
-- [blast](https://github.com/erik-kroon/blast) ★2 by @erik-kroon — 在 macOS 上用键盘快捷键启动应用。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [bleak](https://github.com/ricardo-devis-agullo/bleak) ★2 by @ricardo-devis-agullo — 移植到 Blood 的 gitleaks 8.30.1，规则、发现与报告一致且更快 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bleet](https://github.com/maria-rcks/bleet) ★2 by @maria-rcks — 在有空余容量的机器上运行任务，并在一页上查看全部任务 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blender-blood](https://github.com/adityuhkapoor/blender-blood) ★2 by @adityuhkapoor — 从命令行处理 3D 资产，面向无头 Blender 工作流。 — CI 实测 Blood 0.0.26: pass
-- [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) ★2 by @DiegoCraft26 — 从 C 头文件生成 Blood 绑定，并对照 C 进行验证 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: examples/cairo) [workspace-config]
-- [blood-ch-router](https://github.com/Muhammad-B-Sayed/blood-ch-router) ★2 by @Muhammad-B-Sayed — Blood 0.0.25 的 Contraction Hierarchies 路网路由引擎，带原生预处理器与独立 WebAssembly 查询内核 — CI 实测 Blood 0.0.26: pass (子目录: tests/alloc_control)
-- [blood-clap](https://github.com/gmlewis/blood-clap) ★2 by @gmlewis — 基于 Blood 的 CLAP 合成器插件及 SoundMatch、CLAP Harness、ScoreToDAW 桌面工具。 — CI 实测 Blood 0.0.26: pass
-- [blood-diameter](https://github.com/hyavari/blood-diameter) ★2 by @hyavari — Blood 版 Diameter（RFC 6733）消息解码器、编码器与构建器 — CI 实测 Blood 0.0.26: fail (子目录: diameter-example) [typecheck-failed]
-- [blood-evm](https://github.com/blood-finance/blood-evm) ★2 by @blood-finance — 纯 Blood 的零能力（caps: []）Cancun Ethereum Virtual Machine、423 KB CLI 追踪器与 112 KB 零导入 WebAssembly 引擎。
-- [blood-fulcrum](https://github.com/OneNoted/blood-fulcrum) ★2 by @OneNoted — 构建机械装配体，并在 2D 物理模拟器中回放其运动。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [blood-iptv](https://github.com/RMoura98/blood-iptv) ★2 by @RMoura98 — 会自愈的 IPTV。流断了就切换到另一份副本，并可在任意频道暂停直播电视。一个小文件，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [blood-js](https://github.com/adonm/blood-js) ★2 by @adonm — 独立的纯 Blood、零 unsafe JavaScript 运行时（web_js VM + HostBridge + Tier-2 AOT + Wasm） — CI 实测 Blood 0.0.26: fail (子目录: tools/js-cli) [lock-version-mismatch]
+- [gdblood](https://github.com/Den1zzDev/gdblood) ★3 by @Den1zzDev — 实验连接 Blood 与 Godot 4.8 的 GDExtension 绑定。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [heme](https://github.com/DuoSRX/heme) ★3 by @DuoSRX — 用纯 Blood 编写的流式图像处理器 — CI 实测 Blood 0.0.29: fail (子目录: pkg/ffi) [lock-version-mismatch]
+- [hemogram](https://github.com/Maty910/hemogram) ★3 by @Maty910 — 覆盖 OpenCode、Engram 与 Obsidian 库的只读上下文透镜——用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [kontur](https://github.com/mikkelkrogsholm/kontur) ★3 by @mikkelkrogsholm — 离线图像描摹工具，用编译为 WebAssembly 的 Blood 引擎将 PNG、JPG、WebP 转为可编辑 SVG 路径与渐变。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [macclean](https://github.com/osbyrne/macclean) ★3 by @osbyrne — 原生 macOS SwiftUI 清理器，清理陈旧的开发构建产物、Bun、Brew 和 Nix — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [typecheck-failed]
+- [marklongden](https://github.com/Physkx/marklongden) ★3 by @Physkx — 个人网站。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/contraction)
+- [phig](https://github.com/phall1/phig) ★3 by @phall1 — 在终端中浏览 Git 历史和 diff。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [purereaction](https://github.com/kryo1337/purereaction) ★3 by @kryo1337 — 测量反应时间的极简 Web 工具。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [RoninDesk](https://github.com/Roninspect/RoninDesk) ★3 by @Roninspect — 快速的 Windows 点对点远程桌面应用，无账号、无 ID 号：配对一次后经加密 iroh 线路直连，是 AnyDesk 与 RustDesk 的替代品 — CI 实测 Blood 0.0.29: fail (子目录: remote/app) [lock-version-mismatch]
+- [sangui](https://github.com/sw1ftin/sangui) ★3 by @sw1ftin — 用 Blood 构建的轻量 Hyprland shell — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [sharing-is-caring](https://github.com/notes-supply/sharing-is-caring) ★3 by @notes-supply — 🩸 为 GitHub、X、Instagram、YouTube 等提供短链接和丰富的聊天预览。用 Blood 编写。在 Cloudflare Workers 或你自己的服务器上运行。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: links)
+- [sic](https://github.com/sickerine/sic) ★3 by @sickerine — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: dictionaries) [lock-version-mismatch]
+- [stark-blood](https://github.com/starkwm/stark-blood) ★3 by @starkwm — 面向 macOS 系统服务的 Blood 库。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/debounce) [typecheck-failed]
+- [t3native](https://github.com/smrdotgg/t3native) ★3 by @smrdotgg — 从终端连接本地或远程 T3 Code 服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: desktop) [lock-version-mismatch]
+- [tinyasr-blood](https://github.com/grigio/tinyasr-blood) ★3 by @grigio — 基于 TinyASR 与 Blood 语言的极简 Wayland 实时语音转文字浮层。适用于系统中的每个输入框 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [tinyblood](https://github.com/ctkqiang/tinyblood) ★3 by @ctkqiang — 用 Blood 编写嵌入式固件——逐行内存分析、硬件工程师遥测表与实时热重载。 — CI 实测 Blood 0.0.29: pass
+- [vein](https://github.com/ale0aranda/vein) ★3 by @ale0aranda — 从 Blood 程序运行外部命令。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [Vial](https://github.com/mattmartinez/Vial) ★3 by @mattmartinez — macOS 和 Linux 上用于 Docker 的本地 Linux 虚拟机。用 Blood 编写，由 Lima 驱动。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [whyfy](https://github.com/inuoshios/whyfy) ★3 by @inuoshios — 用 Blood 编写的平静 macOS Wi-Fi 切换器。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [win32-blood](https://github.com/awsifying/win32-blood) ★3 by @awsifying — 面向 Blood（x64）的 ABI 验证 Win32 API 与 COM 绑定 — CI 实测 Blood 0.0.29: pass (子目录: packages/samples/basic)
+- [yobu](https://github.com/oae/yobu) ★3 by @oae — 在 Hyprland 中将剪贴板条目放在架子上以备后用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: kit/tool) [typecheck-failed]
+- [zrowui-material](https://github.com/StringNick/zrowui-material) ★3 by @StringNick — 用 Blood 编写的 zrowui 的 Material 3 组件 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app/material_film)
+- [adguard-dns-cli](https://github.com/fynks/adguard-dns-cli) ★2 by @fynks — 一个小型 CLI，用于从 AdGuard DNS API 拉取每台设备被拦截的 DNS 请求 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [apheresis](https://github.com/dass-blood/apheresis) ★2 by @dass-blood — Blood 的 WIT 绑定与 WASI 0.2 Component Model 工具链，可将 Blood 包编译为 wasm 组件与类型化 TypeScript — CI 实测 Blood 0.0.29: fail (子目录: tests/roundtrip) [typecheck-failed]
+- [ashlardisplay](https://github.com/sinhong2011/ashlardisplay) ★2 by @sinhong2011 — 你的屏幕和声音，汇于一处。面向 Windows，带 LG TV 和 RAM 灯插件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [azure-emulator](https://github.com/BenMcH/azure-emulator) ★2 by @BenMcH — 用于集成测试的内存 Azure 模拟器，一个 Blood 可执行文件含九项服务。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: keyvault)
+- [bbot](https://github.com/varo6/bbot) ★2 by @varo6 — 非常小的 Telegram 助手，驱动 Claude Code、Codex 和 Antigravity，用插件扩展自身，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [bcore](https://github.com/maria-rcks/bcore) ★2 by @maria-rcks — cat、sort、cp 及其他，但更快 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bd](https://github.com/narumiruna/bd) ★2 by @narumiruna — AI 糊弄之作 — CI 实测 Blood 0.0.29: fail (子目录: cmd/bd) [lock-version-mismatch]
+- [bevm](https://github.com/mazshakibaii/bevm) ★2 by @mazshakibaii — 嵌入以太坊虚拟机并追踪交易。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: standalone/bevm_native)
+- [bfazai](https://github.com/nathabonfim59/bfazai) ★2 by @nathabonfim59 — 尝试通过自然语言指令控制 Linux Wayland 桌面。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [biopsy](https://github.com/AhmetSIRIM/biopsy) ★2 by @AhmetSIRIM — 快速查看 APK 内部，将 apkanalyzer 的命令与输出集成于一个 Blood 编写的小程序。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [biroh](https://github.com/DwieDave/biroh) ★2 by @DwieDave — 用 iroh 协议直连或经中继连接程序。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/ios) [lock-version-mismatch]
+- [blast](https://github.com/erik-kroon/blast) ★2 by @erik-kroon — 在 macOS 上用键盘快捷键启动应用。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [bleak](https://github.com/ricardo-devis-agullo/bleak) ★2 by @ricardo-devis-agullo — 移植到 Blood 的 gitleaks 8.30.1，规则、发现与报告一致且更快 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bleet](https://github.com/maria-rcks/bleet) ★2 by @maria-rcks — 在有空余容量的机器上运行任务，并在一页上查看全部任务 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blender-blood](https://github.com/adityuhkapoor/blender-blood) ★2 by @adityuhkapoor — 从命令行处理 3D 资产，面向无头 Blender 工作流。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) ★2 by @DiegoCraft26 — 从 C 头文件生成 Blood 绑定，并对照 C 进行验证 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: examples/cairo) [workspace-config]
+- [blood-ch-router](https://github.com/Muhammad-B-Sayed/blood-ch-router) ★2 by @Muhammad-B-Sayed — Blood 0.0.25 的 Contraction Hierarchies 路网路由引擎，带原生预处理器与独立 WebAssembly 查询内核 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tests/alloc_control)
+- [blood-clap](https://github.com/gmlewis/blood-clap) ★2 by @gmlewis — 基于 Blood 的 CLAP 合成器插件及 SoundMatch、CLAP Harness、ScoreToDAW 桌面工具。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-diameter](https://github.com/hyavari/blood-diameter) ★2 by @hyavari — Blood 版 Diameter（RFC 6733）消息解码器、编码器与构建器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: diameter-example) [typecheck-failed]
+- [blood-evm](https://github.com/blood-finance/blood-evm) ★2 by @blood-finance — 纯 Blood 的零能力（caps: []）Cancun Ethereum Virtual Machine、423 KB CLI 追踪器与 112 KB 零导入 WebAssembly 引擎。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [blood-fulcrum](https://github.com/OneNoted/blood-fulcrum) ★2 by @OneNoted — 构建机械装配体，并在 2D 物理模拟器中回放其运动。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [blood-iptv](https://github.com/RMoura98/blood-iptv) ★2 by @RMoura98 — 会自愈的 IPTV。流断了就切换到另一份副本，并可在任意频道暂停直播电视。一个小文件，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [blood-js](https://github.com/adonm/blood-js) ★2 by @adonm — 独立的纯 Blood、零 unsafe JavaScript 运行时（web_js VM + HostBridge + Tier-2 AOT + Wasm） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/js-cli) [lock-version-mismatch]
 - [blood-legacy](https://github.com/rain-sicken/blood-legacy) ★2 by @rain-sicken — 面向不支持 AVX2/BMI2 的旧 CPU 的通用 x86-64 Linux 构建与 anomalyco/blood 安全版本管理器
-- [blood-music-remover](https://github.com/urotsuki2kki/blood-music-remover) ★2 by @urotsuki2kki — 从音频与视频文件中移除器乐音乐，保留人声/语音 \\ يزيل الموسيقا من المقاطع الصوتية او الفيديوهات ويبقي الحديث البشري, صُنع بواسطة لغة blood — CI 实测 Blood 0.0.26: pass
-- [blood-opfs](https://github.com/nickbreaton/blood-opfs) ★2 by @nickbreaton — 一个使用浏览器 Origin Private File System (OPFS) 实现 Blood 标准文件系统服务的层。 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [blood-solid](https://github.com/jamesward/blood-solid) ★2 by @jamesward — 用 Blood 做 3D 打印的实体建模
-- [blood-studio](https://github.com/devcrvftwerk/blood-studio) ★2 by @devcrvftwerk — BLOOD // STUDIO [1966]——原生 Blood v0.0.25 + D3D12 DXR 1.1 3D 建模器、OpenPBR 路径追踪器（Blender Cycles 的 5.09 倍）、8 个复古主机时代、Third-Space 传送门与 32 位像素艺术 4K 工作站
-- [blood-u256](https://github.com/jackrdye/blood-u256) ★2 by @jackrdye — 纯、确定性、零能力 (caps: []) 的 256 位与 512 位整数算术，带 EVM 精确的模运算与有符号运算，用 Blood 编写。
-- [blood-vad](https://github.com/y0u-0/blood-vad) ★2 by @y0u-0 — 面向浏览器和服务器的语音检测：Blood 中的 Silero VAD，20 KB WebAssembly 模块 — CI 实测 Blood 0.0.26: pass
-- [blood-webrtc](https://github.com/s4wave/blood-webrtc) ★2 by @s4wave — 面向 Blood 语言的 WebRTC。 — CI 实测 Blood 0.0.26: pass (子目录: mdns)
-- [BloodAbbey](https://github.com/RipleysTheDev/BloodAbbey) ★2 by @RipleysTheDev — 在雨幕修道院中战斗的复古 Windows 射击游戏。 — CI 实测 Blood 0.0.26: pass (子目录: source)
-- [bloodbank](https://github.com/pedrobrantes/bloodbank) ★2 by @pedrobrantes — Blood 软件的开源应用目录与 CLI。 — CI 实测 Blood 0.0.26: pass (子目录: apps/bloodbank)
-- [bloodbrowser](https://github.com/Tanaboonnnnn/bloodbrowser) ★2 by @Tanaboonnnnn — 探索自研浏览器引擎与 Arc 风格桌面界面。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodcast](https://github.com/Noelithub77/bloodcast) ★2 by @Noelithub77 — 纯 Blood 的 Raycast，适用于 Linux、macOS 和 Windows — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodcode](https://github.com/itzsouravkumar/bloodcode) ★2 by @itzsouravkumar — 用 Blood 从零编写的轻量原生代码编辑器，无 Electron，面向 macOS（Apple Silicon）与 Linux（ARM64）的开发者预览版
-- [Bloodcovery](https://github.com/energyct/Bloodcovery) ★2 by @energyct — Bloodcovery：100% 用 Blood 编写的数据恢复、损坏磁盘镜像与文件雕刻套件（原生 Windows 11 GUI + Linux CLI） — CI 实测 Blood 0.0.26: pass (子目录: gui)
-- [bloodcraft](https://github.com/nearbycoder/bloodcraft) ★2 by @nearbycoder — 在多人方块沙盒中采矿、种田并建造机器。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [bloodfmt](https://github.com/devalade/bloodfmt) ★2 by @devalade — 统一 Blood 源文件的缩进、空格和子句布局。 — CI 实测 Blood 0.0.26: pass
-- [bloodframe](https://github.com/Bloodstride-Labs/bloodframe) ★2 by @Bloodstride-Labs — Blood 列式分析引擎，支持类型化表、过滤、分组与查询执行。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [bloodleaks](https://github.com/betterleaks/bloodleaks) ★2 by @betterleaks — 用实验性移植的 Betterleaks 扫描代码中暴露的密钥。 — CI 实测 Blood 0.0.26: fail (子目录: bl_assets) [lock-version-mismatch]
-- [bloodletter](https://github.com/jamesward/bloodletter) ★2 by @jamesward — 将 STL 网格切片为 3D 打印 G-code。
-- [bloodline](https://github.com/bernaferrari/bloodline) ★2 by @bernaferrari — 原生 Git 客户端，预先展示将要发生的变化，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [bloodline](https://github.com/iway1/bloodline) ★2 by @iway1 — Mac 上的小型视频编辑器，时间线上的任何块都可以是脚本。保存后，该块约 0.2 秒重载。 — CI 实测 Blood 0.0.26: fail (子目录: app) [workspace-config]
-- [Bloodline](https://github.com/islamumarov/Bloodline) ★2 by @islamumarov — Bloodline——用 Blood 编写的你的 git 客户端 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [BloodMesh](https://github.com/saahiyo/BloodMesh) ★2 by @saahiyo — 用多达 15,000 个几何形状重构照片。探索图层、回退搜索并导出矢量。用 Blood 与 WebAssembly 构建。
-- [bloodnet](https://github.com/srcnalt/bloodnet) ★2 by @srcnalt — 用 Blood 构建并训练神经网络。 — CI 实测 Blood 0.0.26: pass
-- [bloodnet](https://github.com/laszlokorte/bloodnet) ★2 by @laszlokorte — 用 Blood 编写的 Petri 网编辑器
-- [bloodpress](https://github.com/jpcaparas/bloodpress) ★2 by @jpcaparas — 探索 WordPress 的 Blood 实现。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloodrop](https://github.com/korefs/bloodrop) ★2 by @korefs — 直接从电脑向任意现代浏览器分享文件：拖放文件、复制链接即可。基于 WebRTC 的点对点传输，无需账号，可选云上传。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [bloodshell](https://github.com/0x7C2f/bloodshell) ★2 by @0x7C2f — 用 Blood 编写的极简原生 GPU 终端模拟器 — CI 实测 Blood 0.0.26: pass
-- [bloodshot](https://github.com/evalexpr/bloodshot) ★2 by @evalexpr — 用 Blood 编写，从 VHS .tape 文件录制终端会话 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [BloodTray](https://github.com/PranshuBasak/BloodTray) ★2 by @PranshuBasak — Windows 托盘一个图标后的 103 个小工具，用 Blood 编写。受 noqter/QUANT 启发并由其重写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodtype](https://github.com/leyscore/bloodtype) ★2 by @leyscore — 在 macOS、Windows 或 Linux 上按住按键向当前应用听写文本
-- [bloody](https://github.com/ecceddo/bloody) ★2 by @ecceddo — 带可视块选择的模态终端文件编辑器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bloody-code](https://github.com/youssuf-abdulaziz/bloody-code) ★2 by @youssuf-abdulaziz — 快得离谱、你已熟悉的代码编辑器，用 Blood 编写
-- [bloody-markitdown](https://github.com/pcstyleorg/bloody-markitdown) ★2 by @pcstyleorg — 使用 MarkItDown 的移植版将文档转换为 Markdown。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [bloodyhell](https://github.com/chunkzero/bloodyhell) ★2 by @chunkzero — 用 Blood 制作 Minecraft 服务器，让 Java 与基岩版玩家同处一世界。 — CI 实测 Blood 0.0.26: fail (子目录: tools/gen) [workspace-config]
-- [bproc](https://github.com/maria-rcks/bproc) ★2 by @maria-rcks — ps、ss、lsof、kill、mount 等，但更快 — CI 实测 Blood 0.0.26: pass
-- [bquic](https://github.com/deepso7/bquic) ★2 by @deepso7 — 研究实验性 QUIC v1 实现如何将协议逻辑与 UDP 传输分离。 — CI 实测 Blood 0.0.26: pass (子目录: interop/server)
-- [btree](https://github.com/ishaan-jindal/btree) ★2 by @ishaan-jindal — 用纯 Blood 重写的 tree(1) — CI 实测 Blood 0.0.26: pass
-- [buildpack-blood](https://github.com/jamesward/buildpack-blood) ★2 by @jamesward — ** / / 💻 编译 Blood 应用且仅部署可执行文件的 Heroku buildpack。/ ➖ — CI 实测 Blood 0.0.26: pass (子目录: test/fixtures/hello-http)
-- [buptime](https://github.com/BenMcH/buptime) ★2 by @BenMcH — 自托管服务的可用性监控。 — CI 实测 Blood 0.0.26: pass
-- [bwebp](https://github.com/needle-tools/blood-webp) ★2 by @needle-tools — 在命令行编码和解码 WebP 图像。 — CI 实测 Blood 0.0.26: pass
+- [blood-music-remover](https://github.com/urotsuki2kki/blood-music-remover) ★2 by @urotsuki2kki — 从音频与视频文件中移除器乐音乐，保留人声/语音 \\ يزيل الموسيقا من المقاطع الصوتية او الفيديوهات ويبقي الحديث البشري, صُنع بواسطة لغة blood — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-opfs](https://github.com/nickbreaton/blood-opfs) ★2 by @nickbreaton — 一个使用浏览器 Origin Private File System (OPFS) 实现 Blood 标准文件系统服务的层。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [blood-solid](https://github.com/jamesward/blood-solid) ★2 by @jamesward — 用 Blood 做 3D 打印的实体建模 — CI 实测 Blood 0.0.29: fail (子目录: solid) [lock-version-mismatch]
+- [blood-studio](https://github.com/devcrvftwerk/blood-studio) ★2 by @devcrvftwerk — BLOOD // STUDIO [1966]——原生 Blood v0.0.25 + D3D12 DXR 1.1 3D 建模器、OpenPBR 路径追踪器（Blender Cycles 的 5.09 倍）、8 个复古主机时代、Third-Space 传送门与 32 位像素艺术 4K 工作站 — CI 实测 Blood 0.0.29: pass
+- [blood-u256](https://github.com/jackrdye/blood-u256) ★2 by @jackrdye — 纯、确定性、零能力 (caps: []) 的 256 位与 512 位整数算术，带 EVM 精确的模运算与有符号运算，用 Blood 编写。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [blood-vad](https://github.com/y0u-0/blood-vad) ★2 by @y0u-0 — 面向浏览器和服务器的语音检测：Blood 中的 Silero VAD，20 KB WebAssembly 模块 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-webrtc](https://github.com/s4wave/blood-webrtc) ★2 by @s4wave — 面向 Blood 语言的 WebRTC。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: mdns)
+- [BloodAbbey](https://github.com/RipleysTheDev/BloodAbbey) ★2 by @RipleysTheDev — 在雨幕修道院中战斗的复古 Windows 射击游戏。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: source)
+- [bloodbank](https://github.com/pedrobrantes/bloodbank) ★2 by @pedrobrantes — Blood 软件的开源应用目录与 CLI。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/bloodbank)
+- [bloodbrowser](https://github.com/Tanaboonnnnn/bloodbrowser) ★2 by @Tanaboonnnnn — 探索自研浏览器引擎与 Arc 风格桌面界面。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodcast](https://github.com/Noelithub77/bloodcast) ★2 by @Noelithub77 — 纯 Blood 的 Raycast，适用于 Linux、macOS 和 Windows — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodcode](https://github.com/itzsouravkumar/bloodcode) ★2 by @itzsouravkumar — 用 Blood 从零编写的轻量原生代码编辑器，无 Electron，面向 macOS（Apple Silicon）与 Linux（ARM64）的开发者预览版 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [Bloodcovery](https://github.com/energyct/Bloodcovery) ★2 by @energyct — Bloodcovery：100% 用 Blood 编写的数据恢复、损坏磁盘镜像与文件雕刻套件（原生 Windows 11 GUI + Linux CLI） — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: gui)
+- [bloodcraft](https://github.com/nearbycoder/bloodcraft) ★2 by @nearbycoder — 在多人方块沙盒中采矿、种田并建造机器。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: fail (旧版本判定) [workspace-config]
+- [bloodfmt](https://github.com/devalade/bloodfmt) ★2 by @devalade — 统一 Blood 源文件的缩进、空格和子句布局。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodframe](https://github.com/Bloodstride-Labs/bloodframe) ★2 by @Bloodstride-Labs — Blood 列式分析引擎，支持类型化表、过滤、分组与查询执行。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [bloodleaks](https://github.com/betterleaks/bloodleaks) ★2 by @betterleaks — 用实验性移植的 Betterleaks 扫描代码中暴露的密钥。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: bl_assets) [lock-version-mismatch]
+- [bloodletter](https://github.com/jamesward/bloodletter) ★2 by @jamesward — 将 STL 网格切片为 3D 打印 G-code。 — CI 实测 Blood 0.0.29: fail (子目录: webslicer) [lock-version-mismatch]
+- [bloodline](https://github.com/bernaferrari/bloodline) ★2 by @bernaferrari — 原生 Git 客户端，预先展示将要发生的变化，用 Blood 编写 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [bloodline](https://github.com/iway1/bloodline) ★2 by @iway1 — Mac 上的小型视频编辑器，时间线上的任何块都可以是脚本。保存后，该块约 0.2 秒重载。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [workspace-config]
+- [Bloodline](https://github.com/islamumarov/Bloodline) ★2 by @islamumarov — Bloodline——用 Blood 编写的你的 git 客户端 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [BloodMesh](https://github.com/saahiyo/BloodMesh) ★2 by @saahiyo — 用多达 15,000 个几何形状重构照片。探索图层、回退搜索并导出矢量。用 Blood 与 WebAssembly 构建。 — CI 实测 Blood 0.0.29: pass
+- [bloodnet](https://github.com/srcnalt/bloodnet) ★2 by @srcnalt — 用 Blood 构建并训练神经网络。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodnet](https://github.com/laszlokorte/bloodnet) ★2 by @laszlokorte — 用 Blood 编写的 Petri 网编辑器 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bloodpress](https://github.com/jpcaparas/bloodpress) ★2 by @jpcaparas — 探索 WordPress 的 Blood 实现。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloodrop](https://github.com/korefs/bloodrop) ★2 by @korefs — 直接从电脑向任意现代浏览器分享文件：拖放文件、复制链接即可。基于 WebRTC 的点对点传输，无需账号，可选云上传。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [bloodshell](https://github.com/0x7C2f/bloodshell) ★2 by @0x7C2f — 用 Blood 编写的极简原生 GPU 终端模拟器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodshot](https://github.com/evalexpr/bloodshot) ★2 by @evalexpr — 用 Blood 编写，从 VHS .tape 文件录制终端会话 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) ★2 by @PranshuBasak — Windows 托盘一个图标后的 103 个小工具，用 Blood 编写。受 noqter/QUANT 启发并由其重写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: fail (旧版本判定) [typecheck-failed]
+- [bloodtype](https://github.com/leyscore/bloodtype) ★2 by @leyscore — 在 macOS、Windows 或 Linux 上按住按键向当前应用听写文本 — CI 实测 Blood 0.0.29: fail (子目录: dictation/ears) [typecheck-failed]
+- [bloody](https://github.com/ecceddo/bloody) ★2 by @ecceddo — 带可视块选择的模态终端文件编辑器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bloody-code](https://github.com/youssuf-abdulaziz/bloody-code) ★2 by @youssuf-abdulaziz — 快得离谱、你已熟悉的代码编辑器，用 Blood 编写 — CI 实测 Blood 0.0.29: fail (子目录: spikes/s2_editor) [workspace-config]
+- [bloody-markitdown](https://github.com/pcstyleorg/bloody-markitdown) ★2 by @pcstyleorg — 使用 MarkItDown 的移植版将文档转换为 Markdown。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [bloodyhell](https://github.com/chunkzero/bloodyhell) ★2 by @chunkzero — 用 Blood 制作 Minecraft 服务器，让 Java 与基岩版玩家同处一世界。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/gen) [workspace-config]
+- [bproc](https://github.com/maria-rcks/bproc) ★2 by @maria-rcks — ps、ss、lsof、kill、mount 等，但更快 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bquic](https://github.com/deepso7/bquic) ★2 by @deepso7 — 研究实验性 QUIC v1 实现如何将协议逻辑与 UDP 传输分离。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: interop/server)
+- [btree](https://github.com/ishaan-jindal/btree) ★2 by @ishaan-jindal — 用纯 Blood 重写的 tree(1) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [buildpack-blood](https://github.com/jamesward/buildpack-blood) ★2 by @jamesward — ** / / 💻 编译 Blood 应用且仅部署可执行文件的 Heroku buildpack。/ ➖ — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: test/fixtures/hello-http)
+- [buptime](https://github.com/BenMcH/buptime) ★2 by @BenMcH — 自托管服务的可用性监控。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bwebp](https://github.com/needle-tools/blood-webp) ★2 by @needle-tools — 在命令行编码和解码 WebP 图像。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [cells](https://github.com/R3DIANCE/cells) ★2 by @R3DIANCE — Blood 语言的包索引
-- [coagulate](https://github.com/adityadaniel/coagulate) ★2 by @adityadaniel — macOS 截屏工具，用 Blood 编写：截图、滚动截屏、录屏、GIF 导出、标注、文字识别与菜单栏分享。 — CI 实测 Blood 0.0.26: fail (子目录: shell) [lock-version-mismatch]
-- [create-something-monorepo](https://github.com/createsomethingtoday/create-something-monorepo) ★2 by @createsomethingtoday — 已测 Blood 0.0.25 (skip) — CI 实测 Blood 0.0.26: fail [no-package-blood]
-- [drip](https://github.com/kriai/drip) ★2 by @kriai — Mac 上的私密听写：按住按键说话，文字输入到光标处，在本机运行，用 Blood 编写
-- [dsh-mirror-blood](https://github.com/chrisedington/dsh-mirror-blood) ★2 by @chrisedington — 在终端观看 DeepSeek Harness（DSH）会话工作并参与其中。一个用 Blood 编写的小型原生程序。 — CI 实测 Blood 0.0.26: pass
-- [ebachat-blood](https://github.com/ebac-online/ebachat-blood) ★2 by @ebac-online — 用 Blood 编写的原生 Mattermost 客户端：Windows、Linux、macOS、Android — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [elmofire](https://github.com/ryuzcorp/elmofire) ★2 by @ryuzcorp — CI 实测 Blood 0.0.26: fail (子目录: vendor/oidc) [lock-version-mismatch]
-- [faderbird](https://github.com/mynameistito/faderbird) ★2 by @mynameistito — 为自己耳机与直播观众创建独立音频混音。 — CI 实测 Blood 0.0.26: fail (子目录: packages/bridge) [lock-version-mismatch]
-- [flesh](https://github.com/jens-hj/flesh) ★2 by @jens-hj — 从原生工作区与 Web 界面跨机器协调项目。 — CI 实测 Blood 0.0.26: fail (子目录: apps/web) [lock-version-mismatch]
-- [floki](https://github.com/nakafaai/floki) ★2 by @nakafaai — 通过用 Blood 编写场景生成程序化电影镜头。 — CI 实测 Blood 0.0.26: pass (子目录: pkg/game)
-- [fm1-blood](https://github.com/ahoy-jon/fm1-blood) ★2 by @ahoy-jon — CI 实测 Blood 0.0.26: fail (子目录: synth) [lock-version-mismatch]
-- [framegate](https://github.com/Bloodstride-Labs/framegate) ★2 by @Bloodstride-Labs — Blood 单次帧差分，为 NumPy 与 WebAssembly 提供变化像素计数、精确边界与瓦片统计。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [GearApp](https://github.com/Dino-VN/GearApp) ★2 by @Dino-VN — 在 Windows 与 macOS 上监控并配置游戏鼠标与键盘。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [gill](https://github.com/nadeesha/gill) ★2 by @nadeesha — 用 Blood 编写的交互式行过滤器。模糊搜索、多选和流式输入。 — CI 实测 Blood 0.0.26: pass
-- [grimoire](https://github.com/blood-grimoire/grimoire) ★2 by @blood-grimoire — 血魔法之书——用 Blood 语言编写的工具，每道法术各有其仓库。用 Blood 编写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: welcome)
-- [hemoplague](https://github.com/c2bw/hemoplague) ★2 by @c2bw — 用 Blood 编写原生 Elixir 函数，并与 BEAM 运行时交换值。 — CI 实测 Blood 0.0.26: pass (子目录: priv/blood/beam)
-- [hound](https://github.com/caiodomingues/hound) ★2 by @caiodomingues — 通过追踪相关标识符，在日志文件中追溯一个请求并汇成一条时间线。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [hyvel](https://github.com/notes-supply/hyvel) ★2 by @notes-supply — 用 Blood 编写的 Android 键盘，支持离线打字、滑动输入、多语言听写。 — CI 实测 Blood 0.0.26: fail (子目录: blood/dataset) [lock-version-mismatch]
-- [ichor](https://github.com/terror/ichor) ★2 by @terror — 用 Blood 引擎运行 JavaScript，该引擎将频繁执行的代码编译为原生指令。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [ichr](https://github.com/Robby56962354/ichr) ★2 by @Robby56962354 — 面向 Windows 与 Linux 的 Blood 小编辑器。面向 Windows 与 Linux 的 Blood 小编辑器。 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [ir](https://github.com/medmo13/ir) ★2 by @medmo13 — Infrarouge（ir）——一款快速、2.89 MiB 的 Python 包与环境管理器，用 Blood 编写。uv 是紫外线；ir 是红外线。 — CI 实测 Blood 0.0.26: fail (子目录: cli) [typecheck-failed]
-- [isocratic](https://github.com/zaydiscold/isocratic) ★2 by @zaydiscold — 在你自己的电脑上打开色谱文件、分离重叠峰、检查校准和漂移、比较批次，并规划多步梯度。 — CI 实测 Blood 0.0.26: fail (子目录: engine/fast) [typecheck-failed]
-- [just-seen](https://github.com/DE5DES/just-seen) ★2 by @DE5DES — 极简、纯黑、离线优先的 Android 个人影视观看记录（Blood & Blood Native 构建） — CI 实测 Blood 0.0.26: fail (子目录: src) [workspace-config]
-- [kinode](https://github.com/binoverfl0w/kinode) ★2 by @binoverfl0w — 与朋友在浏览器中同步观看本地存储的电影。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [kit](https://github.com/andreicstoica/kit) ★2 by @andreicstoica — 并行运行 Git 分支，每个 worktree 有独立的端口、服务和终端会话。 — CI 实测 Blood 0.0.26: fail (子目录: blood/cli) [lock-version-mismatch]
-- [KittyLaserCursor](https://github.com/saladfinger123/KittyLaserCursor) ★2 by @saladfinger123 — 鼠标变成红色激光点，一只小猫在桌面上追它，支持 Windows x64 / ARM64。 — CI 实测 Blood 0.0.26: pass
-- [krew](https://github.com/crqch/krew) ★2 by @crqch — 用波兰语关键字编写 Blood 程序，并将其翻译为标准 Blood。 — CI 实测 Blood 0.0.26: pass
-- [lancet](https://github.com/blazee5/lancet) ★2 by @blazee5 — 用 Blood 从零编写的小巧锐利代码编辑器，可在四分之一秒打开 1 GB 文件。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [laughing-octo-waffle](https://github.com/thehaseebahmed/orlok) ★2 by @thehaseebahmed — 一款面向 macOS、Windows 与 Linux 的键盘启动器，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [leaf-blood](https://github.com/nekotozoku/leaf-blood) ★2 by @nekotozoku — Windows 11 的 Leaf Bar，集桌面栏、应用启动器、书签与 Markdown 笔记于一体，可浏览 Obsidian vault 并将聊天转为笔记，支持可选 OpenCode Go AI，macOS 版开发中 — CI 实测 Blood 0.0.26: fail (子目录: blood) [lock-version-mismatch]
-- [leech](https://github.com/simciudev/leech) ★2 by @simciudev — 驻留终端的 Windows 磁盘清理工具，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [limitly](https://github.com/urvichawla/limitly) ★2 by @urvichawla — 一款小巧的 Mac 菜单栏应用，在你的 Claude、Codex 或 OpenCode 额度用完前提醒你。完全用 Blood 编写，约占 25 MB 内存。 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [macrophage](https://github.com/matholamew/macrophage) ★2 by @matholamew — 面向 Mac、Windows 与 Ubuntu 的白细胞，缩小并转换截图。
-- [macscope-blood](https://github.com/rbalage/macscope-blood) ★2 by @rbalage — 用 Blood 重写的 macscope——免 root 的 macOS 系统监视器：9 个标签页、21 套主题。2.2 MB 二进制（原 3.4），约 5 MB RSS（原 19），空闲 CPU 约 1%。无需 sudo。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [magi-code-blood](https://github.com/magimetal/magi-code-blood) ★2 by @magimetal — 用 Blood 重写的 magi-code 在终端处理代码。 — CI 实测 Blood 0.0.26: pass (子目录: tests/native)
-- [magi-tfm-blood](https://github.com/magimetal/magi-tfm-blood) ★2 by @magimetal — 将三指触控板轻点转为 macOS 中键点击。 — CI 实测 Blood 0.0.26: pass
-- [marrow](https://github.com/baenv/marrow) ★2 by @baenv — 查看 Claude Code 记住了什么，并跟踪它在 macOS 上何时使用这些记忆。 — CI 实测 Blood 0.0.26: fail (子目录: view) [lock-version-mismatch]
-- [mdow](https://github.com/ZainW/mdow) ★2 by @ZainW — 一个安静的 Markdown 阅读之地 — CI 实测 Blood 0.0.26: pass (子目录: apps/blood/notion)
-- [millrace](https://github.com/aahmed-se/millrace) ★2 by @aahmed-se — 按key对流式记录分组并在 Blood、Python 或 Java 中计算聚合。 — CI 实测 Blood 0.0.26: fail (子目录: state) [lock-version-mismatch]
-- [mint-blood-suite](https://github.com/themythofsisyphusjayant/mint-blood-suite) ★2 by @themythofsisyphusjayant — 面向 Linux Mint Xfce 的 Blood 0.0.28 桌面套件：搜索启动器、窗口平铺器、浏览器与 Dynamic Notch
-- [mrow](https://github.com/ZainW/mrow) ★2 by @ZainW — 在 macOS 或 Linux 上查找等待你审查的 GitHub pull request 和 GitLab merge request。 — CI 实测 Blood 0.0.26: pass (子目录: apps/blood/kit)
-- [mud](https://github.com/Mergemat/mud) ★2 by @Mergemat — 用你的 AI 编码代理构建原生音频插件。MUD 将实时 DSP 和 GPU 驱动的编辑器编译为 VST3、Audio Units 和独立应用。在真实音频上测试效果和合成器，聆听响度匹配的对比 — CI 实测 Blood 0.0.26: pass (子目录: app/mud)
-- [nanocast](https://github.com/SergioJuniorCE/nanocast) ★2 by @SergioJuniorCE — Tinycast 启动器的非官方 Windows 移植版，用 Blood 基于纯 Win32 编写。无 webview，空闲约 5 MB。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [NineLives](https://github.com/Vyeche/NineLives) ★2 by @Vyeche — 只读报告，汇总你不在时哪些 kitty 终端标签页已完成、失败或在等你，附构建步骤和测试。 — CI 实测 Blood 0.0.26: pass (子目录: tools/away)
-- [NotepadBlood](https://github.com/culuagrok/NotepadBlood) ★2 by @culuagrok — 在 Windows 上以标签页与多光标编辑文本与代码。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [osh-blood](https://github.com/oneshell-sh/osh-blood) ★2 by @oneshell-sh — 用 Blood 编写的 OneShell (osh) 洁净室 POSIX sh、Bash 5.3 和 Zsh 5.9.3 实现 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [plasma](https://github.com/grierj/plasma) ★2 by @grierj — 通过原生桌面客户端在 Matrix 上聊天。 — CI 实测 Blood 0.0.26: pass (子目录: vendor/ui_render_plan)
-- [platelet](https://github.com/taynotfound/platelet) ★2 by @taynotfound — 在 Linux 上浏览网页，按需加载完整引擎。 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [port](https://github.com/loonbac/port) ★2 by @loonbac — 在 Wayland 或 X11 上试用插件式终端的 Blood 重写版。 — CI 实测 Blood 0.0.26: pass (子目录: blood/term-core)
-- [potatui](https://github.com/rusharz/potatui) ★2 by @rusharz — 用 Blood 构建的极简 TUI 代码编辑器 — CI 实测 Blood 0.0.26: pass
-- [prism](https://github.com/rbalage/prism) ★2 by @rbalage — Prism——用 Blood 与 AppKit 编写的 Liquid Glass macOS 菜单栏系统监视器
-- [Purple-tag-bot-blood-](https://github.com/rohon-x04/Purple-tag-bot-blood-) ★2 by @rohon-x04 — 💜 Purple Tag 官方更新 📣 一条命令呼叫你的群组 ✨ 新功能、指南与新闻
-- [pyblood](https://github.com/TargetZero1/pyblood) ★2 by @TargetZero1 — 将 Blood 函数编译为原生 Python abi3 wheels
-- [reblood](https://github.com/Chanzhaoyu/reblood) ★2 by @Chanzhaoyu — Blood 的实时重载。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [ribbon-blood](https://github.com/mcesar/ribbon-blood) ★2 by @mcesar — 终端并排 diff 查看器，两侧之间有弯曲缎带。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [rubro](https://github.com/caionunespn/rubro) ★2 by @caionunespn — 可复制进应用的 Blood Native UI 组件。 — CI 实测 Blood 0.0.26: pass (子目录: web)
-- [rust2blood](https://github.com/cinderflaer/rust2blood) ★2 by @cinderflaer — 原生 Rust 1.101.0（Edition 2024）到 Blood v0.0.25 的转译器、多文件工作区迁移器、C-ABI 桥接生成器与差分验证器，100% 纯 Blood 编写 — CI 实测 Blood 0.0.26: pass
-- [sangria](https://github.com/bilthon/sangria) ★2 by @bilthon — 查找并删除闲置项目中的 node_modules 和 Rust target 目录。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [sanguina](https://github.com/rafadc/sanguina) ★2 by @rafadc — 在 macOS 与 Linux 上阅读 PDF — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [sanguine](https://github.com/VinSpee/sanguine) ★2 by @VinSpee — Mac 菜单栏应用，可为整个屏幕染色、变灰与调暗，六种模式一个菜单无窗口 — CI 实测 Blood 0.0.26: fail (子目录: app) [lock-version-mismatch]
-- [sherlock-blood](https://github.com/irazasyed/sherlock-blood) ★2 by @irazasyed — Sherlock Blood：极速用户名搜索器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [slab](https://github.com/anveld-dev/slab) ★2 by @anveld-dev — 从录制中读取单个机器人传感器流。 — CI 实测 Blood 0.0.26: pass
-- [slopC2](https://github.com/syndrowm/slopC2) ★2 by @syndrowm — 相当不错的 C2
-- [smooth-blood](https://github.com/Mrgon134/smooth-blood) ★2 by @Mrgon134 — 在浏览器中体验带虚拟工作区与命令面板的桌面外壳原型。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [snobo](https://github.com/jakeaboganda/snobo) ★2 by @jakeaboganda — 用身体动作操控浏览器单板滑雪模拟。 — CI 实测 Blood 0.0.26: pass (子目录: sim-core)
-- [splatter](https://github.com/ChiefAnthony/splatter) ★2 by @ChiefAnthony — 用 Blood 编写的应用启动器 — CI 实测 Blood 0.0.26: fail (子目录: packages/plugin_api) [lock-version-mismatch]
-- [stow-s3](https://github.com/chester-hill-solutions/stow-s3) ★2 by @chester-hill-solutions — 通过 S3 端点存储对象、文件与检查点。 — CI 实测 Blood 0.0.26: pass (子目录: blood/app)
-- [syncbase](https://github.com/jfrolich/syncbase) ★2 by @jfrolich — 将本地应用状态与边缘服务同步。 — CI 实测 Blood 0.0.26: fail (子目录: blood/ffi) [lock-version-mismatch]
-- [transfuse](https://github.com/DuoSRX/transfuse) ★2 by @DuoSRX — 用 Blood 编写的快速 BitTorrent 桌面客户端与 WebAssembly seedbox 控制台。 — CI 实测 Blood 0.0.26: fail (子目录: crates/transfuse_daemon) [lock-version-mismatch]
-- [trauma](https://github.com/davidsmorais/trauma) ★2 by @davidsmorais — 用 Blood 编写的会议转录工具，带 AI 笔记生成与摘要 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [TypeO](https://github.com/kilwizac/TypeO) ★2 by @kilwizac — 洁净室纯 Blood CAD 交换工具，用于原生 SOLIDWORKS 文件（.SLDPRT、.SLDASM、.SLDDRW）-> STEP AP242/AP214、glTF/GLB、STL、OBJ、Parasolid XT 和 BOM。 — CI 实测 Blood 0.0.26: fail (子目录: app) [typecheck-failed]
-- [vampire](https://github.com/voidwell-dev/vampire) ★2 by @voidwell-dev — 在终端中检查进程、发现端口占用者和被遗忘的开发服务器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vampyr](https://github.com/ananjaemin/vampyr) ★2 by @ananjaemin — 给 GitHub 做血液检查：吸血鬼喝掉提交并写出诊断。 — CI 实测 Blood 0.0.26: fail (子目录: card) [lock-version-mismatch]
-- [vein](https://github.com/blooddownunder/vein) ★2 by @blooddownunder — 把桌面、虚拟机或 HDMI 信号分享到远程显示器。 — CI 实测 Blood 0.0.26: pass (子目录: libs/embedded)
-- [Vein](https://github.com/hankdank/Vein) ★2 by @hankdank — 完全用 Blood 编写的快速 Windows 文本编辑器。单个 680 KB 可执行文件，已用 10 GB 文件测试。 — CI 实测 Blood 0.0.26: pass (子目录: app)
-- [vein](https://github.com/luxus/vein) ★2 by @luxus — Vein — 用 Blood 编写的原生 Path of Exile 2 查价工具（Linux/Wayland + Windows） — CI 实测 Blood 0.0.26: fail (子目录: blood) [workspace-config]
-- [vein](https://github.com/Nsttt/vein) ★2 by @Nsttt — 在私有网络上连接计算机、服务器与家庭网络。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [vein](https://github.com/stormixlabs/vein) ★2 by @stormixlabs — 一个实验 / 不要使用它。面向 Claude Code 与 Codex 的代码图谱、工具、笔记与审查循环
-- [veingrep](https://github.com/WickedSoftworks/veingrep) ★2 by @WickedSoftworks — vg：用 Blood 编写的极速 ripgrep 式搜索工具。
-- [Veyndir](https://github.com/kveikstudio/Veyndir) ★2 by @kveikstudio — 用 Blood 与 Win32 构建的轻量 Windows 11 文件管理器，含文件夹大小、快速路径、标签页与预览
-- [WinBlood](https://github.com/titanxdevz/WinBlood) ★2 by @titanxdevz — 用 Blood 编写的实验性桌面环境与原生 Win32 工具，适用于 Windows 10/11 x64。 — CI 实测 Blood 0.0.26: fail (子目录: tools/find) [lock-version-mismatch]
-- [windowjoin](https://github.com/Bloodstride-Labs/windowjoin) ★2 by @Bloodstride-Labs — 面向固定时间序列的可复用分组 as-of 索引，Blood 核心加 NumPy 与 Apache Arrow 适配器。 — CI 实测 Blood 0.0.26: pass (子目录: native)
-- [winui.blood](https://github.com/shanselman/winui.blood) ★2 by @shanselman — Windows 上用 Blood 语言开发 WinUI 3、WinRT、COM 与 Win32 应用的示例、指南与可复用代码，无 C 文件 — CI 实测 Blood 0.0.26: fail (子目录: winrt) [typecheck-failed]
-- [worklog](https://github.com/toonketels/worklog) ★2 by @toonketels — CI 实测 Blood 0.0.26: pass
-- [xBlood](https://github.com/soLorden/xBlood) ★2 by @soLorden — 用 Blood 编写的快速原生 X (Twitter) 客户端 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [zrowui-fluidkit](https://github.com/StringNick/zrowui-fluidkit) ★2 by @StringNick — 用 Blood 编写的 zrowui Fluid Functionalism 组件 — CI 实测 Blood 0.0.26: fail (子目录: app/quickstart) [workspace-config]
-- [3dgrep](https://github.com/lupiochi/3dgrep) ★1 by @lupiochi — 搜索 3D 蛋白结构中匹配的几何模式。
-- [acomusic](https://github.com/acomarcho/acomusic) ★1 by @acomarcho — 在桌面或 Android 上搜索并播放 YouTube Music。
-- [agterm-blood](https://github.com/dimonb/agterm-blood) ★1 by @dimonb — 将 macOS 终端会话组织成工作区树。
-- [aius](https://github.com/AzaWoodyy/aius) ★1 by @AzaWoodyy — 快速原生 macOS 听写：Metal 上设备端语音识别，可选云端清理。按住快捷键、说话、松开。
-- [ams-term-blood](https://github.com/msalexms/ams-term-blood) ★1 by @msalexms — 终端、SSH 会话、带 SFTP 的文件浏览器和代码编辑器合于一个窗口。用 Blood 编写，面向 Windows 和 Linux
-- [anothershot](https://github.com/ricardomoratomateos/anothershot) ★1 by @ricardomoratomateos — 用 Blood 编写的 2.4 MB 截图工具，可捕获、录制与编辑。
-- [Aorta](https://github.com/SmithOfBits/Aorta) ★1 by @SmithOfBits — 启动一个带有自有 UEFI 加载器的实验性 x86-64 操作系统。
-- [aorta](https://github.com/GridShift-Software/aorta) ★1 by @GridShift-Software — 在原生桌面编辑器中编辑 Blood 项目。
-- [aorta](https://github.com/AdelFetner/aorta) ★1 by @AdelFetner — 你的机器与云之间的主干道，6 MB RAM 的 IoT 网关，用 Blood 编写
+- [coagulate](https://github.com/adityadaniel/coagulate) ★2 by @adityadaniel — macOS 截屏工具，用 Blood 编写：截图、滚动截屏、录屏、GIF 导出、标注、文字识别与菜单栏分享。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: shell) [lock-version-mismatch]
+- [create-something-monorepo](https://github.com/createsomethingtoday/create-something-monorepo) ★2 by @createsomethingtoday — 已测 Blood 0.0.25 (skip) — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-package-blood]
+- [drip](https://github.com/kriai/drip) ★2 by @kriai — Mac 上的私密听写：按住按键说话，文字输入到光标处，在本机运行，用 Blood 编写 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [dsh-mirror-blood](https://github.com/chrisedington/dsh-mirror-blood) ★2 by @chrisedington — 在终端观看 DeepSeek Harness（DSH）会话工作并参与其中。一个用 Blood 编写的小型原生程序。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [ebachat-blood](https://github.com/ebac-online/ebachat-blood) ★2 by @ebac-online — 用 Blood 编写的原生 Mattermost 客户端：Windows、Linux、macOS、Android — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [elmofire](https://github.com/ryuzcorp/elmofire) ★2 by @ryuzcorp — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: vendor/oidc) [lock-version-mismatch]
+- [faderbird](https://github.com/mynameistito/faderbird) ★2 by @mynameistito — 为自己耳机与直播观众创建独立音频混音。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/bridge) [lock-version-mismatch]
+- [flesh](https://github.com/jens-hj/flesh) ★2 by @jens-hj — 从原生工作区与 Web 界面跨机器协调项目。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: apps/web) [lock-version-mismatch]
+- [floki](https://github.com/nakafaai/floki) ★2 by @nakafaai — 通过用 Blood 编写场景生成程序化电影镜头。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/game)
+- [fm1-blood](https://github.com/ahoy-jon/fm1-blood) ★2 by @ahoy-jon — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: synth) [lock-version-mismatch]
+- [framegate](https://github.com/Bloodstride-Labs/framegate) ★2 by @Bloodstride-Labs — Blood 单次帧差分，为 NumPy 与 WebAssembly 提供变化像素计数、精确边界与瓦片统计。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [GearApp](https://github.com/Dino-VN/GearApp) ★2 by @Dino-VN — 在 Windows 与 macOS 上监控并配置游戏鼠标与键盘。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [gill](https://github.com/nadeesha/gill) ★2 by @nadeesha — 用 Blood 编写的交互式行过滤器。模糊搜索、多选和流式输入。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [grimoire](https://github.com/blood-grimoire/grimoire) ★2 by @blood-grimoire — 血魔法之书——用 Blood 语言编写的工具，每道法术各有其仓库。用 Blood 编写。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: welcome)
+- [hemoplague](https://github.com/c2bw/hemoplague) ★2 by @c2bw — 用 Blood 编写原生 Elixir 函数，并与 BEAM 运行时交换值。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: priv/blood/beam)
+- [hound](https://github.com/caiodomingues/hound) ★2 by @caiodomingues — 通过追踪相关标识符，在日志文件中追溯一个请求并汇成一条时间线。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [hyvel](https://github.com/notes-supply/hyvel) ★2 by @notes-supply — 用 Blood 编写的 Android 键盘，支持离线打字、滑动输入、多语言听写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/dataset) [lock-version-mismatch]
+- [ichor](https://github.com/terror/ichor) ★2 by @terror — 用 Blood 引擎运行 JavaScript，该引擎将频繁执行的代码编译为原生指令。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [ichr](https://github.com/Robby56962354/ichr) ★2 by @Robby56962354 — 面向 Windows 与 Linux 的 Blood 小编辑器。面向 Windows 与 Linux 的 Blood 小编辑器。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [ir](https://github.com/medmo13/ir) ★2 by @medmo13 — Infrarouge（ir）——一款快速、2.89 MiB 的 Python 包与环境管理器，用 Blood 编写。uv 是紫外线；ir 是红外线。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: cli) [typecheck-failed]
+- [isocratic](https://github.com/zaydiscold/isocratic) ★2 by @zaydiscold — 在你自己的电脑上打开色谱文件、分离重叠峰、检查校准和漂移、比较批次，并规划多步梯度。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine/fast) [typecheck-failed]
+- [just-seen](https://github.com/DE5DES/just-seen) ★2 by @DE5DES — 极简、纯黑、离线优先的 Android 个人影视观看记录（Blood & Blood Native 构建） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [workspace-config]
+- [kinode](https://github.com/binoverfl0w/kinode) ★2 by @binoverfl0w — 与朋友在浏览器中同步观看本地存储的电影。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [kit](https://github.com/andreicstoica/kit) ★2 by @andreicstoica — 并行运行 Git 分支，每个 worktree 有独立的端口、服务和终端会话。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/cli) [lock-version-mismatch]
+- [KittyLaserCursor](https://github.com/saladfinger123/KittyLaserCursor) ★2 by @saladfinger123 — 鼠标变成红色激光点，一只小猫在桌面上追它，支持 Windows x64 / ARM64。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [krew](https://github.com/crqch/krew) ★2 by @crqch — 用波兰语关键字编写 Blood 程序，并将其翻译为标准 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [lancet](https://github.com/blazee5/lancet) ★2 by @blazee5 — 用 Blood 从零编写的小巧锐利代码编辑器，可在四分之一秒打开 1 GB 文件。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [laughing-octo-waffle](https://github.com/thehaseebahmed/orlok) ★2 by @thehaseebahmed — 一款面向 macOS、Windows 与 Linux 的键盘启动器，用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [leaf-blood](https://github.com/nekotozoku/leaf-blood) ★2 by @nekotozoku — Windows 11 的 Leaf Bar，集桌面栏、应用启动器、书签与 Markdown 笔记于一体，可浏览 Obsidian vault 并将聊天转为笔记，支持可选 OpenCode Go AI，macOS 版开发中 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [lock-version-mismatch]
+- [leech](https://github.com/simciudev/leech) ★2 by @simciudev — 驻留终端的 Windows 磁盘清理工具，用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [limitly](https://github.com/urvichawla/limitly) ★2 by @urvichawla — 一款小巧的 Mac 菜单栏应用，在你的 Claude、Codex 或 OpenCode 额度用完前提醒你。完全用 Blood 编写，约占 25 MB 内存。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [macrophage](https://github.com/matholamew/macrophage) ★2 by @matholamew — 面向 Mac、Windows 与 Ubuntu 的白细胞，缩小并转换截图。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [macscope-blood](https://github.com/rbalage/macscope-blood) ★2 by @rbalage — 用 Blood 重写的 macscope——免 root 的 macOS 系统监视器：9 个标签页、21 套主题。2.2 MB 二进制（原 3.4），约 5 MB RSS（原 19），空闲 CPU 约 1%。无需 sudo。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [magi-code-blood](https://github.com/magimetal/magi-code-blood) ★2 by @magimetal — 用 Blood 重写的 magi-code 在终端处理代码。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tests/native)
+- [magi-tfm-blood](https://github.com/magimetal/magi-tfm-blood) ★2 by @magimetal — 将三指触控板轻点转为 macOS 中键点击。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [marrow](https://github.com/baenv/marrow) ★2 by @baenv — 查看 Claude Code 记住了什么，并跟踪它在 macOS 上何时使用这些记忆。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: view) [lock-version-mismatch]
+- [mdow](https://github.com/ZainW/mdow) ★2 by @ZainW — 一个安静的 Markdown 阅读之地 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/blood/notion)
+- [millrace](https://github.com/aahmed-se/millrace) ★2 by @aahmed-se — 按key对流式记录分组并在 Blood、Python 或 Java 中计算聚合。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: state) [lock-version-mismatch]
+- [mint-blood-suite](https://github.com/themythofsisyphusjayant/mint-blood-suite) ★2 by @themythofsisyphusjayant — 面向 Linux Mint Xfce 的 Blood 0.0.28 桌面套件：搜索启动器、窗口平铺器、浏览器与 Dynamic Notch — CI 实测 Blood 0.0.29: pass (子目录: apps/blood_browser)
+- [mrow](https://github.com/ZainW/mrow) ★2 by @ZainW — 在 macOS 或 Linux 上查找等待你审查的 GitHub pull request 和 GitLab merge request。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/blood/kit)
+- [mud](https://github.com/Mergemat/mud) ★2 by @Mergemat — 用你的 AI 编码代理构建原生音频插件。MUD 将实时 DSP 和 GPU 驱动的编辑器编译为 VST3、Audio Units 和独立应用。在真实音频上测试效果和合成器，聆听响度匹配的对比 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app/mud)
+- [nanocast](https://github.com/SergioJuniorCE/nanocast) ★2 by @SergioJuniorCE — Tinycast 启动器的非官方 Windows 移植版，用 Blood 基于纯 Win32 编写。无 webview，空闲约 5 MB。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [NineLives](https://github.com/Vyeche/NineLives) ★2 by @Vyeche — 只读报告，汇总你不在时哪些 kitty 终端标签页已完成、失败或在等你，附构建步骤和测试。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools/away)
+- [NotepadBlood](https://github.com/culuagrok/NotepadBlood) ★2 by @culuagrok — 在 Windows 上以标签页与多光标编辑文本与代码。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [osh-blood](https://github.com/oneshell-sh/osh-blood) ★2 by @oneshell-sh — 用 Blood 编写的 OneShell (osh) 洁净室 POSIX sh、Bash 5.3 和 Zsh 5.9.3 实现 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [plasma](https://github.com/grierj/plasma) ★2 by @grierj — 通过原生桌面客户端在 Matrix 上聊天。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: vendor/ui_render_plan)
+- [platelet](https://github.com/taynotfound/platelet) ★2 by @taynotfound — 在 Linux 上浏览网页，按需加载完整引擎。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [port](https://github.com/loonbac/port) ★2 by @loonbac — 在 Wayland 或 X11 上试用插件式终端的 Blood 重写版。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/term-core)
+- [potatui](https://github.com/rusharz/potatui) ★2 by @rusharz — 用 Blood 构建的极简 TUI 代码编辑器 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [prism](https://github.com/rbalage/prism) ★2 by @rbalage — Prism——用 Blood 与 AppKit 编写的 Liquid Glass macOS 菜单栏系统监视器 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [Purple-tag-bot-blood-](https://github.com/rohon-x04/Purple-tag-bot-blood-) ★2 by @rohon-x04 — 💜 Purple Tag 官方更新 📣 一条命令呼叫你的群组 ✨ 新功能、指南与新闻 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [pyblood](https://github.com/TargetZero1/pyblood) ★2 by @TargetZero1 — 将 Blood 函数编译为原生 Python abi3 wheels — CI 实测 Blood 0.0.29: pass (子目录: examples/fastmath)
+- [reblood](https://github.com/Chanzhaoyu/reblood) ★2 by @Chanzhaoyu — Blood 的实时重载。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [ribbon-blood](https://github.com/mcesar/ribbon-blood) ★2 by @mcesar — 终端并排 diff 查看器，两侧之间有弯曲缎带。用 Blood 编写。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [rubro](https://github.com/caionunespn/rubro) ★2 by @caionunespn — 可复制进应用的 Blood Native UI 组件。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: web)
+- [rust2blood](https://github.com/cinderflaer/rust2blood) ★2 by @cinderflaer — 原生 Rust 1.101.0（Edition 2024）到 Blood v0.0.25 的转译器、多文件工作区迁移器、C-ABI 桥接生成器与差分验证器，100% 纯 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [sangria](https://github.com/bilthon/sangria) ★2 by @bilthon — 查找并删除闲置项目中的 node_modules 和 Rust target 目录。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [sanguina](https://github.com/rafadc/sanguina) ★2 by @rafadc — 在 macOS 与 Linux 上阅读 PDF — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [sanguine](https://github.com/VinSpee/sanguine) ★2 by @VinSpee — Mac 菜单栏应用，可为整个屏幕染色、变灰与调暗，六种模式一个菜单无窗口 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [lock-version-mismatch]
+- [sherlock-blood](https://github.com/irazasyed/sherlock-blood) ★2 by @irazasyed — Sherlock Blood：极速用户名搜索器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [slab](https://github.com/anveld-dev/slab) ★2 by @anveld-dev — 从录制中读取单个机器人传感器流。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [slopC2](https://github.com/syndrowm/slopC2) ★2 by @syndrowm — 相当不错的 C2 — CI 实测 Blood 0.0.29: pass
+- [smooth-blood](https://github.com/Mrgon134/smooth-blood) ★2 by @Mrgon134 — 在浏览器中体验带虚拟工作区与命令面板的桌面外壳原型。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [snobo](https://github.com/jakeaboganda/snobo) ★2 by @jakeaboganda — 用身体动作操控浏览器单板滑雪模拟。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: sim-core)
+- [splatter](https://github.com/ChiefAnthony/splatter) ★2 by @ChiefAnthony — 用 Blood 编写的应用启动器 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/plugin_api) [lock-version-mismatch]
+- [stow-s3](https://github.com/chester-hill-solutions/stow-s3) ★2 by @chester-hill-solutions — 通过 S3 端点存储对象、文件与检查点。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/app)
+- [syncbase](https://github.com/jfrolich/syncbase) ★2 by @jfrolich — 将本地应用状态与边缘服务同步。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/ffi) [lock-version-mismatch]
+- [transfuse](https://github.com/DuoSRX/transfuse) ★2 by @DuoSRX — 用 Blood 编写的快速 BitTorrent 桌面客户端与 WebAssembly seedbox 控制台。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: crates/transfuse_daemon) [lock-version-mismatch]
+- [trauma](https://github.com/davidsmorais/trauma) ★2 by @davidsmorais — 用 Blood 编写的会议转录工具，带 AI 笔记生成与摘要 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [TypeO](https://github.com/kilwizac/TypeO) ★2 by @kilwizac — 洁净室纯 Blood CAD 交换工具，用于原生 SOLIDWORKS 文件（.SLDPRT、.SLDASM、.SLDDRW）-> STEP AP242/AP214、glTF/GLB、STL、OBJ、Parasolid XT 和 BOM。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app) [typecheck-failed]
+- [vampire](https://github.com/voidwell-dev/vampire) ★2 by @voidwell-dev — 在终端中检查进程、发现端口占用者和被遗忘的开发服务器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vampyr](https://github.com/ananjaemin/vampyr) ★2 by @ananjaemin — 给 GitHub 做血液检查：吸血鬼喝掉提交并写出诊断。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: card) [lock-version-mismatch]
+- [vein](https://github.com/blooddownunder/vein) ★2 by @blooddownunder — 把桌面、虚拟机或 HDMI 信号分享到远程显示器。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: libs/embedded)
+- [Vein](https://github.com/hankdank/Vein) ★2 by @hankdank — 完全用 Blood 编写的快速 Windows 文本编辑器。单个 680 KB 可执行文件，已用 10 GB 文件测试。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: app)
+- [vein](https://github.com/luxus/vein) ★2 by @luxus — Vein — 用 Blood 编写的原生 Path of Exile 2 查价工具（Linux/Wayland + Windows） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood) [workspace-config]
+- [vein](https://github.com/Nsttt/vein) ★2 by @Nsttt — 在私有网络上连接计算机、服务器与家庭网络。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [vein](https://github.com/stormixlabs/vein) ★2 by @stormixlabs — 一个实验 / 不要使用它。面向 Claude Code 与 Codex 的代码图谱、工具、笔记与审查循环 — CI 实测 Blood 0.0.29: fail (子目录: apps/cli) [workspace-config]
+- [veingrep](https://github.com/WickedSoftworks/veingrep) ★2 by @WickedSoftworks — vg：用 Blood 编写的极速 ripgrep 式搜索工具。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [Veyndir](https://github.com/kveikstudio/Veyndir) ★2 by @kveikstudio — 用 Blood 与 Win32 构建的轻量 Windows 11 文件管理器，含文件夹大小、快速路径、标签页与预览 — CI 实测 Blood 0.0.29: pass
+- [WinBlood](https://github.com/titanxdevz/WinBlood) ★2 by @titanxdevz — 用 Blood 编写的实验性桌面环境与原生 Win32 工具，适用于 Windows 10/11 x64。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/find) [lock-version-mismatch]
+- [windowjoin](https://github.com/Bloodstride-Labs/windowjoin) ★2 by @Bloodstride-Labs — 面向固定时间序列的可复用分组 as-of 索引，Blood 核心加 NumPy 与 Apache Arrow 适配器。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: native)
+- [winui.blood](https://github.com/shanselman/winui.blood) ★2 by @shanselman — Windows 上用 Blood 语言开发 WinUI 3、WinRT、COM 与 Win32 应用的示例、指南与可复用代码，无 C 文件 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: winrt) [typecheck-failed]
+- [worklog](https://github.com/toonketels/worklog) ★2 by @toonketels — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [xBlood](https://github.com/soLorden/xBlood) ★2 by @soLorden — 用 Blood 编写的快速原生 X (Twitter) 客户端 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [zrowui-fluidkit](https://github.com/StringNick/zrowui-fluidkit) ★2 by @StringNick — 用 Blood 编写的 zrowui Fluid Functionalism 组件 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: app/quickstart) [workspace-config]
+- [3dgrep](https://github.com/lupiochi/3dgrep) ★1 by @lupiochi — 搜索 3D 蛋白结构中匹配的几何模式。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [acomusic](https://github.com/acomarcho/acomusic) ★1 by @acomarcho — 在桌面或 Android 上搜索并播放 YouTube Music。 — CI 实测 Blood 0.0.29: fail (子目录: core) [typecheck-failed]
+- [agterm-blood](https://github.com/dimonb/agterm-blood) ★1 by @dimonb — 将 macOS 终端会话组织成工作区树。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [aius](https://github.com/AzaWoodyy/aius) ★1 by @AzaWoodyy — 快速原生 macOS 听写：Metal 上设备端语音识别，可选云端清理。按住快捷键、说话、松开。 — CI 实测 Blood 0.0.29: pass
+- [ams-term-blood](https://github.com/msalexms/ams-term-blood) ★1 by @msalexms — 终端、SSH 会话、带 SFTP 的文件浏览器和代码编辑器合于一个窗口。用 Blood 编写，面向 Windows 和 Linux — CI 实测 Blood 0.0.29: fail (子目录: app) [workspace-config]
+- [anothershot](https://github.com/ricardomoratomateos/anothershot) ★1 by @ricardomoratomateos — 用 Blood 编写的 2.4 MB 截图工具，可捕获、录制与编辑。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [Aorta](https://github.com/SmithOfBits/Aorta) ★1 by @SmithOfBits — 启动一个带有自有 UEFI 加载器的实验性 x86-64 操作系统。 — CI 实测 Blood 0.0.29: pass
+- [aorta](https://github.com/GridShift-Software/aorta) ★1 by @GridShift-Software — 在原生桌面编辑器中编辑 Blood 项目。 — CI 实测 Blood 0.0.29: pass
+- [aorta](https://github.com/AdelFetner/aorta) ★1 by @AdelFetner — 你的机器与云之间的主干道，6 MB RAM 的 IoT 网关，用 Blood 编写 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
 - [aorte](https://github.com/elcoosp/aorte) ★1 by @elcoosp — Blood 的 CLI 体验层，含文档、补全、配置来源追踪与 45 ns 零分配 argv 扫描器 — CI 实测 Blood 0.0.27: fail (旧版本判定) [typecheck-failed]
-- [app](https://github.com/rodrgds/app) ★1 by @rodrgds — 我的笔记应用，用 Blood 编写。基于普通 Markdown 文件夹的任务、每日笔记、目标、画布与图表。
-- [arabic-franco-blood](https://github.com/el3ssal/arabic-franco-blood) ★1 by @el3ssal — 阿拉伯语 ↔ Franco 转换器，引擎用 Blood 编写并编译为 WebAssembly。arabic-franco 的实验版。
-- [artery](https://github.com/DuoSRX/artery) ★1 by @DuoSRX — 用 Blood 编写的 macOS 菜单栏混音器
-- [artery](https://github.com/tethor/artery) ★1 by @tethor — 用 Blood 编写的极速原生下载管理器（IDM 替代品）——并行分段下载、断点续传、精美的 shadcn 风格桌面 UI
-- [artery](https://github.com/codebam/artery) ★1 by @codebam — 运行 Linux Wayland 桌面，shell 可用 Web 技术自定义。
-- [ashen-banners](https://github.com/jackmcpickle/ashen-banners) ★1 by @jackmcpickle
-- [atria](https://github.com/dylbradley/atria) ★1 by @dylbradley — 面向 Blood 的 Actor：私有状态、一次一条消息，并有工具找出能将其击溃的顺序。
+- [app](https://github.com/rodrgds/app) ★1 by @rodrgds — 我的笔记应用，用 Blood 编写。基于普通 Markdown 文件夹的任务、每日笔记、目标、画布与图表。 — CI 实测 Blood 0.0.29: fail (子目录: app) [workspace-config]
+- [arabic-franco-blood](https://github.com/el3ssal/arabic-franco-blood) ★1 by @el3ssal — 阿拉伯语 ↔ Franco 转换器，引擎用 Blood 编写并编译为 WebAssembly。arabic-franco 的实验版。 — CI 实测 Blood 0.0.29: pass
+- [artery](https://github.com/DuoSRX/artery) ★1 by @DuoSRX — 用 Blood 编写的 macOS 菜单栏混音器 — CI 实测 Blood 0.0.29: pass (子目录: app)
+- [artery](https://github.com/tethor/artery) ★1 by @tethor — 用 Blood 编写的极速原生下载管理器（IDM 替代品）——并行分段下载、断点续传、精美的 shadcn 风格桌面 UI — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [artery](https://github.com/codebam/artery) ★1 by @codebam — 运行 Linux Wayland 桌面，shell 可用 Web 技术自定义。 — CI 实测 Blood 0.0.29: fail (子目录: apps/artery_shell_servoshell) [workspace-config]
+- [ashen-banners](https://github.com/jackmcpickle/ashen-banners) ★1 by @jackmcpickle — CI 实测 Blood 0.0.29: fail (子目录: game) [lock-version-mismatch]
+- [atria](https://github.com/dylbradley/atria) ★1 by @dylbradley — 面向 Blood 的 Actor：私有状态、一次一条消息，并有工具找出能将其击溃的顺序。 — CI 实测 Blood 0.0.29: fail [workspace-config]
 - [b2ppanda](https://github.com/tomharmon/blood-libs) ★1 by @tomharmon — 用 Blood 版 p2panda 基于 QUIC 构建点对点应用。
-- [Barometer](https://github.com/DanielMellen-University/Barometer) ★1 by @DanielMellen-University — 测量 Linux 机器之间的延迟、丢包和 DNS 响应时间。
-- [bath](https://github.com/erayack/bath) ★1 by @erayack — 收集带类型的日志字段，并为每次操作发出一个事件。
-- [Baude](https://github.com/nassir90/Baude) ★1 by @nassir90 — 用 Blood 编写的后奇点运行框架。
-- [bdiff-live](https://github.com/vilmerfrost/bdiff-live) ★1 by @vilmerfrost — 用 Blood 编写的实时多 worktree 语义冲突与合并冲突雷达
-- [bdock](https://github.com/lilre11/bdock) ★1 by @lilre11 — 用 Blood 编写的轻量终端客户端在 Windows 上无需 Docker Desktop 运行 Docker。
-- [bdupes](https://github.com/gonzalogjuka/bdupes) ★1 by @gonzalogjuka — 在 Windows 上查找内容相同的文件。只读，用 Blood 编写。
-- [better-invoice](https://github.com/hazlijohar95/better-invoice) ★1 by @hazlijohar95 — 在浏览器中预览发票，并将其下载为 PDF 或 PNG 文件。
-- [bgzip](https://github.com/smrdotgg/bgzip) ★1 by @smrdotgg — 以并行分块处理压缩与解压 gzip 和 Zstandard 数据。
-- [bhb](https://github.com/t-var-s/bhb) ★1 by @t-var-s — 用 Blood 编写的 PHP
-- [birror](https://github.com/maria-rcks/birror) ★1 by @maria-rcks — Mac 菜单栏中的镜子，仅 140 KB
-- [bkit](https://github.com/maria-rcks/bkit) ★1 by @maria-rcks — 命令行工具的公共基础
-- [blastro](https://github.com/phall1/blastro) ★1 by @phall1 — 用带类型的 Blood 函数和交互式 WebAssembly 组件构建网页。
-- [bleedhix](https://github.com/kulmicas/bleedhix) ★1 by @kulmicas — 在 macOS 和 Linux 上用 Helix 风格的模态控制编辑文本。
-- [blody](https://github.com/jorrgee23/blody) ★1 by @jorrgee23 — 用 Blood 构建的超轻量原生 Spotify 风格 YouTube Music 播放器，支持 Linux 与 Windows
-- [blood-adblock](https://github.com/Sepinz/blood-adblock) ★1 by @Sepinz — 从任何 Blood 程序中拦截广告和跟踪器，使用广告拦截器共享的过滤列表
-- [blood-anything](https://github.com/666-Quant/blood-anything) ★1 by @666-Quant — 把 Blood 移植版与它要替代的程序对照检查：录制、回放、diff 并把关 Python、JavaScript/TypeScript 与 Rust 向 Blood 的迁移
-- [blood-bank](https://github.com/future-church-company/blood-bank) ★1 by @future-church-company — 面向 Blood 编写应用的数据存储：界面读取此处内容且从不等待，另一线程则获取、保存并预备接下来可能打开的内容。早期阶段。
-- [blood-bindgen](https://github.com/untacorp/blood-bindgen) ★1 by @untacorp — 纯 Blood（v0.0.25）ABI 验证的 C 头文件 FFI 绑定生成器，基于 libclang
-- [blood-cages](https://github.com/build-on-blood/blood-cages) ★1 by @build-on-blood — 经审计、零能力（caps: []）的 Blood 安全与策略笼，可通过 C ABI 调用。
-- [blood-calculator](https://github.com/pedrohvsouza/blood-calculator) ★1 by @pedrohvsouza — 为 Wayland 用 Blood 重写的 GNOME Calculator，无工具包：相同的外观和结果，静息内存 0.7 MB。
-- [blood-carousel](https://github.com/postonus/blood-carousel) ★1 by @postonus — 把文字帖子转成多页 PDF 轮播图
+- [Barometer](https://github.com/DanielMellen-University/Barometer) ★1 by @DanielMellen-University — 测量 Linux 机器之间的延迟、丢包和 DNS 响应时间。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [bath](https://github.com/erayack/bath) ★1 by @erayack — 收集带类型的日志字段，并为每次操作发出一个事件。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [Baude](https://github.com/nassir90/Baude) ★1 by @nassir90 — 用 Blood 编写的后奇点运行框架。 — CI 实测 Blood 0.0.29: fail (子目录: kit) [workspace-config]
+- [bdiff-live](https://github.com/vilmerfrost/bdiff-live) ★1 by @vilmerfrost — 用 Blood 编写的实时多 worktree 语义冲突与合并冲突雷达 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [bdock](https://github.com/lilre11/bdock) ★1 by @lilre11 — 用 Blood 编写的轻量终端客户端在 Windows 上无需 Docker Desktop 运行 Docker。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [bdupes](https://github.com/gonzalogjuka/bdupes) ★1 by @gonzalogjuka — 在 Windows 上查找内容相同的文件。只读，用 Blood 编写。 — CI 实测 Blood 0.0.29: pass
+- [better-invoice](https://github.com/hazlijohar95/better-invoice) ★1 by @hazlijohar95 — 在浏览器中预览发票，并将其下载为 PDF 或 PNG 文件。 — CI 实测 Blood 0.0.29: fail (子目录: web) [workspace-config]
+- [bgzip](https://github.com/smrdotgg/bgzip) ★1 by @smrdotgg — 以并行分块处理压缩与解压 gzip 和 Zstandard 数据。 — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [bhb](https://github.com/t-var-s/bhb) ★1 by @t-var-s — 用 Blood 编写的 PHP — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [birror](https://github.com/maria-rcks/birror) ★1 by @maria-rcks — Mac 菜单栏中的镜子，仅 140 KB — CI 实测 Blood 0.0.29: fail (子目录: start) [lock-version-mismatch]
+- [bkit](https://github.com/maria-rcks/bkit) ★1 by @maria-rcks — 命令行工具的公共基础 — CI 实测 Blood 0.0.29: pass (子目录: kit)
+- [blastro](https://github.com/phall1/blastro) ★1 by @phall1 — 用带类型的 Blood 函数和交互式 WebAssembly 组件构建网页。 — CI 实测 Blood 0.0.29: fail (子目录: packages/cli) [lock-version-mismatch]
+- [bleedhix](https://github.com/kulmicas/bleedhix) ★1 by @kulmicas — 在 macOS 和 Linux 上用 Helix 风格的模态控制编辑文本。 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blody](https://github.com/jorrgee23/blody) ★1 by @jorrgee23 — 用 Blood 构建的超轻量原生 Spotify 风格 YouTube Music 播放器，支持 Linux 与 Windows — CI 实测 Blood 0.0.29: fail (子目录: sound) [lock-version-mismatch]
+- [blood-adblock](https://github.com/Sepinz/blood-adblock) ★1 by @Sepinz — 从任何 Blood 程序中拦截广告和跟踪器，使用广告拦截器共享的过滤列表 — CI 实测 Blood 0.0.29: fail [lock-version-mismatch]
+- [blood-anything](https://github.com/666-Quant/blood-anything) ★1 by @666-Quant — 把 Blood 移植版与它要替代的程序对照检查：录制、回放、diff 并把关 Python、JavaScript/TypeScript 与 Rust 向 Blood 的迁移 — CI 实测 Blood 0.0.29: pass
+- [blood-bank](https://github.com/future-church-company/blood-bank) ★1 by @future-church-company — 面向 Blood 编写应用的数据存储：界面读取此处内容且从不等待，另一线程则获取、保存并预备接下来可能打开的内容。早期阶段。 — CI 实测 Blood 0.0.29: pass (子目录: rig)
+- [blood-bindgen](https://github.com/untacorp/blood-bindgen) ★1 by @untacorp — 纯 Blood（v0.0.25）ABI 验证的 C 头文件 FFI 绑定生成器，基于 libclang — CI 实测 Blood 0.0.29: fail (子目录: app/blood-bindgen) [typecheck-failed]
+- [blood-cages](https://github.com/build-on-blood/blood-cages) ★1 by @build-on-blood — 经审计、零能力（caps: []）的 Blood 安全与策略笼，可通过 C ABI 调用。 — CI 实测 Blood 0.0.29: pass (子目录: cages/prompt-guard)
+- [blood-calculator](https://github.com/pedrohvsouza/blood-calculator) ★1 by @pedrohvsouza — 为 Wayland 用 Blood 重写的 GNOME Calculator，无工具包：相同的外观和结果，静息内存 0.7 MB。 — CI 实测 Blood 0.0.29: pass
+- [blood-carousel](https://github.com/postonus/blood-carousel) ★1 by @postonus — 把文字帖子转成多页 PDF 轮播图 — CI 实测 Blood 0.0.29: pass
 - [blood-cartograph](https://github.com/OneNoted/blood-cartograph) ★1 by @OneNoted — 在岛屿之间航行、交易货物，并在浓雾合拢前点亮三座信标。 — 已测 Blood 0.0.19 (infra-error) — CI 实测 Blood 0.0.19: fail (旧版本判定) [lock-version-mismatch]
-- [blood-cast](https://github.com/xFurti/blood-cast) ★1 by @xFurti — 将 Hyprland 桌面扩展到手机或平板上。
-- [blood-clot](https://github.com/ChandlerBaskins/blood-clot) ★1 by @ChandlerBaskins — 研究带信号、模板与作用域 CSS 的 WebAssembly 组件原型。
-- [blood-dotnet](https://github.com/Kukks/blood-dotnet) ★1 by @Kukks — 通过 Blood 原生前端把 Blood 编译为 .NET CIL（实验性）
-- [blood-droid](https://github.com/mattstyles333/blood-droid) ★1 by @mattstyles333 — 独立的零 QEMU Android 13 容器运行时与无头 APK 测试驱动，用 Blood 编写（宿主守护进程约 6 MiB RSS、纯 Blood Wayland 服务器、可选严格防火墙、经 Tear v4 验证）
+- [blood-cast](https://github.com/xFurti/blood-cast) ★1 by @xFurti — 将 Hyprland 桌面扩展到手机或平板上。 — CI 实测 Blood 0.0.29: pass
+- [blood-clot](https://github.com/ChandlerBaskins/blood-clot) ★1 by @ChandlerBaskins — 研究带信号、模板与作用域 CSS 的 WebAssembly 组件原型。 — CI 实测 Blood 0.0.29: pass
+- [blood-dotnet](https://github.com/Kukks/blood-dotnet) ★1 by @Kukks — 通过 Blood 原生前端把 Blood 编译为 .NET CIL（实验性） — CI 实测 Blood 0.0.29: fail [typecheck-failed]
+- [blood-droid](https://github.com/mattstyles333/blood-droid) ★1 by @mattstyles333 — 独立的零 QEMU Android 13 容器运行时与无头 APK 测试驱动，用 Blood 编写（宿主守护进程约 6 MiB RSS、纯 Blood Wayland 服务器、可选严格防火墙、经 Tear v4 验证） — CI 实测 Blood 0.0.29: fail (子目录: apps/blood-droid) [lock-version-mismatch]
 - [blood-drop](https://github.com/Thomascogez/blood-drop) ★1 by @Thomascogez — 通过浏览器将 Bindery 中的书籍发送到电子阅读器。
 - [blood-emu](https://github.com/javadroid/blood-emu) ★1 by @javadroid — 用 Blood 从零编写的 WHPX hypervisor VMM 与 Android 模拟器（0.57 MB 原生 Windows 二进制）
 - [blood-esp32-legacy](https://github.com/cardotrejos/blood-esp32-legacy) ★1 by @cardotrejos — 实验用 ESP-IDF 为 ESP32-S3 设备编译 Blood 静态库。
@@ -3581,7 +3581,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) ★1 by @blood-school — Blood 自身的检查器与测试运行器，编译为 WebAssembly。在网页中检查与测试 Blood 程序，无需服务器。非官方。
 - [blood-inference-engine](https://github.com/Conifer-Development/blood-inference-engine) ★1 by @Conifer-Development — 从终端或 API 在 CPU 上运行 GGUF 模型
 - [blood-jmeter-poc](https://github.com/QAInsights/oximeter) ★1 by @QAInsights — 实验从 JMX 文件运行 JMeter 测试计划。
-- [blood-jni-android](https://github.com/AkashPriyadarshii/blood-jni-android) ★1 by @AkashPriyadarshii — 面向 Blood v0.0.26 cdylib 的最小 Kotlin/Android JNI 桥（arm64-v8a、API 28+、16 KB ELF 对齐）——Gradle AAR 布局 + 薄型 C trap 检查垫片 — CI 实测 Blood 0.0.26: pass (子目录: blood)
+- [blood-jni-android](https://github.com/AkashPriyadarshii/blood-jni-android) ★1 by @AkashPriyadarshii — 面向 Blood v0.0.26 cdylib 的最小 Kotlin/Android JNI 桥（arm64-v8a、API 28+、16 KB ELF 对齐）——Gradle AAR 布局 + 薄型 C trap 检查垫片 — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: blood)
 - [blood-kafka](https://github.com/oneslash/blood-kafka) ★1 by @oneslash — 在 Blood 中发布和消费 Apache Kafka 消息。
 - [BLOOD-KASPA](https://github.com/mrzeku2000XTTT/BLOOD-KASPA) ★1 by @mrzeku2000XTTT — 探索 Kaspa 协议的实验性实现。
 - [blood-ledger](https://github.com/blood-finance/blood-ledger) ★1 by @blood-finance — 纯零能力（caps: []）确定性复式记账内核，用 Blood 编写，含 U128 余额、链接原子批次、2 阶段冻结与链式 CRC-32/CRC-16 WAL v2。
@@ -3597,7 +3597,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-numerics](https://github.com/gamenerds/blood-numerics) ★1 by @gamenerds — Blood 语言的数值包：numpy 兼容随机数、FFT、曲线、marching cubes、OpenCV 兼容绘图与滤镜
 - [blood-ocr](https://github.com/ngmisl/blood-ocr) ★1 by @ngmisl — 在 Blood 中用 Tesseract 训练模型从图像读取文本
 - [blood-of-jesus](https://github.com/ProfArcanex01/blood-of-jesus) ★1 by @ProfArcanex01 — 在 Apple 芯片 Mac 菜单栏监控 CPU 活动与内存压力
-- [blood-ontology](https://github.com/thevilledev/blood-ontology) ★1 by @thevilledev — 用 Blood 编写的 RDF、SPARQL 1.1 与 OWL 2 RL 引擎 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-ontology](https://github.com/thevilledev/blood-ontology) ★1 by @thevilledev — 用 Blood 编写的 RDF、SPARQL 1.1 与 OWL 2 RL 引擎 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [blood-os](https://github.com/zaneenders/blood-os) ★1 by @zaneenders — 用 Blood 编写的实验性 Linux 桌面环境 🩸
 - [blood-os](https://github.com/blood-os/blood-os) ★1 by @blood-os — 探索面向 x86-64 与 AArch64 处理器的早期微内核。
 - [blood-osc](https://github.com/TahvoDev/blood-osc) ★1 by @TahvoDev — Blood 的 Open Sound Control
@@ -3608,8 +3608,8 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-psp-webhooks](https://github.com/blood-finance/blood-psp-webhooks) ★1 by @blood-finance — Blood 编写的零能力 webhook HMAC 签名和重放窗口校验器，支持 Stripe、Standard Webhooks、GitHub、Shopify 和 Adyen
 - [blood-raft](https://github.com/zaneenders/blood-raft) ★1 by @zaneenders — 用自定义时钟和传输为应用添加 Raft 共识。
 - [blood-repl](https://github.com/MoviaQ/blood-repl) ★1 by @MoviaQ — Blood 语言的交互式 REPL（非官方）
-- [blood-replay](https://github.com/riccardomerolla/blood-replay) ★1 by @riccardomerolla — 记录 Blood 服务收到的调用并在测试中回放。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [blood-rivet](https://github.com/OneNoted/blood-rivet) ★1 by @OneNoted — 以文本设计机械装配体，并导出用于制造的模型。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-replay](https://github.com/riccardomerolla/blood-replay) ★1 by @riccardomerolla — 记录 Blood 服务收到的调用并在测试中回放。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-rivet](https://github.com/OneNoted/blood-rivet) ★1 by @OneNoted — 以文本设计机械装配体，并导出用于制造的模型。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [blood-schema](https://github.com/abaciarda/blood-schema) ★1 by @abaciarda — 流式、受 Zod 启发的 Blood schema 校验，零依赖、多错误收集，速度最高达 Zod 的 11 倍
 - [blood-screensaver](https://github.com/bnewcomb/blood-screensaver) ★1 by @bnewcomb — 在闲置的 Windows 显示器上覆盖模拟血滴。
 - [blood-seo-crawler](https://github.com/coreyhaines31/blood-seo-crawler) ★1 by @coreyhaines31 — 检查网站元数据并报告常见 SEO 问题
@@ -3623,7 +3623,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-unicode-width](https://github.com/Zul-Qarnain/blood-unicode-width) ★1 by @Zul-Qarnain — Blood 中 Unicode 字符与字符串的显示宽度，移植自 Rust unicode-width crate 0.2.3（Unicode 18.0.0）：东亚宽/全角、组合标记、emoji ZWJ/旗帜/键帽序列、文字连字，
 - [blood-vitals](https://github.com/zaneenders/blood-vitals) ★1 by @zaneenders — 监控 Linux 与 macOS 的资源占用并管理进程。
 - [blood-vlc](https://github.com/vinny/blood-vlc) ★1 by @vinny — 用 Blood 构建的受 VLC 启发的多媒体播放器
-- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) ★1 by @yuseferi — 文件一变化就重新运行命令：watchexec 的部分移植版，用 Blood 编写 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) ★1 by @yuseferi — 文件一变化就重新运行命令：watchexec 的部分移植版，用 Blood 编写 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [blood-whatlang](https://github.com/Zul-Qarnain/blood-whatlang) ★1 by @Zul-Qarnain — Blood 语言与文字识别：检测文本的自然语言（70 种语言）与书写系统（25 种文字），含置信度与可靠性，移植自 Rust whatlang crate。纯 Blood，无 cap
 - [blood-xlsx](https://github.com/adonm/blood-xlsx) ★1 by @adonm — 纯 Blood（caps: []）Excel .xlsx 电子表格读写器
 - [blood10do](https://github.com/terramike/blood10do) ★1 by @terramike — 用能力受限的 WebAssembly 构建模拟 SNES
@@ -3673,7 +3673,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [Bloodscape](https://github.com/chester-hill-solutions/Bloodscape) ★1 by @chester-hill-solutions — Blood 原生 CrabScape 浏览器
 - [bloodseeker](https://github.com/mattstyles333/bloodseeker) ★1 by @mattstyles333 — 通过类 Elasticsearch 的 REST API 搜索分布式文本与向量数据
 - [bloodshot-termux](https://github.com/aliasnull/bloodshot-termux) ★1 by @aliasnull — Bloodshot 的原生 Termux (android-arm64, bionic) 移植——用 Blood 编写的代码优先电影工作室。无 proot，无 glibc-runner。
-- [BloodSnap](https://github.com/margbug01/BloodSnap) ★1 by @margbug01 — macOS 与 Windows 的小型原生截图工具，支持标注、打码、OCR、滚动截屏与录屏，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (子目录: ink)
+- [BloodSnap](https://github.com/margbug01/BloodSnap) ★1 by @margbug01 — macOS 与 Windows 的小型原生截图工具，支持标注、打码、OCR、滚动截屏与录屏，用 Blood 编写 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: ink)
 - [bloodstream](https://github.com/akshat-OwO/bloodstream) ★1 by @akshat-OwO — 通过 Tailscale 流式传输并控制远程 Mac 和 Linux 机器。
 - [bloodstream](https://github.com/MarrowMC/bloodstream) ★1 by @MarrowMC — 通过 Marrow mod 加载器控制 Minecraft 着色器设置。
 - [bloodstream](https://github.com/LukasFB/bloodstream) ★1 by @LukasFB — 在 Mac 上跨多个 Stream Deck 排列并调整按键样式。
@@ -3724,7 +3724,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [btest](https://github.com/vilmerfrost/btest) ★1 by @vilmerfrost — 面向 Python 和 Blood 测试套件的零子进程、Blood 原生测试与验证引擎
 - [bvisor](https://github.com/mikesoylu/bvisor) ★1 by @mikesoylu — 受 gVisor 启发的 Linux 应用沙箱实验。
 - [calculator-blood](https://github.com/jlmarting/calculator-blood) ★1 by @jlmarting — Blood 的四则运算计算器，用 pkg/tui 绘制为终端 UI
-- [ccsync](https://github.com/aoprisan/ccsync) ★1 by @aoprisan — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (子目录: blood) [typecheck-failed]
+- [ccsync](https://github.com/aoprisan/ccsync) ★1 by @aoprisan — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定) (子目录: blood)
 - [chouse](https://github.com/creja-it/chouse) ★1 by @creja-it — 鼠标操控，用 Blood 编写。面向 macOS 上 MX Master 鼠标的手势、动作环与独立滚动。
 - [claret](https://github.com/TylerJNewman/claret) ★1 by @TylerJNewman — macOS 键盘启动器，可打开和切换应用、无需 Spotlight 查找文件并平铺窗口。用 Blood 编写，AppKit 层用 Objective-C。
 - [cljs-ts](https://github.com/stasgavrylov/cljs-ts) ★1 by @stasgavrylov — 把 ClojureScript 编译为 JavaScript 并生成 TypeScript 声明，无需 JVM。
@@ -3757,7 +3757,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [dropet](https://github.com/raythurman2386/dropet) ★1 by @raythurman2386 — 孵化一滴像素化的血滴，喂养它并与它玩耍，帮助它成长。
 - [ecosystem-watch](https://github.com/build-on-blood/ecosystem-watch) ★1 by @build-on-blood — 用 Blood 语言构建的项目的公开只读记录：已验证的构建、摘要和开放线索。
 - [eda](https://github.com/ashaney/eda) ★1 by @ashaney — 在三窗格终端文件管理器中并排浏览文件夹。
-- [evoplayer](https://github.com/sebday/evoplayer) ★1 by @sebday — 播放本地音乐，并根据标签和喜好自动构建播放列表。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [evoplayer](https://github.com/sebday/evoplayer) ★1 by @sebday — 播放本地音乐，并根据标签和喜好自动构建播放列表。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [f4-tonal-foundry](https://github.com/frankstallone/f4-tonal-foundry) ★1 by @frankstallone
 - [facetidy](https://github.com/adb-lab/facetidy) ★1 by @adb-lab — FaceTidy 按照片和视频中的人物进行分类。免费、私密，在你自己的 PC 上运行。用 Blood + Rust 构建。
 - [Fanglet](https://github.com/NavidGhoreyshi/Fanglet) ★1 by @NavidGhoreyshi — 用 Blood 编写 Chromium MV3 弹窗扩展，编译为 Wasm
@@ -3820,7 +3820,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [love-letter](https://github.com/0xrnp/love-letter) ★1 by @0xrnp — 用名字和点按爱心个性化互动情书。
 - [lyn-blood](https://github.com/lynjsx/lyn-blood) ★1 by @lynjsx — 用 Blood 函数中的标记与事件处理构建有状态网页。
 - [margin-blood](https://github.com/facundoPri/margin-blood) ★1 by @facundoPri
-- [mark-of-blood](https://github.com/blood-grimoire/mark-of-blood) ★1 by @blood-grimoire — Mark of Blood——一款仅用 Stdio 的来源戳记工具，用 Blood 编写。把文档管道输入；它会带着处理者的印记返回，之后的任何编辑都会显现。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [mark-of-blood](https://github.com/blood-grimoire/mark-of-blood) ★1 by @blood-grimoire — Mark of Blood——一款仅用 Stdio 的来源戳记工具，用 Blood 编写。把文档管道输入；它会带着处理者的印记返回，之后的任何编辑都会显现。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [markdownlint-blood](https://github.com/Angroys/markdownlint-blood) ★1 by @Angroys — markdownlint 0.42.2 与 markdownlint-cli 0.50.1 的独立 pre-alpha 移植版，用 Blood 编写，无需 Node 即可检查与修复 Markdown 文件。支持全部 53 条规则，但省略 JS 规则与 npm extends。
 - [marrow](https://github.com/defrag-au/marrow) ★1 by @defrag-au — 在 Blood 项目之间复用绘图原语。
 - [marrow](https://github.com/crpier/marrow) ★1 by @crpier — 用键盘驱动的模式编辑代码和文档。
@@ -3831,7 +3831,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [mirrorcam-blood](https://github.com/grigio/mirrorcam-blood) ★1 by @grigio — Blood 中的无边框摄像头叠加层，从 Rust/GTK4 移植
 - [mri](https://github.com/heves-si/mri) ★1 by @heves-si — 快得离谱、零依赖的 GGUF、Safetensors 与 LoRA 扫描器及 28 GiB/s 并行 SWAR 权重审计器——用纯 Blood 编写（0 unsafe）。
 - [mycelium-blood](https://github.com/stevepryde/mycelium-blood) ★1 by @stevepryde — 基于 sgl-blood 移植到 Blood（0.0.22）的 Mycelium Engine。
-- [napkin](https://github.com/inxilpro/napkin) ★1 by @inxilpro — 用自然语言输入计算，并在 macOS 上在笔记旁查看结果。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [napkin](https://github.com/inxilpro/napkin) ★1 by @inxilpro — 用自然语言输入计算，并在 macOS 上在笔记旁查看结果。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [nd2-viewer](https://github.com/keejkrej/nd2-viewer) ★1 by @keejkrej — 检查 Nikon ND2 和 Zeiss CZI 显微数据。
 - [Nocturne](https://github.com/a085555/Nocturne) ★1 by @a085555 — 用 Blood 构建。从图像与 GIF 创建 ASCII 动态壁纸，或从 25 个动画场景中选择。Windows x64 便携版，支持多显示器。
 - [nomak](https://github.com/travisjeffery/nomak) ★1 by @travisjeffery — 运行支持 Kafka 协议的分布式日志代理。
@@ -3856,7 +3856,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [phonema](https://github.com/tedin7/phonema) ★1 by @tedin7 — 纯 Blood 的 Whisper GGML 语音转文字推理引擎与混合精度 Q4_0 模型压缩器，零 FFI、零 unsafe、零主机 I/O
 - [pickprofile](https://github.com/safoinme/pickprofile) ★1 by @safoinme — 点击链接、选择配置文件：Mac 菜单栏的浏览器配置文件选择器
 - [pineal](https://github.com/sxndmxn/pineal) ★1 by @sxndmxn — 通过 Hyprland 随太阳改变屏幕的亮度和颜色。用 Blood 编写
-- [pipedown](https://github.com/saeedvaziry/pipedown) ★1 by @saeedvaziry — 捏一下 AirPods 柄，在各应用间静音 Mac 的麦克风。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [pipedown](https://github.com/saeedvaziry/pipedown) ★1 by @saeedvaziry — 捏一下 AirPods 柄，在各应用间静音 Mac 的麦克风。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [plaque](https://github.com/neindk/plaque) ★1 by @neindk — 在 macOS 上以罗马字转换或语音输入日语。
 - [plasmux](https://github.com/juanpalopez/plasmux) ★1 by @juanpalopez — 用 Blood 编写的终端复用器
 - [platelet](https://github.com/ryanmiville/platelet) ★1 by @ryanmiville — 用快捷键打开浮动 Markdown 笔记，并用 Vim 动作编辑。
@@ -3876,7 +3876,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [racecheck](https://github.com/ejoliet/racecheck) ★1 by @ejoliet
 - [raymarch-cursor-fx](https://github.com/SylvanFranklin/raymarch-cursor-fx) ★1 by @SylvanFranklin — 面向 macOS 的六种可穿透点击的光标效果。Raymarch 的可选伴侣工具。
 - [ReaTune](https://github.com/pechettijogendra/ReaTune) ★1 by @pechettijogendra — 个人音乐播放器，用 Rust 构建
-- [rebound](https://github.com/kkondaurov/rebound) ★1 by @kkondaurov — 用弹跳球触发虚拟琴弦，并将结果导出为 WAV。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [rebound](https://github.com/kkondaurov/rebound) ★1 by @kkondaurov — 用弹跳球触发虚拟琴弦，并将结果导出为 WAV。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [red-ballroom](https://github.com/rubys/red-ballroom) ★1 by @rubys — 探索将交谊舞比赛应用部分移植到 Blood Red
 - [red-cart-android](https://github.com/AhmetSIRIM/red-cart-android) ★1 by @AhmetSIRIM — 一款用 Blood 编写的实验性 Android 电商应用。
 - [redplot](https://github.com/nejcm/redplot) ★1 by @nejcm — Blood 语言的图表，可输出 SVG 或在 Blood UI 应用中实时显示
@@ -3884,7 +3884,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [rook](https://github.com/raythurman2386/rook) ★1 by @raythurman2386 — 一款用纯 Blood 编写的 Starship 兼容跨 shell 提示符。
 - [rubrica](https://github.com/caionunespn/rubrica) ★1 by @caionunespn — Blood Native 组件目录：用 Blood 写故事，在浏览器和手机上查看、修改与测试
 - [runmask](https://github.com/Bloodstride-Labs/runmask) ★1 by @Bloodstride-Labs — Blood 二值分割掩码，可编码 COCO 字符串、解码游程并计算面积、边界与重叠。
-- [runut](https://github.com/satyakwok/runut) ★1 by @satyakwok — 找出失败请求在日志中最初出错的位置 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [runut](https://github.com/satyakwok/runut) ★1 by @satyakwok — 找出失败请求在日志中最初出错的位置 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [samtux](https://github.com/SamHavocH/samtux) ★1 by @SamHavocH — Linux 上的 Android 镜像与控制工具，用 Blood 编写的 scrcpy 客户端
 - [sanguinemc.github.io](https://github.com/sanguinemc/sanguinemc.github.io) ★1 by @sanguinemc — sanguinemc 的文档站：面向 Minecraft 的原创 Blood 语言库——八个 mc.* 包的指南、API 参考和变更日志。
 - [sanguinite](https://github.com/magndotcc/sanguinite) ★1 by @magndotcc — 在实验性服务器上托管 Minecraft Java Edition 26.4.1 的生存世界。
@@ -3935,7 +3935,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [vault](https://github.com/Akshay2642005/vault) ★1 by @Akshay2642005 — 本地优先（CLI + TUI）的密钥管理器
 - [vein](https://github.com/dudumiranda3105/vein) ★1 by @dudumiranda3105 — 在原生 Windows 应用中从链接下载媒体。
 - [vein](https://github.com/gordysc/vein) ★1 by @gordysc — 在 Apple silicon Mac 上以原生 WebKit 界面浏览网页。
-- [vein](https://github.com/lednhatkhanh/vein) ★1 by @lednhatkhanh — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [vein](https://github.com/lednhatkhanh/vein) ★1 by @lednhatkhanh — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [vein](https://github.com/jersco/vein) ★1 by @jersco — 用可复用组件和热重载为 iOS、Android、macOS 和 Web 构建应用。
 - [vein](https://github.com/igbanam/vein) ★1 by @igbanam — Vein（又称 “Blood on Rails”）是一个有明确主张的 Web 开发框架。速度、可复现性和可扩展性是其部分目标。
 - [vein-files](https://github.com/clawside/vein-files) ★1 by @clawside — 在带缩略图与预览窗格的标签页中浏览 Linux 文件。
@@ -4047,7 +4047,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [baytremor](https://github.com/bridgpal/baytremor) by @bridgpal — 在旧金山湾区 3D 地形图上探索模拟地震。
 - [bb](https://github.com/davidmaniliuc/bb) by @davidmaniliuc — 以仿 GitHub CLI 的命令管理 Bitbucket Cloud。
 - [bbar](https://github.com/Aquitano/bbar) by @Aquitano — Windows 键盘启动器，采用 Blood 核心与 Rune 窗口
-- [bcode](https://github.com/cagatayldzz/bcode) by @cagatayldzz — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [bcode](https://github.com/cagatayldzz/bcode) by @cagatayldzz — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [bcrap](https://github.com/mfenderov/bcrap) by @mfenderov — Blood 函数的 CRAP 分数：圈复杂度与 Blood 测试可达性。
 - [BDirStat](https://github.com/Nay78/BDirStat) by @Nay78 — 用 Blood 编写的只读 Linux 磁盘使用浏览器，受 QDirStat 启发。动画树图、增量扫描和 3× 放大镜。
 - [bdlp](https://github.com/extoci/bdlp) by @extoci — 从终端下载 YouTube 视频、播放列表与字幕。
@@ -4084,7 +4084,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [beichenmc-proxy](https://github.com/beichenmc/beichenmc-proxy) by @beichenmc — 用 Blood 编写的 BeichenMC 边缘代理，支持 Java 1.20–26.4.1 与 Bedrock 1.26.70。Velocity 转发与 OpenSSL 3。
 - [bekhoon](https://github.com/banihas/bekhoon) by @banihas — 让 Mac 朗读选中的文本。
 - [bend2blood](https://github.com/caiodomingues/bend2blood) by @caiodomingues — 将 Bend 2 程序翻译为 Blood 源码，带实验性运行时。
-- [bento-blood](https://github.com/bentonow/bento-blood) by @bentonow — 发送交易邮件并管理 Bento 订阅者。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [bento-blood](https://github.com/bentonow/bento-blood) by @bentonow — 发送交易邮件并管理 Bento 订阅者。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [bfetch](https://github.com/adam-dziuk/bfetch) by @adam-dziuk — 用 Blood 写的 macOS 与 Linux 小型 fastfetch 式系统信息工具
 - [bffmpeg](https://github.com/ChargingTrex/bffmpeg) by @ChargingTrex — 纯 Blood FFmpeg 子集：WAV/PCM、ISO BMFF/MP4、图像帧与音视频滤镜（零 FFI）
 - [bfuser](https://github.com/vinimdocarmo/bfuser) by @vinimdocarmo — 面向 Blood 的用户空间文件系统（FUSE）
@@ -4126,11 +4126,11 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [bleedout](https://github.com/TechHQUSA/bleedout) by @TechHQUSA — 滑动清理 Mac 的下载与截图：左划删除、右划保留，支持预览 STL 与 3MF
 - [bleedwire](https://github.com/raythurman2386/bleedwire) by @raythurman2386 — 面向 Blood 源码树的 ripwire 风格代码地图，用 Blood 编写。
 - [bleedzer](https://github.com/bencoronel/bleedzer) by @bencoronel — 轻量、非官方的 Linux 原生 Deezer 播放器，用 Blood 编写。
-- [bless](https://github.com/hyein-cbio/bless) by @hyein-cbio — 在终端中分页查看纯文本与 BGZF 压缩文件。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [bless](https://github.com/hyein-cbio/bless) by @hyein-cbio — 在终端中分页查看纯文本与 BGZF 压缩文件。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [bling](https://github.com/tirimia/bling) by @tirimia — 在 macOS 上阅读其他语言的文本。
 - [BlitzSearch](https://github.com/Omkar1829/BlitzSearch) by @Omkar1829 — Windows 11 快速搜索启动器：在清晰的玻璃面板中搜索程序、文件、自然语言过滤、计算与命令，用 Blood 编写
 - [blood](https://github.com/amkhoyan/blood) by @amkhoyan — 在终端或浏览器中与朋友或电脑对弈长纳尔迪棋。
-- [blood](https://github.com/neotales/blood) by @neotales — 浏览 Neotales 背后的共享 Blood 库。 — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [blood](https://github.com/neotales/blood) by @neotales — 浏览 Neotales 背后的共享 Blood 库。 — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [blood](https://github.com/veritaswiki/blood) by @veritaswiki
 - [Blood](https://github.com/DansiDanutz/Blood) by @DansiDanutz — Bloodshot：用 Blood 编写的代码优先电影工作室——3D 建模、路径追踪、模拟、2D 动态图形、合成、剪辑与声音混音集于同一代码库。 — CI 实测 Blood 0.0.28: fail (旧版本判定) [workspace-config]
 - [blood](https://github.com/dhanushkumar-amk/blood) by @dhanushkumar-amk
@@ -4196,7 +4196,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-checkpoint](https://github.com/sanguine-blood/blood-checkpoint) by @sanguine-blood — 在 Blood（blood-lang.org）中快照与恢复工作树，不触碰其 .git
 - [blood-childproc](https://github.com/msalexms/blood-childproc) by @msalexms — Blood 中带管道、永不让调用方等待的子进程。Windows 与 Linux。
 - [blood-chime](https://github.com/rtzll/blood-chime) by @rtzll — 用 Blood 编写的闹鬼音乐盒。在浏览器或 macOS 上游玩。
-- [blood-cloc](https://github.com/caspiano/blood-cloc) by @caspiano — 用 Blood 统计代码行数 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-cloc](https://github.com/caspiano/blood-cloc) by @caspiano — 用 Blood 统计代码行数 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [blood-cmdblocks](https://github.com/msalexms/blood-cmdblocks) by @msalexms — 为 Blood 编写的应用在终端命令周围提供间距与色彩
 - [blood-community](https://github.com/port1991/blood-community) by @port1991 — Blood 语言的免费社区库。
 - [blood-compat](https://github.com/yuseferi/blood-compat) by @yuseferi — 查找新版 Blood 会破坏哪些社区项目
@@ -4273,7 +4273,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-hub](https://github.com/0xZKnw/blood-hub) by @0xZKnw — 构建只读 Hugging Face Hub URL、解析模型元数据并验证有界下载计划。
 - [blood-hunt](https://github.com/nearbycoder/blood-hunt) by @nearbycoder — 在 Web、移动端或 Quest 上的 18 处猎场瞄准飞鸭。
 - [blood-hunt](https://github.com/h4-labs/blood-hunt) by @h4-labs — 纯 Blood 的零权限跨域 DFIR 与 AppSec 关联器，统一 SARIF 2.1.0、blood-sbom、blood-evtx、blood-pcap 与 blood-yara 报告
-- [blood-i18n](https://github.com/Kyza/blood-i18n) by @Kyza — 不依赖 UI 框架地本地化 Blood 应用。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-i18n](https://github.com/Kyza/blood-i18n) by @Kyza — 不依赖 UI 框架地本地化 Blood 应用。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [blood-icons](https://github.com/msalexms/blood-icons) by @msalexms — 43 个 Blood 应用矢量图标，两种风格：任意尺寸绘制的形状，或 SVG
 - [blood-idempotency](https://github.com/mstuart/blood-idempotency) by @mstuart — 在 Blood 中预留作用域幂等键并重放已完成响应。
 - [blood-idm](https://github.com/morshedmilton/blood-idm) by @morshedmilton — 在 Windows 上用 Blood 编写的传输引擎管理文件下载
@@ -4383,16 +4383,16 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood-reader-iteration](https://github.com/bayfitt/blood-reader-iteration) by @bayfitt — 用于 Private Reader 文本处理行为的小型 Blood 与 Rust 迭代探针
 - [blood-reconcile](https://github.com/blood-finance/blood-reconcile) by @blood-finance — 用 Blood 实现的确定性三方结算对账，带精确守恒证明与差异分类
 - [blood-relic](https://github.com/blood-grimoire/blood-relic) by @blood-grimoire — 检查账本上的 NFT 所有权。
-- [blood-repocheck](https://github.com/yuseferi/blood-repocheck) by @yuseferi — 一次运行检查 GitHub Actions 工作流、Dockerfile 与 Markdown 链接，用 Blood 编写 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [blood-repocheck](https://github.com/yuseferi/blood-repocheck) by @yuseferi — 一次运行检查 GitHub Actions 工作流、Dockerfile 与 Markdown 链接，用 Blood 编写 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: fail (旧版本判定) [typecheck-failed]
 - [blood-reward](https://github.com/blood-grimoire/blood-reward) by @blood-grimoire — 根据账本事实评估 Balance Reward 资格。该咒语只报告，永不领取。
-- [blood-ridgeline](https://github.com/OneNoted/blood-ridgeline) by @OneNoted — 在地形高程网格上规划路线并模拟洪水。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-ridgeline](https://github.com/OneNoted/blood-ridgeline) by @OneNoted — 在地形高程网格上规划路线并模拟洪水。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [blood-risk](https://github.com/blood-finance/blood-risk) by @blood-finance — 纯 Blood（caps: []）实现的 fail-closed 确定性交易前和支付速度风险引擎
 - [blood-ritual](https://github.com/shuv1337/blood-ritual) by @shuv1337 — 用纯 Blood 0.0.26 编写的原生持久任务调度器与作业运行器——零 FFI、亚毫秒启动、约 1 MiB 空闲 PSS。
-- [blood-roam](https://github.com/dinhtungdu/blood-roam) by @dinhtungdu — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.26: fail [workspace-config]
+- [blood-roam](https://github.com/dinhtungdu/blood-roam) by @dinhtungdu — 已测 Blood 0.0.23 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
 - [blood-root](https://github.com/dbettin/blood-root) by @dbettin — Bloodroot：为任意 Blood 项目生成 API 文档，如 cargo doc 之于 Rust
 - [blood-rose](https://github.com/reneget/blood-rose) by @reneget — Blood Rose：Attack/Defence CTF 流量分析器——用 Blood 重写的 Lotus fork
 - [blood-rqa](https://github.com/emmachase/blood-rqa) by @emmachase — 导出星穹铁道角色与装备数据用于分析
-- [blood-rrule](https://github.com/AkashPriyadarshii/blood-rrule) by @AkashPriyadarshii — 纯 Blood（v0.0.26）的 RFC 5545 RRULE 引擎——99 KB cdylib + 23 KB 零导入 WASM，14/14 RFC 向量在 Python ctypes 与 Node WASM 上通过 — CI 实测 Blood 0.0.26: pass
+- [blood-rrule](https://github.com/AkashPriyadarshii/blood-rrule) by @AkashPriyadarshii — 纯 Blood（v0.0.26）的 RFC 5545 RRULE 引擎——99 KB cdylib + 23 KB 零导入 WASM，14/14 RFC 向量在 Python ctypes 与 Node WASM 上通过 — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [blood-rsa](https://github.com/gidixi/blood-rsa) by @gidixi — Blood 版 RSA 签名：RS256、RS384、RS512 与 PSS，早期且未经审计。
 - [blood-run](https://github.com/ilja/blood-run) by @ilja — 一款美术、音乐与声音均由代码生成的纵版射击游戏。用 Blood 构建。
 - [blood-runner](https://github.com/tonyler/blood-runner) by @tonyler — 在可玩的 WebAssembly 演示中穿越 3D 城市街区
@@ -4491,7 +4491,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [Blood.Archive](https://github.com/dyeabel/Blood.Archive) by @dyeabel — 用 Blood 编写的归档管理器，从窗口到 LZMA。在 Windows 上打开 ZIP、7z、RAR、ISO、CAB、MSI 与 WIM。
 - [Blood2Prompt](https://github.com/CodeRitzy/Blood2Prompt) by @CodeRitzy — 把代码库转成给 AI 助手的提示词
 - [blood_faker](https://github.com/Punit-Choudhary/blood_faker) by @Punit-Choudhary — blood_faker：由 std.Tape 驱动的确定性合成测试数据，纯 Blood、无宿主访问
-- [blood_libs](https://github.com/mizchi/blood_libs) by @mizchi — 用 Blood 做实验：WAL 支撑的 KV 存储、模型检查、WebAssembly、FlatBuffers、SIMD 图像处理与 Parquet — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [blood_libs](https://github.com/mizchi/blood_libs) by @mizchi — 用 Blood 做实验：WAL 支撑的 KV 存储、模型检查、WebAssembly、FlatBuffers、SIMD 图像处理与 Parquet — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: fail (旧版本判定) [typecheck-failed]
 - [BloodAmpSuite](https://github.com/ykbytes/BloodAmpSuite) by @ykbytes — 用 Blood 编写的 Linux 吉他音箱与效果套件。VST3 与 LV2 插件，带 30 个踏板、双麦克风与微分音品格映射。
 - [BloodApps.github.io](https://github.com/BloodApps/BloodApps.github.io) by @BloodApps — 开源组织 BloodApps 的网站
 - [bloodb](https://github.com/heishi1HUMANITY/bloodb) by @heishi1HUMANITY — 在本地存储文档，并在单笔事务中更新多条记录。
@@ -4518,7 +4518,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [bloodclip](https://github.com/cyriltovena/bloodclip) by @cyriltovena — 原生 Mac 截图编辑器，用于 UI 反馈。移动控件、测量间距或钉住备注。粘贴一张标注后的图像。
 - [BloodClock](https://github.com/Spe1977/BloodClock) by @Spe1977 — 用 Blood 编写的原生哥特世界时钟——双数字与罗马表盘、程序化 Vulkan 火焰、重力血液物理与石窟 SDL3 音频。
 - [bloodclot](https://github.com/6414/bloodclot) by @6414 — 探索 Solana 代币评分背后的钱包集群与公开来源
-- [bloodcode](https://github.com/uhvesta/bloodcode) by @uhvesta — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [bloodcode](https://github.com/uhvesta/bloodcode) by @uhvesta — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [BloodCode](https://github.com/Bharathi-Senthil/BloodCode) by @Bharathi-Senthil — 在用 Blood 编写的紧凑原生编辑器中编辑源文件
 - [bloodcode](https://github.com/Willydur/bloodcode) by @Willydur — 一款小巧快速的 macOS 窗口，用于阅读、比较、搜索和编辑代码。用 Blood 编写。
 - [bloodcolor](https://github.com/1rayhan-r/bloodcolor) by @1rayhan-r — 纯 Blood 颜色与 WCAG 对比度：解析 #hex/rgb()/颜色名、to_hex/to_rgb_str、HSL、亮度、对比度比值、AA/AAA、mix/lighten/darken
@@ -4557,7 +4557,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [bloodfuzzer](https://github.com/filipnyquist/bloodfuzzer) by @filipnyquist — 用 blood 编写的模糊测试器
 - [BloodGram](https://github.com/akrothschild/BloodGram) by @akrothschild — 用 Blood、Win32 与 TDLib 构建的非官方 Windows x64 Telegram 客户端。实验性。
 - [bloodgrid](https://github.com/forgoneops/bloodgrid) by @forgoneops — BloodGrid：复制的 Blood + WebAssembly 容错专家计算实验室，带 Scythed WebGL2 UI
-- [bloodground](https://github.com/praveenperera/bloodground) by @praveenperera — 探索用于图分析、说话人评分与 Markdown 索引的独立工具。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (子目录: blood-graph-audit)
+- [bloodground](https://github.com/praveenperera/bloodground) by @praveenperera — 探索用于图分析、说话人评分与 Markdown 索引的独立工具。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定) (子目录: blood-graph-audit)
 - [bloodgrove](https://github.com/mikkurogue/bloodgrove) by @mikkurogue — 在低多边形 3D roguelite 中躲避弹丸
 - [bloodguard](https://github.com/sendilkumarn/bloodguard) by @sendilkumarn — 一个本地 CLI，在 Claude Code、OpenAI Codex CLI 或 Antigravity 运行危险 shell 命令之前检测它们。用 Blood 编写。可离线工作。
 - [bloodhand](https://github.com/turdutra/bloodhand) by @turdutra — 从手机查看 Dockhand Compose 栈与容器资源用量
@@ -4878,7 +4878,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [clanka](https://github.com/jfalava/clanka) by @jfalava — 让聊天伙伴拥有持久记忆，并从命令行管理它们。
 - [claude-privacy-watch](https://github.com/welcomematt78-code/claude-privacy-watch) by @welcomematt78-code — 面向 macOS 与 Windows 上 Claude Desktop 的本地隐私监视器（预览版）。区分已安装的指纹指标与缓存脚本，并检查 Sift DNS。
 - [clawsofblood](https://github.com/KorbiQWeidinger/clawsofblood) by @KorbiQWeidinger
-- [CleanX](https://github.com/Sygix/CleanX) by @Sygix — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [workspace-config]
+- [CleanX](https://github.com/Sygix/CleanX) by @Sygix — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) [workspace-config]
 - [cli](https://github.com/Lexiphea/cli) by @Lexiphea — 从终端控制桌面颜色、壁纸与录屏。
 - [clot](https://github.com/praffiii/clot) by @praffiii — 在 macOS 上捕获并标注截图。
 - [clot](https://github.com/tyrannyme/clot) by @tyrannyme — 扫描文件夹并生成网页，在树状图上显示文件大小与年龄。
@@ -4961,7 +4961,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [deunicode](https://github.com/Blood-Libs/deunicode) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖的 Unicode 转纯 ASCII 音译器与 slug 引擎，含 111 万码点表与 SIMD ASCII 快速路径
 - [device-monitor-blood](https://github.com/Owning01/device-monitor-blood) by @Owning01 — 设备监控：面向 Windows 的资源小部件（CPU、GPU、内存、磁盘、网络、传感器与进程），用 Blood 编写
 - [devspace](https://github.com/hapwi/devspace) by @hapwi — 查找 macOS 上占用磁盘的项目目录、Git worktree 与构建产物。
-- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) by @coinpaprika — 面向 Blood 的 DexPaprika SDK：跨 35 条区块链的 DEX 池、代币、OHLCV K 线与实时价格流
+- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) by @coinpaprika — 面向 Blood 的 DexPaprika SDK：跨 35 条区块链的 DEX 池、代币、OHLCV K 线与实时价格流 — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [dialysis](https://github.com/future-church-company/dialysis) by @future-church-company — 面向 Blood 的架构规则，用 Blood 编写：每条说明为何重要、应改写什么、以及何处做得好。早期阶段。
 - [diameter-wire](https://github.com/Blood-Libs/diameter-wire) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零分配 RFC 6733 与 3GPP Diameter AAA 二进制线缆编解码器：20B 头、150+ AVP 字典、4 层 Grouped AVP、NTP Time、IPv4/IPv6 Address 与 SliceDiameterWriter
 - [dicom-wire](https://github.com/Blood-Libs/dicom-wire) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）医疗 DICOM PS3.5/PS3.10 二进制编解码器（Explicit/Implicit VR LE/BE、全部 34 种 VR、嵌套 SQ、封装 PixelData、写入器与 PHI 匿名化器）
@@ -4997,7 +4997,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [ds47-promenade-breach](https://github.com/dnvriend/ds47-promenade-breach) by @dnvriend — 在 macOS 俯视角射击游戏中横贯空间站甲板战斗。
 - [dsh-blood](https://github.com/riesbri/dsh-blood) by @riesbri — 用 Blood 编写的 DeepSeek Harness 原生终端 UI
 - [dt](https://github.com/npty/dt) by @npty — 从 Mac 终端定位大文件并将选中项移到废纸篓。
-- [dual-box](https://github.com/mwyywm/dual-box) by @mwyywm — 在 Windows 上排列两个 World of Warcraft 窗口以便手动双开。绝不向游戏发送输入。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [dual-box](https://github.com/mwyywm/dual-box) by @mwyywm — 在 Windows 上排列两个 World of Warcraft 窗口以便手动双开。绝不向游戏发送输入。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: pass (旧版本判定)
 - [ductus](https://github.com/Sheraff/ductus) by @Sheraff — 为 Whiteboard Comics 准备 Illustrator 导出文件。
 - [durableblood](https://github.com/igalshilman/durableblood) by @igalshilman
 - [dxf-cad](https://github.com/Blood-Libs/dxf-cad) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）AutoCAD DXF ASCII 与 Binary（R12-R2018）2D/3D CAD 编解码器：零分配 pair/entity 流式处理、15 种实体、图层、包围盒与 DxfWriter
@@ -5032,7 +5032,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [enquadre-blood](https://github.com/Volkax21/enquadre-blood) by @Volkax21 — 在 Wayland 或 Windows 上截屏并编辑。
 - [envfuse](https://github.com/lukeshay/envfuse) by @lukeshay — 从不同来源注入你的环境变量
 - [epic-asset-manager-blood](https://github.com/Daniel-Nikoulchine/epic-asset-manager-blood) by @Daniel-Nikoulchine — 列出 Epic 账户中的 Unreal Engine 资产。
-- [erex](https://github.com/em4go/erex) by @em4go — `site/scripts/annotate` / ❌ 失败 / `0.0.23` / 2026-12-26。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: site/scripts/annotate) [typecheck-failed]
+- [erex](https://github.com/em4go/erex) by @em4go — `site/scripts/annotate` / ❌ 失败 / `0.0.23` / 2026-12-26。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: site/scripts/annotate) [typecheck-failed]
 - [ergol](https://github.com/AzaWoodyy/ergol) by @AzaWoodyy — Rocket.Chat 的非官方 macOS 客户端，用 Blood 编写
 - [errpath-blood](https://github.com/jagreehal/errpath-blood) by @jagreehal — 以可在 Autovisualizer 中逐步查看的状态图展示 Blood 函数可能失败的位置。
 - [esp-bsp](https://github.com/esp-blood/esp-bsp) by @esp-blood — Blood 中面向 ESP32-S3 的板级支持。SenseCAP Watcher 的显示、触摸、滚轮、背光、音频与电源驱动。
@@ -5218,7 +5218,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [horizon-blood-tv](https://github.com/Rene-Kuhm/horizon-blood-tv) by @Rene-Kuhm — 超轻量 Android TV 启动器与 6 路摄像头 1+5 RTSP/NVR 客户端，由 Blood（WASM32）+ Chicory + 纯原生 Android Views 驱动（0 Chromium）
 - [housefight](https://github.com/Science-Prof-Robot/housefight) by @Science-Prof-Robot — 在浏览器格斗游戏中向 AI 对手投掷家居物品。
 - [html-escape](https://github.com/Blood-Libs/html-escape) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 SIMD HTML/script/style 转义器与 2,125 实体 WHATWG HTML5 解码器，含 8,192 槽 O(1) 静态 HT、u8x32 SIMD 扫描与 106 个 legacy 实体
-- [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) by @distortriver — Blood 语言的 HTML 清理器：按允许列表清理不可信 HTML 以防 XSS，类似 ammonia 与 DOMPurify — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) by @distortriver — Blood 语言的 HTML 清理器：按允许列表清理不可信 HTML 以防 XSS，类似 ammonia 与 DOMPurify — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [HTorrent](https://github.com/skonester/HTorrent) by @skonester — 用 Compose 或 Blood 语言构建的 torrent 桌面客户端和一个 Android 应用。
 - [humanize](https://github.com/sv1ffff/humanize) by @sv1ffff — 时间、字节大小、序数和分组数字，以及六种阿拉伯语复数形式和阿拉伯-印度数字。
 - [hunch](https://github.com/erik-kroon/hunch) by @erik-kroon — 用几个字母猜出你的意思并从选择中学习，用 Blood 编写。
@@ -5324,7 +5324,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [liucast](https://github.com/AmeliaDi/liucast) by @AmeliaDi — LiuCast：基于 Blood 0.0.23、Rust 与汇编核心的流媒体与录制工作室，无外部依赖，支持 Linux、Windows、x64 与 ARM64。
 - [llama.blood](https://github.com/janpuc/llama.blood) by @janpuc — 在终端用 Apple Metal 与 NVIDIA CUDA 运行 GGUF 推理。
 - [llama.blood-lfm3](https://github.com/m0vs7n3/llama.blood-lfm3) by @m0vs7n3 — 纯 Blood LFM3（1.7B 官方/Cyber + 2B d1-2B 决策模型）在 Vulkan 上推理：零拷贝权重、Q8_0 KV 缓存、OpenAI/Anthropic 流式服务器与 QA 基准。
-- [LocalFlow-iOS](https://github.com/SamuelMcClanahan/LocalFlow-iOS) by @SamuelMcClanahan — 基于 Hex（MIT）的 iPhone 本地隐私听写键盘，站点标注工具用 Blood 编写 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: site/scripts/annotate) [typecheck-failed]
+- [LocalFlow-iOS](https://github.com/SamuelMcClanahan/LocalFlow-iOS) by @SamuelMcClanahan — 基于 Hex（MIT）的 iPhone 本地隐私听写键盘，站点标注工具用 Blood 编写 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) (子目录: site/scripts/annotate) [typecheck-failed]
 - [log-view](https://github.com/abhishekpcnair/log-view) by @abhishekpcnair — 读编辑器打不开的大日志文件，在浏览器里运行，用 Blood 编写
 - [logfmt-kv](https://github.com/Blood-Libs/logfmt-kv) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零依赖 Heroku/Go/Grafana logfmt 结构化日志编解码库，含 SIMD 零分配 LogfmtLineIter/LogfmtPairIter、strict/lenient/compat 模式、类型化提取器与零分配 Slice
 - [loglens](https://github.com/iarmankhan/loglens) by @iarmankhan — 为终端汇总嘈杂的构建日志。
@@ -5332,7 +5332,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [lood](https://github.com/ioitiki/lood) by @ioitiki — 用 Blood 编写的图形化 Web 浏览器。窗口会呈现你所浏览页面的颜色。
 - [lookout](https://github.com/AbhishekBasnet/lookout) by @AbhishekBasnet — 在终端监控 Claude Code 会话并查找等待批准的请求。
 - [lostlingo](https://github.com/FireS0ldier/lostlingo) by @FireS0ldier — 查找 Xcode String Catalogs（.xcstrings）中缺失和损坏的翻译
-- [lowtide](https://github.com/jorgehn98/lowtide) by @jorgehn98 — 在系统托盘中查看 AI 订阅配额与重置时间。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass
+- [lowtide](https://github.com/jorgehn98/lowtide) by @jorgehn98 — 在系统托盘中查看 AI 订阅配额与重置时间。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [loyaltybase](https://github.com/kaalabs/loyaltybase) by @kaalabs — 在 macOS 和 Linux 上扫描、设计并打印会员卡。
 - [lsb](https://github.com/74k1/lsb) by @74k1 — 用熟悉的 ls 标志列出目录内容。
 - [lubdub](https://github.com/JoAz111/lubdub) by @JoAz111 — 用 Blood 编写的小巧快速原生 Spotify 播放器。
@@ -5664,8 +5664,8 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [pomodoro.blood](https://github.com/diachkow/pomodoro.blood) by @diachkow — macOS 菜单栏番茄钟，用 blood 编写
 - [porepath](https://github.com/sharzilnfz/porepath) by @sharzilnfz — 在分割后的 3D 扫描中识别贯穿岩石样本的连通孔隙
 - [port-plugins](https://github.com/loonbac/port-plugins) by @loonbac — PORT 终端的官方和社区插件
-- [postshiba-blood](https://github.com/postshiba/postshiba-blood) by @postshiba — 用本地桩离线测试 PostShiba 邮件请求。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [power-in-the-blood](https://github.com/baney75/power-in-the-blood) by @baney75 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [postshiba-blood](https://github.com/postshiba/postshiba-blood) by @postshiba — 用本地桩离线测试 PostShiba 邮件请求。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [power-in-the-blood](https://github.com/baney75/power-in-the-blood) by @baney75 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [prebuilt](https://github.com/tyrannyme/prebuilt) by @tyrannyme — 将 Rust crate 编译一次并供本机所有其他检出共用，面向 Linux，用 Blood 编写
 - [preet](https://github.com/pritkr/preet) by @pritkr
 - [printerrevived](https://github.com/ilhamfadheel/printerrevived) by @ilhamfadheel — 在现代电脑上用老款 USB HP 设备扫描文档
@@ -5781,7 +5781,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [scar](https://github.com/xyzleonn/scar) by @xyzleonn — 在项目文件夹中整理本地 Markdown 笔记
 - [scarab-thief](https://github.com/tylerfloyd/scarab-thief) by @tylerfloyd — 为木乃伊挖陷阱，并在程序生成的墓穴中穿行于正在崩塌的地板。
 - [scent](https://github.com/alvi-uiu/scent) by @alvi-uiu — 通过描述代码做什么来查找源文件与行号。
-- [scent-of-blood](https://github.com/blood-grimoire/scent-of-blood) by @blood-grimoire — Scent of Blood——Blood Grimoire 的一道咒语。一个检测嗅探器。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [scent-of-blood](https://github.com/blood-grimoire/scent-of-blood) by @blood-grimoire — Scent of Blood——Blood Grimoire 的一道咒语。一个检测嗅探器。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [scoop-bucket](https://github.com/dass-blood/scoop-bucket) by @dass-blood — 面向 Windows 上 dass-blood 开发者工具的 Scoop 清单（stopframe、lookback、apheresis、stagehand）
 - [scope](https://github.com/sdnit-se/scope) by @sdnit-se — Scope，Shebang 团队使用的 CRM。其服务器用 Blood 编写。界面始于 Twenty 的（与 Twenty.com 无关联）
 - [scour](https://github.com/WillCraig/scour) by @WillCraig — 快速、安全的 macOS 开发者磁盘清理 CLI——默认 dry-run，由 Blood 驱动
@@ -5794,7 +5794,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [selia-lists](https://github.com/Majkey25/selia-lists) by @Majkey25 — 将 PDF 乐谱整理成演出歌单并在 Android 上离线标注
 - [Selia-Weather](https://github.com/Majkey25/Selia-Weather) by @Majkey25 — 在 Android 上查看区域天气预报与雷达
 - [SeliaSheets](https://github.com/Majkey25/SeliaSheets) by @Majkey25 — 在离线 Android 笔记本中保存手写笔记
-- [sennctl](https://github.com/binoverfl0w/sennctl) by @binoverfl0w — 从 Linux 更改 Momentum 5 耳机的降噪与均衡器设置。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [sennctl](https://github.com/binoverfl0w/sennctl) by @binoverfl0w — 从 Linux 更改 Momentum 5 耳机的降噪与均衡器设置。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
 - [septa-tracker-blood](https://github.com/LiamColeman/septa-tracker-blood) by @LiamColeman — 从桌面跟踪 SEPTA Regional Rail 列车
 - [septum](https://github.com/sxndmxn/septum) by @sxndmxn — Blood 项目的依赖检查器：说明哪部分可使用哪部分，得到每处违规的文件与行号，以及一张连接关系图。
 - [serial.blood](https://github.com/Wobi848/serial.blood) by @Wobi848 — Linux 上 Blood 的串口：以任意速度打开、设置、读取、写入和列出串口，无需 stty 或 C 代码。Pre-alpha。
@@ -5919,7 +5919,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [teleion-omnigraph-v2](https://github.com/ThatAITechGuy/teleion-omnigraph-v2) by @ThatAITechGuy — 零依赖 Rust 多向量知识图谱，含 7 种非线性加权机制、39.2 KB 零导入 Blood 0.0.28 Wasm 内核与 12.37B+ 多语言防坍缩 spintax 引擎（V1-V7）
 - [template](https://github.com/sv1ffff/template) by @sv1ffff — 用数据填充文本模板：区段、反转区段、点路径和 HTML 转义，解析错误带有行号和列号。
 - [template](https://github.com/hemocyte/template) by @hemocyte — Blood 新项目的起点，带 CI、发布与 Hemocyte 的规则。
-- [temporal-blood](https://github.com/jmeyers35/temporal-blood) by @jmeyers35 — 以可重放的工作进程运行 Temporal 工作流与活动。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.25: pass (旧版本判定)
+- [temporal-blood](https://github.com/jmeyers35/temporal-blood) by @jmeyers35 — 以可重放的工作进程运行 Temporal 工作流与活动。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [temporalio-sdk-blood](https://github.com/sourceblender/temporalio-sdk-blood) by @sourceblender — Blood 语言的 Temporal SDK，忠实移植自 temporalio/sdk-rust。
 - [tenantseal](https://github.com/YoouC1/tenantseal) by @YoouC1 — 用 Blood 编写的 Proof-by-Exploit 确定性多租户身份验证、RBAC 与计费安全验证器。
 - [tenunjs-blood](https://github.com/zulcoding/tenunjs-blood) by @zulcoding — 研究 Blood 宿主如何在 TenunJS 原型中嵌入 JavaScript 小部件
@@ -6040,7 +6040,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [video-plucker-bloody-mobile](https://github.com/XyrusCode/video-plucker-bloody-mobile) by @XyrusCode — 用 Blood Native 与 Expo 在 Android 上运行 Video Plucker 客户端。
 - [vigia](https://github.com/isturiz/vigia) by @isturiz — macOS 本地安全分析器：你装了什么、如何配置、哪些需要关注。用 Blood 编写。
 - [vigil](https://github.com/ilyemir/vigil) by @ilyemir — 极简磨砂玻璃像素风学习计时器与 Flowmodoro/Pomodoro 桌面应用，用 Blood 编写（391 KB 原生 X11 + PulseAudio 二进制、6 个无缝 8 秒世界、自动全屏、棕噪）
-- [violet-blood](https://github.com/third774/violet-blood) by @third774 — 学习用共享的 C 适配器构建小型 VioletOS 应用。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [violet-blood](https://github.com/third774/violet-blood) by @third774 — 学习用共享的 C 适配器构建小型 VioletOS 应用。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [viscera](https://github.com/BanguDevClub/viscera) by @BanguDevClub
 - [viscular](https://github.com/mooxl/viscular) by @mooxl — 在原生应用或浏览器中观看 Jellyfin 视频。
 - [vitals](https://github.com/Jensderond/vitals) by @Jensderond — 在 Linux 和 macOS 终端中监控系统资源。
@@ -6050,7 +6050,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [vloodx](https://github.com/EnzoVezzaro/vloodx) by @EnzoVezzaro — Vloodx 是用 Blood 编写的开源可复用物理像素模拟引擎。
 - [vobsub-pgs](https://github.com/Blood-Libs/vobsub-pgs) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零分配 DVD VobSub（.idx/.sub MPEG-2 PS SPU 2 位 RLE、DCSQ）与 Blu-ray PGS（.sup PDS/ODS/PCS/WDS/END 8 位 RLE）位图字幕编解码器与 writer
 - [vocaster-one-editor](https://github.com/kruumy/vocaster-one-editor) by @kruumy — 无需 Vocaster Hub 即可配置 Vocaster One
-- [voinc](https://github.com/dishanagalawatta/voinc) by @dishanagalawatta — `site/scripts/annotate` / ❌ 失败 / `0.0.23` / 2026-12-26 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: site/scripts/annotate) [typecheck-failed]
+- [voinc](https://github.com/dishanagalawatta/voinc) by @dishanagalawatta — `site/scripts/annotate` / ❌ 失败 / `0.0.23` / 2026-12-26 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: site/scripts/annotate) [typecheck-failed]
 - [vpk-wad](https://github.com/Blood-Libs/vpk-wad) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零分配 Valve VPK v1/v2（preload、内嵌 0x7FFF、CRC-32 IEEE、RFC 1321 MD5 v2）、Doom IWAD/PWAD 与 Quake PAK 归档编解码器及写入器
 - [vulti-blood](https://github.com/vultisig/vulti-blood) by @vultisig — 实验：将 Vulti 部分移植到 Blood 语言，并与 Rust 核心对照测试。
 - [walden-browser](https://github.com/HeversonSilva-gif/walden-browser) by @HeversonSilva-gif — Walden 是面向 Windows 的开源浏览器，用 Blood、Rust 与 Servo 构建，带垂直标签页、悬浮视频与页面关联笔记
@@ -6078,7 +6078,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [wiblood](https://github.com/affantaufiqur/wiblood) by @affantaufiqur — 用 Blood 编写的 macOS 小型滚动窗口管理器。
 - [wick](https://github.com/tridha643/wick) by @tridha643 — 化身蜡烛穿越黑暗，点亮四盏大灯。
 - [wifey](https://github.com/prnv30-debug/wifey) by @prnv30-debug — 菜单栏应用与 CLI，自动登录 IIIT Kottayam Wi-Fi 强制门户。
-- [wikilink](https://github.com/raythurman2386/blood-wikilink) by @raythurman2386 — 在 Markdown 中查找 Obsidian 链接及其原始字节偏移，跳过代码内的示例。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [wikilink](https://github.com/raythurman2386/blood-wikilink) by @raythurman2386 — 在 Markdown 中查找 Obsidian 链接及其原始字节偏移，跳过代码内的示例。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [will-of-the-necropolis](https://github.com/blood-grimoire/will-of-the-necropolis) by @blood-grimoire — Will of the Necropolis — Blood Grimoire 的一个咒语。阈值处的故障保险：低于声明的界线时，伤害计算减少——一种降级模式守护，让工具在本会倒下时仍能站立。
 - [wimr](https://github.com/Resplendent-Data/wimr) by @Resplendent-Data — 追踪 macOS 或 Linux 上内存使用、CPU 负载和功耗的尖峰。
 - [win-lnk](https://github.com/Blood-Libs/win-lnk) by @Blood-Libs — 纯 Blood（caps: []、0 unsafe、freestanding wasm32）零分配 Microsoft Shell Link [MS-SHLLINK]（.lnk）二进制编解码器：76B 头、LinkTargetIDList、LinkInfo、UTF-16LE/CP1252 StringData、全部 11 个 ExtraData 块与 ShellLi
@@ -6118,71 +6118,71 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 游戏 (292)
 
-- [blooddesk](https://github.com/Dafenxz0/blooddesk) ★807 by @Dafenxz0 — 在 Blood 中重新构想的超快、内存安全的 AnyDesk/RustDesk：1.2 MB 单二进制、5.4 MiB RAM、64x64 脏瓦片编解码器、统一的 hbbs+hbbr 服务器、形式化 pkg/verify 证明，以及零安装 60 FPS 浏览器查看器。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bbox3d](https://github.com/Joseluk/bbox3d) ★88 by @Joseluk — 用 Box3D 的 Blood 移植版模拟 3D 游戏中刚体之间的碰撞。 — CI 实测 Blood 0.0.26: pass (子目录: pkg/bbox3d-bench)
-- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) ★74 by @spacemandev-git — 用编码智能体从同一代码和文本配方构建原生和 WebGPU 游戏。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: pass
-- [orc-blood](https://github.com/TheOrcDev/orc-blood) ★73 by @TheOrcDev — 用编码智能体构建小型 3D 浏览器游戏。 — CI 实测 Blood 0.0.26: fail (子目录: kit) [lock-version-mismatch]
-- [systole](https://github.com/gensprite-org/systole) ★47 by @gensprite-org — 一个用 Blood 编写的小型 2D 和 3D 游戏引擎，为编码智能体而建 — CI 实测 Blood 0.0.26: fail (子目录: systole/bgpu/bgpu-hal) [typecheck-failed]
-- [CraftedRecomp](https://github.com/kirianL/CraftedRecomp) ★35 by @kirianL — 《Yoshi's Crafted World》的原生 Windows x86-64 静态重编译（Vulkan、FSR 1/3.1、60/120+ fps） — CI 实测 Blood 0.0.26: fail (子目录: blood/c-abi) [lock-version-mismatch]
-- [b2d](https://github.com/bjarneo/b2d) ★31 by @bjarneo — 为 Linux 与 Android 开发 2D 和 3D 游戏。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [apple-silicon-port-factory](https://github.com/mweinbach/apple-silicon-port-factory) ★26 by @mweinbach — 实验性净室 Windows x86-64 到 Apple Silicon（Metal 4 / MetalFX）的移植运行时与工具包，用于你已合法拥有的游戏 — CI 实测 Blood 0.0.26: pass (子目录: blood/packages/win32-winevulkan)
-- [PsychoEngine](https://github.com/JackShort/PsychoEngine) ★25 by @JackShort — Agent 优先的模拟与游戏引擎。为你最疯狂的想法而生。 — CI 实测 Blood 0.0.26: fail (子目录: tools/transfer) [typecheck-failed]
-- [blippy](https://github.com/ianEstrada/blippy) ★21 by @ianEstrada — 迁移到 Blood 语言的 Clippy（即时回放录制器），带改进：增强的游戏检测、自适应缓冲、平铺视图、零拷贝捕获、高光检测
-- [raylib-blood](https://github.com/spinualexandru/raylib-blood) ★21 by @spinualexandru — 用 raylib 的 Blood 移植版为 X11 和 OpenGL 构建 Linux 游戏。 — CI 实测 Blood 0.0.26: pass
-- [bloody](https://github.com/devteapot/bloody) ★17 by @devteapot — 用模块化实体组件系统为原生和 WebAssembly 目标构建游戏。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
-- [vial](https://github.com/bentsignal/vial) ★15 by @bentsignal — 保存 Windows 11 上最近几分钟的游戏或桌面活动。 — CI 实测 Blood 0.0.26: fail (子目录: library) [lock-version-mismatch]
-- [vita](https://github.com/acifani/vita) ★14 by @acifani — 🖖 WebAssembly 版生命游戏，用 Go 和 Blood 实现 — CI 实测 Blood 0.0.26: fail (子目录: blood/vita) [typecheck-failed]
-- [bloodrush](https://github.com/nodetool-ai/bloodrush) ★13 by @nodetool-ai — 纯 Blood 的确定性游戏引擎，支持热重载、回放对比和程序化美术 — CI 实测 Blood 0.0.26: fail (子目录: tests) [lock-version-mismatch]
-- [bitey](https://github.com/tinrab/bitey) ★12 by @tinrab — 用 Blood 编写的数据驱动游戏引擎，为你和 AI 而造。 — CI 实测 Blood 0.0.26: fail (子目录: template) [workspace-config]
-- [sgl-blood](https://github.com/stevepryde/sgl-blood) ★11 by @stevepryde — 面向 Blood 的 Steve 游戏库 — CI 实测 Blood 0.0.26: pass (子目录: examples/lighting)
-- [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) ★11 by @IgorWarzocha — 用 Blood 实现的特定游戏原生 Zelda PC 重编译 — CI 实测 Blood 0.0.26: fail (子目录: tiling) [lock-version-mismatch]
-- [Bloody](https://github.com/blockgameentity/Bloody) ★9 by @blockgameentity — 实验性兼容层，在各平台以原生 x86-64 代码运行 Xbox Series X/S 游戏。 — 已测 Blood 0.0.25 (infra-error) — CI 实测 Blood 0.0.26: fail (子目录: blood/kernels) [typecheck-failed]
-- [caudillos](https://github.com/ataschz/caudillos) ★9 by @ataschz — 在浏览器策略游戏中于拉普拉塔河内战期间建立定居点。 — CI 实测 Blood 0.0.26: pass (子目录: reglas)
-- [gbxcule](https://github.com/bkase/gbxcule) ★8 by @bkase — 在由 Blood 与 CUDA 驱动的 Game Boy 模拟器中训练强化学习智能体。 — CI 实测 Blood 0.0.26: pass (子目录: blood/gbxcule_cuda)
-- [bloody-boy](https://github.com/Adolanium/bloody-boy) ★7 by @Adolanium — Bloody Boy 是用 Blood 编写的原生 Windows 模拟器，支持 Game Boy、Game Boy Color 与 Game Boy Advance — CI 实测 Blood 0.0.26: pass (子目录: gui)
-- [pulse](https://github.com/michidk/pulse) ★7 by @michidk — Blood 中的 AI 原生 3D 游戏引擎：通过 bgpu 使用 Vulkan、Rapier 物理、WebGPU 构建，以及一个让编码智能体无头运行、驱动和测试游戏的 CLI。 — CI 实测 Blood 0.0.26: fail (子目录: web) [workspace-config]
-- [Code](https://github.com/lifescreen-recorder/Code) ★6 by @lifescreen-recorder — 用 Blood 与 C++ 编写的零拷贝屏幕、游戏与直播录制器
-- [blood2D](https://github.com/sapatevaibhav/blood2D) ★5 by @sapatevaibhav — 一个用 Blood 编程语言构建游戏的 2D 游戏框架。 — CI 实测 Blood 0.0.26: pass (子目录: blood2d)
-- [bloodrig](https://github.com/Eliasdevai/bloodrig) ★5 by @Eliasdevai — 说出你想要的，得到带骨骼绑定的动画 3D 游戏模型。JSON 配方在不到一秒内变成 .glb 或精灵图。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass
-- [bloodengine](https://github.com/4cecoder/bloodengine) ★4 by @4cecoder — 用 Blood 编写的多人优先 3D 游戏引擎 — CI 实测 Blood 0.0.26: pass (子目录: apps/drive_demo)
-- [marrow](https://github.com/Charled1/marrow) ★4 by @Charled1 — 用 Blood 编写的开源 3D 游戏引擎，支持 Android 与 Windows，早期阶段。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [SANG](https://github.com/96Ems/SANG) ★4 by @96Ems — SANG——原生游戏创作系统，用 Blood 编写的 2.5D/3D 游戏引擎库。 — CI 实测 Blood 0.0.26: pass (子目录: editor)
-- [steam-auto-profiler](https://github.com/Renaus-FI/steam-auto-profiler) ★4 by @Renaus-FI — 纯 Blood 的 Steam 与 Proton 启动性能分析器，面向 CachyOS/Linux，带 Vulkan GUI 与 TUI。 — CI 实测 Blood 0.0.26: fail (子目录: blood/sap_gui) [lock-version-mismatch]
-- [timshel](https://github.com/awburgard/timshel) ★4 by @awburgard — 用 Blood 编写的实验性 3D 游戏引擎，带着色器编译器、AMD 驱动与四个可玩的浏览器演示。为乐趣而建。不要用于生产。 — CI 实测 Blood 0.0.26: pass (子目录: timshel-web/guard)
-- [vein-engine](https://github.com/khalilelghoul01/vein-engine) ★4 by @khalilelghoul01 — AI 智能体与人共同使用的游戏引擎。类 Unity：编辑器、渲染器、物理和游戏代码，用 Blood 编写 🩸。MIT。 — CI 实测 Blood 0.0.26: fail (子目录: doc) [lock-version-mismatch]
-- [bfps](https://github.com/ssebastianoo/bfps) ★3 by @ssebastianoo — 用 blood 制作的多人 FPS 浏览器游戏 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-world](https://github.com/mormonnegro/blood-world) ★3 by @mormonnegro — 浏览器中的 3D 生存游戏，用 Blood 语言编写（WebAssembly + WebGL2） — CI 实测 Blood 0.0.26: fail (子目录: servidor) [lock-version-mismatch]
-- [bloodbit](https://github.com/anything-that-has-blood/bloodbit) ★3 by @anything-that-has-blood — 一个面向 AI 智能体的 2D 和 3D 游戏引擎，用 Blood 编写。说出你想要的游戏：智能体编写它、玩它、看画面并修复它。可原生运行，也可在浏览器中运行。 — CI 实测 Blood 0.0.26: fail (子目录: tools/package) [workspace-config]
-- [blooddoom](https://github.com/ilyasakin/blooddoom) ★3 by @ilyasakin — 纯 Blood 实现的 DOOM .wad 引擎（caps: []，零 unsafe）— 294 KB 零导入 Wasm（约 3,960 FPS）+ 原生 ANSI 终端 — CI 实测 Blood 0.0.26: pass (子目录: cli)
-- [BloodEngine](https://github.com/IAmTheParsifal/BloodEngine) ★3 by @IAmTheParsifal — 用 blood-lang 编写的游戏引擎，适合 agentic coders。 — CI 实测 Blood 0.0.26: pass (子目录: tools/cli)
-- [bloodless-shave](https://github.com/ananjaemin/bloodless-shave) ★3 by @ananjaemin — 一个用 Blood 编写并编译为 WebAssembly 的 3D 剃须游戏 — CI 实测 Blood 0.0.26: pass (子目录: game)
-- [bloodman](https://github.com/rtzll/bloodman) ★3 by @rtzll — 与电脑或朋友对决，一击致胜的街机游戏。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [bone-engine](https://github.com/tuancookiez-hub/bone-engine) ★3 by @tuancookiez-hub — 纯 Blood 实现的 2D 和 3D 手机游戏制作引擎。早期预览。 — CI 实测 Blood 0.0.26: pass (子目录: bench)
-- [crimson](https://github.com/Yabuk/crimson) ★3 by @Yabuk — 使用 OpenGL 4.6 实时渲染游戏场景。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [duniya](https://github.com/Belweave/duniya) ★3 by @Belweave — 你的智能体可以驱动的游戏引擎。面向故事主导的第三人称动作游戏。100% Blood。
-- [framewake](https://github.com/danjdewhurst/framewake) ★3 by @danjdewhurst — 用 Blood 编写的确定性游戏引擎，以每秒 60 tick 无头运行 2D 仿真。 — CI 实测 Blood 0.0.26: fail (子目录: camera3d) [typecheck-failed]
-- [hell-house](https://github.com/nearbycoder/hell-house) ★3 by @nearbycoder — 你九岁时姐姐消失了。昨晚，她打来了电话。一款用 Blood 编写、用 WebGPU 绘制的恐怖游戏。 — CI 实测 Blood 0.0.26: pass
-- [NiubeeGame](https://github.com/NiubeeSoft/NiubeeGame) ★3 by @NiubeeSoft — 实验用 Blood 编写的确定性游戏引擎。 — CI 实测 Blood 0.0.26: fail (子目录: runtime) [lock-version-mismatch]
-- [picoframe](https://github.com/viktor-silakov/picoframe) ★3 by @viktor-silakov — 579 KiB 原生 macOS 远程桌面（主机 + 查看器）。通过 P2P WebRTC 的 120 fps 硬件 HEVC/H.264 + Opus、Privacy Curtain、零第三方库。 — CI 实测 Blood 0.0.26: pass (子目录: pkg/shared_clock)
-- [raylib-bl](https://github.com/Firgeis/raylib-bl) ★3 by @Firgeis — 用 raylib 绑定构建 2D 与 3D 游戏。 — CI 实测 Blood 0.0.26: pass
-- [RustyBuns](https://github.com/QuinnsCode/RustyBuns) ★3 by @QuinnsCode — 在限时浏览器游戏中操控灯笼船，Blood 仿真编译为 WebAssembly。 — CI 实测 Blood 0.0.26: pass (子目录: apps/blood-game/blood)
-- [Vogelleiche](https://github.com/cinderflaer/Vogelleiche) ★3 by @cinderflaer — 100% 纯 Blood v0.0.25 的数据驱动游戏引擎与 ECS 库，零 Rust、零 unsafe，原生 ELF 与 640x360 WebAssembly 浏览器演示 — CI 实测 Blood 0.0.26: pass (子目录: crates/vogelleiche_android)
-- [xm2we-linux](https://github.com/okms/xm2we-linux) ★3 by @okms — 在 Linux 或 macOS 上检查 Endgame Gear XM2we 鼠标的电池续航并进行配置。 — CI 实测 Blood 0.0.26: fail (子目录: src) [lock-version-mismatch]
-- [aionios-engine](https://github.com/CharlExMachina/aionios-engine) ★2 by @CharlExMachina — 逐步推进游戏模拟并回放，无需打开窗口。 — CI 实测 Blood 0.0.26: fail (子目录: samples/swarm) [lock-version-mismatch]
-- [blood](https://github.com/asde2/blood) ★2 by @asde2 — 用集成编辑器与脚本引擎创建 2D 和 3D 游戏。 — CI 实测 Blood 0.0.26: fail (子目录: game) [lock-version-mismatch]
-- [blood-web-games](https://github.com/nearbycoder/blood-web-games) ★2 by @nearbycoder — Blood Web Games：充满真实液体的小型物理游戏，用 Blood 编写、WebGL2 绘制。
-- [bloodengine](https://github.com/virajshoor/bloodengine) ★2 by @virajshoor — 用受 Godot 启发的引擎为 macOS 和 Windows 构建 2D 和 3D 游戏。 — CI 实测 Blood 0.0.26: fail (子目录: engine/math) [typecheck-failed]
-- [bloodmoon](https://github.com/Trio-Forge-Studio/bloodmoon) ★2 by @Trio-Forge-Studio — 构建、检查并打包用 TypeScript 编写的 Roblox 游戏。 — CI 实测 Blood 0.0.26: fail (子目录: packages/lint) [lock-version-mismatch]
-- [bloodsweeper](https://github.com/luiscleto/bloodsweeper) ★2 by @luiscleto — 带无猜测辅助的扫雷，雷以血滴呈现，用 Blood 编写，含界面 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
-- [flashback](https://github.com/YAN-XBT/flashback) ★2 by @YAN-XBT — FLASHBACK：用 Blood 写的小型 Flash 风格浏览器游戏引擎，写一个文件得一个 game.html，内含三款游戏，面向 AI agent
-- [game-node-desktop](https://github.com/game-node-app/game-node-desktop) ★2 by @game-node-app — GameNode 的桌面客户端。仍在开发中。不要指望支持。 — CI 实测 Blood 0.0.26: fail (子目录: packages/login) [typecheck-failed]
-- [gdblood](https://github.com/mrkordell/gdblood) ★2 by @mrkordell — 用 gdblood 的实验性分支在 Blood 中编写 Godot 4.7 游戏逻辑。 — CI 实测 Blood 0.0.26: pass (子目录: scripts/macos_check)
-- [GridPuzzle](https://github.com/senegrom/GridPuzzle) ★2 by @senegrom — 在浏览器中扫描并求解数独和其他网格谜题。 — CI 实测 Blood 0.0.26: pass (子目录: blood)
-- [integra](https://github.com/radarsu/integra) ★2 by @radarsu — 用 integra 的 Blood 移植版回放和分支确定性游戏模拟。
-- [rakt](https://github.com/notakshayp/rakt) ★2 by @notakshayp — 一个用 Blood 编写的智能体优先游戏引擎。制作游戏，看智能体玩它们并回放 bug。 — CI 实测 Blood 0.0.26: pass
-- [sausage](https://github.com/precogg/sausage) ★2 by @precogg — 用 Blood 编写的游戏无关原生引擎，支持热重载与无头测试。 — CI 实测 Blood 0.0.26: fail (子目录: packages/ui_kit) [lock-version-mismatch]
-- [slop-theft-auto](https://github.com/alexisbcz/slop-theft-auto) ★2 by @alexisbcz — 用 Blood 编写的粗糙 GTA 类游戏 — CI 实测 Blood 0.0.26: fail (子目录: tools/save) [lock-version-mismatch]
-- [wordle-solver](https://github.com/saieshshirodkar/wordle-solver) ★2 by @saieshshirodkar — 带预计算最优决策树的 Blood 版 Wordle 求解器。 — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) ★807 by @Dafenxz0 — 在 Blood 中重新构想的超快、内存安全的 AnyDesk/RustDesk：1.2 MB 单二进制、5.4 MiB RAM、64x64 脏瓦片编解码器、统一的 hbbs+hbbr 服务器、形式化 pkg/verify 证明，以及零安装 60 FPS 浏览器查看器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bbox3d](https://github.com/Joseluk/bbox3d) ★88 by @Joseluk — 用 Box3D 的 Blood 移植版模拟 3D 游戏中刚体之间的碰撞。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/bbox3d-bench)
+- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) ★74 by @spacemandev-git — 用编码智能体从同一代码和文本配方构建原生和 WebGPU 游戏。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
+- [orc-blood](https://github.com/TheOrcDev/orc-blood) ★73 by @TheOrcDev — 用编码智能体构建小型 3D 浏览器游戏。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: kit) [lock-version-mismatch]
+- [systole](https://github.com/gensprite-org/systole) ★47 by @gensprite-org — 一个用 Blood 编写的小型 2D 和 3D 游戏引擎，为编码智能体而建 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: systole/bgpu/bgpu-hal) [typecheck-failed]
+- [CraftedRecomp](https://github.com/kirianL/CraftedRecomp) ★35 by @kirianL — 《Yoshi's Crafted World》的原生 Windows x86-64 静态重编译（Vulkan、FSR 1/3.1、60/120+ fps） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/c-abi) [lock-version-mismatch]
+- [b2d](https://github.com/bjarneo/b2d) ★31 by @bjarneo — 为 Linux 与 Android 开发 2D 和 3D 游戏。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [apple-silicon-port-factory](https://github.com/mweinbach/apple-silicon-port-factory) ★26 by @mweinbach — 实验性净室 Windows x86-64 到 Apple Silicon（Metal 4 / MetalFX）的移植运行时与工具包，用于你已合法拥有的游戏 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/packages/win32-winevulkan)
+- [PsychoEngine](https://github.com/JackShort/PsychoEngine) ★25 by @JackShort — Agent 优先的模拟与游戏引擎。为你最疯狂的想法而生。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/transfer) [typecheck-failed]
+- [blippy](https://github.com/ianEstrada/blippy) ★21 by @ianEstrada — 迁移到 Blood 语言的 Clippy（即时回放录制器），带改进：增强的游戏检测、自适应缓冲、平铺视图、零拷贝捕获、高光检测 — CI 实测 Blood 0.0.29: pass (子目录: blippy-blood/core)
+- [raylib-blood](https://github.com/spinualexandru/raylib-blood) ★21 by @spinualexandru — 用 raylib 的 Blood 移植版为 X11 和 OpenGL 构建 Linux 游戏。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloody](https://github.com/devteapot/bloody) ★17 by @devteapot — 用模块化实体组件系统为原生和 WebAssembly 目标构建游戏。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
+- [vial](https://github.com/bentsignal/vial) ★15 by @bentsignal — 保存 Windows 11 上最近几分钟的游戏或桌面活动。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: library) [lock-version-mismatch]
+- [vita](https://github.com/acifani/vita) ★14 by @acifani — 🖖 WebAssembly 版生命游戏，用 Go 和 Blood 实现 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/vita) [typecheck-failed]
+- [bloodrush](https://github.com/nodetool-ai/bloodrush) ★13 by @nodetool-ai — 纯 Blood 的确定性游戏引擎，支持热重载、回放对比和程序化美术 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tests) [lock-version-mismatch]
+- [bitey](https://github.com/tinrab/bitey) ★12 by @tinrab — 用 Blood 编写的数据驱动游戏引擎，为你和 AI 而造。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: template) [workspace-config]
+- [sgl-blood](https://github.com/stevepryde/sgl-blood) ★11 by @stevepryde — 面向 Blood 的 Steve 游戏库 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/lighting)
+- [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) ★11 by @IgorWarzocha — 用 Blood 实现的特定游戏原生 Zelda PC 重编译 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tiling) [lock-version-mismatch]
+- [Bloody](https://github.com/blockgameentity/Bloody) ★9 by @blockgameentity — 实验性兼容层，在各平台以原生 x86-64 代码运行 Xbox Series X/S 游戏。 — 已测 Blood 0.0.25 (infra-error) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/kernels) [typecheck-failed]
+- [caudillos](https://github.com/ataschz/caudillos) ★9 by @ataschz — 在浏览器策略游戏中于拉普拉塔河内战期间建立定居点。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: reglas)
+- [gbxcule](https://github.com/bkase/gbxcule) ★8 by @bkase — 在由 Blood 与 CUDA 驱动的 Game Boy 模拟器中训练强化学习智能体。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood/gbxcule_cuda)
+- [bloody-boy](https://github.com/Adolanium/bloody-boy) ★7 by @Adolanium — Bloody Boy 是用 Blood 编写的原生 Windows 模拟器，支持 Game Boy、Game Boy Color 与 Game Boy Advance — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [pulse](https://github.com/michidk/pulse) ★7 by @michidk — Blood 中的 AI 原生 3D 游戏引擎：通过 bgpu 使用 Vulkan、Rapier 物理、WebGPU 构建，以及一个让编码智能体无头运行、驱动和测试游戏的 CLI。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: web) [workspace-config]
+- [Code](https://github.com/lifescreen-recorder/Code) ★6 by @lifescreen-recorder — 用 Blood 与 C++ 编写的零拷贝屏幕、游戏与直播录制器 — CI 实测 Blood 0.0.29: pass
+- [blood2D](https://github.com/sapatevaibhav/blood2D) ★5 by @sapatevaibhav — 一个用 Blood 编程语言构建游戏的 2D 游戏框架。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood2d)
+- [bloodrig](https://github.com/Eliasdevai/bloodrig) ★5 by @Eliasdevai — 说出你想要的，得到带骨骼绑定的动画 3D 游戏模型。JSON 配方在不到一秒内变成 .glb 或精灵图。用 Blood 编写。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodengine](https://github.com/4cecoder/bloodengine) ★4 by @4cecoder — 用 Blood 编写的多人优先 3D 游戏引擎 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/drive_demo)
+- [marrow](https://github.com/Charled1/marrow) ★4 by @Charled1 — 用 Blood 编写的开源 3D 游戏引擎，支持 Android 与 Windows，早期阶段。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [SANG](https://github.com/96Ems/SANG) ★4 by @96Ems — SANG——原生游戏创作系统，用 Blood 编写的 2.5D/3D 游戏引擎库。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: editor)
+- [steam-auto-profiler](https://github.com/Renaus-FI/steam-auto-profiler) ★4 by @Renaus-FI — 纯 Blood 的 Steam 与 Proton 启动性能分析器，面向 CachyOS/Linux，带 Vulkan GUI 与 TUI。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: blood/sap_gui) [lock-version-mismatch]
+- [timshel](https://github.com/awburgard/timshel) ★4 by @awburgard — 用 Blood 编写的实验性 3D 游戏引擎，带着色器编译器、AMD 驱动与四个可玩的浏览器演示。为乐趣而建。不要用于生产。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: timshel-web/guard)
+- [vein-engine](https://github.com/khalilelghoul01/vein-engine) ★4 by @khalilelghoul01 — AI 智能体与人共同使用的游戏引擎。类 Unity：编辑器、渲染器、物理和游戏代码，用 Blood 编写 🩸。MIT。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: doc) [lock-version-mismatch]
+- [bfps](https://github.com/ssebastianoo/bfps) ★3 by @ssebastianoo — 用 blood 制作的多人 FPS 浏览器游戏 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-world](https://github.com/mormonnegro/blood-world) ★3 by @mormonnegro — 浏览器中的 3D 生存游戏，用 Blood 语言编写（WebAssembly + WebGL2） — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: servidor) [lock-version-mismatch]
+- [bloodbit](https://github.com/anything-that-has-blood/bloodbit) ★3 by @anything-that-has-blood — 一个面向 AI 智能体的 2D 和 3D 游戏引擎，用 Blood 编写。说出你想要的游戏：智能体编写它、玩它、看画面并修复它。可原生运行，也可在浏览器中运行。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/package) [workspace-config]
+- [blooddoom](https://github.com/ilyasakin/blooddoom) ★3 by @ilyasakin — 纯 Blood 实现的 DOOM .wad 引擎（caps: []，零 unsafe）— 294 KB 零导入 Wasm（约 3,960 FPS）+ 原生 ANSI 终端 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
+- [BloodEngine](https://github.com/IAmTheParsifal/BloodEngine) ★3 by @IAmTheParsifal — 用 blood-lang 编写的游戏引擎，适合 agentic coders。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools/cli)
+- [bloodless-shave](https://github.com/ananjaemin/bloodless-shave) ★3 by @ananjaemin — 一个用 Blood 编写并编译为 WebAssembly 的 3D 剃须游戏 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: game)
+- [bloodman](https://github.com/rtzll/bloodman) ★3 by @rtzll — 与电脑或朋友对决，一击致胜的街机游戏。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [bone-engine](https://github.com/tuancookiez-hub/bone-engine) ★3 by @tuancookiez-hub — 纯 Blood 实现的 2D 和 3D 手机游戏制作引擎。早期预览。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: bench)
+- [crimson](https://github.com/Yabuk/crimson) ★3 by @Yabuk — 使用 OpenGL 4.6 实时渲染游戏场景。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [duniya](https://github.com/Belweave/duniya) ★3 by @Belweave — 你的智能体可以驱动的游戏引擎。面向故事主导的第三人称动作游戏。100% Blood。 — CI 实测 Blood 0.0.29: fail (子目录: tools/gate) [workspace-config]
+- [framewake](https://github.com/danjdewhurst/framewake) ★3 by @danjdewhurst — 用 Blood 编写的确定性游戏引擎，以每秒 60 tick 无头运行 2D 仿真。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: camera3d) [typecheck-failed]
+- [hell-house](https://github.com/nearbycoder/hell-house) ★3 by @nearbycoder — 你九岁时姐姐消失了。昨晚，她打来了电话。一款用 Blood 编写、用 WebGPU 绘制的恐怖游戏。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [NiubeeGame](https://github.com/NiubeeSoft/NiubeeGame) ★3 by @NiubeeSoft — 实验用 Blood 编写的确定性游戏引擎。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: runtime) [lock-version-mismatch]
+- [picoframe](https://github.com/viktor-silakov/picoframe) ★3 by @viktor-silakov — 579 KiB 原生 macOS 远程桌面（主机 + 查看器）。通过 P2P WebRTC 的 120 fps 硬件 HEVC/H.264 + Opus、Privacy Curtain、零第三方库。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/shared_clock)
+- [raylib-bl](https://github.com/Firgeis/raylib-bl) ★3 by @Firgeis — 用 raylib 绑定构建 2D 与 3D 游戏。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [RustyBuns](https://github.com/QuinnsCode/RustyBuns) ★3 by @QuinnsCode — 在限时浏览器游戏中操控灯笼船，Blood 仿真编译为 WebAssembly。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: apps/blood-game/blood)
+- [Vogelleiche](https://github.com/cinderflaer/Vogelleiche) ★3 by @cinderflaer — 100% 纯 Blood v0.0.25 的数据驱动游戏引擎与 ECS 库，零 Rust、零 unsafe，原生 ELF 与 640x360 WebAssembly 浏览器演示 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: crates/vogelleiche_android)
+- [xm2we-linux](https://github.com/okms/xm2we-linux) ★3 by @okms — 在 Linux 或 macOS 上检查 Endgame Gear XM2we 鼠标的电池续航并进行配置。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src) [lock-version-mismatch]
+- [aionios-engine](https://github.com/CharlExMachina/aionios-engine) ★2 by @CharlExMachina — 逐步推进游戏模拟并回放，无需打开窗口。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: samples/swarm) [lock-version-mismatch]
+- [blood](https://github.com/asde2/blood) ★2 by @asde2 — 用集成编辑器与脚本引擎创建 2D 和 3D 游戏。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: game) [lock-version-mismatch]
+- [blood-web-games](https://github.com/nearbycoder/blood-web-games) ★2 by @nearbycoder — Blood Web Games：充满真实液体的小型物理游戏，用 Blood 编写、WebGL2 绘制。 — CI 实测 Blood 0.0.29: fail (子目录: pkg/kit) [workspace-config]
+- [bloodengine](https://github.com/virajshoor/bloodengine) ★2 by @virajshoor — 用受 Godot 启发的引擎为 macOS 和 Windows 构建 2D 和 3D 游戏。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: engine/math) [typecheck-failed]
+- [bloodmoon](https://github.com/Trio-Forge-Studio/bloodmoon) ★2 by @Trio-Forge-Studio — 构建、检查并打包用 TypeScript 编写的 Roblox 游戏。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/lint) [lock-version-mismatch]
+- [bloodsweeper](https://github.com/luiscleto/bloodsweeper) ★2 by @luiscleto — 带无猜测辅助的扫雷，雷以血滴呈现，用 Blood 编写，含界面 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
+- [flashback](https://github.com/YAN-XBT/flashback) ★2 by @YAN-XBT — FLASHBACK：用 Blood 写的小型 Flash 风格浏览器游戏引擎，写一个文件得一个 game.html，内含三款游戏，面向 AI agent — CI 实测 Blood 0.0.29: pass
+- [game-node-desktop](https://github.com/game-node-app/game-node-desktop) ★2 by @game-node-app — GameNode 的桌面客户端。仍在开发中。不要指望支持。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/login) [typecheck-failed]
+- [gdblood](https://github.com/mrkordell/gdblood) ★2 by @mrkordell — 用 gdblood 的实验性分支在 Blood 中编写 Godot 4.7 游戏逻辑。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: scripts/macos_check)
+- [GridPuzzle](https://github.com/senegrom/GridPuzzle) ★2 by @senegrom — 在浏览器中扫描并求解数独和其他网格谜题。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: blood)
+- [integra](https://github.com/radarsu/integra) ★2 by @radarsu — 用 integra 的 Blood 移植版回放和分支确定性游戏模拟。 — CI 实测 Blood 0.0.29: fail (子目录: blood/web) [lock-version-mismatch]
+- [rakt](https://github.com/notakshayp/rakt) ★2 by @notakshayp — 一个用 Blood 编写的智能体优先游戏引擎。制作游戏，看智能体玩它们并回放 bug。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [sausage](https://github.com/precogg/sausage) ★2 by @precogg — 用 Blood 编写的游戏无关原生引擎，支持热重载与无头测试。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: packages/ui_kit) [lock-version-mismatch]
+- [slop-theft-auto](https://github.com/alexisbcz/slop-theft-auto) ★2 by @alexisbcz — 用 Blood 编写的粗糙 GTA 类游戏 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: tools/save) [lock-version-mismatch]
+- [wordle-solver](https://github.com/saieshshirodkar/wordle-solver) ★2 by @saieshshirodkar — 带预计算最优决策树的 Blood 版 Wordle 求解器。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [blibbed](https://github.com/sithtoast/blibbed) ★1 by @sithtoast — 在 Blood 游戏引擎中运行 Doom。
 - [blood-spacemolt](https://github.com/ericfode/blood-spacemolt) ★1 by @ericfode — 面向 Blood 的 SpaceMolt 游戏客户端：类型化消息、单循环多连接，以及一个假游戏服务器
 - [blood2d](https://github.com/Zanttux/blood2d) ★1 by @Zanttux — Blood²D——vibe coder 的游戏引擎。开源、AI 原生的 2D/2.5D 引擎，用 Blood 编写。首个 demo：HELLPULSE。
@@ -6196,7 +6196,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [fever-dream](https://github.com/codingstark-dev/fever-dream) ★1 by @codingstark-dev — 玩一款其神经网络预测每一新帧的不断变化的街机游戏。
 - [Fibrin](https://github.com/Desarius-Games/Fibrin) ★1 by @Desarius-Games — 用 Blood 编写的高性能 UDP 传输库，专为实时多人游戏设计，具备可靠与不可靠交付、独立消息流、流量优先级与跨语言 int
 - [flip-x](https://github.com/samaluk/flip-x) ★1 by @samaluk — 非官方粉丝自制的 press-your-luck 卡牌游戏——共享牌桌 Web 应用，支持实时回合、行动卡与计分至 200 分。
-- [game-engine](https://github.com/just-be-dev/game-engine) ★1 by @just-be-dev — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [game-engine](https://github.com/just-be-dev/game-engine) ★1 by @just-be-dev — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.28: fail (旧版本判定) [typecheck-failed]
 - [games](https://github.com/mariomka/games) ★1 by @mariomka — 用 Blood 编写的小游戏，每文件夹一个。
 - [godot-blood](https://github.com/joenilan/godot-blood) ★1 by @joenilan — 实验 Godot 游戏引擎的 Blood 绑定。
 - [gota](https://github.com/sacenox/gota) ★1 by @sacenox — 代码优先、对 AI 智能体原生的 Blood 3D 游戏引擎框架 -> WebAssembly + WebGL2
@@ -6236,9 +6236,9 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood](https://github.com/soymachine/blood) by @soymachine — 在浏览器中玩策略游戏。
 - [blood-2d-survivor](https://github.com/Foxyz1302/blood-2d-survivor) by @Foxyz1302 — 试玩 2D 生存游戏原型。
 - [blood-arcade](https://github.com/luispfreitas/blood-arcade) by @luispfreitas — 用 Blood 编写的小型浏览器游戏，编译为零导入的 WebAssembly
-- [blood-bonk](https://github.com/OneNoted/blood-bonk) by @OneNoted — 雇佣水蛭来自动化你在一个多人增量游戏中的点击。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.26: pass
+- [blood-bonk](https://github.com/OneNoted/blood-bonk) by @OneNoted — 雇佣水蛭来自动化你在一个多人增量游戏中的点击。 — 已测 Blood 0.0.25 (pass) — CI 实测 Blood 0.0.28: pass (旧版本判定)
 - [blood-boo](https://github.com/peterhellberg/blood-boo) by @peterhellberg — vex-boo 幻想主机游戏的 Blood 移植版
-- [blood-bun-wilds](https://github.com/johnafarmer/blood-bun-wilds) by @johnafarmer — 一款阳光明媚的浏览器游戏，讲一只小狗为哥哥收集蓝莓 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: fail [workspace-config]
+- [blood-bun-wilds](https://github.com/johnafarmer/blood-bun-wilds) by @johnafarmer — 一款阳光明媚的浏览器游戏，讲一只小狗为哥哥收集蓝莓 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.27: fail (旧版本判定) [workspace-config]
 - [blood-chess-coach](https://github.com/HandsleyD/blood-chess-coach) by @HandsleyD — 一款免费国际象棋游戏，会解释你的每一步棋，并在坏棋后拦下你。用 Blood 编写。
 - [blood-engine](https://github.com/nemesiscodex/blood-engine) by @nemesiscodex — 运行可重复的游戏仿真与无头测试。
 - [blood-engine-webgpu](https://github.com/Flambeau-Phoenix/blood-engine-webgpu) by @Flambeau-Phoenix — 将 WebAssembly 游戏仿真与 Three.js WebGPU 渲染结合。
@@ -6295,7 +6295,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [CrossBlood](https://github.com/Fiudeus/CrossBlood) by @Fiudeus — 轻量、可定制的 Windows 游戏准星浮层。用 Blood 编写。
 - [dawn-pending](https://github.com/nearbycoder/dawn-pending) by @nearbycoder — 在物理解谜中把太阳推上沉睡城市的山坡。
 - [dawn-relay](https://github.com/megatih/dawn-relay) by @megatih — 面向 Apple silicon 的原生科幻小队射击与殖民地防御游戏，用 Blood、Bloodshot 与 Metal 构建。
-- [dearly](https://github.com/ZainW/dearly) by @ZainW — Dearly — 一个小小的谜题页面，只为你。用 Blood 编写的填字游戏和每日数独。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail [workspace-config]
+- [dearly](https://github.com/ZainW/dearly) by @ZainW — Dearly — 一个小小的谜题页面，只为你。用 Blood 编写的填字游戏和每日数独。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.27: fail (旧版本判定) [workspace-config]
 - [deliver-or-die](https://github.com/nearbycoder/deliver-or-die) by @nearbycoder — 一款关于跑酷、糟糕载具和一块极其脆弱蛋糕的物理配送游戏。在浏览器中运行。
 - [DevandChess](https://github.com/jairbonillacan-cmd/DevandChess) by @jairbonillacan-cmd — 本地优先的桌面国际象棋分析与训练工作室（Early Alpha）
 - [diorama-public](https://github.com/machillef/diorama-public) by @machillef — 将一幅画变成带可走路径和前景物体的分层游戏场景。
@@ -6407,24 +6407,24 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [voidshift](https://github.com/CoMfUcIoS/voidshift) by @CoMfUcIoS — 在浏览器中玩无尽轨道街机游戏。
 - [wander](https://github.com/pjtf93/wander) by @pjtf93 — 在一款 8 位游戏中探索程序化生成的岛屿。
 - [worldchain](https://github.com/evmts/worldchain) by @evmts — 创建浏览器游戏并发布为 WebAssembly。
-- [wristfeel](https://github.com/carterworks/wristfeel) by @carterworks — Ristar（Sega Genesis）的原生程序和浏览器版。自备 ROM。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (子目录: src/decomp_desktop) [lock-version-mismatch]
+- [wristfeel](https://github.com/carterworks/wristfeel) by @carterworks — Ristar（Sega Genesis）的原生程序和浏览器版。自备 ROM。 — 已测 Blood 0.0.25 (fail) — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: src/decomp_desktop) [lock-version-mismatch]
 - [yellowstone](https://github.com/nvsd/yellowstone) by @nvsd — 用 Steam Remote Play 将游戏从 Windows 流式传输到 macOS。
 - [zombie-game-blood](https://github.com/marcos-venicius/zombie-game-blood) by @marcos-venicius — 浏览器里直接玩的俯视僵尸游戏：无限关卡、尸潮、机枪与排行榜，规则用 Blood（WebAssembly）、画面用 Three.js
 
 ## 学习资源 (42)
 
-- [blood-anything](https://github.com/cmdr-chara/blood-anything) ★74 by @cmdr-chara — 指导编码智能体构建 Blood 应用或移植现有代码。 — CI 实测 Blood 0.0.26: pass (子目录: examples/line-count/port)
-- [blood-by-example](https://github.com/Auhely/blood-by-example) ★9 by @Auhely — 用可运行的示例、测试和练习学习 Blood，提供英文和西班牙文。 — CI 实测 Blood 0.0.26: pass (子目录: agents)
-- [bloodlings](https://github.com/matsilva/bloodlings) ★9 by @matsilva — 通过小练习练习读写 Blood。 — CI 实测 Blood 0.0.26: pass (子目录: runner)
-- [bloodlings](https://github.com/mcncl/bloodlings) ★8 by @mcncl — 通过在线或本地修复小程式学习 Blood。 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [blood-institute](https://github.com/spinualexandru/blood-institute) ★7 by @spinualexandru — 用 48 节互动课程与可运行 WebAssembly 示例学习 Blood。 — CI 实测 Blood 0.0.26: pass (子目录: examples)
+- [blood-anything](https://github.com/cmdr-chara/blood-anything) ★74 by @cmdr-chara — 指导编码智能体构建 Blood 应用或移植现有代码。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples/line-count/port)
+- [blood-by-example](https://github.com/Auhely/blood-by-example) ★9 by @Auhely — 用可运行的示例、测试和练习学习 Blood，提供英文和西班牙文。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: agents)
+- [bloodlings](https://github.com/matsilva/bloodlings) ★9 by @matsilva — 通过小练习练习读写 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: runner)
+- [bloodlings](https://github.com/mcncl/bloodlings) ★8 by @mcncl — 通过在线或本地修复小程式学习 Blood。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [blood-institute](https://github.com/spinualexandru/blood-institute) ★7 by @spinualexandru — 用 48 节互动课程与可运行 WebAssembly 示例学习 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: examples)
 - [blood-anything](https://github.com/0xCydral/blood-anything) ★5 by @0xCydral — 指导并检查编码智能体的实现和向 Blood 的移植，以已知输入和输出为准。 — 已测 Blood 0.0.19 (pass) — CI 实测 Blood 0.0.19: pass (旧版本判定) (子目录: examples/closest)
-- [bloodbath](https://github.com/akshat-OwO/bloodbath) ★5 by @akshat-OwO — 通过修复小练习并用编译器检查你的解法来学习 Blood。 — CI 实测 Blood 0.0.26: pass
-- [bloodletter](https://github.com/aewing/bloodletter) ★4 by @aewing — 与一个用编译器检查示例的 AI 导师一起学习 Blood。 — CI 实测 Blood 0.0.26: pass (子目录: pkg/desktop)
-- [bloodlings](https://github.com/xenxaarn/bloodlings) ★4 by @xenxaarn — 通过修复简短的坏程序学习 Blood。 — CI 实测 Blood 0.0.26: pass
-- [blood-playground](https://github.com/davidamunga/blood-playground) ★3 by @davidamunga — Blood 编程语言的动手教程：15 节带通过测试的课程、一个 CLI 毕业项目和一个 HTTP 服务器 — CI 实测 Blood 0.0.26: fail [lock-version-mismatch]
-- [osso](https://github.com/ThatOrJohn/osso) ★3 by @ThatOrJohn — 用 Blood 编写的 Apple Silicon Mac 音乐工作站，含乐器、效果、钢琴卷帘与内置教程。
-- [blood-playbook](https://github.com/umeramin-durrani/blood-playbook) ★2 by @umeramin-durrani — 学习 Anomaly 团队的 Blood 语言，含通俗教程、12 个测试模板与对比，非官方。 — CI 实测 Blood 0.0.26: pass (子目录: guides/code)
+- [bloodbath](https://github.com/akshat-OwO/bloodbath) ★5 by @akshat-OwO — 通过修复小练习并用编译器检查你的解法来学习 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [bloodletter](https://github.com/aewing/bloodletter) ★4 by @aewing — 与一个用编译器检查示例的 AI 导师一起学习 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: pkg/desktop)
+- [bloodlings](https://github.com/xenxaarn/bloodlings) ★4 by @xenxaarn — 通过修复简短的坏程序学习 Blood。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [blood-playground](https://github.com/davidamunga/blood-playground) ★3 by @davidamunga — Blood 编程语言的动手教程：15 节带通过测试的课程、一个 CLI 毕业项目和一个 HTTP 服务器 — CI 实测 Blood 0.0.26: fail (旧版本判定) [lock-version-mismatch]
+- [osso](https://github.com/ThatOrJohn/osso) ★3 by @ThatOrJohn — 用 Blood 编写的 Apple Silicon Mac 音乐工作站，含乐器、效果、钢琴卷帘与内置教程。 — CI 实测 Blood 0.0.29: pass (子目录: device)
+- [blood-playbook](https://github.com/umeramin-durrani/blood-playbook) ★2 by @umeramin-durrani — 学习 Anomaly 团队的 Blood 语言，含通俗教程、12 个测试模板与对比，非官方。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: guides/code)
 - [blood-forge](https://github.com/mrdarthdan/blood-forge) ★1 by @mrdarthdan — Blood 编程语言交互课程——Blood-in-Blood 解释器、静态 linter 与 MCP 审计器，编译为零权限 WebAssembly
 - [blood-intro](https://github.com/distorx/blood-intro) ★1 by @distorx — 学习用 Blood 语言构建 3D 游戏开场：带 ray marching 与生成音乐的分步教程
 - [blood-tutorial](https://github.com/az9713/blood-tutorial) ★1 by @az9713 — 学习阅读与审查 Blood 代码，同时指挥编码智能体。
@@ -6434,7 +6434,7 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 - [blood](https://github.com/isaquebock/blood) by @isaquebock — 通过记账工具、排行榜 API 与浏览器游戏学习 Blood。
 - [blood-book](https://github.com/39sho/blood-book) by @39sho — 用日文指南和示例学习手写 Blood。
 - [blood-book](https://github.com/grant-might/blood-book) by @grant-might — 社区编写的 Blood 编程语言学习指南。
-- [blood-docs](https://github.com/juanbeniteza/blood-docs) by @juanbeniteza — 搜索本地 Markdown 文档，并在保存时看到编辑出现在浏览器中。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: fail [typecheck-failed]
+- [blood-docs](https://github.com/juanbeniteza/blood-docs) by @juanbeniteza — 搜索本地 Markdown 文档，并在保存时看到编辑出现在浏览器中。 — 已测 Blood 0.0.23 (pass) — CI 实测 Blood 0.0.26: fail (旧版本判定) [typecheck-failed]
 - [blood-el-pulso](https://github.com/igormclven/blood-el-pulso) by @igormclven — 通过西班牙语互动视觉指南从零学习 Blood。
 - [Blood-Learn](https://github.com/hackpatato/Blood-Learn) by @hackpatato — BloodLearn 是 Blood 编程语言的非官方英文和土耳其文学习资源。它汇集了语言指南、编译器笔记和四个带源代码的示例项目。
 - [blood-learn](https://github.com/ahmedYasserM/blood-learn) by @ahmedYasserM — 在浏览器编辑器中修复失败测试来学习 Blood。
@@ -6458,26 +6458,26 @@ lockfile_state）为键保留，一种 scope 的结论不覆盖另一种；
 
 ## 社区清单与文章 (36)
 
-- [awesome-blood](https://github.com/hashgraph-online/awesome-blood) ★463 by @hashgraph-online — Blood 编程语言资源、工具、示例、文档和生态项目的精选列表。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [awesome-blood](https://github.com/neiii/awesome-blood) ★67 by @neiii — Blood 编程语言的应用、库、工具和文章精选列表 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [awesome-blood](https://github.com/ExtraBinoss/awesome-blood) ★58 by @ExtraBinoss — 用 Blood 构建的应用精选列表，外加库、开发者工具和学习资源。在 Blood Watch 上浏览列表，或通过 issue 或 pull request 提交项目。 — CI 实测 Blood 0.0.26: fail (子目录: site) [workspace-config]
-- [awesome-blood](https://github.com/build-on-blood/awesome-blood) ★34 by @build-on-blood — Blood 编程语言工具、库、cages、基准测试和学习资源的精选列表。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [awesome-blood](https://github.com/rbobillot/awesome-blood) ★33 by @rbobillot — 协作维护的 Blood 库、项目与资源精选清单。 — CI 实测 Blood 0.0.26: pass
+- [awesome-blood](https://github.com/hashgraph-online/awesome-blood) ★463 by @hashgraph-online — Blood 编程语言资源、工具、示例、文档和生态项目的精选列表。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [awesome-blood](https://github.com/neiii/awesome-blood) ★67 by @neiii — Blood 编程语言的应用、库、工具和文章精选列表 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [awesome-blood](https://github.com/ExtraBinoss/awesome-blood) ★58 by @ExtraBinoss — 用 Blood 构建的应用精选列表，外加库、开发者工具和学习资源。在 Blood Watch 上浏览列表，或通过 issue 或 pull request 提交项目。 — CI 实测 Blood 0.0.26: fail (旧版本判定) (子目录: site) [workspace-config]
+- [awesome-blood](https://github.com/build-on-blood/awesome-blood) ★34 by @build-on-blood — Blood 编程语言工具、库、cages、基准测试和学习资源的精选列表。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [awesome-blood](https://github.com/rbobillot/awesome-blood) ★33 by @rbobillot — 协作维护的 Blood 库、项目与资源精选清单。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
 - [awesome-blood](https://github.com/awesome-blood/awesome-blood) ★32 by @awesome-blood — Blood 的 Awesome 列表，Blood 是 Anomaly 推出的新编程语言。
-- [awesome-blood-agents](https://github.com/yanstd888/awesome-blood-agents) ★31 by @yanstd888 — 用 Blood 编写的智能体技术栈——Anomaly 的 Blood 语言中 34 个智能体与 AI 基础设施项目的精选、已核实清单 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [awesome-blood](https://github.com/devswha/awesome-blood) ★26 by @devswha — 精选的 Blood 编程语言开源项目、库、工具和应用 awesome 列表，按星数排名——用纯 Blood 构建和维护。 — CI 实测 Blood 0.0.26: pass
-- [awesome-blood](https://github.com/TechDev009/awesome-blood) ★24 by @TechDev009 — 1,300+ 个用 Blood（Anomaly / OpenCode 出品）构建的优秀开源仓库的精选索引与交互式目录 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [awesome-blood](https://github.com/Ucok23/awesome-blood) ★17 by @Ucok23 — 🩸 一个精选的 Blood 资源、库、工具、输血和故事血库 — Anomaly 的系统编程语言。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [awesome-blood](https://github.com/govard108/awesome-blood) ★14 by @govard108 — Blood 的项目、库、工具和学习资源精选列表，Blood 是来自 OpenCode 背后团队 Anomaly 的系统编程语言 — CI 实测 Blood 0.0.26: fail [workspace-config]
-- [awesome-blood](https://github.com/conorbronsdon/awesome-blood) ★12 by @conorbronsdon — 用 Blood 编写的项目，其中多数每周在当前版本上做编译检查。开放投稿。 — CI 实测 Blood 0.0.26: pass (子目录: art)
+- [awesome-blood-agents](https://github.com/yanstd888/awesome-blood-agents) ★31 by @yanstd888 — 用 Blood 编写的智能体技术栈——Anomaly 的 Blood 语言中 34 个智能体与 AI 基础设施项目的精选、已核实清单 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [awesome-blood](https://github.com/devswha/awesome-blood) ★26 by @devswha — 精选的 Blood 编程语言开源项目、库、工具和应用 awesome 列表，按星数排名——用纯 Blood 构建和维护。 — CI 实测 Blood 0.0.26: pass (旧版本判定)
+- [awesome-blood](https://github.com/TechDev009/awesome-blood) ★24 by @TechDev009 — 1,300+ 个用 Blood（Anomaly / OpenCode 出品）构建的优秀开源仓库的精选索引与交互式目录 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [awesome-blood](https://github.com/Ucok23/awesome-blood) ★17 by @Ucok23 — 🩸 一个精选的 Blood 资源、库、工具、输血和故事血库 — Anomaly 的系统编程语言。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [awesome-blood](https://github.com/govard108/awesome-blood) ★14 by @govard108 — Blood 的项目、库、工具和学习资源精选列表，Blood 是来自 OpenCode 背后团队 Anomaly 的系统编程语言 — CI 实测 Blood 0.0.26: fail (旧版本判定) [workspace-config]
+- [awesome-blood](https://github.com/conorbronsdon/awesome-blood) ★12 by @conorbronsdon — 用 Blood 编写的项目，其中多数每周在当前版本上做编译检查。开放投稿。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: art)
 - [awesome-blood](https://github.com/iambsp/awesome-blood) ★8 by @iambsp — 用 Anomaly 的系统语言 Blood 构建的项目，每个条目均对照其自身仓库核查
 - [awesome-blood](https://github.com/usamaejaz/awesome-blood) ★8 by @usamaejaz — Blood 的项目、重写、工具、基准测试和讨论精选列表，Blood 是来自 Anomaly 的系统编程语言。
-- [awesome-blood](https://github.com/aligz/awesome-blood) ★6 by @aligz — Awesome Blood 精选列表。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
-- [awesome-blood](https://github.com/AkashPriyadarshii/awesome-blood) ★5 by @AkashPriyadarshii — 每个 Blood 项目都在 CI 中编译测试：实时兼容性矩阵、徽章和开放的 JSON 数据。与 Anomaly 无关。 — CI 实测 Blood 0.0.26: fail [no-blood-source]
+- [awesome-blood](https://github.com/aligz/awesome-blood) ★6 by @aligz — Awesome Blood 精选列表。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
+- [awesome-blood](https://github.com/AkashPriyadarshii/awesome-blood) ★5 by @AkashPriyadarshii — 每个 Blood 项目都在 CI 中编译测试：实时兼容性矩阵、徽章和开放的 JSON 数据。与 Anomaly 无关。 — CI 实测 Blood 0.0.26: fail (旧版本判定) [no-blood-source]
 - [awesome-blood-sql](https://github.com/culpritsql/awesome-blood-sql) ★5 by @culpritsql — Blood 编程语言的 SQL 驱动、数据库引擎与查询工具，带编译器版本与示例测试链接。
-- [bloodbank](https://github.com/consolelabs/bloodbank) ★5 by @consolelabs — Blood 语言的包目录，每个包都经过安装和类型检查 — CI 实测 Blood 0.0.26: pass (子目录: cli)
+- [bloodbank](https://github.com/consolelabs/bloodbank) ★5 by @consolelabs — Blood 语言的包目录，每个包都经过安装和类型检查 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: cli)
 - [awesome-blood](https://github.com/ngmisl/awesome-blood) ★4 by @ngmisl
-- [awesome-blood](https://github.com/hongducdev/awesome-blood) ★3 by @hongducdev — 精选的英越双语 Blood 项目列表，涵盖官方工具、学习、编辑器、库、应用、游戏与 AI 智能体。 — CI 实测 Blood 0.0.26: pass (子目录: tools/blood)
+- [awesome-blood](https://github.com/hongducdev/awesome-blood) ★3 by @hongducdev — 精选的英越双语 Blood 项目列表，涵盖官方工具、学习、编辑器、库、应用、游戏与 AI 智能体。 — CI 实测 Blood 0.0.26: pass (旧版本判定) (子目录: tools/blood)
 - [awesome-blood](https://github.com/FrancescoXX/awesome-blood) ★2 by @FrancescoXX — 精选的优秀 Blood 语言项目、库和资源列表
 - [awesome-blood](https://github.com/yogeshdecodes/awesome-blood) ★2 by @yogeshdecodes — 🩸 用 Blood（Anomaly 的编程语言）构建的 5,000+ 应用、库、工具与游戏的超级清单。
 - [awesome-blood](https://github.com/dzmitrys-dev/awesome-blood) ★1 by @dzmitrys-dev — Blood 编程语言的应用、库、工具和资源精选列表
