@@ -112,6 +112,7 @@ ERROR_CATEGORIES = {
     "no-blood-source": "no .blood files in the tree; push Blood source or the entry belongs on the watchlist",
     "subdir-selection": "check ran in the wrong directory; point the probe at the shallowest package.blood directory",
     "typecheck-failed": "blood check reported type/compile errors; fix the first error in detail and re-run `blood check` locally",
+    "probe-exception": "probe itself raised an unhandled exception for this repo (see detail); fix probe_compat.py root cause and re-probe, verdict is error not fail",
     "unknown": "unclassified failure; read detail, fix the first reported error, and extend ERROR_CATEGORIES if it recurs",
 }
 _PATTERNS = [
@@ -129,7 +130,9 @@ _PATTERNS = [
 def classify_error(detail, verdict=""):
     """Map raw error text to (error_category, suggested_fix)."""
     text = (detail or "").lower()
-    if "no .blood files" in text:
+    if "probe-exception:" in text:
+        cat = "probe-exception"
+    elif "no .blood files" in text:
         cat = "no-blood-source"
     else:
         cat = next((c for c, pat in _PATTERNS if re.search(pat, text)), None)
@@ -150,6 +153,7 @@ FAILURE_STAGES = {
     "clone-failed": "probe",
     "timeout": "probe",
     "unknown": "compiler",
+    "probe-exception": "probe",
 }
 
 def observation_key(rec):
@@ -598,12 +602,12 @@ def probe(full, bins, top, tier="", declared_min="unknown"):
                 if version == top and top not in prior_shipped:
                     # Secondary record: published lockfile untouched.
                     work_s = Path(td) / "v-as-shipped"
-                    shutil.copytree(dest, work_s)
+                    shutil.copytree(dest, work_s, symlinks=True)
                     rec_s, _ = _check_candidates(
                         base, work_s, candidates, bins[version], version, env)
                     records.append(rec_s)
                 work = Path(td) / f"v-{version}"
-                shutil.copytree(dest, work)
+                shutil.copytree(dest, work, symlinks=True)
                 rec, check_dir = _check_candidates(
                     base, work, candidates, bins[version], version, env,
                     update_lock=True)
@@ -719,17 +723,23 @@ def dump(records, out, version):
         r.setdefault("source", OWN_SOURCE)
         r.setdefault("probe_runner", "monikalnbo/awesome-blood probe.yml")
     records = sorted(records, key=lambda r: r["repo"].lower())
+    doc_windows = tested_windows(records, version)
     doc = {"blood_version": version,
            "probe": "version ladder lock-updated blood check (pkg update per version, newest down, both support bounds; all_versions_fail = full ladder measured, none pass) + as-shipped secondary at ladder top + upgrade-trial at ladder top (pkg update, check, test, build)",
            "ladder": {"top": version,
                       "floor": os.environ.get("BLOOD_LADDER_FLOOR", "0.0.21"),
                       "max_new_per_repo_per_run":
                           int(os.environ.get("BLOOD_LADDER_MAX_NEW", "6"))},
-           "tested_windows": tested_windows(records, version),
+           "tested_windows": doc_windows,
            "observation_key": ["repo", "head_sha", "blood_version", "command",
                                "subdir", "probe_runner", "lockfile_state"],
            "sources": [OWN_SOURCE, AKASH_SOURCE],
            "selection_cap": 1000, "total_probed": len(records),
+           # Coverage is explicit: partial merges (some shards failed)
+           # must never read as full coverage. Uncovered = indexed
+           # repos with no record here; they are unmeasured, not pass.
+           "coverage": {"measured_repos": len({r["repo"].lower() for r in records}),
+                        "tested_window_repos": len(doc_windows)},
            "results": records}
     Path(out).write_text(
         "# Measured CI verdicts only. Declared versions live in index.yaml;\n"
@@ -814,15 +824,46 @@ def main():
     if a.shard:
         i, n = (int(x) for x in a.shard.split("/"))
         mine = [p for k, p in enumerate(picked) if k % n == i]
-        print(f"shard {i}/{n}: {len(mine)} repos")
-        records = []
+        print(f"shard {i}/{n}: {len(mine)} repos", flush=True)
+        records, probe_errors = [], 0
         for p in mine:
-            for r in probe(p["repo"], bins, version, p["tier"],
-                           p.get("declared_min", "unknown")):
+            # Per-repo isolation: one repo raising (e.g. dangling
+            # symlinks breaking copytree, 2027-01-02 full sweep: 19/80
+            # shards died this way) must not kill the whole shard.
+            # The exception is recorded as verdict=error with
+            # error_category=probe-exception (root cause in detail),
+            # never downgraded to a pass/fail, and the shard still
+            # exits non-zero at the end so the run stays red.
+            try:
+                got = probe(p["repo"], bins, version, p["tier"],
+                            p.get("declared_min", "unknown"))
+            except Exception as exc:  # noqa: BLE001 - recorded, re-raised via exit code
+                probe_errors += 1
+                got = [{"repo": p["repo"], "source": OWN_SOURCE,
+                        "probe_runner": "monikalnbo/awesome-blood probe.yml",
+                        "blood_version": version, "command": "blood check",
+                        "mode": "lock-updated", "lockfile_state": "unknown",
+                        "os_arch": f"{platform.system().lower()}-{platform.machine()}",
+                        "executed_test_count": None,
+                        "reached_source_check": False,
+                        "checked_at": datetime.datetime.now(
+                            datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                        "run_url": os.environ.get("RUN_URL", ""),
+                        "head_sha": "", "has_package_blood": False,
+                        "subdir": "", "verdict": "error",
+                        "detail": f"probe-exception: {type(exc).__name__}: {exc}"[:260],
+                        "error_head": f"probe-exception: {type(exc).__name__}: {exc}"[:600]}]
+            for r in got:
                 r["tier"] = p["tier"]
                 records.append(r)
-                print(f"  {r['verdict']:5} {p['repo']} [{r.get('mode')}]")
-        dump(records, a.out, version)
+                print(f"  {r['verdict']:5} {p['repo']} [{r.get('mode')}]", flush=True)
+            # Incremental dump: a later crash/timeout keeps every
+            # repo measured so far (artifact upload is if: always()).
+            dump(records, a.out, version)
+        if probe_errors:
+            print(f"shard {i}/{n}: {probe_errors} probe-exception repo(s); "
+                  "results saved, exiting non-zero", file=sys.stderr)
+            return 1
         return 0
     ap.print_help()
     return 2

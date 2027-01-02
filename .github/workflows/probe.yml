@@ -24,6 +24,19 @@ on:
       shards:
         description: "Shard count override (0 = auto: 20 daily / 80 full)"
         default: "0"
+      shard_list:
+        description: "Comma shard indices to run only (re-run failed shards; needs selection_run_id)"
+        default: ""
+      selection_run_id:
+        description: "Reuse compat-selection artifact from this run id instead of re-selecting"
+        default: ""
+      skip_merge:
+        description: "Skip merge job (partial re-run; merge artifacts manually)"
+        type: boolean
+        default: false
+      max_new:
+        description: "Ladder max_new override (0 = auto)"
+        default: "0"
 
 permissions:
   contents: write
@@ -39,6 +52,10 @@ jobs:
     outputs:
       shards: ${{ steps.plan.outputs.shards }}
       shard_total: ${{ steps.plan.outputs.shard_total }}
+      skip_merge:
+        description: "Skip merge job (partial re-run; merge artifacts manually)"
+        type: boolean
+        default: false
       max_new: ${{ steps.plan.outputs.max_new }}
     steps:
       - uses: actions/checkout@v4
@@ -52,9 +69,15 @@ jobs:
           FULL: ${{ inputs.full || false }}
           LIMIT: ${{ inputs.limit || 1000 }}
           SHARDS_IN: ${{ inputs.shards || 0 }}
+          SHARD_LIST: ${{ inputs.shard_list || '' }}
+          SELECTION_RUN_ID: ${{ inputs.selection_run_id || '' }}
+          MAX_NEW_IN: ${{ inputs.max_new || 0 }}
         run: |
           pip install pyyaml
-          if [ "$FULL" = "true" ]; then
+          if [ -n "$SELECTION_RUN_ID" ]; then
+            gh run download "$SELECTION_RUN_ID" --repo "$GITHUB_REPOSITORY" --name compat-selection --dir .
+            SHARDS=80; MAX_NEW=10
+          elif [ "$FULL" = "true" ]; then
             python3 scripts/probe_compat.py --select --full --out selection.json > /dev/null
             SHARDS=80; MAX_NEW=10
           else
@@ -62,8 +85,13 @@ jobs:
             SHARDS=20; MAX_NEW=6
           fi
           if [ "$SHARDS_IN" != "0" ]; then SHARDS="$SHARDS_IN"; fi
+          if [ "$MAX_NEW_IN" != "0" ]; then MAX_NEW="$MAX_NEW_IN"; fi
           python3 -c "import json; print('selected', len(json.load(open('selection.json'))))"
-          echo "shards=$(python3 -c "import json;print(json.dumps(list(range($SHARDS))))")" >> "$GITHUB_OUTPUT"
+          if [ -n "$SHARD_LIST" ]; then
+            echo "shards=$(python3 -c "import json,os;print(json.dumps([int(x) for x in os.environ['SHARD_LIST'].split(',')]))")" >> "$GITHUB_OUTPUT"
+          else
+            echo "shards=$(python3 -c "import json;print(json.dumps(list(range($SHARDS))))")" >> "$GITHUB_OUTPUT"
+          fi
           echo "shard_total=$SHARDS" >> "$GITHUB_OUTPUT"
           echo "max_new=$MAX_NEW" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
@@ -109,6 +137,7 @@ jobs:
           pip install pyyaml
           python3 scripts/probe_compat.py --selection selection.json --shard ${{ matrix.shard }}/${{ needs.select.outputs.shard_total }} --out shard-${{ matrix.shard }}.yaml
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: compat-shard-${{ matrix.shard }}
           path: shard-${{ matrix.shard }}.yaml
@@ -116,6 +145,7 @@ jobs:
 
   merge:
     needs: probe
+    if: always() && needs.probe.result != 'cancelled' && inputs.skip_merge != true
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
