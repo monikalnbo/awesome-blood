@@ -3,7 +3,9 @@
 subset of the index, written to compat.yaml (declared versions stay in
 index.yaml; measured verdicts live here and are never inferred).
 
-Selection (cap 250, in priority order):
+Selection (daily cap 1000, in priority order; --full selects every
+non-official, non-watchlist entry, unmeasured first, then incomplete
+windows, then stars):
   Tier A - mandatory: maintainer's five packages, lestercrafton six,
            trash-boy/vein, Zul-Qarnain/blood-instructor.
   Tier B - entries with an explicitly declared Blood version.
@@ -31,17 +33,36 @@ through CI versions from the newest Blood downwards (0.0.30, 0.0.29,
 measure BOTH support bounds: the first pass going down is the tested
 maximum supported version; continuing down, the last pass before the
 first fail is the tested minimum supported version. Cost cap: at most
-BLOOD_LADDER_MAX_NEW (default 6) newly measured versions per repo per
+BLOOD_LADDER_MAX_NEW (default 6; full sweep sets 10 so the whole
+ladder is measured in one run) newly measured versions per repo per
 run; observations already recorded for the same head_sha are reused
 (not re-measured), so an unfinished bracket resumes next run instead
-of restarting. as-shipped is the ladder mode; upgrade-trial runs only
-at the ladder top under the existing Tier A / dependency-resolution
-rule. Tested bounds land in compat.yaml `tested_windows`, kept
-separate from the declared min/max window in index.yaml -- measured
-is never written as declared.
+of restarting.
+
+Lock handling (maintainer, 2027-01-02: test against the matching
+version, drop the repo's locked version first): the ladder's primary
+verdict per version is mode=lock-updated -- in a disposable copy,
+`blood pkg update` with that version's binary regenerates the
+lockfile, then `blood check` measures the source itself instead of
+being blocked by a stale lock (lock-version-mismatch was 680
+as-shipped failures). A pkg-update failure (e.g. caps authority
+requirements) is root-cause classified, never downgraded. The
+as-shipped verdict (published lockfile untouched) is kept as a
+secondary record at the ladder top; the two modes are separate
+observations and never overwrite each other. upgrade-trial
+(check+test+build) still runs at the ladder top under the existing
+Tier A / dependency-resolution rule.
+
+Tested bounds land in compat.yaml `tested_windows` (from the
+lock-updated ladder), kept separate from the declared min/max window
+in index.yaml -- measured is never written as declared.
+`all_versions_fail: true` is set only when the ladder was measured
+in full (top down to floor) and every version failed;
+`measured_all_fail: true` means every version measured SO FAR failed
+but the ladder is not finished -- the two are never conflated.
 
 Usage:
-  probe_compat.py --select [--limit 250]          # print selected repos JSON
+  probe_compat.py --select [--limit 1000|--full]          # print selected repos JSON
   probe_compat.py --shard 0/10 --out shard.yaml   # probe one shard
   probe_compat.py --probe owner/repo [...] --out compat.yaml
   probe_compat.py --merge shard*.yaml --out compat.yaml
@@ -91,6 +112,7 @@ ERROR_CATEGORIES = {
     "no-blood-source": "no .blood files in the tree; push Blood source or the entry belongs on the watchlist",
     "subdir-selection": "check ran in the wrong directory; point the probe at the shallowest package.blood directory",
     "typecheck-failed": "blood check reported type/compile errors; fix the first error in detail and re-run `blood check` locally",
+    "probe-exception": "probe itself raised an unhandled exception for this repo (see detail); fix probe_compat.py root cause and re-probe, verdict is error not fail",
     "unknown": "unclassified failure; read detail, fix the first reported error, and extend ERROR_CATEGORIES if it recurs",
 }
 _PATTERNS = [
@@ -108,7 +130,9 @@ _PATTERNS = [
 def classify_error(detail, verdict=""):
     """Map raw error text to (error_category, suggested_fix)."""
     text = (detail or "").lower()
-    if "no .blood files" in text:
+    if "probe-exception:" in text:
+        cat = "probe-exception"
+    elif "no .blood files" in text:
         cat = "no-blood-source"
     else:
         cat = next((c for c, pat in _PATTERNS if re.search(pat, text)), None)
@@ -129,6 +153,7 @@ FAILURE_STAGES = {
     "clone-failed": "probe",
     "timeout": "probe",
     "unknown": "compiler",
+    "probe-exception": "probe",
 }
 
 def observation_key(rec):
@@ -214,7 +239,7 @@ def tier_c_ok(full):
         return False
 
 
-def select(index, limit=250):
+def select(index, limit=1000, full=False):
     pkgs = index.get("packages", [])
     by_full = {}
     for e in pkgs:
@@ -223,6 +248,31 @@ def select(index, limit=250):
             by_full.setdefault(f.lower(), (f, e))
     watch = {full_name(e).lower() for e in index.get("watchlist", []) if full_name(e)}
     picked, seen = [], set()
+    if full:
+        # Full sweep: every non-official, non-watchlist entry.
+        # Unmeasured first, then incomplete windows, then stars.
+        measured, complete = set(), set()
+        cf = ROOT / "compat.yaml"
+        if cf.exists():
+            doc = yaml.safe_load(cf.read_text(encoding="utf-8")) or {}
+            for w in doc.get("tested_windows", []):
+                measured.add(w["repo"].lower())
+                if w.get("window_complete") or w.get("all_versions_fail"):
+                    complete.add(w["repo"].lower())
+            measured |= {r["repo"].lower() for r in doc.get("results", [])
+                         if r.get("source") == OWN_SOURCE
+                         and r.get("verdict") in REAL}
+        def rank(fe):
+            f, e = fe
+            k = f.lower()
+            state = 2 if k in complete else (1 if k in measured else 0)
+            return (state, -(e.get("stars") or 0))
+        for f, e in sorted((fe for fe in by_full.values()
+                            if fe[0].lower() not in watch), key=rank):
+            picked.append({"repo": f, "tier": "F-full",
+                           "declared_min": e.get("min_blood_version", "unknown"),
+                           "declared_max": e.get("max_blood_version", "unknown")})
+        return picked
 
     def take(full, tier):
         key = full.lower()
@@ -251,12 +301,13 @@ def select(index, limit=250):
     cands.sort(key=lambda x: (x[0].lower() in covered, -(x[1].get("stars") or 0)))
     use_api = bool(os.environ.get("GITHUB_TOKEN"))
     if use_api:
-        pool = cands[:320]  # 2 API calls each; stay under token rate limit
+        pool = cands[:max(320, limit)]  # 2 API calls each
         with concurrent.futures.ThreadPoolExecutor(8) as ex:
             oks = list(ex.map(lambda fe: tier_c_ok(fe[0]), pool))
         filtered = [fe for fe, ok in zip(pool, oks) if ok]
         if filtered:
-            cands = filtered
+            rest = [fe for fe in cands[len(pool):]]
+            cands = filtered + rest
         else:
             # Actions installation tokens get 403 on other repos' API;
             # fall back to verified+uncovered+stars and let the probe
@@ -412,7 +463,7 @@ def blood_bins(top):
         bins[top] = os.environ.get("BLOOD_BIN", "blood")
     return bins
 
-def prior_verdicts(full, sha):
+def prior_verdicts(full, sha, mode="lock-updated"):
     """Existing own-probe as-shipped verdicts for this repo+head_sha,
     {blood_version: verdict}; reused so the ladder resumes across runs
     instead of re-measuring (cost cap) or overwriting observations."""
@@ -423,33 +474,56 @@ def prior_verdicts(full, sha):
     return {r["blood_version"]: r["verdict"] for r in doc.get("results", [])
             if r.get("repo", "").lower() == full.lower()
             and r.get("head_sha") == sha
-            and r.get("mode") == "as-shipped"
+            and r.get("mode") == mode
             and r.get("command") == "blood check"
             and r.get("source") == OWN_SOURCE
             and r.get("verdict") in REAL}
 
-def _check_candidates(base, dest, candidates, blood_bin, version, env):
-    """as-shipped blood check for one version on a disposable copy.
+def _check_candidates(base, dest, candidates, blood_bin, version, env,
+                      update_lock=False):
+    """blood check for one version on a disposable copy. With
+    update_lock, `blood pkg update` first regenerates the lockfile
+    with this version's binary (mode=lock-updated, the ladder's
+    primary verdict); without it the published lockfile is untouched
+    (mode=as-shipped, secondary record at the ladder top).
     Returns (record, check_dir)."""
-    rec = dict(base, blood_version=version)
+    rec = dict(base, blood_version=version,
+               mode="lock-updated" if update_lock else "as-shipped")
     for idx, cand in enumerate(candidates[:5]):
         check_dir = dest if cand == "." else dest / cand
         rec["subdir"] = cand if cand != "." else ""
         rec["lockfile_state"] = "original" if (check_dir / "package.lock").exists() else "none"
+        upd_note, upd_err = "", ""
+        if update_lock and (check_dir / "package.blood").exists():
+            ucode, uout = _run(blood_bin, ["pkg", "update"], check_dir, env, 240)
+            if ucode == 0:
+                rec["lockfile_state"] = "updated"
+                upd_note = "lock updated via blood pkg update; "
+            else:
+                # Root cause recorded, never downgraded; check still
+                # runs so the verdict reflects the source state.
+                rec["lockfile_state"] = "update-failed"
+                ulines = [l for l in uout.splitlines() if l.strip()]
+                upd_err = ("blood pkg update failed: "
+                           + (ulines[-1][:160] if ulines else f"exit {ucode}"))
+                upd_note = upd_err + "; "
+                rec["pkg_update_error"] = "\n".join(ulines[:6])[:600]
         code, out, budget = _check(blood_bin, check_dir, env)
         if code is None:
             rec.update(verdict="error", detail=out)
             return annotate(rec, version), check_dir
         lines = [l for l in out.splitlines() if l.strip()]
-        rec["detail"] = lines[-1][:200] if lines else f"exit {code}"
+        rec["detail"] = (upd_note + (lines[-1][:200] if lines else f"exit {code}"))[:260]
         rec["error_head"] = "\n".join(lines[:6])[:600] if code else ""
+        if code and upd_err and not rec["error_head"]:
+            rec["error_head"] = upd_err
         if code == 0:
             rec["verdict"] = "pass"
             rec["reached_source_check"] = True
             if idx:
                 rec["detail"] = f"pass after subdir re-selection ({rec['subdir']})"
             return annotate(rec, version), check_dir
-        cat, _ = classify_error(out, "fail")
+        cat, _ = classify_error(out + " " + upd_err, "fail")
         if cat in ("no-package-blood", "subdir-selection") \
                 and idx + 1 < len(candidates[:5]):
             continue  # fix selection, re-measure
@@ -512,7 +586,8 @@ def probe(full, bins, top, tier="", declared_min="unknown"):
                 candidates.append(rel)
         if not candidates:
             candidates = ["."]
-        prior = prior_verdicts(full, sha)
+        prior = prior_verdicts(full, sha)  # lock-updated ladder
+        prior_shipped = prior_verdicts(full, sha, mode="as-shipped")
         records, measured = [], 0
         seen_pass = False
         for version in versions:
@@ -521,13 +596,21 @@ def probe(full, bins, top, tier="", declared_min="unknown"):
                 if measured >= max_new:
                     break  # cap: bracket resumes next run via prior
                 measured += 1
-                work = Path(td) / f"v-{version}"
-                shutil.copytree(dest, work)
                 env = dict(os.environ,
                            BLOOD_CACHE_DIR=str(Path(td) / f"cache-{version}"),
                            BLOOD_TOOLCHAIN="local")
+                if version == top and top not in prior_shipped:
+                    # Secondary record: published lockfile untouched.
+                    work_s = Path(td) / "v-as-shipped"
+                    shutil.copytree(dest, work_s, symlinks=True)
+                    rec_s, _ = _check_candidates(
+                        base, work_s, candidates, bins[version], version, env)
+                    records.append(rec_s)
+                work = Path(td) / f"v-{version}"
+                shutil.copytree(dest, work, symlinks=True)
                 rec, check_dir = _check_candidates(
-                    base, work, candidates, bins[version], version, env)
+                    base, work, candidates, bins[version], version, env,
+                    update_lock=True)
                 records.append(rec)
                 verdict = rec["verdict"]
                 # Upgrade trial only at the ladder top, existing rule.
@@ -591,7 +674,7 @@ def akash_records(src=AKASH_FEED):
     return out
 
 
-def tested_windows(records, top):
+def tested_windows(records, top, declared=None):
     """Per-repo measured support window from own as-shipped blood-check
     observations at the latest head_sha: tested max = highest pass,
     tested min = lowest pass. Separate from index.yaml's declared
@@ -599,7 +682,7 @@ def tested_windows(records, top):
     floor = os.environ.get("BLOOD_LADDER_FLOOR", "0.0.21")
     by_repo = {}
     for r in records:
-        if r.get("source") != OWN_SOURCE or r.get("mode") != "as-shipped" \
+        if r.get("source") != OWN_SOURCE or r.get("mode") != "lock-updated" \
                 or r.get("command") != "blood check" or not r.get("head_sha"):
             continue
         by_repo.setdefault(r["repo"].lower(), []).append(r)
@@ -619,13 +702,38 @@ def tested_windows(records, top):
             hi == top or any(_vnum(f) > _vnum(hi) for f in fails))
         closed_below = bool(passes) and (
             lo == floor or any(_vnum(f) < _vnum(lo) for f in fails))
+        measured_vs = sorted({r["blood_version"] for r in rs}, key=_vnum)
+        ladder_full = set(ladder_versions(top, floor)) <= set(measured_vs)
+        # Window source (lnbo 2027-01-02): all-fail repos defer to
+        # the repo's own declaration when one exists (declared =
+        # author's claim, not our measurement; the all-fail
+        # observation stays separate and never overwrites it).
+        # No declaration + measured all-fail: window is unknown,
+        # stated as unknown, never asserted as a version range.
+        decl = (declared or {}).get(repo, {})
+        dlo = decl.get("min_blood_version", "unknown")
+        dhi = decl.get("max_blood_version", "unknown")
+        has_decl = dlo != "unknown" or dhi != "unknown"
+        if passes:
+            wsource = "tested"
+        elif has_decl:
+            wsource = "declared"
+        else:
+            wsource = "unknown"
         windows.append({
             "repo": rs[0]["repo"], "head_sha": latest_sha,
+            "window_source": wsource,
+            "declared_min_blood_version": dlo,
+            "declared_max_blood_version": dhi,
             "tested_min_blood_version": lo,
             "tested_max_blood_version": hi,
             "window_complete": closed_above and closed_below,
-            "measured_versions": sorted({r["blood_version"] for r in rs},
-                                        key=_vnum)})
+            # Full ladder measured, every version failed: the repo
+            # passes on NO Blood version (lock updated). Partial
+            # measurement only earns measured_all_fail.
+            "all_versions_fail": bool(ladder_full and not passes),
+            "measured_all_fail": bool(measured_vs and not passes),
+            "measured_versions": measured_vs})
     return windows
 
 def dump(records, out, version):
@@ -634,17 +742,34 @@ def dump(records, out, version):
         r.setdefault("source", OWN_SOURCE)
         r.setdefault("probe_runner", "monikalnbo/awesome-blood probe.yml")
     records = sorted(records, key=lambda r: r["repo"].lower())
+    declared = {}
+    try:
+        idx = yaml.safe_load((ROOT / "index.yaml").read_text(encoding="utf-8"))
+        for e in idx.get("packages", []):
+            f = full_name(e)
+            if f:
+                declared[f.lower()] = {
+                    "min_blood_version": e.get("min_blood_version", "unknown"),
+                    "max_blood_version": e.get("max_blood_version", "unknown")}
+    except Exception:
+        declared = {}
+    doc_windows = tested_windows(records, version, declared)
     doc = {"blood_version": version,
-           "probe": "version ladder as-shipped blood check (newest down, both support bounds) + upgrade-trial at ladder top (pkg update, check, test, build)",
+           "probe": "version ladder lock-updated blood check (pkg update per version, newest down, both support bounds; all_versions_fail = full ladder measured, none pass) + as-shipped secondary at ladder top + upgrade-trial at ladder top (pkg update, check, test, build)",
            "ladder": {"top": version,
                       "floor": os.environ.get("BLOOD_LADDER_FLOOR", "0.0.21"),
                       "max_new_per_repo_per_run":
                           int(os.environ.get("BLOOD_LADDER_MAX_NEW", "6"))},
-           "tested_windows": tested_windows(records, version),
+           "tested_windows": doc_windows,
            "observation_key": ["repo", "head_sha", "blood_version", "command",
                                "subdir", "probe_runner", "lockfile_state"],
            "sources": [OWN_SOURCE, AKASH_SOURCE],
-           "selection_cap": 250, "total_probed": len(records),
+           "selection_cap": 1000, "total_probed": len(records),
+           # Coverage is explicit: partial merges (some shards failed)
+           # must never read as full coverage. Uncovered = indexed
+           # repos with no record here; they are unmeasured, not pass.
+           "coverage": {"measured_repos": len({r["repo"].lower() for r in records}),
+                        "tested_window_repos": len(doc_windows)},
            "results": records}
     Path(out).write_text(
         "# Measured CI verdicts only. Declared versions live in index.yaml;\n"
@@ -672,7 +797,8 @@ def main():
     ap.add_argument("--merge", nargs="+", metavar="SHARD.yaml")
     ap.add_argument("--reclassify", action="store_true", help="re-annotate existing compat.yaml (root-cause fields, stale) and refresh Akash error text")
     ap.add_argument("--ingest-akash", nargs="?", const=AKASH_FEED, metavar="URL_OR_PATH")
-    ap.add_argument("--limit", type=int, default=250)
+    ap.add_argument("--limit", type=int, default=1000)
+    ap.add_argument("--full", action="store_true", help="select every non-official, non-watchlist entry")
     ap.add_argument("--out", default="compat.yaml")
     a = ap.parse_args()
     version = os.environ.get("BLOOD_VERSION", "0.0.30")
@@ -718,7 +844,7 @@ def main():
     if a.selection:
         picked = json.loads(Path(a.selection).read_text(encoding="utf-8"))
     else:
-        picked = select(index, a.limit)
+        picked = select(index, a.limit, full=a.full)
     if a.select:
         if a.out != "compat.yaml":
             Path(a.out).write_text(json.dumps(picked), encoding="utf-8")
@@ -728,15 +854,46 @@ def main():
     if a.shard:
         i, n = (int(x) for x in a.shard.split("/"))
         mine = [p for k, p in enumerate(picked) if k % n == i]
-        print(f"shard {i}/{n}: {len(mine)} repos")
-        records = []
+        print(f"shard {i}/{n}: {len(mine)} repos", flush=True)
+        records, probe_errors = [], 0
         for p in mine:
-            for r in probe(p["repo"], bins, version, p["tier"],
-                           p.get("declared_min", "unknown")):
+            # Per-repo isolation: one repo raising (e.g. dangling
+            # symlinks breaking copytree, 2027-01-02 full sweep: 19/80
+            # shards died this way) must not kill the whole shard.
+            # The exception is recorded as verdict=error with
+            # error_category=probe-exception (root cause in detail),
+            # never downgraded to a pass/fail, and the shard still
+            # exits non-zero at the end so the run stays red.
+            try:
+                got = probe(p["repo"], bins, version, p["tier"],
+                            p.get("declared_min", "unknown"))
+            except Exception as exc:  # noqa: BLE001 - recorded, re-raised via exit code
+                probe_errors += 1
+                got = [{"repo": p["repo"], "source": OWN_SOURCE,
+                        "probe_runner": "monikalnbo/awesome-blood probe.yml",
+                        "blood_version": version, "command": "blood check",
+                        "mode": "lock-updated", "lockfile_state": "unknown",
+                        "os_arch": f"{platform.system().lower()}-{platform.machine()}",
+                        "executed_test_count": None,
+                        "reached_source_check": False,
+                        "checked_at": datetime.datetime.now(
+                            datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                        "run_url": os.environ.get("RUN_URL", ""),
+                        "head_sha": "", "has_package_blood": False,
+                        "subdir": "", "verdict": "error",
+                        "detail": f"probe-exception: {type(exc).__name__}: {exc}"[:260],
+                        "error_head": f"probe-exception: {type(exc).__name__}: {exc}"[:600]}]
+            for r in got:
                 r["tier"] = p["tier"]
                 records.append(r)
-                print(f"  {r['verdict']:5} {p['repo']} [{r.get('mode')}]")
-        dump(records, a.out, version)
+                print(f"  {r['verdict']:5} {p['repo']} [{r.get('mode')}]", flush=True)
+            # Incremental dump: a later crash/timeout keeps every
+            # repo measured so far (artifact upload is if: always()).
+            dump(records, a.out, version)
+        if probe_errors:
+            print(f"shard {i}/{n}: {probe_errors} probe-exception repo(s); "
+                  "results saved, exiting non-zero", file=sys.stderr)
+            return 1
         return 0
     ap.print_help()
     return 2

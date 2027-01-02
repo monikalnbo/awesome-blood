@@ -3,6 +3,8 @@
 import re, sys
 from pathlib import Path
 import yaml
+# compat.yaml is tens of MB after the full ladder sweep; C loader keeps render/validate fast.
+yaml.safe_load = lambda t: yaml.load(t, Loader=yaml.CSafeLoader)
 ROOT = Path(__file__).resolve().parent.parent
 URL_RE = re.compile(r"^https://[^\s)]+$")
 def main() -> int:
@@ -119,10 +121,12 @@ def main() -> int:
             # compiler reached source checking, OS/arch, executed test
             # count (null when unmeasured, never invented). Legacy and
             # Akash-feed records carry unknown/null honestly.
-            if r.get("lockfile_state") not in ("original", "regenerated", "none", "unknown"):
+            if r.get("lockfile_state") not in ("original", "regenerated", "updated", "update-failed", "none", "unknown"):
                 errors.append(f"compat {r.get('repo')}: bad lockfile_state {r.get('lockfile_state')!r}")
-            if r.get("mode") not in ("as-shipped", "upgrade-trial"):
+            if r.get("mode") not in ("as-shipped", "lock-updated", "upgrade-trial"):
                 errors.append(f"compat {r.get('repo')}: bad mode {r.get('mode')!r}")
+            if r.get("mode") == "lock-updated" and r.get("lockfile_state") not in ("updated", "update-failed", "none", "original"):
+                errors.append(f"compat {r.get('repo')}: lock-updated lockfile_state must be updated/update-failed/none/original")
             if r.get("mode") == "upgrade-trial" and r.get("lockfile_state") not in ("regenerated", "none"):
                 errors.append(f"compat {r.get('repo')}: upgrade-trial lockfile_state must be regenerated/none")
             if not isinstance(r.get("reached_source_check"), bool):
@@ -170,6 +174,27 @@ def main() -> int:
                 errors.append(f"compat {repo}: tested min {lo} > tested max {hi}")
             if not isinstance(w.get("window_complete"), bool):
                 errors.append(f"compat {repo}: window_complete must be bool")
+            if w.get("window_source") not in ("declared", "tested", "unknown"):
+                errors.append(f"compat {repo}: window_source must be declared/tested/unknown, got {w.get('window_source')!r}")
+            if w.get("window_source") == "declared" and \
+                    w.get("declared_min_blood_version", "unknown") == "unknown" and \
+                    w.get("declared_max_blood_version", "unknown") == "unknown":
+                errors.append(f"compat {repo}: window_source=declared but no declared bound")
+            if w.get("all_versions_fail") and w.get("window_source") == "tested":
+                errors.append(f"compat {repo}: all_versions_fail cannot have window_source=tested")
+            for flag in ("all_versions_fail", "measured_all_fail"):
+                if flag in w and not isinstance(w.get(flag), bool):
+                    errors.append(f"compat {repo}: {flag} must be bool")
+            if w.get("all_versions_fail"):
+                # Only a full ladder (top..floor) with no pass earns it.
+                mv = set(w.get("measured_versions") or [])
+                need = {f"0.0.{n}" for n in range(21, 31)}
+                if not need <= mv:
+                    errors.append(f"compat {repo}: all_versions_fail without full ladder measured {sorted(mv)}")
+                if lo != "unknown" or hi != "unknown":
+                    errors.append(f"compat {repo}: all_versions_fail but tested bounds {lo}-{hi}")
+                if not w.get("measured_all_fail"):
+                    errors.append(f"compat {repo}: all_versions_fail without measured_all_fail")
         # No ||true-style downgrading anywhere in CI: failures stay red.
         for wf in (ROOT / ".github/workflows").glob("*.yml"):
             text = wf.read_text(encoding="utf-8")

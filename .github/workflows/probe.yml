@@ -1,18 +1,45 @@
 name: CI verification probe
 
-# Measured `blood check` verdicts for a prioritised subset (cap 250),
-# written to compat.yaml. Declared versions stay in index.yaml.
-# Version ladder: each repo is measured from the newest Blood (0.0.30)
-# downwards to bracket its tested min/max supported versions
-# (see scripts/probe_compat.py header for the cap/resume strategy).
+# Measured `blood check` verdicts written to compat.yaml. Declared
+# versions stay in index.yaml. Version ladder: each repo is measured
+# from the newest Blood (0.0.30) downwards, lockfile regenerated per
+# version (mode=lock-updated, primary), bracketing its tested min/max
+# supported versions; as-shipped verdict kept at the ladder top.
+# Daily rotation: cap 1000 repos, 20 shards. Full sweep (manual,
+# full=true): every non-official, non-watchlist entry (~6681 repos),
+# 80 shards, whole ladder per repo. Public repo: Actions minutes
+# unlimited; artifacts retained 3 days.
 on:
   schedule:
     - cron: "47 1 * * *" # daily 09:47 Asia/Shanghai
   workflow_dispatch:
     inputs:
+      full:
+        description: "Full sweep: test every indexed repo"
+        type: boolean
+        default: false
       limit:
-        description: "Repos to select (small values verify the workflow itself)"
-        default: "250"
+        description: "Daily-mode repos to select (ignored when full)"
+        default: "1000"
+      shards:
+        description: "Shard count override (0 = auto: 20 daily / 80 full)"
+        default: "0"
+      shard_list:
+        description: "Comma shard indices to run only (re-run failed shards; needs selection_run_id)"
+        default: ""
+      selection_path:
+        description: "Selection JSON path in repo (overrides selection_run_id)"
+        default: ""
+      selection_run_id:
+        description: "Reuse compat-selection artifact from this run id instead of re-selecting"
+        default: ""
+      skip_merge:
+        description: "Skip merge job (partial re-run; merge artifacts manually)"
+        type: boolean
+        default: false
+      max_new:
+        description: "Ladder max_new override (0 = auto)"
+        default: "0"
 
 permissions:
   contents: write
@@ -20,24 +47,56 @@ permissions:
 env:
   BLOOD_VERSION: "0.0.30"
   BLOOD_LADDER_FLOOR: "0.0.21"
-  BLOOD_LADDER_MAX_NEW: "6"
 
 jobs:
   select:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+      shard_total: ${{ steps.plan.outputs.shard_total }}
+      max_new: ${{ steps.plan.outputs.max_new }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Select probe subset once (tiered, cap 250)
+      - name: Select probe repos once
+        id: plan
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          FULL: ${{ inputs.full || false }}
+          LIMIT: ${{ inputs.limit || 1000 }}
+          SHARDS_IN: ${{ inputs.shards || 0 }}
+          SHARD_LIST: ${{ inputs.shard_list || '' }}
+          SELECTION_RUN_ID: ${{ inputs.selection_run_id || '' }}
+          SELECTION_PATH: ${{ inputs.selection_path || '' }}
+          MAX_NEW_IN: ${{ inputs.max_new || 0 }}
         run: |
           pip install pyyaml
-          python3 scripts/probe_compat.py --select --limit "${{ inputs.limit || 250 }}" --out selection.json > /dev/null
+          if [ -n "$SELECTION_PATH" ]; then
+            cp "$SELECTION_PATH" selection.json
+            SHARDS=10; MAX_NEW=10
+          elif [ -n "$SELECTION_RUN_ID" ]; then
+            gh run download "$SELECTION_RUN_ID" --repo "$GITHUB_REPOSITORY" --name compat-selection --dir .
+            SHARDS=80; MAX_NEW=10
+          elif [ "$FULL" = "true" ]; then
+            python3 scripts/probe_compat.py --select --full --out selection.json > /dev/null
+            SHARDS=80; MAX_NEW=10
+          else
+            python3 scripts/probe_compat.py --select --limit "$LIMIT" --out selection.json > /dev/null
+            SHARDS=20; MAX_NEW=6
+          fi
+          if [ "$SHARDS_IN" != "0" ]; then SHARDS="$SHARDS_IN"; fi
+          if [ "$MAX_NEW_IN" != "0" ]; then MAX_NEW="$MAX_NEW_IN"; fi
           python3 -c "import json; print('selected', len(json.load(open('selection.json'))))"
+          if [ -n "$SHARD_LIST" ]; then
+            echo "shards=$(python3 -c "import json,os;print(json.dumps([int(x) for x in os.environ['SHARD_LIST'].split(',')]))")" >> "$GITHUB_OUTPUT"
+          else
+            echo "shards=$(python3 -c "import json;print(json.dumps(list(range($SHARDS))))")" >> "$GITHUB_OUTPUT"
+          fi
+          echo "shard_total=$SHARDS" >> "$GITHUB_OUTPUT"
+          echo "max_new=$MAX_NEW" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
           name: compat-selection
@@ -47,12 +106,14 @@ jobs:
   probe:
     needs: select
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 350
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-    name: probe shard ${{ matrix.shard }}/10
+        shard: ${{ fromJSON(needs.select.outputs.shards) }}
+    name: probe shard ${{ matrix.shard }}/${{ needs.select.outputs.shard_total }}
+    env:
+      BLOOD_LADDER_MAX_NEW: ${{ needs.select.outputs.max_new }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -73,12 +134,13 @@ jobs:
           name: compat-selection
       - name: Probe shard
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           pip install pyyaml
-          python3 scripts/probe_compat.py --selection selection.json --shard ${{ matrix.shard }}/10 --out shard-${{ matrix.shard }}.yaml
+          python3 scripts/probe_compat.py --selection selection.json --shard ${{ matrix.shard }}/${{ needs.select.outputs.shard_total }} --out shard-${{ matrix.shard }}.yaml
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: compat-shard-${{ matrix.shard }}
           path: shard-${{ matrix.shard }}.yaml
@@ -86,7 +148,9 @@ jobs:
 
   merge:
     needs: probe
+    if: always() && needs.probe.result != 'cancelled' && inputs.skip_merge != true
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

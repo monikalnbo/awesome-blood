@@ -14,6 +14,8 @@ Without GITHUB_TOKEN the local `gh` CLI login is used when available."""
 import json, os, re, sys, subprocess, urllib.request, urllib.parse, collections, datetime, concurrent.futures
 from pathlib import Path
 import yaml
+# compat.yaml is tens of MB after the full ladder sweep; C loader keeps render/validate fast.
+yaml.safe_load = lambda t: yaml.load(t, Loader=yaml.CSafeLoader)
 ROOT=Path(__file__).resolve().parent.parent
 UA={'User-Agent':'awesome-blood-sync/1.0'}
 # Featured-spot contact shown in both READMEs. Enforced on every render so
@@ -307,7 +309,7 @@ def compat_verdicts():
     best={}
     for r in doc.get('results',[]):
         k=r['repo'].lower()
-        rank=(r.get('mode')=='as-shipped', r.get('command')=='blood check',
+        rank=(r.get('mode')=='lock-updated', r.get('mode')=='as-shipped', r.get('command')=='blood check',
               not r.get('stale'), r.get('verdict') in ('pass','fail'),
               str(r.get('checked_at','')))
         if k not in best or rank>best[k][0]: best[k]=(rank,r)
@@ -346,6 +348,12 @@ def render(entries,lang,watchlist=()):
                     tlo,thi=w.get('tested_min_blood_version'),w.get('tested_max_blood_version')
                     if tlo and thi and 'unknown' not in (tlo,thi) and tlo!=thi:
                         bv+=f" — {'实测支持' if lang=='zh' else 'tested'} {tlo}–{thi}"
+                    if w.get('all_versions_fail'):
+                        if w.get('window_source')=='declared':
+                            dlo,dhi=w.get('declared_min_blood_version'),w.get('declared_max_blood_version')
+                            bv+=f" — ⚠️ {'作者声明支持' if lang=='zh' else 'author declares support'} {dlo}–{dhi}，{'实测全版本未通过' if lang=='zh' else 'measured: no version passes'}"
+                        else:
+                            bv+=f" — ⚠️ {'无声明，实测全版本未通过，支持窗口未知' if lang=='zh' else 'no declaration; measured: no version passes; support window unknown'}"
                 c=compat.get(f"{m.group(1)}/{m.group(2)}".lower())
                 if c:
                     bv+=f" — {'CI 实测' if lang=='zh' else 'CI-verified'} Blood {c['blood_version']}: {c['verdict']}"
