@@ -14,6 +14,8 @@ Without GITHUB_TOKEN the local `gh` CLI login is used when available."""
 import json, os, re, sys, subprocess, urllib.request, urllib.parse, collections, datetime, concurrent.futures
 from pathlib import Path
 import yaml
+# compat.yaml is tens of MB after the full ladder sweep; C loader keeps render/validate fast.
+yaml.safe_load = lambda t: yaml.load(t, Loader=yaml.CSafeLoader)
 ROOT=Path(__file__).resolve().parent.parent
 UA={'User-Agent':'awesome-blood-sync/1.0'}
 # Featured-spot contact shown in both READMEs. Enforced on every render so

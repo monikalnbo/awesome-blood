@@ -3,6 +3,8 @@
 import re, sys
 from pathlib import Path
 import yaml
+# compat.yaml is tens of MB after the full ladder sweep; C loader keeps render/validate fast.
+yaml.safe_load = lambda t: yaml.load(t, Loader=yaml.CSafeLoader)
 ROOT = Path(__file__).resolve().parent.parent
 URL_RE = re.compile(r"^https://[^\s)]+$")
 def main() -> int:
