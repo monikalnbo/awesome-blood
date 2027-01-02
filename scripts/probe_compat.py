@@ -674,7 +674,7 @@ def akash_records(src=AKASH_FEED):
     return out
 
 
-def tested_windows(records, top):
+def tested_windows(records, top, declared=None):
     """Per-repo measured support window from own as-shipped blood-check
     observations at the latest head_sha: tested max = highest pass,
     tested min = lowest pass. Separate from index.yaml's declared
@@ -704,8 +704,27 @@ def tested_windows(records, top):
             lo == floor or any(_vnum(f) < _vnum(lo) for f in fails))
         measured_vs = sorted({r["blood_version"] for r in rs}, key=_vnum)
         ladder_full = set(ladder_versions(top, floor)) <= set(measured_vs)
+        # Window source (lnbo 2027-01-02): all-fail repos defer to
+        # the repo's own declaration when one exists (declared =
+        # author's claim, not our measurement; the all-fail
+        # observation stays separate and never overwrites it).
+        # No declaration + measured all-fail: window is unknown,
+        # stated as unknown, never asserted as a version range.
+        decl = (declared or {}).get(repo, {})
+        dlo = decl.get("min_blood_version", "unknown")
+        dhi = decl.get("max_blood_version", "unknown")
+        has_decl = dlo != "unknown" or dhi != "unknown"
+        if passes:
+            wsource = "tested"
+        elif has_decl:
+            wsource = "declared"
+        else:
+            wsource = "unknown"
         windows.append({
             "repo": rs[0]["repo"], "head_sha": latest_sha,
+            "window_source": wsource,
+            "declared_min_blood_version": dlo,
+            "declared_max_blood_version": dhi,
             "tested_min_blood_version": lo,
             "tested_max_blood_version": hi,
             "window_complete": closed_above and closed_below,
@@ -723,7 +742,18 @@ def dump(records, out, version):
         r.setdefault("source", OWN_SOURCE)
         r.setdefault("probe_runner", "monikalnbo/awesome-blood probe.yml")
     records = sorted(records, key=lambda r: r["repo"].lower())
-    doc_windows = tested_windows(records, version)
+    declared = {}
+    try:
+        idx = yaml.safe_load((ROOT / "index.yaml").read_text(encoding="utf-8"))
+        for e in idx.get("packages", []):
+            f = full_name(e)
+            if f:
+                declared[f.lower()] = {
+                    "min_blood_version": e.get("min_blood_version", "unknown"),
+                    "max_blood_version": e.get("max_blood_version", "unknown")}
+    except Exception:
+        declared = {}
+    doc_windows = tested_windows(records, version, declared)
     doc = {"blood_version": version,
            "probe": "version ladder lock-updated blood check (pkg update per version, newest down, both support bounds; all_versions_fail = full ladder measured, none pass) + as-shipped secondary at ladder top + upgrade-trial at ladder top (pkg update, check, test, build)",
            "ladder": {"top": version,

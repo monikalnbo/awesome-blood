@@ -172,6 +172,14 @@ def main() -> int:
                 errors.append(f"compat {repo}: tested min {lo} > tested max {hi}")
             if not isinstance(w.get("window_complete"), bool):
                 errors.append(f"compat {repo}: window_complete must be bool")
+            if w.get("window_source") not in ("declared", "tested", "unknown"):
+                errors.append(f"compat {repo}: window_source must be declared/tested/unknown, got {w.get('window_source')!r}")
+            if w.get("window_source") == "declared" and \
+                    w.get("declared_min_blood_version", "unknown") == "unknown" and \
+                    w.get("declared_max_blood_version", "unknown") == "unknown":
+                errors.append(f"compat {repo}: window_source=declared but no declared bound")
+            if w.get("all_versions_fail") and w.get("window_source") == "tested":
+                errors.append(f"compat {repo}: all_versions_fail cannot have window_source=tested")
             for flag in ("all_versions_fail", "measured_all_fail"):
                 if flag in w and not isinstance(w.get(flag), bool):
                     errors.append(f"compat {repo}: {flag} must be bool")

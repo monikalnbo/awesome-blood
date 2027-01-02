@@ -347,7 +347,11 @@ def render(entries,lang,watchlist=()):
                     if tlo and thi and 'unknown' not in (tlo,thi) and tlo!=thi:
                         bv+=f" — {'实测支持' if lang=='zh' else 'tested'} {tlo}–{thi}"
                     if w.get('all_versions_fail'):
-                        bv+=f" — ⚠️ {'全版本未通过（锁更新后阶梯全测）' if lang=='zh' else 'no Blood version passes (full lock-updated ladder measured)'}"
+                        if w.get('window_source')=='declared':
+                            dlo,dhi=w.get('declared_min_blood_version'),w.get('declared_max_blood_version')
+                            bv+=f" — ⚠️ {'作者声明支持' if lang=='zh' else 'author declares support'} {dlo}–{dhi}，{'实测全版本未通过' if lang=='zh' else 'measured: no version passes'}"
+                        else:
+                            bv+=f" — ⚠️ {'无声明，实测全版本未通过，支持窗口未知' if lang=='zh' else 'no declaration; measured: no version passes; support window unknown'}"
                 c=compat.get(f"{m.group(1)}/{m.group(2)}".lower())
                 if c:
                     bv+=f" — {'CI 实测' if lang=='zh' else 'CI-verified'} Blood {c['blood_version']}: {c['verdict']}"
