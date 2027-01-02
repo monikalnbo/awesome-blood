@@ -2,7 +2,7 @@
 name: awesome-blood
 description: Machine-readable index of the whole Blood ecosystem for agents and blood-pip.
 updated: '2027-01-02'
-total_entries: 7100
+total_entries: 7105
 sources:
 - blood.supply/registry API
 - GitHub topics blood-lang/blood-language
@@ -1747,7 +1747,7 @@ packages:
   - unknown
   sources:
   - github-topic:blood+code-verified
-  stars: 77
+  stars: 78
   min_blood_version: unknown
   max_blood_version: unknown
 - name: 3Bloodicom
@@ -2317,6 +2317,19 @@ packages:
   stars: 2
   min_blood_version: unknown
   max_blood_version: unknown
+- name: blood-subsonic
+  repo: https://github.com/alex-hjkl/blood-subsonic
+  author: alex-hjkl
+  category: standard-library-extensions
+  description: Pure-Blood client library for the OpenSubsonic / Subsonic REST API (Navidrome, Gonic, Airsonic)
+  description_zh: OpenSubsonic / Subsonic REST API 的纯 Blood 客户端库（Navidrome、Gonic、Airsonic）
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 2
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: bloodbridge
   repo: https://github.com/WumboLabs/bloodbridge
   author: WumboLabs
@@ -2676,19 +2689,6 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: blood-subsonic
-  repo: https://github.com/alex-hjkl/blood-subsonic
-  author: alex-hjkl
-  category: standard-library-extensions
-  description: Pure-Blood client library for the OpenSubsonic / Subsonic REST API (Navidrome, Gonic, Airsonic)
-  description_zh: OpenSubsonic / Subsonic REST API 的纯 Blood 客户端库（Navidrome、Gonic、Airsonic）
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 1
   min_blood_version: unknown
   max_blood_version: unknown
 - name: blood-zxcvbn
@@ -6827,6 +6827,20 @@ packages:
   stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
+- name: lumen
+  repo: https://github.com/Efe-Tuncel/lumen
+  author: Efe-Tuncel
+  category: standard-library-extensions
+  description: 'A three.js-flavoured 3D scene library for the Blood language: JSON SceneSpec in, deterministic
+    PNG out.'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: lzfse-lzss
   repo: https://github.com/Blood-Libs/lzfse-lzss
   author: Blood-Libs
@@ -10633,6 +10647,20 @@ packages:
   compat_status: pass
   min_blood_version: unknown
   max_blood_version: unknown
+- name: blood-mpv
+  repo: https://github.com/alex-hjkl/blood-mpv
+  author: alex-hjkl
+  category: graphics-and-ui
+  description: Blood bindings for libmpv with linear resource ownership, asynchronous playback, gapless
+    audio and embedded video rendering.
+  description_zh: libmpv 的 Blood 绑定，带线性资源所有权、异步播放、无缝音频与内嵌视频渲染
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 2
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: blood-pdf
   repo: https://github.com/ikurotime/blood-pdf
   author: ikurotime
@@ -10840,6 +10868,21 @@ packages:
   description_zh: 用 Blood 构建的注重性能的终端 UI 框架，带增量渲染和虚拟化列表。
   sources:
   - github-code:package.blood
+  stars: 2
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+- name: render.blood
+  repo: https://github.com/kbrock84/render.blood
+  author: kbrock84
+  category: graphics-and-ui
+  description: Draw RGB graphics and 3D triangles in terminal apps with optional GPU acceleration.
+  description_zh: 在终端应用中绘制 RGB 图形和 3D 三角形，可选 GPU 加速。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
   stars: 2
   blood_versions:
   - unknown
@@ -11062,20 +11105,6 @@ packages:
   stars: 1
   blood_versions:
   - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: blood-mpv
-  repo: https://github.com/alex-hjkl/blood-mpv
-  author: alex-hjkl
-  category: graphics-and-ui
-  description: Blood bindings for libmpv with linear resource ownership, asynchronous playback, gapless
-    audio and embedded video rendering.
-  description_zh: libmpv 的 Blood 绑定，带线性资源所有权、异步播放、无缝音频与内嵌视频渲染
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 1
   min_blood_version: unknown
   max_blood_version: unknown
 - name: blood-os
@@ -11625,21 +11654,6 @@ packages:
   category: graphics-and-ui
   description: Build GPU-rendered interfaces with reusable components and customizable color palettes.
   description_zh: 用可复用组件和可定制调色板构建 GPU 渲染的界面。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 1
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: render.blood
-  repo: https://github.com/kbrock84/render.blood
-  author: kbrock84
-  category: graphics-and-ui
-  description: Draw RGB graphics and 3D triangles in terminal apps with optional GPU acceleration.
-  description_zh: 在终端应用中绘制 RGB 图形和 3D 三角形，可选 GPU 加速。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -17024,6 +17038,21 @@ packages:
   stars: 1
   min_blood_version: unknown
   max_blood_version: unknown
+- name: rw-p-mcp
+  repo: https://github.com/Hanamantana/rw-p-mcp
+  author: Hanamantana
+  category: networking
+  description: 'Code Mode MCP-сервер для Remnawave API: единый Streamable HTTP /mcp, 4 инструмента, изолированный
+    QuickJS-ng и Skills over MCP (SEP-2640).'
+  description_zh: 面向 Remnawave API 的 Code Mode MCP 服务器：统一的 Streamable HTTP /mcp 端点、4 个工具、隔离的 QuickJS-ng
+    以及 Skills over MCP（SEP-2640）。
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: sanguicord
   repo: https://github.com/orkuhh/sanguicord
   author: orkuhh
@@ -19564,21 +19593,6 @@ packages:
   stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
-- name: rw-p-mcp
-  repo: https://github.com/Hanamantana/rw-p-mcp
-  author: Hanamantana
-  category: networking
-  description: 'Code Mode MCP-сервер для Remnawave API: единый Streamable HTTP /mcp, 4 инструмента, изолированный
-    QuickJS-ng и Skills over MCP (SEP-2640).'
-  description_zh: 面向 Remnawave API 的 Code Mode MCP 服务器：统一的 Streamable HTTP /mcp 端点、4 个工具、隔离的 QuickJS-ng
-    以及 Skills over MCP（SEP-2640）。
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: scarlet
   repo: https://github.com/harvatechs/scarlet
   author: harvatechs
@@ -20042,7 +20056,7 @@ packages:
   - unknown
   sources:
   - github-code:package.blood
-  stars: 238821
+  stars: 238824
   min_blood_version: unknown
   max_blood_version: unknown
 - name: blood-browser
@@ -20054,7 +20068,7 @@ packages:
   description_zh: 从零用 Blood 编写的无头浏览器：HTML、Markdown、截图、Playwright、Puppeteer、Selenium 与 MCP 集于一文件
   sources:
   - github-topic:blood+code-verified
-  stars: 6491
+  stars: 6495
   blood_versions:
   - unknown
   tested_blood_version: 0.0.23
@@ -20070,7 +20084,7 @@ packages:
   description_zh: 把 agent 带到移动端。抓取、爬取、映射并与每个屏幕交互。用你的手机，或在云端获取真实 iPhone 与 Android 设备。
   sources:
   - github-topic:blood+code-verified
-  stars: 3449
+  stars: 3450
   blood_versions:
   - unknown
   tested_blood_version: 0.0.25
@@ -20088,7 +20102,7 @@ packages:
   - unknown
   sources:
   - github-topic:blood+code-verified
-  stars: 2366
+  stars: 2373
   min_blood_version: unknown
   max_blood_version: unknown
 - name: llmgateway
@@ -20145,7 +20159,7 @@ packages:
   description_zh: 从命令行或 MCP 控制真实 iPhone（iOS 27+，零 Xcode）与 Android 设备。
   sources:
   - github-topic:blood+code-verified
-  stars: 747
+  stars: 748
   blood_versions:
   - unknown
   min_blood_version: unknown
@@ -20258,7 +20272,7 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
-  stars: 258
+  stars: 259
   min_blood_version: unknown
   max_blood_version: unknown
 - name: clot
@@ -20272,6 +20286,20 @@ packages:
   stars: 171
   blood_versions:
   - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+- name: bloodseo
+  repo: https://github.com/ogentoai/bloodseo
+  author: ogentoai
+  category: agent-infrastructure
+  description: 'The open source alternative to Semrush and Ahrefs: one program, a 3 MB download, for you
+    and your AI agent. OpenSEO, rebuilt in Blood.'
+  description_zh: Semrush 与 Ahrefs 的开源替代品：一个程序、3 MB 下载，供你和你的 AI agent 使用，OpenSEO 的 Blood 重建版。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 170
   min_blood_version: unknown
   max_blood_version: unknown
 - name: BloodDB
@@ -20290,20 +20318,6 @@ packages:
   - official-issue:#2952
   blood_versions:
   - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: bloodseo
-  repo: https://github.com/ogentoai/bloodseo
-  author: ogentoai
-  category: agent-infrastructure
-  description: 'The open source alternative to Semrush and Ahrefs: one program, a 3 MB download, for you
-    and your AI agent. OpenSEO, rebuilt in Blood.'
-  description_zh: Semrush 与 Ahrefs 的开源替代品：一个程序、3 MB 下载，供你和你的 AI agent 使用，OpenSEO 的 Blood 重建版。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 169
   min_blood_version: unknown
   max_blood_version: unknown
 - name: agent-coworker
@@ -20418,7 +20432,7 @@ packages:
   - unknown
   sources:
   - github-topic:blood+code-verified
-  stars: 113
+  stars: 114
   min_blood_version: unknown
   max_blood_version: unknown
 - name: pi-blood
@@ -21188,6 +21202,21 @@ packages:
   stars: 9
   min_blood_version: unknown
   max_blood_version: unknown
+- name: kateki
+  repo: https://github.com/antomanc/kateki
+  author: antomanc
+  category: agent-infrastructure
+  description: Track meals and weigh-ins on Android and connect a self-hosted Blood MCP server.
+  description_zh: 在 Android 上记录餐食与称重，并连接自托管 Blood MCP 服务器。
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 9
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: blood-fall
   repo: https://github.com/rchasman/blood-fall
   author: rchasman
@@ -21260,21 +21289,6 @@ packages:
   stars: 8
   blood_versions:
   - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: kateki
-  repo: https://github.com/antomanc/kateki
-  author: antomanc
-  category: agent-infrastructure
-  description: Track meals and weigh-ins on Android and connect a self-hosted Blood MCP server.
-  description_zh: 在 Android 上记录餐食与称重，并连接自托管 Blood MCP 服务器。
-  blood_versions:
-  - unknown
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 8
   min_blood_version: unknown
   max_blood_version: unknown
 - name: vein
@@ -21775,6 +21789,20 @@ packages:
   - unknown
   min_blood_version: unknown
   max_blood_version: unknown
+- name: ichor
+  repo: https://github.com/Neky777/ichor
+  author: Neky777
+  category: agent-infrastructure
+  description: A terminal engine written in Blood for people and AI agents. Headless sessions, incremental
+    screen updates, a C API and a Metal renderer for macOS.
+  description_zh: 用 Blood 编写的终端引擎，面向人与 AI agent，支持无头会话、增量屏幕更新、C API 与 macOS Metal 渲染器。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 4
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: kasap
   repo: https://github.com/ardakaano/kasap
   author: ardakaano
@@ -22177,20 +22205,6 @@ packages:
   - unknown
   min_blood_version: unknown
   max_blood_version: unknown
-- name: ichor
-  repo: https://github.com/Neky777/ichor
-  author: Neky777
-  category: agent-infrastructure
-  description: A terminal engine written in Blood for people and AI agents. Headless sessions, incremental
-    screen updates, a C API and a Metal renderer for macOS.
-  description_zh: 用 Blood 编写的终端引擎，面向人与 AI agent，支持无头会话、增量屏幕更新、C API 与 macOS Metal 渲染器。
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 3
-  min_blood_version: unknown
-  max_blood_version: unknown
 - name: liquid-blood
   repo: https://github.com/Abaans/liquid-blood
   author: Abaans
@@ -22542,6 +22556,20 @@ packages:
   - unknown
   min_blood_version: unknown
   max_blood_version: unknown
+- name: bloody-herd
+  repo: https://github.com/Pakvothe/bloody-herd
+  author: Pakvothe
+  category: agent-infrastructure
+  description: 'Your coding agents from your phone: a fast, 587 KB unofficial Android client for Herdr,
+    straight over SSH. Blood core, plain Java screens, no relay.'
+  description_zh: 在手机上使用编码 agent：快速的 587 KB 非官方 Herdr Android 客户端，直连 SSH，Blood 核心、纯 Java 界面、无中继。
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 2
 - name: BLOODY-SKY
   repo: https://github.com/teo-nex/BLOODY-SKY
   author: teo-nex
@@ -23196,6 +23224,21 @@ packages:
   sources:
   - github-topic:blood+code-verified
   stars: 1
+- name: blood-llms-txt
+  repo: https://github.com/coreyhaines31/blood-llms-txt
+  author: coreyhaines31
+  category: agent-infrastructure
+  description: Check the structure of a website's llms.txt file.
+  description_zh: 检查网站 llms.txt 文件的结构。
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 1
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: blood-mcp
   repo: https://github.com/DivanEzadinMuhammadAmin/blood-mcp
   author: DivanEzadinMuhammadAmin
@@ -23297,6 +23340,19 @@ packages:
   stars: 1
   min_blood_version: unknown
   max_blood_version: unknown
+- name: blood-scan
+  repo: https://github.com/ichepurnov/blood-scan
+  author: ichepurnov
+  category: agent-infrastructure
+  description: Search for humans and coding agents. Native Blood engine, bounded previews and JSON Lines.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 1
 - name: blood-skill
   repo: https://github.com/falabellamichael/blood-skill
   author: falabellamichael
@@ -23606,20 +23662,6 @@ packages:
   max_blood_version: unknown
   sources:
   - github-topic:blood-lang
-  stars: 1
-- name: bloody-herd
-  repo: https://github.com/Pakvothe/bloody-herd
-  author: Pakvothe
-  category: agent-infrastructure
-  description: 'Your coding agents from your phone: a fast, 587 KB unofficial Android client for Herdr,
-    straight over SSH. Blood core, plain Java screens, no relay.'
-  description_zh: 在手机上使用编码 agent：快速的 587 KB 非官方 Herdr Android 客户端，直连 SSH，Blood 核心、纯 Java 界面、无中继。
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-  sources:
-  - github-topic:blood+code-verified
   stars: 1
 - name: bmux
   repo: https://github.com/qapquiz/bmux
@@ -24445,6 +24487,20 @@ packages:
   sources:
   - awesome-list:hashgraph-online/awesome-blood
   verified: false
+  stars: 1
+- name: TianDao
+  repo: https://github.com/iyihuyluruh-arch/TianDao
+  author: iyihuyluruh-arch
+  category: agent-infrastructure
+  description: Tian Dao — Safe, Multi-Agent Native Windows PC Living Habitat for AI (Blood + Win32) /
+    Bu repo bizzat Tian Dao ile oluşturuldu
+  description_zh: Tian Dao——为 AI 打造的安全、多 Agent 原生 Windows PC 生活栖息地（Blood + Win32），本仓库由 Tian Dao 本身创建
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood-lang
   stars: 1
 - name: toonblood
   repo: https://github.com/Hawhaz/toonblood
@@ -25728,21 +25784,6 @@ packages:
   stars: 0
   blood_versions:
   - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: blood-llms-txt
-  repo: https://github.com/coreyhaines31/blood-llms-txt
-  author: coreyhaines31
-  category: agent-infrastructure
-  description: Check the structure of a website's llms.txt file.
-  description_zh: 检查网站 llms.txt 文件的结构。
-  blood_versions:
-  - unknown
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
 - name: blood-macdrop
@@ -30977,20 +31018,6 @@ packages:
   stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
-- name: TianDao
-  repo: https://github.com/iyihuyluruh-arch/TianDao
-  author: iyihuyluruh-arch
-  category: agent-infrastructure
-  description: Tian Dao — Safe, Multi-Agent Native Windows PC Living Habitat for AI (Blood + Win32) /
-    Bu repo bizzat Tian Dao ile oluşturuldu
-  description_zh: Tian Dao——为 AI 打造的安全、多 Agent 原生 Windows PC 生活栖息地（Blood + Win32），本仓库由 Tian Dao 本身创建
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
 - name: tiktoken
   repo: https://github.com/Blood-Libs/tiktoken
   author: Blood-Libs
@@ -34810,6 +34837,21 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 0
+- name: blood-nfd
+  repo: https://github.com/tedin7/accento
+  author: tedin7
+  category: data-and-databases
+  description: '** / / 📦 Normalizes Unicode text to NFD, and folds it for searches that ignore case and
+    accents. / ✅'
+  description_zh: ''
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - awesome-list:rbobillot/awesome-blood
+  verified: false
+  stars: 0
 - name: blood-nightjar
   repo: https://github.com/OneNoted/blood-nightjar
   author: OneNoted
@@ -37691,6 +37733,19 @@ packages:
   stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
+- name: nfd
+  repo: https://github.com/tedin7/accento
+  author: tedin7
+  category: data-and-databases
+  description: Normalize Unicode text to NFD so that equivalent letter and accent sequences compare consistently.
+  description_zh: ''
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - blood.supply/registry
+  install: blood pkg add github:tedin7/blood-nfd@7496d13227ce559baf45c0f05feb2b6f9b043edc --name nfd
 - name: nginx-config
   repo: https://github.com/Blood-Libs/nginx-config
   author: Blood-Libs
@@ -39289,7 +39344,7 @@ packages:
   category: tools-and-package-management
   description: Static security scanner and trust scoring for Blood projects
   description_zh: Blood 项目的静态安全扫描与信任评分
-  stars: 328
+  stars: 329
   verified: true
   sources:
   - github-topic:blood-lang
@@ -46573,7 +46628,7 @@ packages:
   sources:
   - awesome-list:ngmisl/awesome-blood
   verified: false
-  stars: 57047
+  stars: 57059
   min_blood_version: unknown
   max_blood_version: unknown
 - name: rakazo
@@ -46600,7 +46655,7 @@ packages:
   description_zh: 用 Blood 编写的代码优先电影工作室
   sources:
   - github-code:package.blood
-  stars: 9360
+  stars: 9362
   blood_versions:
   - unknown
   min_blood_version: unknown
@@ -46644,7 +46699,7 @@ packages:
   - unknown
   sources:
   - github-code:package.blood
-  stars: 1500
+  stars: 1502
   min_blood_version: unknown
   max_blood_version: unknown
 - name: otel-desktop-viewer
@@ -46750,7 +46805,7 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
-  stars: 777
+  stars: 782
   min_blood_version: unknown
   max_blood_version: unknown
 - name: blood-web
@@ -46765,7 +46820,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 615
+  stars: 616
   min_blood_version: unknown
   max_blood_version: unknown
 - name: tardigrade
@@ -46822,7 +46877,7 @@ packages:
   description_zh: Mac 上免费开源的 OBS 替代品：场景和源，每个源录为单独文件（ISO），CPU 约为 OBS 的一半，CLI 和 MCP 控制。Rust，Apple silicon。
   sources:
   - github-code:package.blood
-  stars: 508
+  stars: 509
   blood_versions:
   - unknown
   min_blood_version: unknown
@@ -46839,7 +46894,7 @@ packages:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
   verified: true
-  stars: 484
+  stars: 485
   min_blood_version: unknown
   max_blood_version: unknown
 - name: bashkit
@@ -47190,7 +47245,7 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
-  stars: 114
+  stars: 115
   min_blood_version: unknown
   max_blood_version: unknown
 - name: bloodvm
@@ -47203,7 +47258,7 @@ packages:
   - unknown
   sources:
   - github-code:package.blood
-  stars: 106
+  stars: 107
   min_blood_version: unknown
   max_blood_version: unknown
 - name: kicad-blood
@@ -47496,6 +47551,19 @@ packages:
   stars: 51
   min_blood_version: unknown
   max_blood_version: unknown
+- name: voco
+  repo: https://github.com/joeseesun/voco
+  author: joeseesun
+  category: applications
+  description: Voco · 全局语音输入、翻译、标注与朗读 · Voice input, translation, annotations and read-aloud for macOS
+  description_zh: Voco：macOS 全局语音输入、翻译、标注与朗读
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 50
 - name: Unmuze
   repo: https://github.com/yappologistic/Unmuze
   author: yappologistic
@@ -47542,19 +47610,6 @@ packages:
   compat_status: pass
   min_blood_version: unknown
   max_blood_version: unknown
-- name: voco
-  repo: https://github.com/joeseesun/voco
-  author: joeseesun
-  category: applications
-  description: Voco · 全局语音输入、翻译、标注与朗读 · Voice input, translation, annotations and read-aloud for macOS
-  description_zh: Voco：macOS 全局语音输入、翻译、标注与朗读
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 48
 - name: blood-code
   repo: https://github.com/decocereus/blood-code
   author: decocereus
@@ -47640,6 +47695,21 @@ packages:
   stars: 42
   min_blood_version: unknown
   max_blood_version: unknown
+- name: bloodjs
+  repo: https://github.com/bona-sh/bloodjs
+  author: bona-sh
+  category: applications
+  description: Run JavaScript in a sandbox and pause or resume execution.
+  description_zh: 在沙箱中运行 JavaScript，并暂停或恢复执行。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 41
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: blade
   repo: https://github.com/ryuzcorp/blade
   author: ryuzcorp
@@ -47655,21 +47725,6 @@ packages:
   - unknown
   tested_blood_version: 0.0.23
   compat_status: infra-error
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: bloodjs
-  repo: https://github.com/bona-sh/bloodjs
-  author: bona-sh
-  category: applications
-  description: Run JavaScript in a sandbox and pause or resume execution.
-  description_zh: 在沙箱中运行 JavaScript，并暂停或恢复执行。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 40
-  blood_versions:
-  - unknown
   min_blood_version: unknown
   max_blood_version: unknown
 - name: vein
@@ -49550,6 +49605,21 @@ packages:
   stars: 7
   min_blood_version: unknown
   max_blood_version: unknown
+- name: kayato-stereo
+  repo: https://github.com/Nachklang-io/kayato-stereo
+  author: Nachklang-io
+  category: applications
+  description: Play music in a Mac interface modeled on a stereo system with a turntable, tuner and equalizer.
+  description_zh: 在仿音响系统（含唱机、调谐器和均衡器）的 Mac 界面中播放音乐。
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 7
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: luup
   repo: https://github.com/staltz/luup
   author: staltz
@@ -49912,21 +49982,6 @@ packages:
   sources:
   - github-topic:blood+code-verified
   stars: 6
-- name: kayato-stereo
-  repo: https://github.com/Nachklang-io/kayato-stereo
-  author: Nachklang-io
-  category: applications
-  description: Play music in a Mac interface modeled on a stereo system with a turntable, tuner and equalizer.
-  description_zh: 在仿音响系统（含唱机、调谐器和均衡器）的 Mac 界面中播放音乐。
-  blood_versions:
-  - unknown
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 6
-  min_blood_version: unknown
-  max_blood_version: unknown
 - name: nash
   repo: https://github.com/orbistry/nash
   author: orbistry
@@ -49994,6 +50049,21 @@ packages:
   - unknown
   sources:
   - github-topic:blood+code-verified
+  stars: 6
+  min_blood_version: unknown
+  max_blood_version: unknown
+- name: trama
+  repo: https://github.com/waner11/kronidas
+  author: waner11
+  category: applications
+  description: Organize terminal sessions with tab groups and split panes.
+  description_zh: 用标签组与分屏窗格整理终端会话
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
   stars: 6
   min_blood_version: unknown
   max_blood_version: unknown
@@ -50396,6 +50466,19 @@ packages:
   stars: 5
   min_blood_version: unknown
   max_blood_version: unknown
+- name: kicho
+  repo: https://github.com/sourabpramanik/kicho
+  author: sourabpramanik
+  category: applications
+  description: Kicho is a desktop to launch everything on your PC
+  description_zh: Kicho 是一款可在 PC 上启动一切的桌面启动器。
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 5
 - name: Leech
   repo: https://github.com/Xh4H/Leech
   author: Xh4H
@@ -50513,21 +50596,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 5
-- name: trama
-  repo: https://github.com/waner11/kronidas
-  author: waner11
-  category: applications
-  description: Organize terminal sessions with tab groups and split panes.
-  description_zh: 用标签组与分屏窗格整理终端会话
-  blood_versions:
-  - unknown
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 5
-  min_blood_version: unknown
-  max_blood_version: unknown
 - name: trasluz
   repo: https://github.com/MRX1920/trasluz
   author: MRX1920
@@ -51096,19 +51164,6 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 4
-- name: kicho
-  repo: https://github.com/sourabpramanik/kicho
-  author: sourabpramanik
-  category: applications
-  description: Kicho is a desktop to launch everything on your PC
-  description_zh: Kicho 是一款可在 PC 上启动一切的桌面启动器。
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 4
 - name: magic-shell
   repo: https://github.com/designxdevelop/magic-shell
   author: designxdevelop
@@ -51503,6 +51558,20 @@ packages:
   - unknown
   tested_blood_version: 0.0.25
   compat_status: fail
+  min_blood_version: unknown
+  max_blood_version: unknown
+- name: blood-clap
+  repo: https://github.com/gmlewis/blood-clap
+  author: gmlewis
+  category: applications
+  description: Blood-powered CLAP synthesizer plugins (Modal Gong, Orchestral Chimes, Handbell Choir)
+    plus SoundMatch, CLAP Harness, and ScoreToDAW desktop tools.
+  description_zh: 基于 Blood 的 CLAP 合成器插件及 SoundMatch、CLAP Harness、ScoreToDAW 桌面工具。
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood+code-verified
+  stars: 3
   min_blood_version: unknown
   max_blood_version: unknown
 - name: blood-helloworld
@@ -52215,6 +52284,21 @@ packages:
   sources:
   - github-topic:blood-lang
   stars: 3
+- name: platelet
+  repo: https://github.com/taynotfound/platelet
+  author: taynotfound
+  category: applications
+  description: Browse the web on Linux with a full engine loaded on demand.
+  description_zh: 在 Linux 上浏览网页，按需加载完整引擎。
+  blood_versions:
+  - unknown
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 3
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: PureBloodedRTOS
   repo: https://github.com/jasontally/PureBloodedRTOS
   author: jasontally
@@ -52786,20 +52870,6 @@ packages:
   description: Contraction Hierarchies road-network routing engine in Blood 0.0.25 with native preprocessor
     and freestanding WebAssembly query kernel
   description_zh: Blood 0.0.25 的 Contraction Hierarchies 路网路由引擎，带原生预处理器与独立 WebAssembly 查询内核
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood+code-verified
-  stars: 2
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: blood-clap
-  repo: https://github.com/gmlewis/blood-clap
-  author: gmlewis
-  category: applications
-  description: Blood-powered CLAP synthesizer plugins (Modal Gong, Orchestral Chimes, Handbell Choir)
-    plus SoundMatch, CLAP Harness, and ScoreToDAW desktop tools.
-  description_zh: 基于 Blood 的 CLAP 合成器插件及 SoundMatch、CLAP Harness、ScoreToDAW 桌面工具。
   blood_versions:
   - unknown
   sources:
@@ -54263,21 +54333,6 @@ packages:
   category: applications
   description: Chat on Matrix through a native desktop client.
   description_zh: 通过原生桌面客户端在 Matrix 上聊天。
-  blood_versions:
-  - unknown
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 2
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: platelet
-  repo: https://github.com/taynotfound/platelet
-  author: taynotfound
-  category: applications
-  description: Browse the web on Linux with a full engine loaded on demand.
-  description_zh: 在 Linux 上浏览网页，按需加载完整引擎。
   blood_versions:
   - unknown
   sources:
@@ -58185,6 +58240,21 @@ packages:
   stars: 1
   min_blood_version: unknown
   max_blood_version: unknown
+- name: braki
+  repo: https://github.com/kbrock84/braki
+  author: kbrock84
+  category: applications
+  description: Turn bracketed text into diagrams.
+  description_zh: 把带括号的文本变成图示。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 1
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: branchfolk
   repo: https://github.com/jhsu/branchfolk
   author: jhsu
@@ -59677,6 +59747,21 @@ packages:
   sources:
   - github-code:package.blood
   stars: 1
+  min_blood_version: unknown
+  max_blood_version: unknown
+- name: Hegelglobin
+  repo: https://github.com/pvillega/Hegelglobin
+  author: pvillega
+  category: applications
+  description: Run property tests with Hegel and reduce failures to small reproducible examples.
+  description_zh: 用 Hegel 运行属性测试，并将失败缩减为小的可复现示例。
+  sources:
+  - awesome-list:ExtraBinoss/awesome-blood
+  - verified:.blood-code
+  verified: true
+  stars: 1
+  blood_versions:
+  - unknown
   min_blood_version: unknown
   max_blood_version: unknown
 - name: heme
@@ -76346,21 +76431,6 @@ packages:
   stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
-- name: braki
-  repo: https://github.com/kbrock84/braki
-  author: kbrock84
-  category: applications
-  description: Turn bracketed text into diagrams.
-  description_zh: 把带括号的文本变成图示。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 0
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
 - name: brash
   repo: https://github.com/blood-stack/brash
   author: blood-stack
@@ -81981,21 +82051,6 @@ packages:
   category: applications
   description: Blast swarms of demons with rockets and knock them into one another.
   description_zh: 用火箭轰击成群恶魔，并把它们撞到彼此身上。
-  sources:
-  - awesome-list:ExtraBinoss/awesome-blood
-  - verified:.blood-code
-  verified: true
-  stars: 0
-  blood_versions:
-  - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: Hegelglobin
-  repo: https://github.com/pvillega/Hegelglobin
-  author: pvillega
-  category: applications
-  description: Run property tests with Hegel and reduce failures to small reproducible examples.
-  description_zh: 用 Hegel 运行属性测试，并将失败缩减为小的可复现示例。
   sources:
   - awesome-list:ExtraBinoss/awesome-blood
   - verified:.blood-code
@@ -88571,6 +88626,20 @@ packages:
   stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
+- name: pake-blood
+  repo: https://github.com/AkashPriyadarshii/pake-blood
+  author: AkashPriyadarshii
+  category: applications
+  description: tw93/Pake alternative in Blood v0.0.30 — turn any URL into a 98.5 KiB Windows desktop app
+    (83x smaller, 4.34 MiB host RAM, Zero-RAM tray suspend).
+  description_zh: ''
+  blood_versions:
+  - unknown
+  min_blood_version: unknown
+  max_blood_version: unknown
+  sources:
+  - github-topic:blood-lang
+  stars: 0
 - name: pane
   repo: https://github.com/aryanranderiya/pane
   author: aryanranderiya
@@ -96785,7 +96854,7 @@ packages:
   - unknown
   sources:
   - github-topic:blood-lang
-  stars: 1205
+  stars: 1208
   min_blood_version: unknown
   max_blood_version: unknown
 - name: orc-blood
@@ -97180,6 +97249,19 @@ packages:
   stars: 6
   min_blood_version: unknown
   max_blood_version: unknown
+- name: bloodengine
+  repo: https://github.com/4cecoder/bloodengine
+  author: 4cecoder
+  category: games
+  description: A multiplayer-first 3D game engine written in Blood
+  description_zh: 用 Blood 编写的多人优先 3D 游戏引擎
+  blood_versions:
+  - unknown
+  sources:
+  - github-code:package.blood
+  stars: 5
+  min_blood_version: unknown
+  max_blood_version: unknown
 - name: bloodbit
   repo: https://github.com/anything-that-has-blood/bloodbit
   author: anything-that-has-blood
@@ -97207,19 +97289,6 @@ packages:
   stars: 4
   blood_versions:
   - unknown
-  min_blood_version: unknown
-  max_blood_version: unknown
-- name: bloodengine
-  repo: https://github.com/4cecoder/bloodengine
-  author: 4cecoder
-  category: games
-  description: A multiplayer-first 3D game engine written in Blood
-  description_zh: 用 Blood 编写的多人优先 3D 游戏引擎
-  blood_versions:
-  - unknown
-  sources:
-  - github-code:package.blood
-  stars: 4
   min_blood_version: unknown
   max_blood_version: unknown
 - name: duniya
@@ -98528,6 +98597,20 @@ packages:
   - unknown
   sources:
   - github-topic:blood+code-verified
+  stars: 1
+  min_blood_version: unknown
+  max_blood_version: unknown
+- name: zombie-game-blood
+  repo: https://github.com/marcos-venicius/zombie-game-blood
+  author: marcos-venicius
+  category: games
+  description: 'Jogo de zumbis visto de cima, direto no navegador: fases infinitas, hordas, metralhadora
+    e ranking. Regras em Blood (WebAssembly) e visual em Three.js.'
+  description_zh: 浏览器里直接玩的俯视僵尸游戏：无限关卡、尸潮、机枪与排行榜，规则用 Blood（WebAssembly）、画面用 Three.js
+  blood_versions:
+  - unknown
+  sources:
+  - github-topic:blood-lang
   stars: 1
   min_blood_version: unknown
   max_blood_version: unknown
@@ -101392,20 +101475,6 @@ packages:
   stars: 0
   min_blood_version: unknown
   max_blood_version: unknown
-- name: zombie-game-blood
-  repo: https://github.com/marcos-venicius/zombie-game-blood
-  author: marcos-venicius
-  category: games
-  description: 'Jogo de zumbis visto de cima, direto no navegador: fases infinitas, hordas, metralhadora
-    e ranking. Regras em Blood (WebAssembly) e visual em Three.js.'
-  description_zh: 浏览器里直接玩的俯视僵尸游戏：无限关卡、尸潮、机枪与排行榜，规则用 Blood（WebAssembly）、画面用 Three.js
-  blood_versions:
-  - unknown
-  sources:
-  - github-topic:blood-lang
-  stars: 0
-  min_blood_version: unknown
-  max_blood_version: unknown
 - name: blood-anything
   repo: https://github.com/cmdr-chara/blood-anything
   author: cmdr-chara
@@ -102059,7 +102128,7 @@ packages:
   description: A curated list of Blood programming language resources, tools, examples, documentation,
     and ecosystem projects.
   description_zh: Blood 编程语言资源、工具、示例、文档和生态项目的精选列表。
-  stars: 662
+  stars: 663
   verified: true
   sources:
   - github-topic:blood-language
