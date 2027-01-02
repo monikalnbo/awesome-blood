@@ -119,10 +119,12 @@ def main() -> int:
             # compiler reached source checking, OS/arch, executed test
             # count (null when unmeasured, never invented). Legacy and
             # Akash-feed records carry unknown/null honestly.
-            if r.get("lockfile_state") not in ("original", "regenerated", "none", "unknown"):
+            if r.get("lockfile_state") not in ("original", "regenerated", "updated", "update-failed", "none", "unknown"):
                 errors.append(f"compat {r.get('repo')}: bad lockfile_state {r.get('lockfile_state')!r}")
-            if r.get("mode") not in ("as-shipped", "upgrade-trial"):
+            if r.get("mode") not in ("as-shipped", "lock-updated", "upgrade-trial"):
                 errors.append(f"compat {r.get('repo')}: bad mode {r.get('mode')!r}")
+            if r.get("mode") == "lock-updated" and r.get("lockfile_state") not in ("updated", "update-failed", "none", "original"):
+                errors.append(f"compat {r.get('repo')}: lock-updated lockfile_state must be updated/update-failed/none/original")
             if r.get("mode") == "upgrade-trial" and r.get("lockfile_state") not in ("regenerated", "none"):
                 errors.append(f"compat {r.get('repo')}: upgrade-trial lockfile_state must be regenerated/none")
             if not isinstance(r.get("reached_source_check"), bool):
