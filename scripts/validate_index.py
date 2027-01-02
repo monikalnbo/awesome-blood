@@ -170,6 +170,19 @@ def main() -> int:
                 errors.append(f"compat {repo}: tested min {lo} > tested max {hi}")
             if not isinstance(w.get("window_complete"), bool):
                 errors.append(f"compat {repo}: window_complete must be bool")
+            for flag in ("all_versions_fail", "measured_all_fail"):
+                if flag in w and not isinstance(w.get(flag), bool):
+                    errors.append(f"compat {repo}: {flag} must be bool")
+            if w.get("all_versions_fail"):
+                # Only a full ladder (top..floor) with no pass earns it.
+                mv = set(w.get("measured_versions") or [])
+                need = {f"0.0.{n}" for n in range(21, 31)}
+                if not need <= mv:
+                    errors.append(f"compat {repo}: all_versions_fail without full ladder measured {sorted(mv)}")
+                if lo != "unknown" or hi != "unknown":
+                    errors.append(f"compat {repo}: all_versions_fail but tested bounds {lo}-{hi}")
+                if not w.get("measured_all_fail"):
+                    errors.append(f"compat {repo}: all_versions_fail without measured_all_fail")
         # No ||true-style downgrading anywhere in CI: failures stay red.
         for wf in (ROOT / ".github/workflows").glob("*.yml"):
             text = wf.read_text(encoding="utf-8")

@@ -122,8 +122,8 @@ Agent 可直接消费 [`index.yaml`](index.yaml)；Blood 原生查询示例见
 ## CI 校验
 
 广度与深度放一处：除上方全量目录外，优先子集在 CI 里用 Blood 版本阶梯从 0.0.30 往下跑 `blood check`
-实测，测出每个仓实测的最低/最高支持版本（每日定时加手动触发，10 分片，
-fail-fast 关）。入选上限 250 个仓：A 层必选（维护者五包、
+实测，测出每个仓实测的最低/最高支持版本（每日定时加手动触发，20 分片，手动全量扫覆盖全部条目、80 分片；每版先用该版本二进制 `blood pkg update` 更新锁再测（mode=lock-updated 为主判定），原样锁的 as-shipped 判定保留在阶梯顶作次要记录；全阶梯测满且无一版通过的条目行内标 ⚠️ 全版本未通过（compat.yaml 里 `all_versions_fail`，只测部分版本只标 `measured_all_fail`）。
+fail-fast 关）。每日入选上限 1000 个仓：A 层必选（维护者五包、
 lestercrafton 六仓、trash-boy/vein、blood-instructor）；B 层已明确
 声明 Blood 版本的条目；C 层已验证条目按星数排序，须带根目录
 `package.blood` 且 180 天内有推送。实测判定（pass/fail/error、

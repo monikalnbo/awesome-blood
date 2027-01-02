@@ -307,7 +307,7 @@ def compat_verdicts():
     best={}
     for r in doc.get('results',[]):
         k=r['repo'].lower()
-        rank=(r.get('mode')=='as-shipped', r.get('command')=='blood check',
+        rank=(r.get('mode')=='lock-updated', r.get('mode')=='as-shipped', r.get('command')=='blood check',
               not r.get('stale'), r.get('verdict') in ('pass','fail'),
               str(r.get('checked_at','')))
         if k not in best or rank>best[k][0]: best[k]=(rank,r)
@@ -346,6 +346,8 @@ def render(entries,lang,watchlist=()):
                     tlo,thi=w.get('tested_min_blood_version'),w.get('tested_max_blood_version')
                     if tlo and thi and 'unknown' not in (tlo,thi) and tlo!=thi:
                         bv+=f" — {'实测支持' if lang=='zh' else 'tested'} {tlo}–{thi}"
+                    if w.get('all_versions_fail'):
+                        bv+=f" — ⚠️ {'全版本未通过（锁更新后阶梯全测）' if lang=='zh' else 'no Blood version passes (full lock-updated ladder measured)'}"
                 c=compat.get(f"{m.group(1)}/{m.group(2)}".lower())
                 if c:
                     bv+=f" — {'CI 实测' if lang=='zh' else 'CI-verified'} Blood {c['blood_version']}: {c['verdict']}"

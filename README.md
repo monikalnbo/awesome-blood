@@ -139,8 +139,16 @@ Breadth and depth in one place: besides the full catalogue above, a
 prioritised subset is compile-tested in CI with `blood check` on a
 Blood version ladder from 0.0.30 downwards, bracketing each repo's
 tested minimum/maximum supported versions (scheduled daily plus
-manual runs, 10 shards, fail-fast off).
-Selection, capped at 250 repos: Tier A mandatory (maintainer's five
+manual runs, 20 shards, fail-fast off; a manual full sweep covers
+every indexed repo in 80 shards). Per version the lockfile is first
+regenerated with that version's binary (`blood pkg update`, recorded
+as mode=lock-updated, the ladder's primary verdict) so a stale lock
+cannot masquerade as a source failure; the as-shipped verdict with
+the published lockfile untouched is kept as a secondary record at
+the ladder top. A repo measured on the full ladder with no passing
+version is marked ⚠️ in its row (`all_versions_fail` in compat.yaml;
+partial measurement only earns `measured_all_fail`).
+Selection, capped at 1000 repos daily: Tier A mandatory (maintainer's five
 packages, lestercrafton's six, trash-boy/vein, blood-instructor);
 Tier B entries with an explicitly declared Blood version; Tier C
 verified entries by stars that ship a root `package.blood` and were
