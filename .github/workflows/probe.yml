@@ -52,10 +52,6 @@ jobs:
     outputs:
       shards: ${{ steps.plan.outputs.shards }}
       shard_total: ${{ steps.plan.outputs.shard_total }}
-      skip_merge:
-        description: "Skip merge job (partial re-run; merge artifacts manually)"
-        type: boolean
-        default: false
       max_new: ${{ steps.plan.outputs.max_new }}
     steps:
       - uses: actions/checkout@v4
