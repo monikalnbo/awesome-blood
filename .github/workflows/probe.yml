@@ -27,6 +27,9 @@ on:
       shard_list:
         description: "Comma shard indices to run only (re-run failed shards; needs selection_run_id)"
         default: ""
+      selection_path:
+        description: "Selection JSON path in repo (overrides selection_run_id)"
+        default: ""
       selection_run_id:
         description: "Reuse compat-selection artifact from this run id instead of re-selecting"
         default: ""
@@ -67,10 +70,14 @@ jobs:
           SHARDS_IN: ${{ inputs.shards || 0 }}
           SHARD_LIST: ${{ inputs.shard_list || '' }}
           SELECTION_RUN_ID: ${{ inputs.selection_run_id || '' }}
+          SELECTION_PATH: ${{ inputs.selection_path || '' }}
           MAX_NEW_IN: ${{ inputs.max_new || 0 }}
         run: |
           pip install pyyaml
-          if [ -n "$SELECTION_RUN_ID" ]; then
+          if [ -n "$SELECTION_PATH" ]; then
+            cp "$SELECTION_PATH" selection.json
+            SHARDS=10; MAX_NEW=10
+          elif [ -n "$SELECTION_RUN_ID" ]; then
             gh run download "$SELECTION_RUN_ID" --repo "$GITHUB_REPOSITORY" --name compat-selection --dir .
             SHARDS=80; MAX_NEW=10
           elif [ "$FULL" = "true" ]; then
